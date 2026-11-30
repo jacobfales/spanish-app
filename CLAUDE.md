@@ -40,7 +40,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - "✏️ Mis correcciones" must keep its 📝 Practicar button (shows "Dijiste…", he picks the right way).
 
 ## Anki from the phone
-- Claude's Anki connector uses the permanent address `https://macbook-pro-de-jacob.tail227099.ts.net:10000/<secret>/mcp` (Tailscale Funnel → `~/.claude/mcp/anki/http.js`).
+- Claude's Anki connector uses the permanent address `https://anki-jacob.tail227099.ts.net/<secret>/mcp`. That is Tailscale Funnel on port 443 from a 2nd node (launchd `com.jacobfales.anki-ts`) → `~/.claude/mcp/anki/http.js`.
+- It must stay on port 443. claude.ai can't reach other ports.
 - Never go back to cloudflared quick tunnels. Their URL changed about twice a day and broke the phone connector.
 
 ## Practice design (research 11/30: `~/Documents/Research/2026-11-30-spanish-grammar-practice.md`)
