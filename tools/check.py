@@ -29,6 +29,9 @@ for s in ['id="all-voice"', 'id="car-voice"', 'id="all-topics"']: need(s in idx,
 need("b.name.startsWith('Tema')&&b.seconds>=600" in app, 'car mode = only the 2 long temas')
 need('cambia TÚ SOLO al siguiente tema' in app, 'car mode switches topics by itself when time is up')
 need('sessionPrompt(true)' in app, 'car button must use sessionPrompt(true)')
+# One grammar topic a day (Jacob 11/30)
+need('id="hoy"' in idx and 'hoy.js' in idx, 'index.html: daily grammar rule card missing')
+need('id="hoy"' in gram and 'hoy.js' in gram, 'gramatica.html: daily grammar rule card missing')
 # Reglas page: calm menu + real mistakes
 need('class="toc"' in gram, 'gramatica.html: calm topic menu (class="toc") missing')
 need('class="jump"' not in gram, 'gramatica.html: old rainbow bubble menu came back')

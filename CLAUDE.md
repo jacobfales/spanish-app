@@ -30,6 +30,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
 
 ## Reglas page (gramatica.html)
+- RULE (Jacob 11/30): one grammar topic a day, cycling 1→15→1. `hoy.js` picks today's topic (day 1 = 11/30/2026) and shows it at the TOP of both the home page and the Reglas page. Keep the 15-item list in hoy.js matching the topics.
 - The top menu is ONE calm box: numbered list with small color dots, plus 3 plain links. Never go back to rows of colorful bubbles.
 - Each rule has "🎯 Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
 
