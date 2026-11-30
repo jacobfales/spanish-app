@@ -12,14 +12,15 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 5. Check the live site shows the new version: `curl -s https://jacobfales.github.io/spanish-app/sw.js | grep CACHE`.
 6. If git breaks with `bad object refs/Icon`, delete the empty iCloud files: `find .git -name $'Icon\r' -size 0 -delete`.
 
-## Corrections at the end of practice (`FIX` in app.js), Jacob 11/30
+## Corrections (`FIX` in app.js), Jacob 11/30
+- **REGLA #1 (top of FIX): whenever he ASKS for a correction ("corrígeme", "¿está bien dicho?", "¿cómo se dice…?"), Claude gives it RIGHT AWAY. It never says "we'll do it at the end." This beats every other rule.**
 - ONLY his 5 biggest mistakes. Never more than 5. No other lists (no new-words list, no legal list).
 - One at a time: say the piece of his sentence ("Dijiste: …"), ask "¿Cómo se dice bien?", WAIT for his guess, no hints.
 - After his guess, answer in short bullets: "Mejor: …" and "Por qué: …" (rule in 8 words or fewer). Say "¡Eso!" if he got it right.
 - Never read the rules out loud. Never say "only 5" or "keep it to five." Just do it.
 - Starts after the last step, when he says "ya terminamos", or when he asks for his corrections.
 - Save the 5 to Anki with `anki_add_cards` (deck `Spanish::Claude Corrections`). New words go to `Spanish::Vocabulario` without being shown. Never claim it saved if it failed.
-- Never correct him DURING practice.
+- If he does NOT ask, never correct him DURING practice.
 
 ## Home page (index.html)
 - Blue button "🎙️ Empezar en voz" = the full session in one paste.

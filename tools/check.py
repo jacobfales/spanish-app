@@ -19,7 +19,10 @@ for s, why in [('SOLO mis 5 errores MÁS IMPORTANTES', 'corrections = only top 5
                ('• Por qué:', 'answer in bullets (Por qué)'),
                ('No me leas estas reglas', 'never reads rules aloud'),
                ('anki_add_cards', 'saves to Anki'),
-               ('Nunca me corrijas durante la práctica', 'no corrections during practice')]:
+               ('SI YO TE PIDO UNA CORRECCIÓN, DÁMELA. SIEMPRE.', 'REGLA #1: when he asks for a correction, give it'),
+               ('dámela AL INSTANTE', 'correction given right away when asked'),
+               ('Esta regla gana sobre todas las demás', 'asking for a correction beats every other rule'),
+               ('Si yo no te pido corrección, no me corrijas', 'no corrections during practice unless he asks')]:
     need(s in app, f'app.js FIX: {why} (missing "{s}")')
 # Home page: blue button, car mode, full topic list
 for s in ['id="all-voice"', 'id="car-voice"', 'id="all-topics"']: need(s in idx, f'index.html missing {s}')
