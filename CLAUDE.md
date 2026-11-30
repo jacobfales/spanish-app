@@ -1,0 +1,52 @@
+# Spanish app: HARD RULES (read before ANY change)
+
+Jacob's daily Spanish practice app. Live at https://jacobfales.github.io/spanish-app/ (GitHub Pages, from `main`).
+Jacob is new to code. He wants it **simple, calm, and not overwhelming**. When unsure, ask him before redesigning.
+Before you push, run `python3 tools/check.py`. GitHub runs the same check on every push, and a red ❌ means a rule below broke.
+
+## How to change the app safely
+1. `git pull` FIRST. The copy on the Mac (`~/Documents/Spanish/spanish-app`) can be behind GitHub. On 11/30 an edit was lost because of this.
+2. Edit in `~/Documents/Spanish/spanish-app`. NEVER edit `~/Code/spanish-app-sync`. That copy belongs to the auto-sync robot.
+3. On every change, bump `CACHE` in `sw.js` (`spanish-vN` → `spanish-vN+1`). Without it, the phone keeps the old version.
+4. Run `python3 tools/check.py`, then commit and push.
+5. Check the live site shows the new version: `curl -s https://jacobfales.github.io/spanish-app/sw.js | grep CACHE`.
+6. If git breaks with `bad object refs/Icon`, delete the empty iCloud files: `find .git -name $'Icon\r' -size 0 -delete`.
+
+## Corrections at the end of practice (`FIX` in app.js), Jacob 11/30
+- ONLY his 5 biggest mistakes. Never more than 5. No other lists (no new-words list, no legal list).
+- One at a time: say the piece of his sentence ("Dijiste: …"), ask "¿Cómo se dice bien?", WAIT for his guess, no hints.
+- After his guess, answer in short bullets: "Mejor: …" and "Por qué: …" (rule in 8 words or fewer). Say "¡Eso!" if he got it right.
+- Never read the rules out loud. Never say "only 5" or "keep it to five." Just do it.
+- Starts after the last step, when he says "ya terminamos", or when he asks for his corrections.
+- Save the 5 to Anki with `anki_add_cards` (deck `Spanish::Claude Corrections`). New words go to `Spanish::Vocabulario` without being shown. Never claim it saved if it failed.
+- Never correct him DURING practice.
+
+## Home page (index.html)
+- Blue button "🎙️ Empezar en voz" = the full session in one paste.
+- "🚗 Modo carro" button = ONLY the blocks whose name starts with "Tema". No Oración, no Calentamiento. Keep it one simple button.
+- "📋 Todos los temas" = every topic grouped by format. Tapping one sets Tema 1; legal topics set Tema 2.
+- New topics go in the `F` object in app.js. They show up in the list automatically.
+- Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
+
+## Reglas page (gramatica.html)
+- The top menu is ONE calm box: numbered list with small color dots, plus 3 plain links. Never go back to rows of colorful bubbles.
+- Each rule has "🎯 Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
+
+## Vocabulary and corrections sync (HARD RULE, 11/30)
+- `vocab.json` is MADE by `tools/sync_vocab.py` from Anki. Don't hand-edit it.
+- New Anki words and corrections must ALWAYS show up in the app. launchd job `com.jacobfales.spanish-sync` runs `~/Code/spanish-app-sync/tools/auto_sync.sh` every 15 min. Log: `~/Library/Logs/spanish-sync.log`.
+- The robot works in `~/Code` because macOS blocks background jobs from reading `~/Documents`.
+- "✏️ Mis correcciones" must keep its 📝 Practicar button (shows "Dijiste…", he picks the right way).
+
+## Anki from the phone
+- Claude's Anki connector uses the permanent address `https://macbook-pro-de-jacob.tail227099.ts.net:10000/<secret>/mcp` (Tailscale Funnel → `~/.claude/mcp/anki/http.js`).
+- Never go back to cloudflared quick tunnels. Their URL changed about twice a day and broke the phone connector.
+
+## Practice design (research 11/30: `~/Documents/Research/2026-11-30-spanish-grammar-practice.md`)
+- Guess first, show the rule AFTER the answer.
+- Typed answers beat multiple choice. Mix rules in one session. Missed items come back later (spacing).
+- Use his own mistakes as practice. Keep sessions about 10 minutes.
+
+## Style
+- Calm and simple. No clutter, no new colors, no extra screens unless he asks.
+- Keep the app text in Spanish. Explain changes to Jacob in short, plain-English bullets.
