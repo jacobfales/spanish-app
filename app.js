@@ -20,15 +20,17 @@ const FIX = [
  "- Sigue la plática como si me hubieras entendido perfecto. Si de verdad no me entiendes, solo pregunta «¿cómo?», como un amigo.",
  "- EN SECRETO, apunta cada error mío (gramática, palabra equivocada, palabra en inglés, frase que suena a gringo) y cada palabra que no supe o te pregunté. Junta todo en UNA lista para toda la práctica de hoy. No me digas nada de esa lista hasta el final.",
  "",
- "AL FINAL (después del último paso, o si yo digo «ya terminamos»):",
- "1) Primero pregúntame: «¿Qué errores crees que cometiste hoy?» y espera. Déjame decir todos los que me acuerde, sin ayudarme.",
- "2) Luego dame la lista completa, con este formato:",
- "   ✅ LOS QUE ENCONTRASTE: cada error que yo dije, con la forma correcta.",
- "   ❌ LOS QUE SE TE PASARON: Dije: … → Mejor: … (regla corta)",
- "   📝 PALABRAS NUEVAS: palabra = meaning",
- "   ⚖️ EN LA PARTE LEGAL: nombres, números o fechas que me salté o cambié.",
- "3) Después guarda todo en mi Anki tú solo, sin preguntarme, con la herramienta anki_add_cards: cada error → mazo Spanish::Claude Corrections (front = lo que dije; back = cómo se dice bien + la regla corta); cada palabra nueva → mazo Spanish::Vocabulario (front = español; back = inglés).",
- "4) Termina con una sola línea: «Guardado en Anki: X tarjetas» o «No se pudo guardar en Anki». Nunca digas que se guardó si falló."
+ "AL FINAL (después del último paso, o si yo digo «ya terminamos» o te pido mis correcciones):",
+ "1) Primero pregúntame: «¿Qué errores crees que cometiste hoy?» y espera. Déjame adivinar todos los que me acuerde, sin ayudarme.",
+ "2) Escoge SOLO mis 5 errores MÁS IMPORTANTES de hoy (los que más se repiten o más cambian el sentido). Nada más: no me des otros errores, ni palabras nuevas, ni otras listas.",
+ "3) Ve uno por uno. Para cada error: dime solo lo que yo dije y pregúntame «¿Cómo se dice bien?». Espera mi respuesta. Déjame adivinar primero, sin pistas.",
+ "4) Después de que yo adivine, dame la corrección en viñetas cortas y simples, así:",
+ "   • Dijiste: …",
+ "   • Mejor: …",
+ "   • Por qué: (una regla corta, máximo 8 palabras)",
+ "   Si lo adiviné bien, di «¡Eso!». Luego pasa al siguiente error.",
+ "5) Al terminar los 5, guarda en mi Anki tú solo, sin preguntarme, con la herramienta anki_add_cards: cada uno de los 5 errores → mazo Spanish::Claude Corrections (front = lo que dije; back = cómo se dice bien + la regla corta). Las palabras que no supe → mazo Spanish::Vocabulario (front = español; back = inglés), sin mostrármelas.",
+ "6) Termina con una sola línea: «Guardado en Anki: X tarjetas» o «No se pudo guardar en Anki». Nunca digas que se guardó si falló."
 ].join('\n');
 const prompts = {
  'Tema corto: yo hablo':"Yo hablo solo, unos 2 minutos sin parar, sobre el tema (si dice un formato, como 📖 Cuéntame o 🤔 ¿Y si…?, lo sigo). Tú escuchas sin interrumpir y sin preguntas. Si me trabo, espera. Cuando termine, dime solo una frase corta de cuate sobre lo que dije.",
