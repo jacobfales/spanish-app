@@ -81,6 +81,12 @@ async function load(){
   if(v && tema){
     let words=[];try{words=await (await fetch('vocab.json')).json()}catch(e){}
     const pool=words.filter(w=>w.top===v), mine=pool.filter(w=>w.tema===tema);
+    if(v==='Correcciones'){ // Mis errores: ves lo que dije, escoges cómo se dice bien
+      const fix=w=>{const m=w.en.split(/ \(| • /);return {best:m[0].trim(),why:w.en.slice(m[0].length).replace(/^[\s(•]+|\)$/g,'').trim()};};
+      const qs=shuffle(mine).map(w=>{const f=fix(w),other=shuffle(mine.filter(x=>x!==w)).slice(0,1).map(x=>fix(x).best);
+        return {s:'Dijiste: «'+w.es+'». ¿Cómo se dice bien?',o:[f.best,w.es].concat(other),a:f.best,w:f.why};});
+      return {id:'v-Correcciones',title:'Mis errores',color:'#f08a8a',back:'gramatica.html#vocab',qs,vocab:true};
+    }
     const qs=mine.map(w=>{
       const same=shuffle(mine.filter(x=>x.es!==w.es)).slice(0,2), other=shuffle(pool.filter(x=>x.tema!==tema)).slice(0,3-same.length);
       return {s:'¿Cómo se dice: «'+w.en+'»?',o:[w.es].concat(same.concat(other).map(x=>x.es)),a:w.es,w:w.ej||''};

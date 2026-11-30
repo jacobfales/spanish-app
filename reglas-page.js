@@ -26,10 +26,10 @@ if(box) fetch('vocab.json').then(r=>r.json()).then(words=>{
       const d=el('details'),sm=el('summary',null,'Ver las palabras');d.append(sm);const ul=el('ul');
       list.forEach(w=>{const li=el('li');li.append(el('span',null,top==='Correcciones'?'Dije: '+w.es:w.es),el('span',null,top==='Correcciones'?'Mejor: '+w.en:w.en));ul.append(li)});
       d.append(ul);c.append(d);
-      if(top!=='Correcciones'&&list.length>=2){const a=el('a','plink');a.href='practica.html?v='+encodeURIComponent(top)+'&tema='+encodeURIComponent(t);
-        const sp=el('span',null,'📝 Practicar');sp.append(el('small',null,'Ves el inglés, escoges el español'));a.append(sp,el('span','go2','→'));c.append(a);}
+      if(list.length>=2){const a=el('a','plink');a.href='practica.html?v='+encodeURIComponent(top)+'&tema='+encodeURIComponent(t);
+        const sp=el('span',null,'📝 Practicar');sp.append(el('small',null,top==='Correcciones'?'Ves lo que dijiste, escoges cómo se dice bien':'Ves el inglés, escoges el español'));a.append(sp,el('span','go2','→'));c.append(a);}
       grid.append(c);
-      if(window.TEMAS&&$('allp')&&top!=='Correcciones'&&list.length>=2){const a=el('a');a.href='practica.html?v='+encodeURIComponent(top)+'&tema='+encodeURIComponent(t);a.style.setProperty('--k',color);a.append(document.createTextNode('📚 '+t),el('small',null,list.length+' palabras'));$('allp').append(a);}
+      if(window.TEMAS&&$('allp')&&list.length>=2){const a=el('a');a.href='practica.html?v='+encodeURIComponent(top)+'&tema='+encodeURIComponent(t);a.style.setProperty('--k',color);a.append(document.createTextNode('📚 '+t),el('small',null,list.length+(top==='Correcciones'?' errores':' palabras')));$('allp').append(a);}
     });
     wrap.append(grid);box.append(wrap);
   });
