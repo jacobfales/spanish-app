@@ -30,7 +30,7 @@ need("b.name.startsWith('Tema')&&b.seconds>=600" in app, 'car mode = only the 2 
 need('cambia TÚ SOLO al siguiente tema' in app, 'car mode switches topics by itself when time is up')
 need('sessionPrompt(true)' in app, 'car button must use sessionPrompt(true)')
 # One grammar topic a day (Jacob 11/30)
-need('id="hoy"' in idx and 'hoy.js' in idx, 'index.html: daily grammar rule card missing')
+need('hoy.js' not in idx, 'index.html: daily reminder belongs only on the Reglas page')
 need('id="hoy"' in gram and 'hoy.js' in gram, 'gramatica.html: daily grammar rule card missing')
 # Reglas page: calm menu + real mistakes
 need('class="toc"' in gram, 'gramatica.html: calm topic menu (class="toc") missing')

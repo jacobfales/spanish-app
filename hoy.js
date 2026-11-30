@@ -5,7 +5,7 @@
  const now=new Date(), today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate()), start=Date.UTC(2026,10,30);
  const i=(((Math.round((today-start)/864e5))%R.length)+R.length)%R.length, [id,name]=R[i], [,next]=R[(i+1)%R.length];
  const box=document.getElementById('hoy'); if(!box) return;
- const onRules=!!document.getElementById(id);
- box.innerHTML='<b>📅 Regla: un tema de gramática al día.</b><span>Hoy toca <a href="'+(onRules?'':'gramatica.html')+'#'+id+'">'+(i+1)+'. '+name+' →</a> <small>('+(i+1)+' de '+R.length+') · Mañana: '+next+'</small></span>';
+ const onRules=true;
+ box.innerHTML='Recordatorio: un tema de gramática al día. Hoy: <a href="#'+id+'">'+name+'</a>.';
  if(onRules){const a=document.querySelector('.toc a[href="#'+id+'"]'); if(a) a.classList.add('today');}
 })();
