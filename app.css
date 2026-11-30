@@ -549,3 +549,6 @@ footer {
 .rule .ask ul{margin-top:6px}
 .steps-how .sh{color:var(--fg);font-size:16px;line-height:1.45}
 .steps-how .sh b{font-size:16px}
+
+.tema-pick{display:block;width:100%;text-align:left;background:none;color:var(--fg);border:0;border-top:1px solid var(--line);border-radius:0;padding:12px 0;min-height:44px;font-size:16px;font-weight:400}
+#car-voice{margin-top:12px}

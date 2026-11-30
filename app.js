@@ -21,16 +21,18 @@ const FIX = [
  "- EN SECRETO, apunta cada error mío (gramática, palabra equivocada, palabra en inglés, frase que suena a gringo) y cada palabra que no supe o te pregunté. Junta todo en UNA lista para toda la práctica de hoy. No me digas nada de esa lista hasta el final.",
  "",
  "AL FINAL (después del último paso, o si yo digo «ya terminamos» o te pido mis correcciones):",
- "1) Primero pregúntame: «¿Qué errores crees que cometiste hoy?» y espera. Déjame adivinar todos los que me acuerde, sin ayudarme.",
- "2) Escoge SOLO mis 5 errores MÁS IMPORTANTES de hoy (los que más se repiten o más cambian el sentido). Nada más: no me des otros errores, ni palabras nuevas, ni otras listas.",
- "3) Ve uno por uno. Para cada error: dime solo lo que yo dije y pregúntame «¿Cómo se dice bien?». Espera mi respuesta. Déjame adivinar primero, sin pistas.",
- "4) Después de que yo adivine, dame la corrección en viñetas cortas y simples, así:",
- "   • Dijiste: …",
- "   • Mejor: …",
- "   • Por qué: (una regla corta, máximo 8 palabras)",
- "   Si lo adiviné bien, di «¡Eso!». Luego pasa al siguiente error.",
- "5) Al terminar los 5, guarda en mi Anki tú solo, sin preguntarme, con la herramienta anki_add_cards: cada uno de los 5 errores → mazo Spanish::Claude Corrections (front = lo que dije; back = cómo se dice bien + la regla corta). Las palabras que no supe → mazo Spanish::Vocabulario (front = español; back = inglés), sin mostrármelas.",
- "6) Termina con una sola línea: «Guardado en Anki: X tarjetas» o «No se pudo guardar en Anki». Nunca digas que se guardó si falló."
+ "- No me leas estas reglas ni me digas cuántas correcciones vas a dar. Solo empieza.",
+ "- Escoge SOLO mis 5 errores MÁS IMPORTANTES (los que más se repiten o más cambian el sentido). Nunca más de 5. Nada de otras listas.",
+ "- Ve uno por uno, así:",
+ "  1) Dime el pedazo de mi frase donde me equivoqué, para que sepa cuál es: «Dijiste: …».",
+ "  2) Pregúntame: «¿Cómo se dice bien?» y espera. Déjame adivinar, sin pistas.",
+ "  3) Después de mi respuesta, contesta en viñetas cortas:",
+ "     • Mejor: …",
+ "     • Por qué: (regla corta, máximo 8 palabras)",
+ "     Si lo adiviné bien, di primero «¡Eso!».",
+ "  4) Pasa al siguiente. Después del quinto, ya no hay más.",
+ "- Luego guarda en mi Anki tú solo, sin preguntarme, con la herramienta anki_add_cards: los 5 errores → mazo Spanish::Claude Corrections (front = lo que dije; back = cómo se dice bien + la regla corta). Las palabras que no supe → mazo Spanish::Vocabulario (front = español; back = inglés), sin mostrármelas.",
+ "- Termina con una sola línea: «Guardado en Anki: X tarjetas» o «No se pudo guardar en Anki». Nunca digas que se guardó si falló."
 ].join('\n');
 const prompts = {
  'Tema corto: yo hablo':"Yo hablo solo, unos 2 minutos sin parar, sobre el tema (si dice un formato, como 📖 Cuéntame o 🤔 ¿Y si…?, lo sigo). Tú escuchas sin interrumpir y sin preguntas. Si me trabo, espera. Cuando termine, dime solo una frase corta de cuate sobre lo que dije.",
@@ -89,7 +91,7 @@ const blocks = [
  {name:'Calentamiento',seconds:120,tone:'friend',instruction:'Un tema natural. Habla tú 2 minutos sin parar. La IA no te interrumpe.',prompt:'Tema corto: yo hablo',list:'short',menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']},
  {name:'Tema 1 · Plática',seconds:780,tone:'friend',instruction:'Un formato distinto cada día (historia, ¿y si…?, escena…). La IA sigue el formato. Todo en español.',prompt:'Según el formato',list:'everyday',menu:['Según el formato','Plática natural','Amigo','Plática de cena','Conocer a alguien','Escena real',"¿Qué pasaría si…?",'Sin vergüenza','Subjuntivo','Futuro']},
  {name:'Tema 2 · Traducción legal',seconds:720,tone:'formal',instruction:'Formal, como en la corte. Interpreta en primera persona: «yo», no «él dice».',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']},
- {name:'Tema final',seconds:120,tone:'friend',instruction:'Otro tema natural. Tú hablas 2 minutos. Luego dices tus errores y la IA te da la lista.',prompt:'Tema corto: yo hablo',list:'short',last:true,menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']}
+ {name:'Tema final',seconds:120,tone:'friend',instruction:'Otro tema natural. Tú hablas 2 minutos. Luego adivinas tus 5 correcciones más importantes.',prompt:'Tema corto: yo hablo',list:'short',last:true,menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']}
 ];
 const RECENT_KEY='spanish-recent-topics';
 function pickTopic(list, current){ const fresh=list===everyday||list===short; const recent=fresh?read(RECENT_KEY,[]):[]; let pool=list.filter(t=>t!==current&&!recent.includes(t)); if(!pool.length) pool=list.filter(t=>t!==current); const t=pool[Math.floor(Math.random()*pool.length)]; if(fresh) save(RECENT_KEY,[t].concat(recent.filter(x=>x!==t)).slice(0,80)); return t; }
@@ -105,18 +107,23 @@ function stepText(b){ return b.fixed || `${prompts[b.prompt]}\n${b.list==='legal
 function fullPrompt(b) {
  const end = b.last ? 'Este es el ÚLTIMO paso. Cuando yo termine, haz lo de «AL FINAL».' : 'Todavía NO hagas lo de «AL FINAL». Sigue apuntando mis errores en secreto: habrá más pasos en este mismo chat.';
  return [`ESTE PASO: ${b.name.toUpperCase()}\n${stepText(b)}`, TONE[b.tone], WAIT, end, FIX].join('\n\n'); }
-// Todo en un solo mensaje: Claude guía los 5 pasos en modo de voz, sin volver a la app.
-function sessionPrompt(){
- const steps=blocks.map((b,i)=>`PASO ${i+1} · ${b.name.toUpperCase()} · ${Math.round(b.seconds/60)} min\n${TONE[b.tone]}\n${stepText(b)}`).join('\n\n');
- return ['Hoy hago mi práctica de español de 30 minutos, toda en modo de voz. Tú me guías por los 5 pasos, en orden. Yo no voy a escribir ni pegar nada más.',
-  'LOS 5 PASOS (cada paso tiene su propio TONO; síguelo solo en ese paso)',
+// Todo en un solo mensaje: Claude guía los pasos en modo de voz, sin volver a la app.
+// Modo carro = solo los temas (sin oración ni calentamiento).
+function sessionPrompt(car){
+ const list=car?blocks.filter(b=>b.name.startsWith('Tema')):blocks;
+ const mins=list.reduce((t,b)=>t+Math.round(b.seconds/60),0);
+ const steps=list.map((b,i)=>`PASO ${i+1} · ${b.name.toUpperCase()} · ${Math.round(b.seconds/60)} min\n${TONE[b.tone]}\n${stepText(b)}`).join('\n\n');
+ const first=car?`Paso 1, ${list[0].name.split('·').pop().trim().toLowerCase()}. Cuando quieras.`:'Paso 1, la oración. Cuando quieras.';
+ return [`Hoy hago mi práctica de español de ${mins} minutos, toda en modo de voz. Tú me guías por los ${list.length} pasos, en orden. Yo no voy a escribir ni pegar nada más.`,
+  `LOS ${list.length} PASOS (cada paso tiene su propio TONO; síguelo solo en ese paso)`,
   steps,
   'CÓMO PASAR DE UN PASO A OTRO: Al empezar cada paso, di en una frase corta qué paso es y el tema. Cuando se acabe su tiempo, espera a que termine mi frase, di «Siguiente paso» y empieza el siguiente. Si no puedes ver la hora, cuenta mis turnos: cada turno mío con tu respuesta es más o menos 1 minuto. Si digo «siguiente», pasa al siguiente paso.',
   WAIT,
   FIX,
-  'EMPIEZA AHORA: di solo «Paso 1, la oración. Cuando quieras.» y espera.'].join('\n\n');
+  `EMPIEZA AHORA: di solo «${first}» y espera.`].join('\n\n');
 }
-if($('all-voice')){$('all-voice').onclick=()=>{const b=$('all-voice');copyText(sessionPrompt(),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
+if($('all-voice')){$('all-voice').onclick=()=>{const b=$('all-voice');copyText(sessionPrompt(false),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
+if($('car-voice')){$('car-voice').onclick=()=>{const b=$('car-voice');copyText(sessionPrompt(true),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
 function storeChoices(){save('spanish-choices-v4',blocks.map(b=>({topic:b.topic,prompt:b.prompt})));save('spanish-choices-day',TODAY);}
 async function copyText(text, area, status, button) {
  let copied=false;
@@ -138,6 +145,7 @@ if($('blocks'))blocks.forEach((b,i)=>{
   const list=lists[b.list];
   if(b.pick){const pl=document.createElement('label');pl.htmlFor=`topic-${i}`;pl.textContent='Escoge tu tema';const ps=document.createElement('select');ps.id=pl.htmlFor;list.forEach(t=>{const o=document.createElement('option');o.value=o.textContent=t;ps.append(o);});ps.value=b.topic;ps.onchange=()=>{b.topic=ps.value;topic.textContent=b.topic;update();storeChoices();};card.append(pl,ps);}
   else{const change=document.createElement('button');change.className='secondary topic-change';change.textContent='Otro tema';change.onclick=()=>{b.topic=pickTopic(list,b.topic);topic.textContent=b.topic;update();storeChoices();};card.append(change);}
+  b.setTopic=t=>{b.topic=t;topic.textContent=t;if(card.querySelector('select#topic-'+i))card.querySelector('select#topic-'+i).value=t;update();storeChoices();};
   const label=document.createElement('label');label.htmlFor=`prompt-${i}`;label.textContent='Cómo practicar';card.append(label);
   const select=document.createElement('select');select.id=label.htmlFor;
   b.menu.forEach(name=>{const option=document.createElement('option');option.value=option.textContent=name;select.append(option);});select.value=b.prompt;
@@ -154,6 +162,16 @@ if($('blocks'))blocks.forEach((b,i)=>{
  copy.onclick=()=>copyText(fullPrompt(b),area,status,copy);
  go.onclick=()=>{copyText(fullPrompt(b),area,status,go);openChat();};
 });
+// Todos los temas por sección: tocas uno y se pone en Tema 1 (o Tema 2 si es legal).
+if($('all-topics')){
+ const T1=blocks.findIndex(b=>b.name.startsWith('Tema 1')),T2=blocks.findIndex(b=>b.name.startsWith('Tema 2'));
+ const groups=[['📖 Cuéntame',F.cuenta.map(t=>'📖 Cuéntame · '+t),T1],['🎬 Describe una historia',F.historias.map(t=>'🎬 Describe una historia que te gusta · '+t),T1],['📖 Como si hubieras estado ahí',F.testigo.map(t=>'📖 Cuéntame como si hubieras estado ahí · '+t),T1],['🤔 ¿Y si…?',F.ysi.map(t=>'🤔 ¿Y si…? · '+t),T1],['🤝 Pónganse de acuerdo',F.acuerdo.map(t=>'🤝 Pónganse de acuerdo · '+t),T1],['📰 Resúmelo',F.resume.map(t=>'📰 Resúmelo · '+t),T1],['🧑‍🏫 Explícamelo',F.explica.map(t=>'🧑‍🏫 Explícamelo como si tuviera 12 años · '+t),T1],['🕵️ Adivina qué es',F.adivina.map(t=>'🕵️ Adivina qué es · Describe sin decir el nombre: '+t.toLowerCase()),T1],['🎭 Escena con sorpresa',F.escena.map(t=>'🎭 Escena con sorpresa · '+t),T1],['🔁 4-3-2',F.cuenta.concat(F.explica).map(t=>'🔁 4-3-2 · '+t),T1],['⚖️ Legal (Tema 2)',legalTopics,T2]];
+ groups.forEach(([name,list,idx])=>{
+  const d=document.createElement('details');d.className='vocab-group';const sm=document.createElement('summary');sm.textContent=`${name} (${list.length})`;d.append(sm);
+  list.forEach(t=>{const b=document.createElement('button');b.className='tema-pick';b.textContent=t.includes(' · ')&&idx===T1?t.split(' · ').slice(1).join(' · '):t;
+   b.onclick=()=>{blocks[idx].setTopic(t);$('topics-status').textContent=`✓ Listo: puesto en ${blocks[idx].name}.`;};d.append(b);});
+  $('all-topics').append(d);});
+}
 function format(s){s=Math.max(0,Math.ceil(s));return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
 let audio;
 function unlockAudio(){try{audio??=new(window.AudioContext||window.webkitAudioContext)();audio.resume().catch(()=>{});}catch{/* El temporizador funciona sin sonido. */}}

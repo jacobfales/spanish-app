@@ -26,9 +26,10 @@
 <li><span class="sh"><b>Toca ✏️</b> (chat nuevo, arriba a la derecha).</span></li>
 <li><span class="sh"><b>Pega y envía.</b></span></li>
 <li><span class="sh"><b>Toca las ondas</b> (modo de voz, al lado del micrófono).</span></li>
-<li><span class="sh"><b>Habla.</b> Claude te guía. Al final, di tus errores y te da la lista para Anki.</span></li>
+<li><span class="sh"><b>Habla.</b> Claude te guía. Al final, adivinas tus 5 correcciones más importantes.</span></li>
 </ol>
 <button id="all-voice" class="copy go big-voice">🎙️ Empezar en voz · todo de una vez</button>
+<button id="car-voice" class="copy go big-voice">🚗 Modo carro · solo los temas</button>
 <p id="all-status" class="copy-status" role="status"></p>
 <p class="muted small">¿No te gusta un tema? Antes de tocar el botón, baja a ese paso y toca <b>Otro tema</b>.</p>
 </section>
@@ -58,6 +59,12 @@
 <p id="timer-status" class="muted small" role="status">Copia el texto de Oración y empieza.</p>
 </section>
 <div id="blocks" class="stack"></div>
+<section class="panel" aria-labelledby="temas-t">
+<h2 id="temas-t">📋 Todos los temas</h2>
+<p class="muted small">Toca uno y se pone en Tema 1. Los legales van a Tema 2.</p>
+<p id="topics-status" class="copy-status" role="status"></p>
+<div id="all-topics"></div>
+</section>
 </section></div>
 
 
