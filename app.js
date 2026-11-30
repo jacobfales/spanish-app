@@ -116,14 +116,15 @@ function fullPrompt(b) {
 // Todo en un solo mensaje: Claude guía los pasos en modo de voz, sin volver a la app.
 // Modo carro = solo los temas (sin oración ni calentamiento).
 function sessionPrompt(car){
- const list=car?blocks.filter(b=>b.name.startsWith('Tema')):blocks;
+ const list=car?blocks.filter(b=>b.name.startsWith('Tema')&&b.seconds>=600):blocks; // carro = solo los 2 temas largos
  const mins=list.reduce((t,b)=>t+Math.round(b.seconds/60),0);
  const steps=list.map((b,i)=>`PASO ${i+1} · ${b.name.toUpperCase()} · ${Math.round(b.seconds/60)} min\n${TONE[b.tone]}\n${stepText(b)}`).join('\n\n');
- const first=car?`Paso 1, ${list[0].name.split('·').pop().trim().toLowerCase()}. Cuando quieras.`:'Paso 1, la oración. Cuando quieras.';
+ const first=car?`Tema 1, ${list[0].name.split('·').pop().trim().toLowerCase()}. Cuando quieras.`:'Paso 1, la oración. Cuando quieras.';
  return [`Hoy hago mi práctica de español de ${mins} minutos, toda en modo de voz. Tú me guías por los ${list.length} pasos, en orden. Yo no voy a escribir ni pegar nada más.`,
   `LOS ${list.length} PASOS (cada paso tiene su propio TONO; síguelo solo en ese paso)`,
   steps,
-  'CÓMO PASAR DE UN PASO A OTRO: Al empezar cada paso, di en una frase corta qué paso es y el tema. Cuando se acabe su tiempo, espera a que termine mi frase, di «Siguiente paso» y empieza el siguiente. Si no puedes ver la hora, cuenta mis turnos: cada turno mío con tu respuesta es más o menos 1 minuto. Si digo «siguiente», pasa al siguiente paso.',
+  car?`CÓMO CAMBIAR DE TEMA (voy manejando, no puedo tocar el teléfono): Al empezar cada tema, di en una frase corta cuál es. Cuando se acabe su tiempo, cambia TÚ SOLO al siguiente tema, sin esperar a que yo lo pida: espera a que termine mi frase y di «Se acabó el tiempo. Siguiente tema: …». Usa la hora real si la sabes; si no, cuenta mis turnos (cada turno mío con tu respuesta ≈ 1 minuto): ${list.map((b,i)=>`tema ${i+1} = ${Math.round(b.seconds/60)} turnos`).join(', ')}. Si digo «siguiente», cambia antes. Después del último tema, haz lo de «AL FINAL».`
+     :'CÓMO PASAR DE UN PASO A OTRO: Al empezar cada paso, di en una frase corta qué paso es y el tema. Cuando se acabe su tiempo, espera a que termine mi frase, di «Siguiente paso» y empieza el siguiente. Si no puedes ver la hora, cuenta mis turnos: cada turno mío con tu respuesta es más o menos 1 minuto. Si digo «siguiente», pasa al siguiente paso.',
   WAIT,
   FIX,
   `EMPIEZA AHORA: di solo «${first}» y espera.`].join('\n\n');

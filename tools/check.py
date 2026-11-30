@@ -26,7 +26,8 @@ for s, why in [('SOLO mis 5 errores MÁS IMPORTANTES', 'corrections = only top 5
     need(s in app, f'app.js FIX: {why} (missing "{s}")')
 # Home page: blue button, car mode, full topic list
 for s in ['id="all-voice"', 'id="car-voice"', 'id="all-topics"']: need(s in idx, f'index.html missing {s}')
-need("b.name.startsWith('Tema')" in app, 'car mode must keep only the Tema blocks')
+need("b.name.startsWith('Tema')&&b.seconds>=600" in app, 'car mode = only the 2 long temas')
+need('cambia TÚ SOLO al siguiente tema' in app, 'car mode switches topics by itself when time is up')
 need('sessionPrompt(true)' in app, 'car button must use sessionPrompt(true)')
 # Reglas page: calm menu + real mistakes
 need('class="toc"' in gram, 'gramatica.html: calm topic menu (class="toc") missing')

@@ -24,7 +24,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Home page (index.html)
 - Blue button "🎙️ Empezar en voz" = the full session in one paste.
-- "🚗 Modo carro" button = ONLY the blocks whose name starts with "Tema". No Oración, no Calentamiento. Keep it one simple button.
+- "🚗 Modo carro" button = ONLY the 2 long temas (Tema 1 Plática + Tema 2 Legal). No Oración, no Calentamiento, no Tema final (Jacob 11/30). Claude switches topics BY ITSELF when each tema's time is up (he is driving). Corrections come after Tema 2. Keep it one simple button.
 - "📋 Todos los temas" = every topic grouped by format. Tapping one sets Tema 1; legal topics set Tema 2.
 - New topics go in the `F` object in app.js. They show up in the list automatically.
 - Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
