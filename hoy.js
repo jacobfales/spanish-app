@@ -1,5 +1,5 @@
 'use strict';
-// REGLA (Jacob 12/1): un tema de gramática al día, EN ORDEN (1 → 15 → 1). Pasa al siguiente solo cuando terminas el quiz (dias.js).
+// REGLA (Jacob 12/1): un tema de gramática al día, EN ORDEN (1 → 17 → 1). Pasa al siguiente solo cuando terminas el quiz (dias.js).
 (function(){
  const box=document.getElementById('hoy'); if(!box||!window.DIAS) return;
  const tp=DIAS.topic(); if(!tp) return;

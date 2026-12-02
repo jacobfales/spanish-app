@@ -2,10 +2,11 @@
 // App menu like an Apple app (Jacob 12/1/26): a sidebar on a wide screen, a tab bar at the bottom on the phone.
 // On the Reglas page it also shows ONE topic at a time (the #hash), with ← → buttons, instead of one long page.
 (function(){
- const TEMAS=[['se','SE','#f0915a'],['serestar','Ser / estar','#6aa8e0'],['porpara','Por / para','#6cc070'],['pasado','Pasado','#b597e0'],['subj','Subjuntivo','#e07a7a'],['pron','Lo / le','#e0b44a'],['gustar','Gustar','#5cc8d0'],['genero','Género','#f07aae'],['acentos','Acentos','#a7b4bf'],['vos','Tú / usted / vos','#8f9fe0'],['conectores','Conectores','#e0b44a'],['prep','Preposiciones','#6cc070'],['verbos','Verbos','#5cc8d0'],['falsos','Falsos amigos','#e07a7a'],['errores','Errores comunes','#f0915a'],['concordancia','Concordancia','#b597e0'],['voseo','Voseo','#8f9fe0']];
+ const TEMAS=[["se","SE","#f0915a","Pronombres"],["pron","Lo / le","#e0b44a","Pronombres"],["gustar","Gustar","#5cc8d0","Pronombres"],["serestar","Ser / estar","#6aa8e0","Verbos"],["pasado","Pasado","#b597e0","Verbos"],["subj","Subjuntivo","#e07a7a","Verbos"],["verbos","Verbos","#5cc8d0","Verbos"],["vos","Tú / usted / vos","#8f9fe0","Tú, usted y vos"],["voseo","Voseo","#8f9fe0","Tú, usted y vos"],["genero","Género","#f07aae","Palabras"],["concordancia","Concordancia","#b597e0","Palabras"],["acentos","Acentos","#a7b4bf","Palabras"],["falsos","Falsos amigos","#e07a7a","Palabras"],["porpara","Por / para","#6cc070","Palabras que unen"],["prep","Preposiciones","#6cc070","Palabras que unen"],["conectores","Conectores","#e0b44a","Palabras que unen"],["errores","Errores comunes","#f0915a","Repaso"]]; // [anchor, name, color, group] in daily order (Jacob 12/2/26: grouped)
  const GROUPS=[
   ['Inicio',[['index.html','📅','Hoy'],['index.html#howto-t','🎙️','Hablar'],['index.html#temas-t','📋','Temas para hablar'],['index.html#calma-t','💚','Antes de hablar']]],
-  ['Gramática',[['gramatica.html','📖','Todas las reglas']].concat(TEMAS.map(([a,n,c],i)=>['gramatica.html#'+a,c,(i+1)+'. '+n]))],
+  ['Gramática',[['gramatica.html','📖','Todas las reglas']]],
+  ...[...new Set(TEMAS.map(t=>t[3]))].map(g=>[g,TEMAS.map((t,i)=>[t,i]).filter(([t])=>t[3]===g).map(([[a,n,c],i])=>['gramatica.html#'+a,c,(i+1)+'. '+n]),'sub']),
   ['Práctica',[['gramatica.html#practicas','📝','Todas las prácticas']]],
   ['Vocabulario',[['gramatica.html#vocab','📚','Vocabulario'],['gramatica.html#verguenza','💚','Sin vergüenza']]]];
  const TABS=[['index.html','📅','Hoy'],['gramatica.html','📖','Reglas'],['gramatica.html#practicas','📝','Práctica'],['gramatica.html#vocab','📚','Vocab']];
@@ -36,6 +37,7 @@
  .side a.it:hover{background:rgba(127,127,127,.14)}
  .side a.it.on{background:#396ed0;color:#fff}
  .side .ic{width:20px;text-align:center;flex:none}
+ .side h6.sub{font:700 12px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;letter-spacing:0;text-transform:none;margin:12px 10px 4px 12px;opacity:.85}
  .side .dot{width:9px;height:9px;border-radius:50%;margin:0 5px;flex:none}
 }
 @media (max-width:899px){
@@ -59,7 +61,7 @@ body.one.topic .wrap>header{display:none}
  const tabs=document.createElement('div');tabs.className='tabs';tabs.setAttribute('role','navigation');tabs.setAttribute('aria-label','Pestañas');
  function build(){
   let h='<a class="brand" href="index.html">🇪🇸 Spanish</a>';
-  GROUPS.forEach(([g,items])=>{h+='<h6>'+g+'</h6>';items.forEach(([href,ic,name])=>{
+  GROUPS.forEach(([g,items,sub])=>{h+='<h6'+(sub?' class="sub"':'')+'>'+g+'</h6>';items.forEach(([href,ic,name])=>{
    const icon=ic.startsWith('#')?'<span class="dot" style="background:'+ic+'"></span>':'<span class="ic">'+ic+'</span>';
    h+='<a class="it'+(isOn(href)?' on':'')+'" href="'+href+'"'+(isOn(href)?' aria-current="page"':'')+'>'+icon+'<span>'+name+'</span></a>'})});
   side.innerHTML=h;

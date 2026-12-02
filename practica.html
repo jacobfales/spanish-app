@@ -38,6 +38,7 @@ h1{font:800 clamp(26px,6vw,36px)/1.1 var(--display);margin:0;color:var(--c);text
 .fb{border-radius:10px;padding:12px 14px;font-size:17px}
 .fb.ok{background:var(--ok-bg);border:1px solid var(--ok)}
 .fb.no{background:var(--bad-bg);border:1px solid var(--bad)}
+.tg{margin:22px 0 8px;font:800 13px var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 .fb .tu{margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid var(--bad)}
 .mio{display:inline-block;align-self:flex-start;background:#4a2a10;color:#ffc58a;border:1px solid #f0915a;border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px}
 .fb .antes{margin:8px 0 0;padding:8px 0 0;border-top:1px dashed currentColor;opacity:.95}
@@ -106,9 +107,11 @@ async function load(){
 function menu(){
   document.title='Práctica';
   app.append(el('h1',null,'Práctica'),el('p','sub','Escoge un tema.'));
-  const g=el('div','list');
-  TEMAS.forEach(m=>{const a=el('a');a.href='?t='+m.k;a.style.setProperty('--k',m.color);a.textContent=m.name;const n=PREGUNTAS[m.k].filter(q=>q.m).length, s=el('small',null,PREGUNTAS[m.k].length+' preguntas'+(n?' · 🎯 '+n+' errores tuyos':''));a.append(s);g.append(a)});
-  app.append(g);
+  let g=null, lastG; // grouped like the Reglas page (Jacob 12/2/26)
+  TEMAS.forEach(m=>{
+    if(!g||m.g!==lastG){lastG=m.g;if(m.g)app.append(el('h2','tg',m.g));g=el('div','list');app.append(g)}
+    const a=el('a');a.href='?t='+m.k;a.style.setProperty('--k',m.color);a.textContent=m.name;
+    const n=PREGUNTAS[m.k].filter(q=>q.m).length, s=el('small',null,PREGUNTAS[m.k].length+' preguntas'+(n?' · 🎯 '+n+' errores tuyos':''));a.append(s);g.append(a)});
 }
 
 function run(set, list){

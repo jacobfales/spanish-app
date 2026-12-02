@@ -8,11 +8,8 @@ const appjs=fs.readFileSync(APP+'/app.js','utf8');
 const c0=appjs.indexOf('const connectorGroups=['), c1=appjs.indexOf('];',appjs.indexOf("['Conjunciones'",c0))+2;
 const CON=new Function(appjs.slice(c0,c1)+';return connectorGroups;')();
 const TEMAS=[
- ['se','1. SE','#f0915a','se'],['ser','2. Ser / estar','#6aa8e0','serestar'],['por','3. Por / para','#6cc070','porpara'],['pas','4. Pretérito / imperfecto','#b597e0','pasado'],
- ['sub','5. Subjuntivo','#e07a7a','subj'],['pro','6. Lo / le','#e0b44a','pron'],['gus','7. Gustar','#5cc8d0','gustar'],['gen','8. Género','#f07aae','genero'],
- ['ace','9. Acentos','#a7b4bf','acentos'],['vos','10. Tú, usted y vos','#8f9fe0','vos'],['con','11. Conectores','#e0b44a','conectores'],['prep','12. Preposiciones','#6cc070','prep'],
- ['verbos','13. Verbos que se confunden','#5cc8d0','verbos'],['falsos','14. Falsos amigos','#e07a7a','falsos'],['errores','15. Errores comunes','#f0915a','errores'],['conc','16. Concordancia','#b597e0','concordancia'],['voseo','17. Voseo','#8f9fe0','voseo']
-].map(([k,name,color,anchor])=>({k,name,color,anchor}));
+ ['se','1. SE','#f0915a','se','Pronombres'],['pro','2. Lo / le','#e0b44a','pron','Pronombres'],['gus','3. Gustar','#5cc8d0','gustar','Pronombres'],['ser','4. Ser / estar','#6aa8e0','serestar','Verbos'],['pas','5. Pretérito / imperfecto','#b597e0','pasado','Verbos'],['sub','6. Subjuntivo','#e07a7a','subj','Verbos'],['verbos','7. Verbos que se confunden','#5cc8d0','verbos','Verbos'],['vos','8. Tú, usted y vos','#8f9fe0','vos','Tú, usted y vos'],['voseo','9. Voseo','#8f9fe0','voseo','Tú, usted y vos'],['gen','10. Género','#f07aae','genero','Palabras'],['conc','11. Concordancia','#b597e0','concordancia','Palabras'],['ace','12. Acentos','#a7b4bf','acentos','Palabras'],['falsos','13. Falsos amigos','#e07a7a','falsos','Palabras'],['por','14. Por / para','#6cc070','porpara','Palabras que unen'],['prep','15. Preposiciones','#6cc070','prep','Palabras que unen'],['con','16. Conectores','#e0b44a','conectores','Palabras que unen'],['errores','17. Errores comunes','#f0915a','errores','Repaso']
+].map(([k,name,color,anchor,g])=>({k,name,color,anchor,g}));
 const MIOS=JSON.parse(fs.readFileSync(QB+'/mios.json','utf8')); // Jacob's real mistakes with Claude (12/2/26)
 const P={}, L={}, norm=s=>s.toLowerCase().replace(/\s+/g,' ').trim();
 for(const t of TEMAS){
