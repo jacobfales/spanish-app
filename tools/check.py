@@ -77,6 +77,9 @@ need("q.m" in txt('practica.html') and 'Ya cometiste este error' in txt('practic
 _m = sp.run(['node', '-e', 'global.window={};require("./preguntas.js");let n=0;for(const qs of Object.values(window.PREGUNTAS))n+=qs.filter(q=>q.m&&q.x).length;console.log(n)'], cwd=R, capture_output=True, text=True)
 need(_m.stdout.strip().isdigit() and int(_m.stdout.strip()) >= 50, 'preguntas.js: his mistakes from qbank/mios.json are missing (run node tools/build_bank.js)')
 
+# New versions show without a second reload (Jacob 12/2/26)
+need('controllerchange' in txt('nav.js'), 'nav.js: must reload once when a new version takes over')
+
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:

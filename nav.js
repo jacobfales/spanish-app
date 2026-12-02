@@ -66,6 +66,8 @@ body.one.topic .wrap>header{display:none}
   tabs.innerHTML=TABS.map(([href,ic,name])=>'<a class="'+(tabOn(href)?'on':'')+'" href="'+href+'"><span class="ic">'+ic+'</span>'+name+'</a>').join('');
  }
  build(); document.body.append(side,tabs);
+ // New version (Jacob 12/2/26: "where is it"): when the updated app takes over, reload once so he sees it right away.
+ if('serviceWorker' in navigator&&navigator.serviceWorker.controller){let done=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!done){done=1;location.reload()}})}
  // Reglas page: one topic at a time.
  if(page()==='gramatica.html'){
   const secs=[...document.querySelectorAll('.wrap>section[id]')], ids=secs.map(s=>s.id);
