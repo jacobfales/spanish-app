@@ -1,0 +1,98 @@
+{
+ "¿___ dónde está el juzgado?": {
+  "Conoces": "«Conocer» es para personas o lugares. «Dónde está» es información.",
+  "Conocés": "«Conocés» es la forma de vos de «conocer»: mismo error de verbo."
+ },
+ "¿Ya ___ a mi esposa?": {
+  "sabes": "«Saber» es para datos. A una persona se le conoce.",
+  "sabés": "«Sabés» es la forma de vos de «saber»: mismo error de verbo."
+ },
+ "Voy a ___ al profesor si el examen es el viernes.": {
+  "pedirle": "«Pedir» = solicitar algo. Aquí quieres información (si es el viernes).",
+  "hacerle": "«Hacerle» necesita «una pregunta». Solo no dice «ask»."
+ },
+ "Vamos a ___ una pizza para la cena.": {
+  "preguntar": "«Preguntar» = pedir información. Una pizza no se pregunta, se solicita.",
+  "preguntar por": "«Preguntar por» = ask about. Aquí quieres ordenar la pizza."
+ },
+ "Mi hermano ___ la guitarra muy bien.": {
+  "juega": "«Jugar» es para deportes y juegos, no instrumentos.",
+  "pone": "«Poner» = put. Poner la guitarra no es tocarla."
+ },
+ "Los sábados ___ básquetbol con mis amigos.": {
+  "toco": "«Tocar» es para instrumentos. El básquetbol es un deporte.",
+  "hago": "«Hacer» va con «deporte» en general, no con un deporte específico."
+ },
+ "Cuando vivía lejos de casa, ___ mucho a mi familia.": {
+  "perdía": "«Perder» = to lose. No perdiste a tu familia; la echabas de menos.",
+  "faltaba": "«Faltar» va como gustar: «me faltaba mi familia». Aquí no funciona."
+ },
+ "Mañana voy a ___ el libro a la biblioteca.": {
+  "volver": "«Volver» = regresar tú a un lugar. El libro es una cosa.",
+  "revolver": "«Revolver» = mezclar o desordenar. No es regresar algo."
+ },
+ "¿Me puedes ___ mi chamarra cuando vengas a mi casa?": {
+  "llevar": "«Llevar» = hacia otro lugar. Aquí la chamarra viene hacia ti.",
+  "tomar": "«Tomar» = agarrar. No indica que la chamarra viene a tu casa."
+ },
+ "Voy a ___ estos documentos a la corte.": {
+  "traer": "«Traer» = hacia donde estás. Tú no estás en la corte.",
+  "tomar": "«Tomar» = agarrar. No dice que la llevas a otro lugar."
+ },
+ "Voy a ___ el camión a Salt Lake.": {
+  "llevar": "«Llevar el camión» = manejarlo o moverlo. Aquí eres pasajero.",
+  "coger": "En España sí se dice, pero en México «coger» es vulgar."
+ },
+ "Mi esposa me llama: «¿Ya vienes?». Le contesto: «Sí, ya ___».": {
+  "vengo": "En México «ya vengo» = ya regreso (I'll be right back). No es «I'm coming».",
+  "ando": "«Andar» = caminar o estar por ahí. No responde «¿ya vienes?»."
+ },
+ "Salí de la oficina a las seis, pero ___ mi teléfono en el escritorio.": {
+  "salí": "«Salir» es irte de un lugar. Al teléfono no lo «sales».",
+  "quedé": "«Quedar» sin «se me» no funciona: sería «se me quedó»."
+ },
+ "Mi esposa y yo ___ de la casa a las siete para ir al templo.": {
+  "dejamos": "«Dejar de» = parar de hacer algo. Sin «de» sí: «dejamos la casa».",
+  "quitamos": "«Quitar» = remover algo. No significa irse de un lugar."
+ },
+ "¿A qué hora ___ a mi casa mañana? Te voy a esperar.": {
+  "vas": "«Ir» es hacia otro lugar. Aquí vienes a donde estoy yo.",
+  "llevas": "«Llevar» necesita una cosa (llevas algo). No es llegar tú."
+ },
+ "Mi esposa ___ muy feliz cuando le di la noticia.": {
+  "se hizo": "«Hacerse» es para cambios con esfuerzo (profesión), no una emoción rápida.",
+  "se volvió": "«Volverse» = cambio fuerte y duradero. Aquí fue una emoción rápida."
+ },
+ "Después de muchos años de estudio, mi tío ___ abogado.": {
+  "se puso": "«Ponerse» es para emociones rápidas. Ser abogado no es una emoción.",
+  "se volvió": "«Volverse» = cambio de carácter o sin control. Aquí hubo esfuerzo."
+ },
+ "Mañana ___ en casa porque tengo que estudiar.": {
+  "quedo": "Sin «me», «quedar» significa acordar. Para permanecer se necesita «me».",
+  "quedé": "«Quedé» es pasado y sin «me». Aquí es mañana y es «stay»."
+ },
+ "Mi amigo y yo ___ a las cinco para ir al gimnasio.": {
+  "nos quedamos": "«Nos quedamos» = permanecimos (stayed). Aquí acordaron una cita.",
+  "dejamos": "«Dejar» = dejar algo atrás. No significa acordar una cita."
+ },
+ "___ todo el sábado estudiando para el examen.": {
+  "Gasté": "«Gastar» es para dinero. Con tiempo suena a desperdiciarlo.",
+  "Tomé": "«Tomar» = agarrar o beber. No se usa para pasar tiempo."
+ },
+ "___ mucho dinero en la boda.": {
+  "Pasamos": "«Pasar» es para tiempo, no dinero.",
+  "Extrañamos": "«Extrañar» = to miss someone. No se extraña dinero en una boda."
+ },
+ "Corre, que vas a ___ el camión.": {
+  "extrañar": "«Extrañar» = sentir nostalgia. Aquí no llegas a tiempo al camión.",
+  "faltar": "«Faltar» = no estar presente. No es to miss the bus."
+ },
+ "Ayer ___ que mi cuñada estaba embarazada. ¡Qué alegría!": {
+  "sabía": "«Sabía» (imperfecto) = ya lo sabías antes. Aquí te enteraste ayer.",
+  "conocí": "«Conocer» es para personas o lugares. Una noticia se sabe."
+ },
+ "Cuando ___ a Provo el próximo año, te llamo.": {
+  "devuelva": "«Devolver» = regresar una cosa. Aquí regresas tú.",
+  "vuelvo": "«Vuelvo» es indicativo. Con «cuando» + futuro va subjuntivo."
+ }
+}

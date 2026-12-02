@@ -1,0 +1,98 @@
+{
+ "Mi hermana está ___; el bebé nace en junio.": {
+  "avergonzada": "«Avergonzada» = embarrassed. El bebé muestra que es otra cosa.",
+  "embarazosa": "«Embarazosa» = que da vergüenza (una situación). No es pregnant."
+ },
+ "Me sentí muy ___ cuando olvidé el nombre del juez.": {
+  "embarazado": "«Embarazado» = pregnant. No es embarrassed.",
+  "excitado": "«Excitado» suele tener sentido sexual. No es embarrassed."
+ },
+ "Hace 40 grados en Phoenix. ¡___!": {
+  "Estoy caliente": "«Estoy caliente» tiene sentido sexual. Para el clima se usa «tener».",
+  "Soy caliente": "«Soy caliente» describe carácter o sentido sexual. No es el clima."
+ },
+ "Voy a la ___ Harold B. Lee a estudiar.": {
+  "librería": "«Librería» = tienda de libros. Para estudiar vas a la biblioteca.",
+  "libraría": "«Libraría» no es una palabra en español."
+ },
+ "La ___ del edificio está a la izquierda.": {
+  "éxito": "«Éxito» = success. No es la puerta para salir.",
+  "exit": "«Exit» es inglés, no español."
+ },
+ "Mañana vamos a la playa en Mazatlán y vamos a ___.": {
+  "tener un buen tiempo": "«Tener un buen tiempo» es calco del inglés. No se dice así.",
+  "hacer un buen tiempo": "«Hacer buen tiempo» habla del clima, no de divertirse."
+ },
+ "Estoy muy ___ por mi primer día en el despacho.": {
+  "excitado": "«Excitado» suele tener sentido sexual. Para un primer día no va.",
+  "caliente": "«Caliente» = hot o sentido sexual. No significa excited."
+ },
+ "Tu argumento no ___.": {
+  "hace sentido": "«Hace sentido» es calco del inglés. Se oye, pero no es la norma.",
+  "realiza sentido": "«Realizar sentido» no existe. «Realizar» = llevar a cabo."
+ },
+ "Ahorita no puedo hablar; te ___ en una hora.": {
+  "llamo para atrás": "«Llamar para atrás» es calco del inglés «call back».",
+  "llamo atrás": "«Llamar atrás» no se usa en español. Es inglés traducido."
+ },
+ "El trabajo paga bien. ___, el horario es muy pesado.": {
+  "En la otra mano": "«En la otra mano» es literal del inglés. Habla de una mano real.",
+  "Por la otra mano": "«Por la otra mano» no existe. Es traducción literal."
+ },
+ "Ayer me ___ de que había dejado la cartera en el gimnasio.": {
+  "realicé": "«Realizar» = hacer o llevar a cabo. No significa to realize.",
+  "entendí": "«Entender» no lleva «me» ni «de que». No es «darse cuenta»."
+ },
+ "La empresa va a ___ una auditoría el próximo mes.": {
+  "darse cuenta de": "«Darse cuenta de» = to realize, notar. Una empresa no nota una auditoría; la hace.",
+  "notar": "«Notar» = darse cuenta. Aquí la empresa hace la auditoría."
+ },
+ "Quiero ___ una beca para la facultad de derecho.": {
+  "aplicar": "«Aplicar» = poner algo sobre algo. Para una beca es calco.",
+  "pedir por": "«Pedir por» es calco de «ask for». Se dice «pedir» sin «por»."
+ },
+ "Mañana voy a ___ a la audiencia del caso.": {
+  "atender": "«Atender» = poner atención o servir. No significa to attend.",
+  "ayudar": "«Ayudar» = to help. No vas a ayudar a la audiencia, vas a estar ahí."
+ },
+ "¿Me puedes ___ a cargar el sillón?": {
+  "asistir": "«Asistir» casi siempre = to attend (estar presente). Aquí es help.",
+  "atender": "«Atender» = servir o poner atención. No es ayudar a cargar."
+ },
+ "¿Cuál está bien? (quieres decir «Currently I live in Provo»)": {
+  "Realmente vivo en Provo.": "«Realmente» = really, de verdad. No significa currently.",
+  "Actual vivo en Provo.": "«Actual» es adjetivo (la casa actual). No puede ir solo así."
+ },
+ "¿Cuál está bien? (quieres decir «Actually, I have never tried coffee»)": {
+  "Actualmente, nunca he probado el café.": "«Actualmente» = currently, hoy en día. No significa actually.",
+  "Actual, nunca he probado el café.": "«Actual» es adjetivo (current). No funciona solo al inicio."
+ },
+ "Voy a la ___ a comprar el libro de texto para mi clase.": {
+  "biblioteca": "En la biblioteca pides libros prestados. Para comprar vas a otro lugar.",
+  "libraría": "«Libraría» no es una palabra en español."
+ },
+ "Voy a ___ la clase con mi grabadora para estudiar después.": {
+  "recordar": "«Recordar» = to remember. No es grabar audio.",
+  "registrar": "«Registrar» = anotar datos o inscribir. No es grabar audio."
+ },
+ "Guardé todos los documentos del caso en una ___ azul.": {
+  "alfombra": "«Alfombra» = carpet, en el piso. Los documentos van en otra cosa.",
+  "carta": "«Carta» = letter. No es donde se guardan documentos."
+ },
+ "El doctor me dio fibra porque estaba ___ (constipated).": {
+  "constipado": "«Constipado» = resfriado o con nariz tapada. No es constipated.",
+  "congestionado": "«Congestionado» = nariz tapada. La fibra es para otra cosa."
+ },
+ "Te quiero ___ a mi esposa.": {
+  "introducir": "«Introducir» = meter algo. A una persona no la metes.",
+  "conocer": "«Conocer» no va así: sería «quiero que conozcas a mi esposa»."
+ },
+ "¿Cuál está bien? (quieres decir «Does the noise bother you?»)": {
+  "¿Te abusa el ruido?": "«Abusar» = hacer daño o aprovecharse. El ruido no abusa.",
+  "¿Te disturba el ruido?": "«Disturbar» no es palabra normal en español. Es calco."
+ },
+ "Para sacar dinero, ___ la tarjeta en el cajero.": {
+  "presenta": "«Presentar» es para personas (presentar a alguien). No para una tarjeta.",
+  "aplica": "«Aplicar» = poner algo sobre algo (crema). No es meter."
+ }
+}

@@ -1,0 +1,295 @@
+{
+ "Se lo expliqué al cliente ayer.": {
+  "Reflexivo": "Reflexivo = a sí mismo. Se lo expliqué al cliente, no a mí.",
+  "Recíproco": "Recíproco necesita sujeto plural (el uno al otro). «Expliqué» es solo yo.",
+  "Accidental": "Accidental = pasó sin querer (se me…). Explicar fue a propósito.",
+  "Impersonal": "Impersonal = la gente en general. «Expliqué» tiene sujeto: yo.",
+  "Pasiva": "Pasiva usa verbo de 3ª persona con una cosa. «Expliqué» es yo.",
+  "Verbo con se": "Explicar no cambia de sentido con se. Aquí «se» = le (al cliente)."
+ },
+ "Mi hermano se ducha por la noche.": {
+  "Le disfrazado": "Le disfrazado va antes de lo/la/los/las. Aquí no sigue ninguno.",
+  "Recíproco": "Recíproco necesita dos o más personas. Mi hermano se ducha solo.",
+  "Accidental": "Accidental = pasa sin querer, con me/te/le. Ducharse es a propósito.",
+  "Impersonal": "Impersonal no tiene sujeto. Aquí el sujeto es «mi hermano».",
+  "Pasiva": "Pasiva = una cosa recibe la acción. Aquí una persona se lava a sí misma.",
+  "Verbo con se": "Ducharse no cambia de sentido; él se ducha a sí mismo. Es reflexivo."
+ },
+ "Mis papás se llaman todos los días.": {
+  "Le disfrazado": "No sigue lo/la/los/las después de se. No es «le» cambiado.",
+  "Reflexivo": "Reflexivo = cada uno se llama a sí mismo. No tiene sentido aquí.",
+  "Accidental": "Accidental = sin querer, con me/te/le. Llamar es a propósito.",
+  "Impersonal": "Impersonal no tiene sujeto. Aquí el sujeto es «mis papás».",
+  "Pasiva": "Pasiva = una cosa recibe la acción. Aquí son personas, uno al otro.",
+  "Verbo con se": "Llamarse = tener nombre. «Todos los días» muestra que se llaman por teléfono."
+ },
+ "Se me cayó el celular en la calle.": {
+  "Le disfrazado": "Le disfrazado va antes de lo/la. Aquí sigue «me», no lo/la.",
+  "Reflexivo": "Reflexivo = alguien se hace algo a sí mismo. El celular cayó sin querer.",
+  "Recíproco": "Recíproco necesita dos personas, el uno al otro. Aquí hay un celular.",
+  "Impersonal": "Impersonal no tiene cosa ni víctima. Aquí hay «el celular» y «me».",
+  "Pasiva": "Pasiva no lleva víctima (me/te/le). «Me» muestra a quién le pasó.",
+  "Verbo con se": "Caerse existe, pero se + me + verbo = accidente; «me» es la víctima."
+ },
+ "En Provo se come temprano.": {
+  "Le disfrazado": "No sigue lo/la después de se, ni hay nadie que reciba algo.",
+  "Reflexivo": "Nadie se come a sí mismo. Aquí «se» = la gente.",
+  "Recíproco": "No hay dos personas haciendo algo el uno al otro.",
+  "Accidental": "No pasa sin querer y no hay me/te/le de víctima.",
+  "Pasiva": "Pasiva necesita una cosa (ej. «se comen tacos»). Aquí no hay cosa.",
+  "Verbo con se": "Comerse existe (comerse todo), pero aquí «se» = la gente en general."
+ },
+ "Se buscan abogados que hablen español.": {
+  "Le disfrazado": "No sigue lo/la/los/las después de se. No hay «le» escondido.",
+  "Reflexivo": "Los abogados no se buscan a sí mismos. Otros los buscan.",
+  "Recíproco": "No se buscan el uno al otro; alguien busca abogados.",
+  "Accidental": "No pasa sin querer y no hay me/te/le de víctima.",
+  "Impersonal": "Impersonal lleva verbo singular. «Buscan» es plural con «abogados».",
+  "Verbo con se": "Buscar no cambia de sentido con se. Es un anuncio."
+ },
+ "Ya me voy, se hace tarde.": {
+  "Le disfrazado": "No sigue lo/la después de me/se. No es «le» cambiado.",
+  "Reflexivo": "Nadie se hace algo a sí mismo. Irse = to leave, otro sentido.",
+  "Recíproco": "No hay dos personas el uno al otro. Solo yo me voy.",
+  "Accidental": "Accidental = se + me + verbo sin querer. «Me voy» es a propósito.",
+  "Impersonal": "Impersonal = la gente en general. Aquí soy yo (me voy); hacerse = become.",
+  "Pasiva": "No hay cosa que alguien haga. Irse y hacerse tarde cambian de sentido."
+ },
+ "Se la di a mi esposa.": {
+  "Reflexivo": "Yo no me la di a mí. Se la di a mi esposa.",
+  "Recíproco": "Recíproco necesita sujeto plural. «Di» es solo yo.",
+  "Accidental": "Dar fue a propósito y no hay me/te/le de víctima.",
+  "Impersonal": "«Di» tiene sujeto (yo), no es gente en general.",
+  "Pasiva": "Pasiva usa verbo de 3ª persona con una cosa. «Di» es yo.",
+  "Verbo con se": "Dar no cambia de sentido. «Se» = le (a mi esposa)."
+ },
+ "Se nos acabó la leche.": {
+  "Le disfrazado": "Después de se viene «nos», no lo/la. No es le cambiado.",
+  "Reflexivo": "Reflexivo = alguien se hace algo. La leche no hace nada; pasó.",
+  "Recíproco": "No hay personas el uno al otro. Hay leche que se terminó.",
+  "Impersonal": "Impersonal no tiene cosa ni víctima. Aquí hay «leche» y «nos».",
+  "Pasiva": "Pasiva no lleva víctima. «Nos» muestra a quién le pasó.",
+  "Verbo con se": "Acabarse existe, pero «nos» en medio = accidente con víctima."
+ },
+ "¿Cómo se escribe \"abogado\"?": {
+  "Le disfrazado": "No sigue lo/la después de se, ni alguien que reciba.",
+  "Reflexivo": "Nadie se escribe a sí mismo. «Se» = cualquier persona.",
+  "Recíproco": "Recíproco necesita verbo plural. «Escribe» es singular.",
+  "Accidental": "No pasa sin querer y no hay me/te/le de víctima.",
+  "Pasiva": "Casi: «abogado» podría verse como la cosa. Pero la idea es cómo escribe cualquiera.",
+  "Verbo con se": "Escribir no cambia de sentido con se. «Se» = cualquier persona."
+ },
+ "Se venden libros usados.": {
+  "Le disfrazado": "No sigue lo/la/los/las después de se. No hay «le» escondido.",
+  "Reflexivo": "Reflexivo = alguien se hace algo a sí mismo. Los libros no se venden solos.",
+  "Recíproco": "Los libros no se venden el uno al otro.",
+  "Accidental": "No pasa sin querer y no hay me/te/le de víctima.",
+  "Impersonal": "Impersonal no tiene cosa y el verbo va en singular. Aquí hay «libros» y «venden» es plural.",
+  "Verbo con se": "Vender no cambia de sentido con se. Alguien vende libros."
+ },
+ "Me dormí durante la película.": {
+  "Le disfrazado": "Le disfrazado es «se» antes de lo/la. Aquí solo hay «me».",
+  "Reflexivo": "No me hice nada a mí mismo. Dormirse = fall asleep, otro sentido.",
+  "Recíproco": "Recíproco necesita dos o más personas. Solo yo me dormí.",
+  "Accidental": "Accidental = se + me + verbo. Aquí no hay «se», solo «me dormí».",
+  "Impersonal": "«Dormí» es yo, no la gente en general.",
+  "Pasiva": "Pasiva = se + una cosa que recibe la acción. Aquí no hay cosa."
+ },
+ "Los dos abogados se saludaron.": {
+  "Le disfrazado": "No sigue lo/la después de se.",
+  "Reflexivo": "Reflexivo = cada uno se saludó a sí mismo. No tiene sentido.",
+  "Accidental": "Saludar es a propósito y no hay me/te/le de víctima.",
+  "Impersonal": "Impersonal no tiene sujeto. Aquí son «los dos abogados».",
+  "Pasiva": "Pasiva = una cosa recibe la acción. Aquí son personas, uno al otro.",
+  "Verbo con se": "Saludar no cambia de sentido con se. Se saludaron el uno al otro."
+ },
+ "Ella se maquilla antes de salir.": {
+  "Le disfrazado": "No sigue lo/la después de se.",
+  "Recíproco": "Recíproco necesita dos personas. Ella está sola.",
+  "Accidental": "Maquillarse es a propósito; no hay me/te/le de víctima.",
+  "Impersonal": "Impersonal no tiene sujeto. Aquí el sujeto es «ella».",
+  "Pasiva": "Pasiva = una cosa recibe la acción. Ella se lo hace a sí misma.",
+  "Verbo con se": "Maquillar no cambia de sentido con se; ella se maquilla a sí misma."
+ },
+ "Se le olvidaron las llaves.": {
+  "Le disfrazado": "Le disfrazado = se antes de lo/la. Aquí sigue «le», no lo/la.",
+  "Reflexivo": "Las llaves no se hacen nada a sí mismas. Pasó sin querer.",
+  "Recíproco": "No hay personas el uno al otro. Son llaves.",
+  "Impersonal": "Impersonal no tiene cosa. Aquí hay «llaves» y la víctima «le».",
+  "Pasiva": "Pasiva no lleva víctima. «Le» muestra a quién le pasó.",
+  "Verbo con se": "Olvidarse existe, pero se + le + verbo = olvido sin querer."
+ },
+ "No me acuerdo de su nombre.": {
+  "Le disfrazado": "No hay «se» antes de lo/la. Es «me acuerdo».",
+  "Reflexivo": "No me hago nada a mí mismo. Acordarse = remember, otro sentido.",
+  "Recíproco": "Solo yo. Recíproco necesita dos personas.",
+  "Accidental": "Accidental = se + me + verbo. Aquí no hay «se».",
+  "Impersonal": "«Acuerdo» es yo, no la gente en general.",
+  "Pasiva": "No hay una cosa que recibe la acción. Es yo me acuerdo."
+ },
+ "Se busca a los culpables.": {
+  "Le disfrazado": "No sigue lo/la después de se.",
+  "Reflexivo": "Los culpables no se buscan a sí mismos. Alguien los busca.",
+  "Recíproco": "Recíproco va en plural. «Busca» es singular.",
+  "Accidental": "Buscar es a propósito; no hay me/te/le de víctima.",
+  "Pasiva": "Pasiva iría en plural con «culpables». La «a» lo impide; queda singular.",
+  "Verbo con se": "Buscar no cambia de sentido con se."
+ },
+ "Se me cayeron las llaves.": {
+  "Le disfrazado": "Después de se viene «me», no lo/la.",
+  "Reflexivo": "Yo no me tiré nada. Las llaves cayeron sin querer.",
+  "Recíproco": "No hay personas el uno al otro. Son llaves.",
+  "Impersonal": "Impersonal va en singular y sin cosa. Aquí «cayeron» va con «llaves».",
+  "Pasiva": "Pasiva no lleva víctima. «Me» muestra que me pasó a mí.",
+  "Verbo con se": "Caerse existe, pero «me» en medio = accidente con víctima."
+ },
+ "Se habla español aquí.": {
+  "Le disfrazado": "No sigue lo/la después de se.",
+  "Reflexivo": "El español no se habla a sí mismo. La gente lo habla.",
+  "Recíproco": "No hay personas hablándose el uno al otro.",
+  "Accidental": "No pasa sin querer y no hay me/te/le de víctima.",
+  "Impersonal": "Se parece (singular), pero hay una cosa: «español». Con cosa = pasiva.",
+  "Verbo con se": "Hablar no cambia de sentido con se."
+ },
+ "¿Cuál está bien? \"Ya ___ voy, adiós.\"": {
+  "se": "«Se va» es él/ella. Con «voy» (yo) va «me»."
+ },
+ "Se buscan actores para la obra.": {
+  "Le disfrazado": "No sigue lo/la/los/las después de se.",
+  "Reflexivo": "Los actores no se buscan a sí mismos. La obra los busca.",
+  "Recíproco": "Los actores no se buscan el uno al otro.",
+  "Accidental": "Es a propósito; no hay me/te/le de víctima.",
+  "Impersonal": "Impersonal va en singular. «Buscan» es plural con «actores».",
+  "Verbo con se": "Buscar no cambia de sentido con se."
+ },
+ "Se habla de política en la cena.": {
+  "Le disfrazado": "No sigue lo/la después de se.",
+  "Reflexivo": "Nadie se habla a sí mismo. «Se» = la gente.",
+  "Recíproco": "Recíproco necesita verbo plural. «Habla» es singular.",
+  "Accidental": "Hablar es a propósito; no hay me/te/le de víctima.",
+  "Pasiva": "Pasiva necesita una cosa sujeto. «De política» lleva «de», no puede serlo.",
+  "Verbo con se": "Hablar no cambia de sentido con se."
+ },
+ "¿Cuál está bien? \"Se ____ cuartos.\"": {
+  "alquila": "«Alquila» es singular y «cuartos» es plural. Se ve en letreros, pero es error."
+ },
+ "¿Cuál está bien? \"Se ____ a los culpables.\"": {
+  "buscan": "Con «a» + personas el verbo queda singular. Se oye, pero es error."
+ },
+ "¿Qué uso de SE? «Mi esposa quería el libro, así que se lo di.»": {
+  "Reflexivo": "Yo no me lo di a mí. Se lo di a ella.",
+  "Pasiva": "Pasiva usa verbo de 3ª persona. «Di» es yo.",
+  "Accidental": "Dar fue a propósito y no hay víctima."
+ },
+ "¿Qué uso de SE? «Se me cayó la barra en el gym.»": {
+  "Reflexivo": "Yo no me hice nada. La barra cayó sin querer.",
+  "Impersonal": "Impersonal no tiene cosa ni víctima. Aquí hay «barra» y «me».",
+  "Recíproco": "No hay dos personas el uno al otro."
+ },
+ "¿Qué uso de SE? «Se venden casas en Provo.»": {
+  "Impersonal": "Impersonal va en singular y sin cosa. Aquí «venden» va con «casas».",
+  "Reflexivo": "Las casas no se venden a sí mismas.",
+  "Verbo con se": "Vender no cambia de sentido con se."
+ },
+ "¿Qué uso de SE? «En México se vive bien.»": {
+  "Pasiva": "Pasiva necesita una cosa. «Vivir» aquí no tiene cosa.",
+  "Recíproco": "No hay personas el uno al otro; «vive» es singular.",
+  "Reflexivo": "Nadie se vive a sí mismo. «Se» = la gente."
+ },
+ "¿Qué uso de SE? «Los dos abogados se ayudan el uno al otro.»": {
+  "Reflexivo": "«El uno al otro» muestra que no es a sí mismo.",
+  "Pasiva": "Pasiva = una cosa recibe la acción. Aquí son dos personas.",
+  "Le disfrazado": "No sigue lo/la después de se."
+ },
+ "¿Qué uso de SE? «El juez se pone la toga antes de entrar.»": {
+  "Recíproco": "Recíproco necesita dos personas. El juez está solo.",
+  "Impersonal": "Impersonal no tiene sujeto. Aquí el sujeto es «el juez».",
+  "Accidental": "Ponerse la toga es a propósito; no hay víctima."
+ },
+ "¿Qué uso de SE? «Mi hermano se fue a México en junio.»": {
+  "Reflexivo": "No se hizo nada a sí mismo. Irse = to leave.",
+  "Pasiva": "Pasiva = una cosa recibe la acción. Aquí mi hermano hace la acción.",
+  "Le disfrazado": "No sigue lo/la después de se."
+ },
+ "¿Qué uso de SE? «El abogado se durmió en la reunión.»": {
+  "Recíproco": "Solo hay un abogado. Recíproco necesita dos personas.",
+  "Impersonal": "Impersonal no tiene sujeto. Aquí es «el abogado».",
+  "Accidental": "Accidental lleva víctima (se le…). Aquí no hay me/te/le."
+ },
+ "¿Qué uso de SE? «Se trabaja mucho en la oficina de abogados.»": {
+  "Pasiva": "Pasiva necesita una cosa sujeto. Aquí no hay cosa.",
+  "Reflexivo": "Nadie se trabaja a sí mismo. «Se» = la gente.",
+  "Verbo con se": "Trabajar no cambia de sentido con se."
+ },
+ "¿Qué uso de SE? «Se rentan departamentos cerca de BYU.»": {
+  "Impersonal": "Impersonal va en singular. «Rentan» es plural con «departamentos».",
+  "Recíproco": "Los departamentos no se rentan el uno al otro.",
+  "Le disfrazado": "No sigue lo/la/los/las después de se."
+ },
+ "¿Qué uso de SE? «El cliente necesitaba los documentos y la secretaria se los mandó.»": {
+  "Reflexivo": "Ella no se los mandó a sí misma. Fueron al cliente.",
+  "Recíproco": "Solo ella manda; recíproco necesita dos personas.",
+  "Pasiva": "Pasiva esconde quién lo hace. Aquí sí está: la secretaria."
+ },
+ "¿Qué uso de SE? «Mis papás se conocieron en una clase de BYU.»": {
+  "Reflexivo": "Nadie se conoció a sí mismo. Se conocieron uno al otro.",
+  "Accidental": "No pasa sin querer y no hay me/te/le de víctima.",
+  "Pasiva": "Pasiva = una cosa recibe la acción. Aquí son dos personas."
+ },
+ "En el mercado ___ tacos muy buenos.": {
+  "se vende": "Singular. «Tacos» es plural, así que el verbo va plural.",
+  "se venda": "«Venda» es subjuntivo. Esto es un hecho: indicativo.",
+  "venden se": "«Se» va antes del verbo conjugado, nunca después."
+ },
+ "En esa tienda ___ ropa de segunda mano.": {
+  "se venden": "Plural. «Ropa» es singular, así que el verbo va singular.",
+  "se vendan": "«Vendan» es subjuntivo y plural. Es un hecho y «ropa» es singular."
+ },
+ "¡Ay! ___ las llaves del carro en la oficina.": {
+  "Se me olvidó": "Singular. El verbo va con «llaves» (plural), no con «me».",
+  "Me se olvidaron": "Orden mal: siempre va «se» primero, luego «me».",
+  "Se olvidé": "«Olvidé» es yo. En el accidental el verbo va con la cosa (llaves)."
+ },
+ "¿El reporte para el juez? Ya ___ di ayer.": {
+  "le lo": "«Le lo» no existe; le cambia a se antes de lo.",
+  "lo le": "Orden mal: el indirecto va primero. Y «le» cambia a se.",
+  "se le": "Falta «lo» (el reporte). «Le» no puede ser la cosa."
+ },
+ "Mañana ___ a Provo temprano.": {
+  "se voy": "«Se» es para él/ella/ellos. Con «voy» (yo) va «me».",
+  "voy me": "«Me» va antes del verbo conjugado, no después.",
+  "me va": "«Va» es él/ella. Con «me» (yo) va «voy»."
+ },
+ "Cuando estaba en la prepa, ___ a las 6:30 cada día.": {
+  "se levantaba": "Sirve solo si hablas de él/ella. Para «yo», va «me».",
+  "levantaba": "Sin pronombre = levantar otra cosa. Me levanto yo mismo: falta «me»."
+ },
+ "Los dos abogados ___ saludaron el uno al otro antes de la audiencia.": {
+  "les": "«Les» = a otras personas (indirecto). El uno al otro va con «se».",
+  "los": "«Los» = a ellos, otras personas. Entre ellos mismos va «se».",
+  "nos": "«Nos» = nosotros. El sujeto es «los dos abogados» (ellos)."
+ },
+ "Mi esposa me pidió las fotos del viaje y yo ___ voy a mandar mañana.": {
+  "le las": "«Le las» no existe; le cambia a se antes de las.",
+  "se los": "«Los» es masculino. «Fotos» es femenino plural: las.",
+  "las le": "Orden mal (se va primero) y «le» debe cambiar a se."
+ },
+ "En la corte no ___ usar el celular.": {
+  "se pueden": "Lo que se puede es «usar» (infinitivo), y eso va en singular.",
+  "puede se": "«Se» va antes del verbo conjugado, nunca después."
+ },
+ "Al juez ___ cayeron los papeles.": {
+  "le se": "Orden mal: siempre va «se» primero, luego «le».",
+  "se lo": "«Lo» es objeto directo. La víctima (al juez) va con «le».",
+  "se les": "«Les» = a ellos. «Al juez» es una sola persona: le."
+ },
+ "¿Cuál está bien? (un accidente)": {
+  "A mi esposa le se rompió el celular.": "Orden mal: «se» va antes de «le».",
+  "A mi esposa se le rompieron el celular.": "«Rompieron» es plural, pero «celular» es singular.",
+  "A mi esposa se la rompió el celular.": "«La» es objeto directo. La víctima («a mi esposa») va con «le»."
+ },
+ "¿Cuál está bien? (un letrero)": {
+  "Se vende libros usados en la librería de BYU.": "«Vende» es singular y «libros» es plural. Se ve en letreros, pero es error.",
+  "Venden se libros usados en la librería de BYU.": "«Se» va antes del verbo conjugado, nunca después."
+ }
+}

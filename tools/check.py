@@ -45,6 +45,14 @@ except Exception as e:
     fails.append(f'vocab.json not valid JSON: {e}')
 need("v==='Correcciones'" in txt('practica.html'), 'practica.html: corrections practice missing')
 need("top!=='Correcciones'&&list.length" not in txt('reglas-page.js'), 'reglas-page.js: corrections practice button removed')
+# Practice: a wrong pick always says WHY it is wrong (Jacob 12/1)
+need("'Tú: «'" in txt('practica.html') and 'porque.js' in txt('practica.html'), 'practica.html: "why your pick is wrong" line missing')
+try:
+    import subprocess as sp
+    miss = sp.run(['node', '-e', '''global.window={};require("./preguntas.js");require("./porque.js");let n=0;
+for(const qs of Object.values(window.PREGUNTAS))for(const q of qs)for(const o of q.o)if(o!==q.a&&!(window.PORQUE[q.s]||{})[o]){n++;console.log(q.s+" -> "+o)}'''], cwd=R, capture_output=True, text=True)
+    need(miss.returncode == 0 and not miss.stdout.strip(), 'porque.js: wrong options with no "why": ' + (miss.stdout.strip().splitlines() or [miss.stderr.strip()])[0])
+except FileNotFoundError: pass
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:

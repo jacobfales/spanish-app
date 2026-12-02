@@ -1,0 +1,107 @@
+{
+ "Me ____ los tacos.": {
+  "gusta": "«Gusta» es singular, pero lo que gusta, «los tacos», es plural."
+ },
+ "A mi esposa le ____ la cabeza.": {
+  "duelen": "«Duelen» es plural, pero lo que duele, «la cabeza», es una sola."
+ },
+ "Nos ____ las películas de acción.": {
+  "encanta": "«Encanta» es singular, pero lo que encanta, «las películas», es plural."
+ },
+ "A mí me ___ los tacos al pastor.": {
+  "gusta": "«Gusta» es singular, pero el verbo concuerda con «los tacos» (plural).",
+  "gusto": "«Gusto» es «yo gusto». El verbo concuerda con los tacos, no contigo."
+ },
+ "A mi esposa le ___ correr en las mañanas.": {
+  "gustan": "«Gustan» es plural, pero lo que gusta es «correr» (infinitivo): singular.",
+  "gustas": "«Gustas» es de «tú». El verbo concuerda con «correr», no con una persona."
+ },
+ "¿Cuál está bien? (I like soccer)": {
+  "Yo gusto el fútbol.": "«Yo gusto» significa que yo le gusto a alguien. El sujeto es el fútbol.",
+  "Me gusto el fútbol.": "«Gusto» concuerda con yo. Lo que gusta es el fútbol: gusta."
+ },
+ "Después de entrenar pierna, me ___ las rodillas.": {
+  "duele": "«Duele» es singular, pero lo que duele, «las rodillas», es plural.",
+  "dolen": "«Dolen» no existe: doler cambia o → ue (duelen)."
+ },
+ "A nosotros nos ___ mucho Provo.": {
+  "encantan": "«Encantan» es plural, pero Provo es una sola cosa.",
+  "encantamos": "«Encantamos» concuerda con nosotros, pero lo que encanta es Provo."
+ },
+ "¿Qué tal tu nuevo compañero de trabajo? —Me ___ muy bien.": {
+  "gusta": "«Gustar» con «muy bien» no se usa para personas; para eso: caer bien.",
+  "quiere": "«Me quiere muy bien» suena raro; para decir que te agrada alguien: caer bien."
+ },
+ "___ falta un documento para la audiencia.": {
+  "Nosotros": "«Faltar» funciona como gustar: la persona va como «nos», no «nosotros».",
+  "Estamos": "«Estar» no va con «falta» aquí. «Faltar» necesita el pronombre «nos»."
+ },
+ "A mi esposa ___ interesa la historia de México.": {
+  "la": "«La» es directo. Con «interesar» la persona es indirecta: le.",
+  "se": "«Se» no va aquí; con «interesar» la esposa recibe: le."
+ },
+ "___ me encantan las enchiladas; a mi esposa, no.": {
+  "Yo": "Con «encantar» no se usa «yo»; el énfasis es «a mí».",
+  "Mí": "Falta la «a»: el énfasis siempre es «a mí»."
+ },
+ "A mi esposa y a mí nos ___ cocinar juntos.": {
+  "encantan": "«Encantan» es plural, pero lo que encanta es «cocinar» (infinitivo): singular.",
+  "encantamos": "«Encantamos» concuerda con nosotros, pero lo que encanta es «cocinar»."
+ },
+ "Me ___ dos clases para terminar la carrera en BYU.": {
+  "falta": "«Falta» es singular, pero lo que falta, «dos clases», es plural.",
+  "faltas": "«Faltas» es de «tú». El verbo concuerda con «dos clases»."
+ },
+ "¿Cuál está bien? (My head hurts)": {
+  "Yo me duele la cabeza.": "«Yo» no va con «doler»; la persona se dice «a mí me».",
+  "A mí me duele mi cabeza.": "Se oye a veces, pero «me» ya dice de quién es: «la cabeza»."
+ },
+ "Tus compañeros del despacho me ___ muy bien.": {
+  "cae": "«Cae» es singular, pero lo que cae bien, «tus compañeros», es plural.",
+  "gustan": "«Gustan muy bien» no se dice; para personas que te agradan: caer bien."
+ },
+ "Me ___ que el cliente llegue tarde a la cita.": {
+  "molesto": "«Molesto» es «yo molesto». Lo que molesta es la frase con «que...».",
+  "molestan": "«Molestan» es plural, pero una frase con «que...» cuenta como singular."
+ },
+ "A los jueces les ___ mucho la puntualidad.": {
+  "importan": "«Importan» es plural, pero lo que importa, «la puntualidad», es singular.",
+  "importamos": "«Importamos» es nosotros. El verbo concuerda con «la puntualidad»."
+ },
+ "Después del viaje a Cancún, solo me ___ cien pesos.": {
+  "quedé": "«Quedé» es «yo quedé». Lo que quedó son «cien pesos» (plural).",
+  "quedó": "«Quedó» es singular, pero «cien pesos» es plural."
+ },
+ "¿Cómo me ___ esta corbata para ir a la corte?": {
+  "quedo": "«Quedo» es «yo quedo». Lo que queda bien o mal es la corbata.",
+  "veo": "«Ver» no funciona así: diría «¿cómo me veo con esta corbata?»"
+ },
+ "¿Te ___ algo, mi amor? Te ves cansada.": {
+  "duelen": "«Duelen» es plural, pero «algo» es singular.",
+  "dueles": "«Dueles» es de «tú». Lo que duele es «algo», no la persona."
+ },
+ "Para decir «My wife likes me», ¿cuál está bien?": {
+  "Me gusta mi esposa.": "Esto dice «I like my wife»: aquí tú eres quien gusta, no ella.",
+  "A mi esposa le gusta yo.": "Con «gustar» se usa «gusto» (yo); «le gusta yo» no existe."
+ },
+ "A nosotros no nos ___ que la audiencia se haya pospuesto.": {
+  "sorprendimos": "«Sorprendimos» es nosotros. Lo que sorprende es la frase con «que...».",
+  "sorprendieron": "«Sorprendieron» es plural, pero una frase con «que...» cuenta como singular."
+ },
+ "Me ___ que me hayas ayudado con la mudanza.": {
+  "encanté": "«Encanté» es «yo encanté». Lo que encantó es «que me hayas ayudado».",
+  "encantaron": "«Encantaron» es plural, pero la frase con «que...» cuenta como singular."
+ },
+ "¿Cuál está bien? (I am interested in immigration law)": {
+  "Me interesa las leyes de inmigración.": "«Interesa» es singular, pero «las leyes» es plural.",
+  "Estoy interesante en las leyes de inmigración.": "«Interesante» es «interesting»: calco del inglés. Se dice «me interesan»."
+ },
+ "Nos ___ ganas de ir al templo este sábado, pero tenemos que trabajar.": {
+  "sobra": "«Sobra» es singular, pero lo que sobra, «ganas», es plural.",
+  "sobramos": "«Sobramos» es nosotros. Lo que sobra son «ganas», no nosotros."
+ },
+ "A él le ___ tú, pero no se atreve a decírtelo.": {
+  "gusta": "«Gusta» es él/ella/eso. Lo que le gusta eres «tú»: gustas.",
+  "gustes": "«Gustes» es subjuntivo; aquí es un hecho, no un deseo ni una duda."
+ }
+}

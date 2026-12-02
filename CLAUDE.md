@@ -50,6 +50,11 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Typed answers beat multiple choice. Mix rules in one session. Missed items come back later (spacing).
 - Use his own mistakes as practice. Keep sessions about 10 minutes.
 
+## Why you're wrong (Jacob 12/1)
+- A wrong tap shows "Tú: «X». …" (why HIS pick is wrong) above the right answer.
+- Reasons live in `qbank/porque_<topic>.json` → `node tools/build_porque.js` makes `porque.js`. New quiz questions need reasons too, or check.py fails.
+- Vocab and Mis errores quizzes make their reasons on the fly (word meaning / "Así lo dijiste antes").
+
 ## Style
 - Calm and simple. No clutter, no new colors, no extra screens unless he asks.
 - Keep the app text in Spanish. Explain changes to Jacob in short, plain-English bullets.

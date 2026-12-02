@@ -1,0 +1,127 @@
+{
+ "Compré el carro → ____ compré.": {
+  "Le": "«Le» es para la persona que recibe. El carro es la cosa comprada: directo."
+ },
+ "Di el libro a Juan → ____ di el libro.": {
+  "Lo": "«Lo» sería el libro, pero el libro ya está. Falta Juan, quien recibe."
+ },
+ "Di el libro a Juan → ____ di.": {
+  "Le lo": "«Le» no puede ir antes de «lo»: le + lo cambia a «se lo».",
+  "Lo le": "Orden al revés y sin cambio: primero va el indirecto, y le → se."
+ },
+ "¿Llamaste a tu mamá? Sí, ____ llamé.": {
+  "le": "En España se oye «le llamé», pero en México la mamá es directa: la."
+ },
+ "¿Le dijiste la verdad? Sí, ____ dije.": {
+  "le la": "«Le» antes de «la» cambia a «se»: nunca «le la».",
+  "la le": "Orden al revés: el indirecto va primero, y le → se."
+ },
+ "Quiero ver la película → Quiero ____.": {
+  "verle": "«Le» es para personas que reciben. La película es una cosa: directo femenino.",
+  "laver": "El pronombre se pega al final del infinitivo, no al principio."
+ },
+ "¿Tienes el libro? Sí, ___ tengo.": {
+  "le": "«Le» es para personas que reciben. El libro es la cosa que tienes.",
+  "la": "«La» es femenino, pero «libro» es masculino."
+ },
+ "Le compré flores a mi esposa y ___ puse en la mesa.": {
+  "les": "«Les» es indirecto (personas). Las flores son la cosa que pusiste.",
+  "los": "«Los» es masculino, pero «flores» es femenino.",
+  "le": "«Le» es indirecto y singular. Las flores son cosa directa y plural."
+ },
+ "___ escribí una carta a mi mamá.": {
+  "La": "«La» es para cosas directas. Tu mamá recibe la carta: indirecto.",
+  "Lo": "«Lo» es directo masculino. Tu mamá recibe la carta: indirecto.",
+  "Les": "«Les» es plural, pero «mi mamá» es una sola persona."
+ },
+ "A mis papás ___ mandé fotos de la boda.": {
+  "los": "«Los» es directo. Tus papás reciben las fotos: indirecto.",
+  "las": "«Las» es directo femenino. Las fotos ya están; tus papás reciben: indirecto."
+ },
+ "¿Las fotos? Mi esposa ya ___ mandó a sus papás.": {
+  "les las": "«Les» antes de «las» cambia a «se»: nunca «les las».",
+  "se los": "«Los» es masculino, pero «las fotos» es femenino.",
+  "las les": "Orden al revés y sin cambio: indirecto primero, y les → se."
+ },
+ "El juez quiere el expediente. Voy a ___ mañana.": {
+  "dárlelo": "«Le» antes de «lo» cambia a «se»: «dárlelo» no existe.",
+  "darlo se": "Con infinitivo el pronombre va pegado y el indirecto va primero.",
+  "dárselos": "«Los» es plural, pero «el expediente» es uno solo."
+ },
+ "Necesito tu celular. ¡___, por favor!": {
+  "Melo da": "En mandato afirmativo los pronombres van pegados al final, no antes.",
+  "Dalo me": "El indirecto va primero (me) y todo va pegado: da + me + lo.",
+  "Dámelos": "«Los» es plural, pero «tu celular» es uno solo."
+ },
+ "Es un secreto del cliente. No ___ digas a nadie.": {
+  "díselo": "Con «no» (mandato negativo) los pronombres van antes del verbo, no pegados.",
+  "lo se": "Orden al revés: el indirecto (se) va antes que «lo»."
+ },
+ "¿Ya escribiste el ensayo? Estoy ___ ahorita.": {
+  "escribiendolo": "Al pegar «lo», el golpe cae en la antepenúltima sílaba: necesita tilde.",
+  "escribiéndole": "«Le» es para personas. El ensayo es una cosa: directo (lo).",
+  "lo escribiendo": "Con gerundio el pronombre va pegado al final o antes de «estoy»."
+ },
+ "Ayer vi ___ mi suegro en la iglesia.": {
+  "en": "«En» no marca el objeto. Tu suegro es persona: necesita «a personal».",
+  "(nada)": "Tu suegro es una persona que ves: el objeto directo persona lleva «a»."
+ },
+ "Busco ___ mis llaves.": {
+  "a": "Las llaves no son persona, así que no llevan «a personal».",
+  "por": "«Buscar» ya significa «look for»: no necesita «por»."
+ },
+ "¿Viste a Jacob? Sí, ___ vi en el gym.": {
+  "le": "En España se acepta «le vi» para un hombre (leísmo), pero en México: lo.",
+  "la": "«La» es femenino, pero Jacob es hombre."
+ },
+ "A mi esposa ___ gusta el pozole.": {
+  "la": "«La» es directo. Con «gustar» la persona es indirecta: le.",
+  "lo": "«Lo» es directo masculino. Con «gustar» la esposa es indirecta."
+ },
+ "Al cliente ___ expliqué el contrato.": {
+  "lo": "«Lo» es directo. El cliente recibe la explicación: indirecto.",
+  "la": "«La» es directo femenino. El cliente recibe la explicación: indirecto."
+ },
+ "El contrato ya ___ expliqué al cliente.": {
+  "le lo": "«Le» antes de «lo» cambia a «se»: nunca «le lo».",
+  "lo le": "Orden al revés: el indirecto va primero, y le → se.",
+  "se le": "«Se le» deja fuera el contrato. Falta «lo» (el contrato)."
+ },
+ "Llamé ___ mi esposa en la tarde, pero no contestó.": {
+  "(nada)": "Tu esposa es persona y objeto directo de «llamar»: necesita «a».",
+  "por": "«Por» cambia el sentido (on behalf of). La persona llamada lleva «a»."
+ },
+ "¿Y el pastel? Mi esposa ___ está preparando.": {
+  "le": "«Le» es para personas que reciben. El pastel es la cosa: directo.",
+  "se": "«Se está preparando» significaría que ella se arregla, no el pastel."
+ },
+ "Mi hermano necesitaba dinero y mis papás ___ prestaron.": {
+  "le lo": "«Le» antes de «lo» cambia a «se»: nunca «le lo».",
+  "se le": "«Se le» no dice qué prestaron. Falta «lo» (el dinero).",
+  "lo le": "Orden al revés: el indirecto va primero, y le → se."
+ },
+ "Saludé ___ juez al entrar.": {
+  "el": "El juez es persona y objeto directo: necesita la «a personal».",
+  "a el": "«A» + «el» siempre se junta en «al»."
+ },
+ "Tengo ___ dos hermanos.": {
+  "a": "Con «tener» normalmente no se pone «a personal» antes de hermanos.",
+  "por": "«Por» no tiene sentido aquí: «tener» no lleva preposición."
+ },
+ "¿Cuál está bien? (verbo + infinitivo)": {
+  "Te voy a lo decir.": "El pronombre no puede ir entre «a» y el infinitivo.",
+  "Lo te voy a decir.": "Orden al revés: el indirecto (te) va antes que «lo»."
+ },
+ "¿Cuál está bien? (decirle algo a ella)": {
+  "Voy a decírlelo a mi esposa.": "«Le» antes de «lo» cambia a «se»: «decírlelo» no existe.",
+  "Voy a se lo decir a mi esposa.": "El pronombre no va entre «a» y el infinitivo: antes de «voy» o pegado."
+ },
+ "¿Cuál está bien? (español de México)": {
+  "Le invité a la boda.": "En España se acepta (leísmo), pero en México se dice «lo» para un hombre.",
+  "Invité lo a la boda.": "El pronombre va antes del verbo conjugado, no después."
+ },
+ "¿Cuál está bien? (mandato negativo)": {
+  "No dímelo.": "Con «no» el pronombre va antes del verbo, no pegado al final.",
+  "No me digas lo.": "Los pronombres van juntos antes del verbo: no después de «digas»."
+ }
+}

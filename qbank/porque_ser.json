@@ -1,0 +1,117 @@
+{
+ "Mi esposa ____ de Utah.": {
+  "está": "Estar = lugar o estado ahora. «De Utah» es origen: ser."
+ },
+ "Hoy ____ muy cansado.": {
+  "soy": "Ser = cómo es alguien siempre. «Hoy… cansado» es estado de ahora."
+ },
+ "La reunión ____ en la capilla.": {
+  "está": "Estar es lugar de cosas o personas. Una reunión es evento: ser."
+ },
+ "¿Ya ____ listo para salir? (ready)": {
+  "eres": "Ser listo = smart. Aquí es ready para salir."
+ },
+ "Mi papá ____ abogado.": {
+  "está": "Profesión va con ser. «Está de abogado» existe, pero sin «de», no."
+ },
+ "Provo ____ en Utah.": {
+  "es": "Ser + lugar es solo para eventos. Provo es una ciudad."
+ },
+ "Mi cuñada ___ enfermera.": {
+  "está": "Profesión sola no va con estar. («Está de enfermera» = trabajo temporal.)",
+  "son": "«Son» es plural. «Mi cuñada» es una persona."
+ },
+ "La oficina de abogados ___ en el centro de Provo.": {
+  "es": "Ser + lugar es solo para eventos. Una oficina es un lugar físico.",
+  "son": "«Son» es plural; «la oficina» es singular. Y lugar va con estar."
+ },
+ "La fiesta de Navidad del barrio ___ en el centro de estaca.": {
+  "está": "La fiesta es un evento; dónde pasa un evento va con ser.",
+  "son": "«Son» es plural; «la fiesta» es singular."
+ },
+ "Mi abuelo ya ___ muerto.": {
+  "es": "Aunque es para siempre, «muerto» siempre va con estar.",
+  "ha": "«Ha muerto» = has died, también es correcto. Pero aquí se practica estar + muerto."
+ },
+ "Ahorita ___ estudiando para el LSAT.": {
+  "soy": "Ser no forma acciones en progreso. Gerundio (-ando) va con estar.",
+  "es": "«Es» = él/ella, y ser no va con gerundio."
+ },
+ "Mi profesor de historia ___ muy aburrido; todos se duermen en su clase.": {
+  "está": "Estar aburrido = bored. Pero él aburre a todos: es boring.",
+  "tiene": "Tener no va con «aburrido». Es ser o estar."
+ },
+ "La clase fue tan larga que ___ muy aburrido y casi me dormí.": {
+  "era": "«Era aburrido» = yo era boring. Aquí me sentía bored.",
+  "tenía": "Tener no va con «aburrido». Cómo te sientes va con estar."
+ },
+ "¿Ya ___ listo? El juez nos espera.": {
+  "eres": "Ser listo = smart. El juez espera: quieres decir ready.",
+  "tienes": "Tener no va con «listo». Ready = estar listo."
+ },
+ "Ese abogado ___ muy listo; ganó todos sus casos.": {
+  "está": "Estar listo = ready. Ganar todos sus casos muestra smart: ser.",
+  "tiene": "Tener no va con «listo»."
+ },
+ "Los plátanos todavía ___ verdes; no te los comas.": {
+  "son": "Ser verde = de color verde. «Todavía» y «no te los comas» = no maduros.",
+  "tienen": "Tener no va con «verdes» así."
+ },
+ "El dueño del bufete ___ muy rico; tiene tres casas.": {
+  "está": "Estar rico = sabroso (tasty). Aquí es tener mucho dinero.",
+  "tiene": "«Tiene dinero» sí, pero «tiene rico» no se dice."
+ },
+ "¡Pruébala! La sopa ___ bien rica hoy.": {
+  "es": "Ser rica = tener dinero o rica siempre. «¡Pruébala!… hoy» = sabe bien ahora.",
+  "tiene": "Tener no va con «rica»."
+ },
+ "Mi primo ___ muy malo; siempre les pega a sus hermanos.": {
+  "está": "Estar malo = enfermo. Pegarles siempre = mala persona: ser.",
+  "tiene": "Tener no va con «malo»."
+ },
+ "No fui a la iglesia porque ___ malo del estómago.": {
+  "era": "Era malo = mala persona. «Del estómago» = enfermo: estar.",
+  "tenía": "Tener no va con «malo». («Tenía dolor» sí.)"
+ },
+ "___ las tres de la tarde cuando terminó la audiencia.": {
+  "Estaban": "La hora nunca va con estar; siempre con ser.",
+  "Era": "«Era» es singular; «las tres» es plural. Solo «la una» va con era."
+ },
+ "Mi compañero de cuarto ___ de Guadalajara.": {
+  "está": "Estar = dónde estás ahora. «De Guadalajara» es origen: ser.",
+  "son": "«Son» es plural; «mi compañero» es uno."
+ },
+ "La boda de mi hermana ___ en el templo de Provo.": {
+  "estará": "Dónde pasa un evento no va con estar. La boda es evento.",
+  "estarán": "Plural y estar. «La boda» es una y es evento."
+ },
+ "La puerta del juzgado ___ cerrada; no podemos entrar.": {
+  "es": "Ser = cómo es siempre. Cerrada ahora es un estado: estar.",
+  "tiene": "Tener no va con «cerrada» así."
+ },
+ "¿Cuál está bien? (trabajo y lugar)": {
+  "Estoy abogado y soy en Provo.": "Al revés: profesión va con ser y lugar con estar.",
+  "Soy abogado y soy en Provo.": "La primera parte bien, pero el lugar de una persona va con estar.",
+  "Estoy abogado y estoy en Provo.": "El lugar bien, pero profesión va con ser, no estar."
+ },
+ "¿Cuál está bien? (un evento)": {
+  "La reunión con el cliente está en la sala de juntas.": "Una reunión es evento. Dónde pasa un evento va con ser.",
+  "La reunión con el cliente son en la sala de juntas.": "«Son» es plural; «la reunión» es una."
+ },
+ "¿Cuál está bien? (la familia)": {
+  "Mi abuela es muerta.": "«Muerto» siempre va con estar, aunque sea para siempre.",
+  "Mi abuela está muerto.": "«Muerto» es masculino; «abuela» es femenino: muerta."
+ },
+ "Cuando llegué a casa, mi esposa ___ cocinando.": {
+  "era": "Ser no va con gerundio (-ando). Acción en progreso = estar.",
+  "estuvo": "«Estuvo cocinando» = bloque cerrado. Aquí es fondo en progreso: imperfecto."
+ },
+ "Este abogado ___ muy vivo; nadie lo engaña.": {
+  "está": "Estar vivo = alive. «Nadie lo engaña» = astuto: ser.",
+  "tiene": "Tener no va con «vivo»."
+ },
+ "Mi suegro ___ muy orgulloso de mi esposa.": {
+  "es": "Ser orgulloso = arrogante. «De mi esposa» = proud of: estar.",
+  "tiene": "Tener no va con «orgulloso». («Tiene orgullo» sí.)"
+ }
+}

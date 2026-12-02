@@ -1,0 +1,62 @@
+{
+ "Voy ____ la iglesia.": {
+  "de": "«De» marca el origen (vengo de). Aquí vas hacia la iglesia.",
+  "sin": "«Sin» = falta de algo. No tiene sentido con un destino."
+ },
+ "Este regalo es ____ mi madre.": {
+  "por": "«Por mi madre» = a causa de ella o en su lugar, no para quién es.",
+  "contra": "«Contra» = en oposición a. Un regalo no es contra tu madre."
+ },
+ "Envié el contrato ____ correo.": {
+  "para": "«Para» marca meta o destino, no el medio. El correo es el medio.",
+  "entre": "«Entre» = en medio de dos cosas. No indica cómo enviaste algo."
+ },
+ "No firmes ____ leer el poder.": {
+  "hacia": "«Hacia» indica dirección a un lugar. No va antes de «leer».",
+  "desde": "«Desde» marca un punto de inicio. Aquí falta la acción de leer."
+ },
+ "Vivo en Utah ____ enero.": {
+  "hasta": "«Hasta» = el final (until). Cambia el sentido: aquí empezaste en enero.",
+  "sobre": "«Sobre» = encima de o acerca de. No marca tiempo de inicio."
+ },
+ "La escritura ____ leí habla de la fe.": {
+  "quien": "«Quien» es solo para personas. La escritura es una cosa.",
+  "cuyo": "«Cuyo» = de quien (whose). Aquí no hay dueño de nada."
+ },
+ "La abogada con ____ hablé me ayudó.": {
+  "donde": "«Donde» es para lugares. La abogada es una persona.",
+  "lo que": "«Lo que» es para ideas, no personas. La abogada es una persona."
+ },
+ "Mis primos, ____ llegaron ayer, nos visitan.": {
+  "quien": "«Quien» es singular. «Primos» es plural: se necesita «quienes».",
+  "cuya": "«Cuya» = whose y necesita un sustantivo después. Aquí no lo hay."
+ },
+ "El cliente ____ casa vendimos está contento.": {
+  "cuyo": "«Cuyo» es masculino. Concuerda con «casa», que es femenino.",
+  "que": "«Que» no muestra dueño. «El cliente que casa» no tiene sentido."
+ },
+ "No entiendo ____ dice el contrato.": {
+  "quienes": "«Quienes» es para personas. Aquí hablas de una idea del contrato.",
+  "donde": "«Donde» es para lugares. Aquí no buscas un lugar, sino una idea."
+ },
+ "Esta es la casa ____ crecí.": {
+  "quien": "«Quien» es para personas. La casa es un lugar.",
+  "cuyos": "«Cuyos» = whose, plural masculino. Aquí no hay dueño."
+ },
+ "Estudio español ____ historia.": {
+  "y": "Antes de «hi-» (sonido i), «y» cambia a «e».",
+  "u": "«U» reemplaza a «o», no a «y». Aquí quieres decir «and»."
+ },
+ "¿Quieres venir mañana ____ hoy?": {
+  "o": "Antes de «ho-» (sonido o), «o» cambia a «u».",
+  "e": "«E» reemplaza a «y» (and). Aquí quieres decir «or»."
+ },
+ "No es un testamento, ____ un poder.": {
+  "pero": "«Pero» añade una idea. Después de «no» para corregir se usa otra palabra.",
+  "porque": "«Porque» da una causa. Aquí corriges qué documento es."
+ },
+ "Oro ____ necesito ayuda.": {
+  "aunque": "«Aunque» = even though. Necesitar ayuda no se opone a orar.",
+  "mientras": "«Mientras» = while (al mismo tiempo). Aquí das la razón de orar."
+ }
+}

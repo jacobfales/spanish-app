@@ -1,0 +1,107 @@
+{
+ "¿Cuál está bien escrita?": {
+  "cancion": "Aguda (golpe en «ción») que termina en N: necesita tilde.",
+  "arbol": "Llana (golpe en «ár») que termina en L: necesita tilde.",
+  "medico": "Esdrújula (golpe en «mé»): siempre lleva tilde.",
+  "relój": "Aguda que termina en J (no N, S, vocal): no lleva tilde."
+ },
+ "____ eres mi mejor amigo.": {
+  "Tu": "«Tu» sin tilde es posesivo (your). Aquí es el pronombre «you»."
+ },
+ "¿___ hora es la reunión del barrio?": {
+  "A que": "En pregunta, «qué» lleva tilde.",
+  "Á que": "La preposición «a» nunca lleva tilde."
+ },
+ "Ayer mi esposa ___ con el juez.": {
+  "hablo": "«Hablo» es presente de yo. Ayer y «ella» piden pretérito con tilde.",
+  "hábló": "Una palabra lleva máximo una tilde: solo en «bló»."
+ },
+ "___ eres mi mejor amigo de BYU.": {
+  "Tu": "«Tu» sin tilde es posesivo (your). Aquí es «you», el sujeto.",
+  "Tù": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "Este regalo es para ___.": {
+  "mi": "«Mi» sin tilde es «my». Después de «para» va el pronombre «mí».",
+  "mì": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "¿Dónde dejaste ___ carro?": {
+  "tú": "«Tú» con tilde es «you». Aquí es «your carro»: posesivo sin tilde.",
+  "tù": "En español la tilde va así (´), y aquí no lleva ninguna."
+ },
+ "___ es el abogado del caso.": {
+  "El": "«El» sin tilde es «the». Aquí es «he», el pronombre.",
+  "Èl": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "¿Cuál está bien? (examen / miércoles)": {
+  "El examen es el miercoles.": "«Miércoles» es esdrújula: siempre lleva tilde.",
+  "El exámen es el miércoles.": "«Examen» es llana que termina en N: no lleva tilde."
+ },
+ "—¿Vas al templo hoy? —___, a las seis.": {
+  "Si": "«Si» sin tilde es «if». Aquí es la respuesta «yes».",
+  "Sì": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "No ___ dónde dejé las llaves.": {
+  "se": "«Se» sin tilde es pronombre. Aquí es «I know» (saber): sé.",
+  "sè": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "¿Quieres un ___ de manzanilla?": {
+  "te": "«Te» sin tilde es pronombre. Aquí es la bebida (tea): té.",
+  "tè": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "___ lo explico después de la clase.": {
+  "Té": "«Té» con tilde es la bebida. Aquí es pronombre (to you): sin tilde.",
+  "Tè": "Aquí es pronombre: sin tilde, y nunca con (`)."
+ },
+ "Si sabes la respuesta, ___, por favor.": {
+  "dimela": "Di-me-la: golpe en «di», es esdrújula. Siempre necesita tilde.",
+  "dímelá": "El golpe está en «di», no en «la»; y solo una tilde."
+ },
+ "El cliente no entiende el contrato. ___, por favor.": {
+  "Explicaselo": "Golpe en «pli»: sobresdrújula. Siempre necesita tilde.",
+  "Explicáselo": "La tilde va en «plí», donde cae el golpe, no en «cá»."
+ },
+ "Mañana tengo examen de ___.": {
+  "matematicas": "Golpe en «má»: esdrújula. Siempre necesita tilde.",
+  "matematícas": "La tilde va en «má», donde cae el golpe, no en «tí»."
+ },
+ "Voy a tomar el ___ a Salt Lake.": {
+  "camion": "Aguda que termina en N: necesita tilde en «mión».",
+  "cámion": "El golpe cae en «mión», no en «cá»: la tilde va ahí."
+ },
+ "Mi cliente pasó dos años en la ___.": {
+  "carcel": "Llana que termina en L: necesita tilde en «cár».",
+  "carcél": "El golpe cae en «cár», no en «cel»: la tilde va ahí."
+ },
+ "Esta semana tengo tres ___ finales.": {
+  "examenes": "En plural es esdrújula (e-XÁ-me-nes): siempre tilde.",
+  "examénes": "El golpe cae en «xá», no en «mé»: la tilde va ahí."
+ },
+ "___ llueve, no vamos al cañón.": {
+  "Sí": "«Sí» con tilde es «yes». Aquí es condición (if): sin tilde.",
+  "Sì": "Aquí es «if»: sin tilde, y nunca con (`)."
+ },
+ "Necesito ___ tiempo para terminar el ensayo.": {
+  "mas": "«Mas» sin tilde significa «pero» (but). Aquí es «more».",
+  "màs": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "¿Cuál está bien? (Why didn't you come?)": {
+  "¿Porqué no viniste?": "«Porqué» junto es sustantivo (el motivo). En pregunta va separado.",
+  "¿Por que no viniste?": "En pregunta «qué» lleva tilde: por qué."
+ },
+ "¿Cuál está bien? (I don't know what the judge wants)": {
+  "No se que quiere el juez.": "Falta la tilde en «sé» (I know) y en «qué» (pregunta indirecta).",
+  "No sé que quiere el juez.": "«Qué» en pregunta indirecta (what) también lleva tilde."
+ },
+ "¿___ es tu clase favorita este semestre?": {
+  "Cual": "Palabra de pregunta: «cuál» lleva tilde.",
+  "Cuàl": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "Espero que el juez me ___ permiso para salir del país.": {
+  "de": "«De» sin tilde es preposición (of). Aquí es el verbo dar: dé.",
+  "dè": "En español la tilde siempre va así (´), nunca al revés (`)."
+ },
+ "¿Cuál está bien? (When I arrived, he had already left)": {
+  "Cuando llegue, el ya había salido.": "«Llegue» sin tilde es subjuntivo, y «el» sin tilde es «the», no «he».",
+  "Cuándo llegué, él ya habia salido.": "«Cuándo» con tilde es solo para preguntas; «había» necesita tilde (hiato)."
+ }
+}

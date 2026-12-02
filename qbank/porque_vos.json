@@ -1,0 +1,162 @@
+{
+ "En Argentina: «¿De dónde ____ vos?»": {
+  "eres": "«Eres» va con tú. Con vos, ser es «sos».",
+  "es": "«Es» va con usted o él, no con vos."
+ },
+ "«Vos ____ muy rápido.» (hablar)": {
+  "hablas": "«Hablas» va con tú. Con vos el golpe va al final: hablás.",
+  "habláis": "«Habláis» va con vosotros (España), no con vos."
+ },
+ "«¿Vos ____ venir mañana?» (poder)": {
+  "puedes": "«Puedes» va con tú. Vos no cambia la raíz: podés.",
+  "pudés": "Vos no cambia la raíz: es «pod-», no «pud-»."
+ },
+ "«Vos ____ razón.» (tener)": {
+  "tienes": "«Tienes» va con tú. Vos no cambia la raíz: tenés.",
+  "tenís": "«Tenís» es del voseo chileno. Con vos (Argentina, etc.): tenés."
+ },
+ "«¿Qué ____ comer vos?» (querer)": {
+  "quieres": "«Quieres» va con tú. Vos no cambia la raíz: querés.",
+  "querís": "«Querís» es del voseo chileno. Con vos (Argentina, etc.): querés."
+ },
+ "Mandato con vos: «¡____ acá!» (venir)": {
+  "Ven": "«Ven» es el mandato de tú. Con vos: vení.",
+  "Venga": "«Venga» es mandato de usted, no de vos."
+ },
+ "Mandato con vos: «¡____ a dormir!» (ir)": {
+  "Ve": "«Ve» es el mandato de tú. Con vos, ir se dice «andá».",
+  "Vaya": "«Vaya» es mandato de usted, no de vos."
+ },
+ "Con el juez en la corte usas:": {
+  "tú": "«Tú» es informal; con un juez se usa usted.",
+  "vos": "«Vos» es informal; con un juez se usa usted."
+ },
+ "Con un amigo en México usas:": {
+  "vos": "«Vos» no se usa en México; allá lo informal es tú.",
+  "usted": "«Usted» es formal; con un amigo es tú."
+ },
+ "En Argentina: «Este regalo es para ____.»": {
+  "ti": "«Ti» va con tú (para ti). Con voseo: para vos.",
+  "tú": "«Tú» no va después de preposición; con voseo: para vos."
+ },
+ "«Vos ____ llamás Juan.»": {
+  "se": "«Se» es para él/usted. Con vos el reflexivo sigue siendo «te».",
+  "vos": "«Vos» no se usa como pronombre de objeto; se usa «te»."
+ },
+ "Usted se conjuga como…": {
+  "tú": "Usted no se conjuga como tú: usted habla, no hablas.",
+  "vos": "Usted no se conjuga como vos: usted habla, no hablás."
+ },
+ "¿Dónde se usa vosotros?": {
+  "Argentina": "En Argentina se usa ustedes, no vosotros.",
+  "México": "En México se usa ustedes, no vosotros."
+ },
+ "En Latinoamérica, ustedes es…": {
+  "solo formal": "Ustedes no es solo formal: en Latinoamérica es para todos.",
+  "solo informal": "Ustedes no es solo informal: también sirve para lo formal."
+ },
+ "«Ayer vos ____ tarde.» (llegar, pasado)": {
+  "llegás": "«Llegás» es presente de vos. «Ayer» pide pasado: llegaste.",
+  "llegastes": "Se oye mucho, pero la forma correcta no lleva -s: llegaste."
+ },
+ "En Chile, «¿Cómo estái?» es…": {
+  "formal": "«Estái» es muy casual, de amigos; no es formal.",
+  "vosotros": "Vosotros es de España; «estái» es voseo de Chile."
+ },
+ "Buenos días, señor juez. ¿Cómo ___?": {
+  "estás": "«Estás» es de tú; a un juez se le habla de usted.",
+  "estáis": "«Estáis» es vosotros (España); al juez: usted."
+ },
+ "Oye, carnal, ¿qué ___ hoy?": {
+  "hace": "«Hace» es de usted, pero «oye» y «carnal» son de tú.",
+  "hacen": "«Hacen» es plural, pero hablas con un solo amigo."
+ },
+ "Hermanos, ¿___ a venir a la actividad el viernes?": {
+  "vais": "«Vais» es vosotros (España). En Latinoamérica se usa ustedes.",
+  "vas": "«Vas» es singular, pero «hermanos» son varios."
+ },
+ "Licenciado, aquí tiene ___ café.": {
+  "tu": "«Tu» va con tú, pero «tiene» es de usted.",
+  "vuestro": "«Vuestro» es de vosotros (España), y aquí es una persona."
+ },
+ "Mi amor, te ves cansada. ¿Cómo ___?": {
+  "está": "«Está» es de usted, pero «te ves» es de tú.",
+  "están": "«Están» es plural, pero hablas con una persona."
+ },
+ "¿Cuál está bien para hablar con el juez en la corte?": {
+  "Oye, ¿puedo acercarme?": "«Oye» es de tú y muy informal; con el juez se usa usted.",
+  "¿Me dejas acercarme, juez?": "«Dejas» es de tú; con el juez se usa usted."
+ },
+ "Niños, ___ las manos antes de comer.": {
+  "lavaos": "«Lavaos» es vosotros (España). En México: ustedes.",
+  "lávate": "«Lávate» es para un solo niño, pero son varios."
+ },
+ "Don Ramón, ¿ya ___ su medicina?": {
+  "tomaste": "«Tomaste» es de tú, pero «don» y «su» piden usted.",
+  "tomaron": "«Tomaron» es plural, pero Don Ramón es una persona."
+ },
+ "Señor García, ___ espero en mi oficina a las tres.": {
+  "te": "«Te» es de tú; al señor García se le habla de usted.",
+  "os": "«Os» es de vosotros (España) y plural."
+ },
+ "Señora, ¿___ puedo hacer una pregunta?": {
+  "te": "«Te» es de tú; a la señora se le habla de usted.",
+  "la": "«La» es directo; aquí ella recibe la pregunta: indirecto (le)."
+ },
+ "¿Cuál está bien? (hablas con un cliente nuevo en el despacho)": {
+  "Siéntate, por favor. ¿Tiene sus documentos?": "«Siéntate» es de tú, pero «tiene sus» es de usted: mezcla.",
+  "Siéntese, por favor. ¿Tienes tus documentos?": "«Tienes tus» es de tú, pero «siéntese» es de usted: mezcla."
+ },
+ "Señor juez, ___ pido disculpas por llegar tarde.": {
+  "te": "«Te» es de tú; al juez se le habla de usted.",
+  "lo": "«Lo» es directo; le pides algo al juez: indirecto (le)."
+ },
+ "Ustedes ___ que firmar aquí y aquí.": {
+  "tenéis": "«Tenéis» es vosotros (España); ustedes usa «tienen».",
+  "tienes": "«Tienes» es de tú, singular; ustedes es plural."
+ },
+ "En Argentina un amigo te dice: «Vos ___ razón».": {
+  "tienes": "«Tienes» es de tú. Con vos, sin cambio de raíz: tenés.",
+  "tenéis": "«Tenéis» es vosotros (España), plural; vos es una persona."
+ },
+ "Un amigo argentino te pregunta: «¿De dónde ___ vos?»": {
+  "eres": "«Eres» es de tú. Con vos, ser es «sos».",
+  "sois": "«Sois» es vosotros (España), plural; vos es una persona."
+ },
+ "Una amiga de Guatemala te pregunta: «¿Vos ___ venir mañana?»": {
+  "puedes": "«Puedes» es de tú. Con vos no hay cambio o → ue.",
+  "podéis": "«Podéis» es vosotros (España), plural; vos es una persona."
+ },
+ "Un amigo de Nicaragua te grita: «¡Vos, ___ acá!»": {
+  "ven": "«Ven» es el mandato de tú. Con vos: vení.",
+  "venid": "«Venid» es mandato de vosotros (España), plural."
+ },
+ "Licenciada, ¿quiere revisar ___ documentos ahora?": {
+  "tus": "«Tus» va con tú, pero «quiere» es de usted.",
+  "su": "«Su» es singular, pero «documentos» es plural."
+ },
+ "Hermanas, ¿ya ___ desayunado?": {
+  "habéis": "«Habéis» es vosotros (España). En Latinoamérica: ustedes han.",
+  "has": "«Has» es de tú, singular; «hermanas» son varias."
+ },
+ "¿Cuál está bien? (le escribes a tu esposa)": {
+  "¿Ya comiste? Le extraño.": "«Le» es para usted o él; con tu esposa se usa «te».",
+  "¿Ya comió? Lo extraño.": "«Comió» y «lo» son de usted o él; con tu esposa: tú."
+ },
+ "Usted y su esposa ___ invitados a la boda.": {
+  "estáis": "«Estáis» es vosotros (España). Usted + otra persona = ustedes.",
+  "está": "«Está» es singular, pero son dos personas: ustedes."
+ },
+ "Señores del jurado, ___ con atención las pruebas.": {
+  "escuchad": "«Escuchad» es mandato de vosotros (España). En Latinoamérica: ustedes.",
+  "escucha": "«Escucha» es mandato de tú, singular; el jurado son varios."
+ },
+ "Un amigo uruguayo te pregunta: «Vos, ¿qué ___ ayer?»": {
+  "hicistes": "Se oye mucho, pero la forma correcta no lleva -s: hiciste.",
+  "hicís": "«Hicís» no existe; en pretérito vos usa la forma de tú."
+ },
+ "Señor Martínez, salude a ___ esposa de mi parte.": {
+  "tu": "«Tu» va con tú, pero «salude» es de usted.",
+  "vuestra": "«Vuestra» es de vosotros (España); aquí es usted."
+ }
+}

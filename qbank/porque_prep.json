@@ -1,0 +1,98 @@
+{
+ "Siempre pienso ___ mi familia cuando estoy lejos.": {
+  "de": "«Pensar de» = tener opinión. Aquí piensas en tu familia (think about).",
+  "a": "«Pensar a» no se usa en español."
+ },
+ "Mi primo se casó ___ su novia en el templo.": {
+  "a": "«Casarse a» no existe. No se usa «a» con este verbo.",
+  "de": "«Casarse de» no existe. Se casa uno «con» alguien."
+ },
+ "Anoche soñé ___ el examen del LSAT.": {
+  "de": "«Soñar de» es calco del inglés «dream of». No es lo normal.",
+  "en": "«Soñar en» no se usa. El verbo pide otra preposición."
+ },
+ "Mañana voy a visitar ___ mis abuelos.": {
+  "con": "«Visitar con» suena a «visit with», calco. Aquí visitas a personas directamente.",
+  "(nada)": "Sin nada falta la «a» personal: los abuelos son personas."
+ },
+ "Mi hermano se enamoró ___ una chica de Orem.": {
+  "con": "«Enamorarse con» no es la forma normal; el verbo pide otra preposición.",
+  "en": "«Enamorarse en» no se usa. Indica lugar, no la persona."
+ },
+ "Mis planes dependen ___ los resultados del LSAT.": {
+  "en": "«Depender en» es calco del inglés «depend on». No es correcto.",
+  "con": "«Depender con» no existe en español."
+ },
+ "Acabo ___ salir del gimnasio.": {
+  "a": "«Acabar a» no existe. «Acabo de» = I just.",
+  "en": "«Acabar en» = terminar en algo (acabó en tragedia). No es «just»."
+ },
+ "Mañana empiezo ___ trabajar en el despacho.": {
+  "de": "«Empezar de» no se usa con infinitivo. El verbo pide «a».",
+  "en": "«Empezar en» marca lugar o tiempo, no va antes de infinitivo."
+ },
+ "El trabajo consiste ___ revisar contratos.": {
+  "de": "«Consistir de» es calco del inglés «consist of». La norma usa otra.",
+  "a": "«Consistir a» no existe en español."
+ },
+ "Voy a tratar ___ terminar el ensayo hoy.": {
+  "a": "«Tratar a» = tratar a una persona (treat someone). Aquí es try to.",
+  "en": "«Tratar en» no existe con infinitivo."
+ },
+ "Mi amigo me ayudó ___ mudarme al nuevo departamento.": {
+  "de": "«Ayudar de» no existe. El verbo pide «a» + infinitivo.",
+  "en": "«Ayudar en» va con sustantivo (en la mudanza), no con infinitivo."
+ },
+ "Quedamos ___ vernos en el templo a las siete.": {
+  "de": "También correcto: «quedar de + infinitivo» es muy común en México.",
+  "a": "«Quedar a» no se usa para ponerse de acuerdo."
+ },
+ "¿Te acuerdas ___ mi primo que vive en Texas?": {
+  "a": "«Acordarse a» no existe. El verbo siempre pide «de».",
+  "en": "«Acordarse en» no existe. El verbo siempre pide «de»."
+ },
+ "Estaba tan concentrado que no me di cuenta ___ la hora.": {
+  "en": "«Darse cuenta en» no existe. Siempre es «darse cuenta de».",
+  "a": "«Darse cuenta a» no existe. Siempre es «darse cuenta de»."
+ },
+ "Estoy buscando ___ abogado que hable español.": {
+  "al": "«Al» = persona específica. Aquí es cualquier abogado (hable = subjuntivo).",
+  "a el": "«A el» siempre se junta en «al». Y aquí no va «a»."
+ },
+ "Estoy buscando ___ abogado que me recomendaste.": {
+  "el": "Falta la «a» personal: es un abogado específico, una persona.",
+  "a el": "«A + el» siempre se contrae a «al». «A el» no se escribe."
+ },
+ "Ese libro es más largo ___ que pensaba.": {
+  "que lo": "Se oye a veces, pero la norma ante «lo que» es «de lo que».",
+  "de": "Falta «lo»: «que pensaba» es una idea; se necesita «de lo que»."
+ },
+ "En el juicio declararon más ___ veinte testigos.": {
+  "que": "«Más que» con números solo va en negativo (no más que). Aquí es afirmativo.",
+  "de lo": "«Lo» no va antes de un número. Solo antes de «que» + verbo."
+ },
+ "¿Cuál está bien? (I met your brother at BYU)": {
+  "Conocí tu hermano en BYU.": "Falta la «a» personal: tu hermano es una persona específica.",
+  "Conocí con tu hermano en BYU.": "«Conocer con» no existe. Conocer pide «a» con personas."
+ },
+ "¿Cuál está bien? (I want to marry her)": {
+  "Quiero casarme a ella.": "«Casarse a» no existe en español. Es calco del inglés.",
+  "Quiero casarme ella.": "Falta la preposición. «Casarse» siempre la pide antes de la persona."
+ },
+ "Llegaron más personas ___ las que esperábamos.": {
+  "que": "Se oye a veces, pero con «las que» la norma es «de las que».",
+  "de lo": "«Lo» es neutro. «Personas» es femenino plural: «de las que»."
+ },
+ "No hago más ___ estudiar para el LSAT.": {
+  "de": "«Más de» = more than (cantidad). Aquí quieres decir «solamente».",
+  "de lo": "«De lo» compara cantidades. Aquí quieres decir «solamente»."
+ },
+ "El juez tardó dos horas ___ dar el veredicto.": {
+  "de": "«Tardar de» no existe. El verbo pide «en» + infinitivo.",
+  "a": "«Tardar a» no existe. El verbo pide «en» + infinitivo."
+ },
+ "Mi suegro insistió ___ pagar la cena.": {
+  "de": "«Insistir de» no existe. El verbo pide «en».",
+  "a": "«Insistir a» no existe. El verbo pide «en»."
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "¿Cuál está bien?": {
+  "Soy cansado después del gimnasio.": "«Ser» es para características. El cansancio es temporal, no quién eres.",
+  "Tengo cansado después del gimnasio.": "«Tener cansado» no existe. Cansado va con un verbo de estado.",
+  "Yo gusto los tacos.": "«Yo gusto» = yo le caigo bien a alguien. No es I like.",
+  "Me gusta los tacos.": "«Gusta» es singular. «Los tacos» es plural.",
+  "Soy un abogado.": "Sin adjetivo la profesión va sin «un». Se oye, pero no es lo normal.",
+  "Estoy abogado.": "La profesión va con «ser», no con «estar»."
+ },
+ "La reunión del barrio ___ en la capilla.": {
+  "está": "«Estar» es para ubicar cosas o personas, no eventos.",
+  "hay": "«Hay» no lleva sujeto: «la reunión hay» no funciona."
+ },
+ "Gracias ___ todo lo que hiciste por mí.": {
+  "para": "«Para» es meta o destino. Aquí das la razón de las gracias.",
+  "de": "«Gracias de» no es la forma normal. Se agradece con «por»."
+ },
+ "Estudio mucho ___ ser abogado.": {
+  "por": "«Por ser abogado» = porque eres abogado. Aquí es tu meta.",
+  "a": "«A ser» no expresa propósito aquí. La meta usa «para»."
+ },
+ "Pagué veinte dólares ___ el libro de leyes.": {
+  "para": "«Para el libro» = para el beneficio del libro. Aquí es un intercambio.",
+  "en": "«Pagar en» = pagar con algo (en efectivo). No es el precio."
+ },
+ "Cuando ___ niño, vivía en Utah.": {
+  "fui": "«Fui» = pretérito, algo terminado. La niñez es un fondo, imperfecto.",
+  "estuve": "«Estar» no se usa para edad o etapa de vida."
+ },
+ "Ayer ___ al templo con mi esposa.": {
+  "iba": "«Iba» = algo de fondo o habitual. Ayer fue una vez y terminó.",
+  "voy": "«Voy» es presente. «Ayer» pide pasado."
+ },
+ "Mi mamá quiere que yo ___ a cenar el domingo.": {
+  "vengo": "«Vengo» es indicativo. Querer que + otra persona pide subjuntivo.",
+  "venir": "«Venir» (infinitivo) solo funciona si es el mismo sujeto."
+ },
+ "Cuando ___ a la oficina mañana, te llamo.": {
+  "llego": "«Llego» es indicativo. Con «cuando» + futuro va subjuntivo.",
+  "llegaré": "Después de «cuando» no va el futuro. Va subjuntivo."
+ },
+ "No creo que el testigo ___ la verdad.": {
+  "dice": "«Dice» es indicativo. «No creo que» es duda: pide subjuntivo.",
+  "decir": "El infinitivo no va después de «que» con otro sujeto."
+ },
+ "¿El contrato? ___ di al cliente ayer.": {
+  "Le lo": "«Le lo» nunca se dice. «Le» cambia a «se» antes de «lo».",
+  "Lo le": "«Lo le» está al revés y «le» no cambia a «se»."
+ },
+ "Después de la sentadilla me duele ___ espalda.": {
+  "mi": "Se oye, pero «me» ya dice de quién; sobra «mi».",
+  "su": "«Su espalda» es la de otra persona. Te duele a ti."
+ },
+ "Antes de comer, ___ las manos.": {
+  "lavo mis": "Se oye, pero suena a inglés. Con el cuerpo se usa «me» + «las».",
+  "lavo": "Sin «me», lavas las manos de otro, no las tuyas."
+ },
+ "En esta calle se ___ casas.": {
+  "vende": "«Vende» es singular. «Casas» es plural.",
+  "vendemos": "«Se vendemos» no existe. La pasiva con «se» va en tercera persona."
+ },
+ "Sin querer, ___ el vaso.": {
+  "rompí yo": "Es correcto, pero sin «se me» suena menos a accidente.",
+  "me rompí": "«Me rompí» = te rompiste a ti (me rompí el brazo). No el vaso."
+ },
+ "Hay ___ problema con el testamento.": {
+  "una": "«Problema» es masculino aunque termine en -a.",
+  "uno": "«Uno» se corta a «un» antes de un sustantivo masculino."
+ },
+ "La gente de mi barrio ___ muy amable.": {
+  "eran": "«Gente» es singular. «Eran» es plural.",
+  "fueron": "«Fueron» es plural y pretérito. «Gente» es singular y es descripción."
+ },
+ "Cada día pienso ___ mi familia.": {
+  "de": "«Pensar de» = tener una opinión. Aquí es think about.",
+  "sobre": "«Pensar sobre» = reflexionar un tema. Con personas queridas suena raro."
+ },
+ "Me casé ___ Sydney en el templo.": {
+  "a": "«Casarse a» no existe. Es calco del inglés.",
+  "de": "«Casarse de» no existe. Se casa uno «con» alguien."
+ },
+ "Estoy buscando ___ las llaves del carro.": {
+  "por": "«Buscar por» es calco de «look for». Buscar ya incluye el «for».",
+  "para": "«Buscar para» cambia el sentido (buscar para alguien). Sobra."
+ },
+ "El caso tardó más ___ lo que pensaba.": {
+  "que": "«Más que lo que» se oye, pero la norma es «más de lo que».",
+  "como": "«Como» es para igualdad (tan... como), no para «más»."
+ },
+ "¿Cuál suena natural en un restaurante en México?": {
+  "¿Puedo tener un café?": "«Puedo tener» es copia del inglés «Can I have».",
+  "¿Puedo haber un café?": "«Haber» no se usa así. «Puedo haber» no tiene sentido aquí."
+ }
+}

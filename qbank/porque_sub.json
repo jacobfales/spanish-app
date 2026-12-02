@@ -1,0 +1,116 @@
+{
+ "Quiero que tú ____ conmigo.": {
+  "vienes": "«Vienes» es indicativo. Querer que + otra persona pide subjuntivo."
+ },
+ "Creo que ____ verdad.": {
+  "sea": "«Sea» es subjuntivo, para duda. «Creo que» = estás seguro."
+ },
+ "Dudo que ____ verdad.": {
+  "es": "«Es» es indicativo, para certeza. «Dudo» pide subjuntivo."
+ },
+ "Ojalá que mañana no ____.": {
+  "llueve": "«Llueve» es indicativo. Ojalá siempre pide subjuntivo."
+ },
+ "Cuando ____ a Provo, llámame.": {
+  "llegas": "«Llegas» = hecho o hábito. «Llámame» muestra que es futuro: subjuntivo."
+ },
+ "Es importante que ____ cada día.": {
+  "estudias": "Indicativo. «Es importante que» pide subjuntivo."
+ },
+ "Quiero que tú ___ conmigo al templo.": {
+  "vienes": "Indicativo. Querer que + otra persona pide subjuntivo.",
+  "venir": "Infinitivo solo si es la misma persona. Aquí hay «que tú»."
+ },
+ "Quiero ___ al gym hoy.": {
+  "vaya": "Subjuntivo necesita «que» y otra persona. Aquí soy yo mismo.",
+  "voy": "«Quiero voy» no se dice. Mismo sujeto = infinitivo."
+ },
+ "Creo que el juez ___ justo.": {
+  "sea": "Subjuntivo es para duda. «Creo que» = certeza.",
+  "ser": "Después de «que» va un verbo conjugado, no infinitivo."
+ },
+ "No creo que el juez ___ justo.": {
+  "es": "Indicativo = certeza. «No creo» = duda: subjuntivo.",
+  "ser": "Después de «que» va un verbo conjugado, no infinitivo."
+ },
+ "Ojalá que ___ el LSAT.": {
+  "paso": "Indicativo. Ojalá siempre pide subjuntivo.",
+  "pasar": "Después de «ojalá que» va verbo conjugado en subjuntivo."
+ },
+ "Cuando ___ a la escuela de derecho, voy a estudiar mucho.": {
+  "entro": "«Entro» = hábito o hecho. Esto aún no pasa: subjuntivo.",
+  "entraré": "Futuro después de «cuando» no se usa. Va subjuntivo."
+ },
+ "Cuando ___ niño, vivía en Utah.": {
+  "fuera": "Subjuntivo es para lo que no ha pasado. Ser niño ya pasó.",
+  "sea": "Presente del subjuntivo = futuro. Ser niño ya pasó: indicativo."
+ },
+ "Te presto mi carro para que ___ a la corte.": {
+  "llegas": "Indicativo. «Para que» siempre pide subjuntivo.",
+  "llegar": "«Para llegar» sin «que» sí. Con «para que» va subjuntivo."
+ },
+ "Es importante que mi esposa ___ bien.": {
+  "descansa": "Indicativo. «Es importante que» pide subjuntivo.",
+  "descansar": "Infinitivo va sin «que» (es importante descansar). Aquí hay «que»."
+ },
+ "Si ___ más dinero, compraría una casa en Provo.": {
+  "tengo": "«Si tengo» = posible, va con presente o futuro. «Compraría» = irreal.",
+  "tendría": "Condicional nunca va después de «si». Va imperfecto del subjuntivo."
+ },
+ "Si estudiara más, ___ mejores calificaciones.": {
+  "sacara": "«Sacara» va en la parte del «si». La otra parte va en condicional.",
+  "saco": "Presente no cuadra con «si estudiara» (irreal)."
+ },
+ "Si ___ tiempo mañana, voy al gym.": {
+  "tenga": "Nunca «si + presente del subjuntivo». Va presente indicativo.",
+  "tuviera": "«Tuviera» = irreal y va con condicional (iría). Aquí es «voy»."
+ },
+ "No sé qué va a pasar, pero aunque ___ mañana, vamos a ir al partido.": {
+  "llueve": "«Aunque llueve» = sí está lloviendo (hecho). Aquí no sabes: subjuntivo.",
+  "llover": "Después de «aunque» va un verbo conjugado."
+ },
+ "Aunque ___ todo el día ayer, fuimos al parque.": {
+  "llueva": "Subjuntivo es para lo no seguro. Ayer sí llovió: es un hecho.",
+  "llover": "Después de «aunque» va un verbo conjugado."
+ },
+ "Me alegra que ___ a visitarnos.": {
+  "vienen": "Indicativo. Emoción + que + otra persona pide subjuntivo.",
+  "venir": "«Me alegra venir» sería yo. Con «que» + ellos va subjuntivo."
+ },
+ "Es verdad que mi esposa ___ mejor que yo.": {
+  "cocine": "Subjuntivo es para duda. «Es verdad» = certeza.",
+  "cocinar": "Después de «que» va un verbo conjugado."
+ },
+ "Necesito un abogado que ___ español; ¿conoces a alguno?": {
+  "habla": "Indicativo = sabes que existe. «¿Conoces a alguno?» = no sabes.",
+  "hablar": "Después de «que» va un verbo conjugado."
+ },
+ "Dudo que el cliente ___ la verdad.": {
+  "dice": "Indicativo = certeza. «Dudo» pide subjuntivo.",
+  "decir": "Después de «que» va un verbo conjugado."
+ },
+ "El domingo pasado el obispo me pidió que ___ un discurso, y lo di.": {
+  "daba": "Indicativo. «Pidió que» pide subjuntivo, en pasado.",
+  "dé": "Presente del subjuntivo. «Pidió» está en pasado: imperfecto del subjuntivo."
+ },
+ "Mi esposa quería que yo ___ la cena anoche.": {
+  "hice": "Indicativo. «Quería que» + otra persona pide subjuntivo.",
+  "hacía": "Indicativo imperfecto. Deseo + que pide subjuntivo, no indicativo."
+ },
+ "Te llamo en cuanto ___ del juzgado.": {
+  "salgo": "«Salgo» = hecho o hábito. Aún no sales: subjuntivo.",
+  "saldré": "Futuro no va después de «en cuanto». Va subjuntivo."
+ },
+ "¿Cuál está bien? (un deseo)": {
+  "Espero que tienes un buen día.": "Indicativo. «Espero que» + otra persona pide subjuntivo.",
+  "Espero que tendrás un buen día.": "Futuro tras «espero que» a veces se oye, pero un deseo pide subjuntivo."
+ },
+ "¿Cuál está bien? (opinión)": {
+  "Pienso que el examen sea mañana.": "«Pienso que» = certeza: indicativo, no subjuntivo.",
+  "No pienso que el examen es mañana.": "«No pienso que» = duda: pide subjuntivo."
+ },
+ "¿Cuál está bien? (situación irreal)": {
+  "Si sería abogado, ayudaría a mi familia.": "Condicional nunca va después de «si». Va imperfecto del subjuntivo.",
+  "Si sea abogado, ayudaría a mi familia.": "Nunca «si + presente del subjuntivo». Para irreal, imperfecto del subjuntivo."
+ }
+}
