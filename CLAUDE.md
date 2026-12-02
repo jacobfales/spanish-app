@@ -30,7 +30,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
 
 ## Reglas page (gramatica.html)
-- RULE (Jacob 11/30): one grammar topic a day, cycling 1→15→1. `hoy.js` picks today's topic (day 1 = 11/30/2026) and shows ONE short plain line at the top of the Reglas page only ("Recordatorio: un tema de gramática al día. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. Keep the 15-item list in hoy.js matching the topics.
+- RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the quiz. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Recordatorio: un tema de gramática al día. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
 - The top menu is ONE calm box: numbered list with small color dots, plus 3 plain links. Never go back to rows of colorful bubbles.
 - Each rule has "🎯 Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
 
@@ -51,8 +51,13 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Use his own mistakes as practice. Keep sessions about 10 minutes.
 
 ## Practice calendar (Jacob 12/1)
-- Month calendar at the top of Reglas (`dias.js`, `id="cal"`). Green day = he answered a quiz or tapped a voice button that day.
-- Saved on the phone only (localStorage `dias-practica`). Dec 1 is seeded as practiced.
+- Top of Reglas (`dias.js`, `id="cal"`): a "Hoy" checklist (✅/⬜) + a month calendar. Each day has 3 checks, like the lifting tracker:
+  - 🗣️ Hablar = he tapped any "start speaking" copy button (copyText in app.js).
+  - 📘 Gramática = he reached the END of today's topic quiz (full set, not "repasar").
+  - 🃏 Anki = he reviewed a `Spanish` deck that day. `tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min (Mac awake + Anki open).
+- Green day = all 3. Small dots = which ones he did.
+- Grammar goes IN ORDER, one topic a day (1 → 15 → 1). It moves to the next topic only after he finishes one. A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
+- Hablar and Gramática are saved on the phone only (localStorage `dias-log`).
 
 ## Why you're wrong (Jacob 12/1)
 - A wrong tap shows "Tú: «X». …" (why HIS pick is wrong) above the right answer.

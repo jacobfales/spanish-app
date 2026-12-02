@@ -1,28 +1,47 @@
 'use strict';
-// Calendario de práctica (Jacob 12/1/26): un día cuenta si contestas una pregunta o empiezas una sesión en voz.
-// Se guarda en este teléfono (localStorage 'dias-practica'). 12/1 ya contado: ese día practicó SE.
+// Calendario de práctica (Jacob 12/1/26). Cada día tiene 3 checks: 🗣️ Hablar, 📘 Gramática, 🃏 Anki.
+// Hablar = tocaste un botón para empezar en voz. Gramática = llegaste al FINAL del quiz del tema de hoy.
+// Anki = estudiaste un mazo Spanish (anki_days.json, lo sube la Mac cada 15 min).
+// Gramática va EN ORDEN: 1 → 15 → 1. Un tema por día. Si un día no lo terminas, mañana sigue el mismo.
+// Se guarda en este teléfono (localStorage 'dias-log').
 (function(){
- const K='dias-practica', SEED=['2026-12-01'];
+ const K='dias-log';
  const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
- const load=()=>{let a=[];try{a=JSON.parse(localStorage.getItem(K))||[]}catch(e){}return new Set(SEED.concat(a))};
- function mark(){try{const s=load();s.add(key(new Date()));localStorage.setItem(K,JSON.stringify([...s].sort()))}catch(e){}}
- function streak(s){let n=0;const d=new Date();if(!s.has(key(d)))d.setDate(d.getDate()-1);while(s.has(key(d))){n++;d.setDate(d.getDate()-1)}return n}
+ const load=()=>{try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return {}}};
+ const save=l=>{try{localStorage.setItem(K,JSON.stringify(l))}catch(e){}};
+ const T=()=>window.TEMAS||[];
+ function topic(){ // el tema de gramática de hoy, en orden
+  const l=load(), hoy=key(new Date()), t=T(); if(!t.length)return null;
+  if(l[hoy]&&l[hoy].g) return {t:t.find(x=>x.k===l[hoy].g)||t[0],done:true};
+  const last=Object.keys(l).filter(d=>d<hoy&&l[d].g).sort().pop();
+  const i=last?(t.findIndex(x=>x.k===l[last].g)+1)%t.length:0;
+  return {t:t[i],done:false};
+ }
+ function mark(what,val){const l=load(),d=key(new Date());l[d]=Object.assign(l[d]||{},{[what]:val||1});save(l)}
+ function finished(k){const tp=topic(); if(tp&&!tp.done&&tp.t.k===k){mark('g',k);return true}return false}
  const MES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
- function render(box){
-  if(!box)return; const s=load(), hoy=key(new Date()); let y=new Date().getFullYear(), m=new Date().getMonth();
+ async function render(box){
+  if(!box)return; let anki=[];
+  try{anki=await (await fetch('anki_days.json',{cache:'no-store'})).json()}catch(e){}
+  const A=new Set(anki), l=load(), hoy=key(new Date()), tp=topic(); let y=new Date().getFullYear(), m=new Date().getMonth();
+  const got=k=>({h:!!(l[k]&&l[k].h),g:!!(l[k]&&l[k].g),a:A.has(k)});
   const draw=()=>{
-   const first=new Date(y,m,1), pad=(first.getDay()+6)%7, days=new Date(y,m+1,0).getDate(); let n=0, h='';
+   const first=new Date(y,m,1), pad=(first.getDay()+6)%7, days=new Date(y,m+1,0).getDate(); let full=0,h='';
    for(let i=0;i<pad;i++)h+='<span></span>';
-   for(let d=1;d<=days;d++){const k=key(new Date(y,m,d)), on=s.has(k); if(on)n++;
-    h+='<span class="d'+(on?' on':'')+(k===hoy?' hoy':'')+'">'+d+'</span>'}
-   const r=streak(s);
-   box.innerHTML='<div class="cal-top"><button type="button" class="cal-nav" data-m="-1" aria-label="Mes anterior">‹</button><b>'+MES[m]+' '+y+'</b><button type="button" class="cal-nav" data-m="1" aria-label="Mes siguiente">›</button></div>'
+   for(let d=1;d<=days;d++){const k=key(new Date(y,m,d)), g=got(k), all=g.h&&g.g&&g.a; if(all)full++;
+    h+='<span class="d'+(all?' on':'')+(k===hoy?' hoy':'')+'"><b>'+d+'</b><i class="dots">'+['h','g','a'].map(x=>'<u class="'+(g[x]?'si':'')+'"></u>').join('')+'</i></span>'}
+   const t=got(hoy), row=(ok,txt)=>'<li class="'+(ok?'si':'')+'">'+(ok?'✅':'⬜')+' '+txt+'</li>';
+   box.innerHTML='<b class="cal-h">Hoy</b><ul class="cal-hoy">'
+    +row(t.h,'🗣️ Hablar')
+    +row(t.g,'📘 Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>(hasta el final)</small>':''))
+    +row(t.a,'🃏 Anki')+'</ul>'
+    +'<div class="cal-top"><button type="button" class="cal-nav" data-m="-1" aria-label="Mes anterior">‹</button><b>'+MES[m]+' '+y+'</b><button type="button" class="cal-nav" data-m="1" aria-label="Mes siguiente">›</button></div>'
     +'<div class="cal-grid"><i>L</i><i>M</i><i>M</i><i>J</i><i>V</i><i>S</i><i>D</i>'+h+'</div>'
-    +'<p class="cal-sum">'+(r?'🔥 '+r+(r===1?' día seguido · ':' días seguidos · '):'')+n+(n===1?' día':' días')+' de práctica este mes</p>';
+    +'<p class="cal-sum">Puntos: hablar · gramática · anki. Verde = los 3. '+full+(full===1?' día completo':' días completos')+' este mes.</p>';
    box.querySelectorAll('.cal-nav').forEach(b=>b.onclick=()=>{m+=+b.dataset.m;if(m<0){m=11;y--}if(m>11){m=0;y++}draw()});
   };
   draw();
  }
- window.DIAS={mark,render};
+ window.DIAS={mark,finished,topic,render};
  render(document.getElementById('cal'));
 })();

@@ -55,8 +55,11 @@ for(const qs of Object.values(window.PREGUNTAS))for(const q of qs)for(const o of
 except FileNotFoundError: pass
 # Practice calendar on top of Reglas (Jacob 12/1)
 need('id="cal"' in gram and 'dias.js' in gram, 'gramatica.html: practice calendar missing')
-need(txt('practica.html').count('DIAS.mark()') >= 2, 'practica.html: answering must mark the day')
-need(app.count('DIAS.mark()') >= 2, 'app.js: voice buttons must mark the day')
+need('DIAS.finished(' in txt('practica.html'), 'practica.html: finishing today\'s quiz must check off Gramática')
+need("DIAS.mark('h')" in app, 'app.js: starting a voice session must check off Hablar')
+need(all(s in txt('dias.js') for s in ['🗣️ Hablar', '📘 Gramática', '🃏 Anki', 'anki_days.json']), 'dias.js: the 3 daily checks (Hablar, Gramática, Anki) missing')
+need('DIAS.topic()' in txt('hoy.js'), 'hoy.js: grammar topic must go in order (from dias.js), not by date')
+need('sync_anki_days.py' in txt('tools/auto_sync.sh'), 'auto_sync.sh: must refresh anki_days.json')
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:

@@ -129,10 +129,11 @@ function sessionPrompt(car){
   FIX,
   `EMPIEZA AHORA: di solo «${first}» y espera.`].join('\n\n');
 }
-if($('all-voice')){$('all-voice').onclick=()=>{window.DIAS&&DIAS.mark();const b=$('all-voice');copyText(sessionPrompt(false),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
-if($('car-voice')){$('car-voice').onclick=()=>{window.DIAS&&DIAS.mark();const b=$('car-voice');copyText(sessionPrompt(true),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
+if($('all-voice')){$('all-voice').onclick=()=>{const b=$('all-voice');copyText(sessionPrompt(false),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
+if($('car-voice')){$('car-voice').onclick=()=>{const b=$('car-voice');copyText(sessionPrompt(true),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
 function storeChoices(){save('spanish-choices-v4',blocks.map(b=>({topic:b.topic,prompt:b.prompt})));save('spanish-choices-day',TODAY);}
 async function copyText(text, area, status, button) {
+ window.DIAS&&DIAS.mark('h'); // calendario: hoy hablaste
  let copied=false;
  try { if(navigator.clipboard?.writeText) {await navigator.clipboard.writeText(text);copied=true;} } catch { /* Se intenta el método de Safari. */ }
  if(!copied) {
