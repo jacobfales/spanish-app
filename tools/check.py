@@ -54,7 +54,11 @@ for(const qs of Object.values(window.PREGUNTAS))for(const q of qs)for(const o of
     need(miss.returncode == 0 and not miss.stdout.strip(), 'porque.js: wrong options with no "why": ' + (miss.stdout.strip().splitlines() or [miss.stderr.strip()])[0])
 except FileNotFoundError: pass
 # Practice calendar on top of Reglas (Jacob 12/1)
-need('id="cal"' in gram and 'dias.js' in gram, 'gramatica.html: practice calendar missing')
+need('id="cal"' in idx and 'dias.js' in idx, 'index.html: practice calendar belongs at the top of the home page (Jacob 12/1)')
+need('id="cal"' not in gram, 'gramatica.html: calendar moved to the home page')
+need('dias.js' in gram, 'gramatica.html: hoy.js needs dias.js for the in-order topic')
+_t = re.search(r"window\.TEMAS=(\[.*?\]);", txt('preguntas.js')).group(1)
+need(all(f'"k":"{x["k"]}"' in txt('dias.js') for x in json.loads(_t)), 'dias.js: topic list out of sync with preguntas.js')
 need('DIAS.finished(' in txt('practica.html'), 'practica.html: finishing today\'s quiz must check off Gramática')
 need("DIAS.mark('h')" in app, 'app.js: starting a voice session must check off Hablar')
 need(all(s in txt('dias.js') for s in ['🗣️ Hablar', '📘 Gramática', '🃏 Anki', 'anki_days.json']), 'dias.js: the 3 daily checks (Hablar, Gramática, Anki) missing')

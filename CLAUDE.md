@@ -51,7 +51,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Use his own mistakes as practice. Keep sessions about 10 minutes.
 
 ## Practice calendar (Jacob 12/1)
-- Top of Reglas (`dias.js`, `id="cal"`): a "Hoy" checklist (✅/⬜) + a month calendar. Each day has 3 checks, like the lifting tracker:
+- Top of the HOME page, under the title (`index.html` `id="cal"`, `dias.js`, CSS in app.css; Jacob 12/1 moved it from Reglas): a "Hoy" checklist (✅/⬜) + a month calendar. Each day has 3 checks, like the lifting tracker:
   - 🗣️ Hablar = he tapped any "start speaking" copy button (copyText in app.js).
   - 📘 Gramática = he reached the END of today's topic quiz (full set, not "repasar").
   - 🃏 Anki = he reviewed a `Spanish` deck that day. `tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min (Mac awake + Anki open).
