@@ -78,3 +78,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## Style
 - Calm and simple. No clutter, no new colors, no extra screens unless he asks.
 - Keep the app text in Spanish. Explain changes to Jacob in short, plain-English bullets.
+
+## His real mistakes in the quizzes (Jacob 12/2/26)
+- `qbank/mios.json`: one quiz question per REAL mistake from his Claude corrections (vocab.json, top "Correcciones"), in the topic it fits. `m` = what he said. Never invent one.
+- In the quiz: badge "🎯 Ya cometiste este error con Claude", and after answering "🎯 Antes le dijiste a Claude: «…»". Menu shows "🎯 N errores tuyos" per topic.
+- New corrections sync to "Mis errores" by themselves. To put one in a topic quiz too, add it to mios.json and run `node tools/build_bank.js`.

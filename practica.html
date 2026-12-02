@@ -39,6 +39,8 @@ h1{font:800 clamp(26px,6vw,36px)/1.1 var(--display);margin:0;color:var(--c);text
 .fb.ok{background:var(--ok-bg);border:1px solid var(--ok)}
 .fb.no{background:var(--bad-bg);border:1px solid var(--bad)}
 .fb .tu{margin:0 0 8px;padding:0 0 8px;border-bottom:1px solid var(--bad)}
+.mio{display:inline-block;align-self:flex-start;background:#4a2a10;color:#ffc58a;border:1px solid #f0915a;border-radius:999px;padding:4px 12px;font-weight:800;font-size:14px}
+.fb .antes{margin:8px 0 0;padding:8px 0 0;border-top:1px dashed currentColor;opacity:.95}
 .row{display:flex;flex-wrap:wrap;gap:10px}
 .btn{font:800 16px var(--display);background:var(--c);color:var(--bg);border:0;border-radius:10px;padding:12px 18px;cursor:pointer}
 .btn.ghost{background:transparent;color:var(--c);border:2px solid var(--c)}
@@ -105,7 +107,7 @@ function menu(){
   document.title='Práctica';
   app.append(el('h1',null,'Práctica'),el('p','sub','Escoge un tema.'));
   const g=el('div','list');
-  TEMAS.forEach(m=>{const a=el('a');a.href='?t='+m.k;a.style.setProperty('--k',m.color);a.textContent=m.name;const s=el('small',null,PREGUNTAS[m.k].length+' preguntas');a.append(s);g.append(a)});
+  TEMAS.forEach(m=>{const a=el('a');a.href='?t='+m.k;a.style.setProperty('--k',m.color);a.textContent=m.name;const n=PREGUNTAS[m.k].filter(q=>q.m).length, s=el('small',null,PREGUNTAS[m.k].length+' preguntas'+(n?' · 🎯 '+n+' errores tuyos':''));a.append(s);g.append(a)});
   app.append(g);
 }
 
@@ -125,7 +127,9 @@ function run(set, list){
     bar.style.width=(100*i/qs.length)+'%';
     const q=qs[i], card=el('div','q');
     if(q.tipo==='escribe') return showTyped(q,card);
-    card.append(el('span','count','Pregunta '+(i+1)+' de '+qs.length),el('div','stem',q.s));
+    card.append(el('span','count','Pregunta '+(i+1)+' de '+qs.length));
+    if(q.m)card.append(el('span','mio','🎯 Ya cometiste este error con Claude')); // Jacob 12/2/26: his real mistakes are marked
+    card.append(el('div','stem',q.s));
     const opts=el('div','opts');
     shuffle(q.o).forEach(o=>{const b=el('button','opt',o);b.type='button';
       b.onclick=()=>{
@@ -137,6 +141,7 @@ function run(set, list){
         const no=!ok&&((q.x&&q.x[o])||(window.PORQUE&&PORQUE[q.s]&&PORQUE[q.s][o]));
         if(no){const tu=el('p','tu');tu.append(el('b',null,'Tú: «'+o+'». '),document.createTextNode(no));fb.append(tu)}
         fb.append(el('b',null,ok?'¡Correcto! ':'Es «'+q.a+'». '),document.createTextNode(q.w||''));
+        if(q.m){const an=el('p','antes');an.append(el('b',null,'🎯 Antes le dijiste a Claude: '),document.createTextNode('«'+q.m+'»'+(ok?'. ¡Ya no! 💪':'.')));fb.append(an)}
         const next=el('button','btn',i<qs.length?'Siguiente →':'Ver resultado');next.type='button';next.onclick=show;
         card.append(fb,next);next.focus({preventScroll:true});
       };opts.append(b)});

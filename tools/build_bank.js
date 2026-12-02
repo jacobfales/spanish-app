@@ -13,11 +13,13 @@ const TEMAS=[
  ['ace','9. Acentos','#a7b4bf','acentos'],['vos','10. Tú, usted y vos','#8f9fe0','vos'],['con','11. Conectores','#e0b44a','conectores'],['prep','12. Preposiciones','#6cc070','prep'],
  ['verbos','13. Verbos que se confunden','#5cc8d0','verbos'],['falsos','14. Falsos amigos','#e07a7a','falsos'],['errores','15. Errores comunes','#f0915a','errores']
 ].map(([k,name,color,anchor])=>({k,name,color,anchor}));
+const MIOS=JSON.parse(fs.readFileSync(QB+'/mios.json','utf8')); // Jacob's real mistakes with Claude (12/2/26)
 const P={}, L={}, norm=s=>s.toLowerCase().replace(/\s+/g,' ').trim();
 for(const t of TEMAS){
   const seen=new Set(), list=[];
   const add=q=>{ if(!q||!q.s||!Array.isArray(q.o)||!q.o.includes(q.a)) {console.error('BAD',t.k,q&&q.s);return}
-    const key=norm(q.s)+'|'+norm(q.a); if(seen.has(key))return; seen.add(key); list.push({s:q.s,o:q.o,a:q.a,w:q.w||''}); };
+    const key=norm(q.s)+'|'+norm(q.a); if(seen.has(key))return; seen.add(key); const o={s:q.s,o:q.o,a:q.a,w:q.w||''}; if(q.m){o.m=q.m;o.x=q.x} list.push(o); };
+  (MIOS[t.k]||[]).forEach(add); // his own mistakes first
   old.filter(q=>q.t===t.k).forEach(add);
   const f=QB+'/'+t.k+'.json'; if(fs.existsSync(f)) JSON.parse(fs.readFileSync(f,'utf8')).forEach(add);
   P[t.k]=list;

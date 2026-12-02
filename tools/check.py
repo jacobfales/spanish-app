@@ -50,7 +50,7 @@ need("'Tú: «'" in txt('practica.html') and 'porque.js' in txt('practica.html')
 try:
     import subprocess as sp
     miss = sp.run(['node', '-e', '''global.window={};require("./preguntas.js");require("./porque.js");let n=0;
-for(const qs of Object.values(window.PREGUNTAS))for(const q of qs)for(const o of q.o)if(o!==q.a&&!(window.PORQUE[q.s]||{})[o]){n++;console.log(q.s+" -> "+o)}'''], cwd=R, capture_output=True, text=True)
+for(const qs of Object.values(window.PREGUNTAS))for(const q of qs)for(const o of q.o)if(o!==q.a&&!(q.x||{})[o]&&!(window.PORQUE[q.s]||{})[o]){n++;console.log(q.s+" -> "+o)}'''], cwd=R, capture_output=True, text=True)
     need(miss.returncode == 0 and not miss.stdout.strip(), 'porque.js: wrong options with no "why": ' + (miss.stdout.strip().splitlines() or [miss.stderr.strip()])[0])
 except FileNotFoundError: pass
 # Practice calendar on top of Reglas (Jacob 12/1)
@@ -71,6 +71,12 @@ need('body.one' in txt('nav.js') and 'pager' in txt('nav.js'), 'nav.js: Reglas m
 need("textContent='Copiar';" not in app, 'app.js: plain "Copiar" button came back (only "Copiar y abrir chat")')
 need('class="app-bar"' not in gram and 'class="toc-more"' not in gram, 'gramatica.html: old back bar / extra links came back (the menu covers them)')
 need('📘 Reglas, vocabulario y práctica' not in idx, 'index.html: Reglas button repeats the menu')
+# His real mistakes with Claude (Jacob 12/2/26): in the topic quizzes and clearly marked.
+need('mios.json' in txt('tools/build_bank.js'), 'build_bank.js: must load qbank/mios.json (his real mistakes)')
+need("q.m" in txt('practica.html') and 'Ya cometiste este error' in txt('practica.html') and 'Antes le dijiste a Claude' in txt('practica.html'), 'practica.html: his past mistakes must be marked in the quiz')
+_m = sp.run(['node', '-e', 'global.window={};require("./preguntas.js");let n=0;for(const qs of Object.values(window.PREGUNTAS))n+=qs.filter(q=>q.m&&q.x).length;console.log(n)'], cwd=R, capture_output=True, text=True)
+need(_m.stdout.strip().isdigit() and int(_m.stdout.strip()) >= 50, 'preguntas.js: his mistakes from qbank/mios.json are missing (run node tools/build_bank.js)')
+
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:
