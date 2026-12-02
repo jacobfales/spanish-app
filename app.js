@@ -159,15 +159,13 @@ if($('blocks'))blocks.forEach((b,i)=>{
   b.menu.forEach(name=>{const option=document.createElement('option');option.value=option.textContent=name;select.append(option);});select.value=b.prompt;
   select.onchange=()=>{b.prompt=select.value;update();storeChoices();};card.append(select);
  }
- const copy=document.createElement('button');copy.className='copy';copy.textContent='Copiar';copy.setAttribute('aria-label',`Copiar texto de ${b.name}`);
  const status=document.createElement('p');status.className='copy-status';status.setAttribute('role','status');
  const go=document.createElement('button');go.className='copy go';go.textContent='Copiar y abrir chat';go.setAttribute('aria-label',`Copiar texto de ${b.name} y abrir el chat`);
  const details=document.createElement('details');details.className='prompt-view';details.open=true;
  const summary=document.createElement('summary');summary.textContent='Ver texto';
  const area=document.createElement('textarea');area.readOnly=true;area.setAttribute('aria-label',`Texto de ${b.name}`);
- details.append(summary,area);card.append(copy,go,status,details);$('blocks').append(card);
+ details.append(summary,area);card.append(go,status,details);$('blocks').append(card);
  function update(){area.value=fullPrompt(b);status.textContent='';}update();
- copy.onclick=()=>copyText(fullPrompt(b),area,status,copy);
  go.onclick=()=>{copyText(fullPrompt(b),area,status,go);openChat();};
 });
 // Todos los temas por sección: tocas uno y se pone en Tema 1 (o Tema 2 si es legal).

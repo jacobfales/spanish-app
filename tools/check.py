@@ -67,6 +67,10 @@ need('sync_anki_days.py' in txt('tools/auto_sync.sh'), 'auto_sync.sh: must refre
 # Apple-style menu (Jacob 12/1): sidebar on wide screens, tab bar on the phone, Reglas one topic at a time
 for f in ['index.html', 'gramatica.html', 'practica.html']: need('nav.js' in txt(f), f'{f}: app menu (nav.js) missing')
 need('body.one' in txt('nav.js') and 'pager' in txt('nav.js'), 'nav.js: Reglas must show one topic at a time with ← → buttons')
+# No duplicate buttons (Jacob 12/2): one copy button per step, no menu links that repeat the sidebar/tabs
+need("textContent='Copiar';" not in app, 'app.js: plain "Copiar" button came back (only "Copiar y abrir chat")')
+need('class="app-bar"' not in gram and 'class="toc-more"' not in gram, 'gramatica.html: old back bar / extra links came back (the menu covers them)')
+need('📘 Reglas, vocabulario y práctica' not in idx, 'index.html: Reglas button repeats the menu')
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:

@@ -6,7 +6,7 @@
  const GROUPS=[
   ['Inicio',[['index.html','📅','Hoy'],['index.html#howto-t','🎙️','Hablar'],['index.html#temas-t','📋','Temas para hablar'],['index.html#calma-t','💚','Antes de hablar']]],
   ['Gramática',[['gramatica.html','📖','Todas las reglas']].concat(TEMAS.map(([a,n,c],i)=>['gramatica.html#'+a,c,(i+1)+'. '+n]))],
-  ['Práctica',[['gramatica.html#practicas','📝','Todas las prácticas'],['practica.html?t=todo','🎲','Todo mezclado']]],
+  ['Práctica',[['gramatica.html#practicas','📝','Todas las prácticas']]],
   ['Vocabulario',[['gramatica.html#vocab','📚','Vocabulario'],['gramatica.html#verguenza','💚','Sin vergüenza']]]];
  const TABS=[['index.html','📅','Hoy'],['gramatica.html','📖','Reglas'],['gramatica.html#practicas','📝','Práctica'],['gramatica.html#vocab','📚','Vocab']];
  const page=()=>location.pathname.split('/').pop()||'index.html';
@@ -46,6 +46,7 @@
  .tabs a.on{color:#6f9cf0}
  .tabs a.on .ic{filter:none;opacity:1}
 }
+@media (min-width:900px){.wrap>header .toc{display:none}} /* the sidebar already lists the topics */
 body.one .wrap>section{display:none}
 body.one .wrap>section.show{display:flex}
 body.one.topic .wrap>header{display:none}

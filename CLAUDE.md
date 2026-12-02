@@ -33,6 +33,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - `nav.js` on every page. Wide screen = left sidebar (Inicio / Gramática / Práctica / Vocabulario). Phone = bottom tab bar (Hoy, Reglas, Práctica, Vocab).
 - Reglas shows ONE section at a time from the #hash, with ← Anterior / Siguiente → buttons. No hash = title, menu and "Todas las reglas".
 - New Reglas section = add it to TEMAS or the label list in nav.js.
+- No duplicate buttons (Jacob 12/2): each speaking step has ONE button ("Copiar y abrir chat"). No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. On a wide screen the topic grid is hidden because the sidebar lists the topics.
 
 ## Reglas page (gramatica.html)
 - RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the quiz. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Recordatorio: un tema de gramática al día. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
