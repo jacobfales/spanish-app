@@ -1,0 +1,98 @@
+{
+ "Las casas ___ son bonitas.": {
+  "blancos": "Masculino. «Casas» es femenino: blancas.",
+  "blanca": "Singular. «Casas» son varias: blancas."
+ },
+ "El chico es ___.": {
+  "alta": "Femenino. «Chico» es masculino.",
+  "altos": "Plural. Es un solo chico."
+ },
+ "Mis hermanas son muy ___.": {
+  "simpáticos": "Masculino. Son hermanas: simpáticas.",
+  "simpática": "Singular. Son varias hermanas."
+ },
+ "Tengo dos clases ___.": {
+  "difícil": "Singular. Son dos clases: difíciles.",
+  "difícils": "Si termina en consonante, el plural lleva -es: difíciles."
+ },
+ "Juan y María son ___.": {
+  "altas": "Femenino solo si TODAS son mujeres. Con Juan: altos.",
+  "alto": "Singular. Son dos personas: altos."
+ },
+ "La gente ___ muy amable aquí.": {
+  "son": "«Gente» se siente plural, pero es singular: la gente es.",
+  "somos": "«Somos» es nosotros."
+ },
+ "Mi familia ___ en Provo.": {
+  "viven": "«Familia» es una sola cosa: vive.",
+  "vivimos": "«Vivimos» es nosotros. El sujeto es «mi familia»: vive."
+ },
+ "Me ___ los libros de historia.": {
+  "gusta": "«Los libros» son plural: me gustan.",
+  "gusto": "«Gusto» es yo. Con gustar, la cosa manda: me gustan."
+ },
+ "Se ___ casas en esta calle.": {
+  "vende": "Las casas son varias: se venden.",
+  "vendo": "«Vendo» es yo."
+ },
+ "El agua del lago está muy ___.": {
+  "frío": "El «el» engaña. Agua es femenino: fría.",
+  "fríos": "Plural. Es una sola agua: fría."
+ },
+ "Es un problema muy ___.": {
+  "graves": "Plural. Es un solo problema: grave.",
+  "gravo": "Los adjetivos en -e no cambian a -o: grave."
+ },
+ "Los problemas del cliente son ___.": {
+  "grave": "Singular. Son varios problemas: graves.",
+  "gravos": "Los adjetivos en -e no cambian a -o. Plural: graves."
+ },
+ "César fue ___ persona muy ambiciosa.": {
+  "un": "«Persona» es femenino, aunque sea César: una.",
+  "uno": "«Uno» va solo, sin sustantivo después."
+ },
+ "Hay ___ gente en la plaza.": {
+  "mucho": "«Gente» es femenino: mucha.",
+  "muchas": "«Gente» es singular: mucha."
+ },
+ "___ las personas llegaron tarde.": {
+  "Todos": "«Personas» es femenino: todas, aunque haya hombres.",
+  "Toda": "Singular. Son varias personas: todas."
+ },
+ "Tengo la mano ___. (dirty)": {
+  "sucio": "«Mano» termina en -o pero es femenino: sucia.",
+  "sucias": "Plural. Es una mano: sucia."
+ },
+ "Las personas que conocí eran muy ___. (kind)": {
+  "amable": "Singular. Son varias personas: amables.",
+  "amablas": "Los adjetivos en -e no cambian a -a. Plural: amables."
+ },
+ "Cada uno de los estudiantes ___ su libro.": {
+  "tienen": "«Cada uno» es singular: tiene.",
+  "tenemos": "«Tenemos» es nosotros."
+ },
+ "El sistema es muy ___.": {
+  "complicada": "«Sistema» termina en -a pero es masculino: complicado.",
+  "complicados": "Plural. Es un solo sistema."
+ },
+ "Las fotos salieron ___. (blurry)": {
+  "borrosos": "«Foto» termina en -o pero es femenino: borrosas.",
+  "borrosa": "Singular. Son varias fotos: borrosas."
+ },
+ "Las mujeres de mi familia son muy ___. (happy)": {
+  "felizes": "La z cambia a c en plural: felices.",
+  "feliz": "Singular. Son varias mujeres: felices."
+ },
+ "Ella está muy ___. (tired)": {
+  "cansado": "Masculino. Es ella: cansada.",
+  "cansadas": "Plural. Es una persona: cansada."
+ },
+ "Mi abuela y mi tía están ___.": {
+  "contentos": "Masculino solo si hay un hombre en el grupo. Aquí son dos mujeres: contentas.",
+  "contenta": "Singular. Son dos personas: contentas."
+ },
+ "Mi tía y mi tío están ___.": {
+  "contentas": "Con un hombre en el grupo, va masculino: contentos.",
+  "contento": "Singular. Son dos personas: contentos."
+ }
+}

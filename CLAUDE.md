@@ -83,3 +83,4 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - `qbank/mios.json`: one quiz question per REAL mistake from his Claude corrections (vocab.json, top "Correcciones"), in the topic it fits. `m` = what he said. Never invent one.
 - In the quiz: badge "🎯 Ya cometiste este error con Claude", and after answering "🎯 Antes le dijiste a Claude: «…»". Menu shows "🎯 N errores tuyos" per topic.
 - New corrections sync to "Mis errores" by themselves. To put one in a topic quiz too, add it to mios.json and run `node tools/build_bank.js`.
+- 16. Concordancia (#concordancia, key `conc`, Jacob 12/2/26): he struggles with it. Questions qbank/conc.json + porque_conc.json + libro_conc.json; his mistakes in mios.json "conc".

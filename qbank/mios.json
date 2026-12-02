@@ -1,81 +1,886 @@
 {
  "_nota": "Jacob 12/2/26: his REAL mistakes from talks with Claude (Anki deck Spanish::Claude Corrections, in vocab.json). One question per mistake, in the topic it belongs to. m = what he actually said. In x, the option he said starts with «Así lo dijiste.». Never invent a mistake: only add ones from his corrections.",
  "se": [
-  {"m":"Y se me olvidé","s":"Y se me ___ la tarea. (olvidar, pasado)","o":["olvidó","olvidé","olvidaron"],"a":"olvidó","w":"Con «se me», el verbo va con la cosa olvidada (la tarea), no con «yo». Se me olvidó = I forgot.","x":{"olvidé":"Así lo dijiste. «Olvidé» es yo, pero en «se me olvidó» la que manda el verbo es la cosa.","olvidaron":"Plural: solo si olvidaste varias cosas (se me olvidaron las llaves)."}},
-  {"m":"Mi madre se le olvidó","s":"Tu mamá olvidó la cita. ¿Cuál está bien?","o":["A mi madre se le olvidó la cita.","Mi madre se le olvidó la cita.","Mi madre le olvidó la cita."],"a":"A mi madre se le olvidó la cita.","w":"Falta la «a» antes de la persona: a + persona + se le + verbo.","x":{"Mi madre se le olvidó la cita.":"Así lo dijiste. Falta la «a»: A mi madre se le olvidó.","Mi madre le olvidó la cita.":"Falta el «se» y la «a»: a mi madre SE le olvidó."}},
-  {"m":"No me gusta levantar tan tarde.","s":"No me gusta ___ tan tarde. (get up)","o":["levantarme","levantar","levantarse"],"a":"levantarme","w":"Levantarse = get up. Levantar = lift something. Para ti va «levantarme».","x":{"levantar":"Así lo dijiste. «Levantar» sin «me» = lift something (levantar pesas).","levantarse":"«Se» es para él o ella. Para ti (yo) va «levantarme»."}}
+  {
+   "m": "Y se me olvidé",
+   "s": "Y se me ___ la tarea. (olvidar, pasado)",
+   "o": [
+    "olvidó",
+    "olvidé",
+    "olvidaron"
+   ],
+   "a": "olvidó",
+   "w": "Con «se me», el verbo va con la cosa olvidada (la tarea), no con «yo». Se me olvidó = I forgot.",
+   "x": {
+    "olvidé": "Así lo dijiste. «Olvidé» es yo, pero en «se me olvidó» la que manda el verbo es la cosa.",
+    "olvidaron": "Plural: solo si olvidaste varias cosas (se me olvidaron las llaves)."
+   }
+  },
+  {
+   "m": "Mi madre se le olvidó",
+   "s": "Tu mamá olvidó la cita. ¿Cuál está bien?",
+   "o": [
+    "A mi madre se le olvidó la cita.",
+    "Mi madre se le olvidó la cita.",
+    "Mi madre le olvidó la cita."
+   ],
+   "a": "A mi madre se le olvidó la cita.",
+   "w": "Falta la «a» antes de la persona: a + persona + se le + verbo.",
+   "x": {
+    "Mi madre se le olvidó la cita.": "Así lo dijiste. Falta la «a»: A mi madre se le olvidó.",
+    "Mi madre le olvidó la cita.": "Falta el «se» y la «a»: a mi madre SE le olvidó."
+   }
+  },
+  {
+   "m": "No me gusta levantar tan tarde.",
+   "s": "No me gusta ___ tan tarde. (get up)",
+   "o": [
+    "levantarme",
+    "levantar",
+    "levantarse"
+   ],
+   "a": "levantarme",
+   "w": "Levantarse = get up. Levantar = lift something. Para ti va «levantarme».",
+   "x": {
+    "levantar": "Así lo dijiste. «Levantar» sin «me» = lift something (levantar pesas).",
+    "levantarse": "«Se» es para él o ella. Para ti (yo) va «levantarme»."
+   }
+  }
  ],
  "ser": [
-  {"m":"mi papá es muy excitado","s":"Mi papá ___ muy emocionado por el viaje.","o":["está","es","hace"],"a":"está","w":"Una emoción de ahora usa «estar». Y «excited» = emocionado, no excitado.","x":{"es":"Así lo dijiste. Con emociones (cómo se siente ahora) va «estar».","hace":"«Hacer» es para el clima (hace frío)."}},
-  {"m":"En invierno es muy frío.","s":"En invierno ___ mucho frío.","o":["hace","es","está"],"a":"hace","w":"El clima usa «hacer»: hace frío, hace calor, hace viento.","x":{"es":"Así lo dijiste. El clima no usa «ser»: hace frío.","está":"«Está frío» es para una cosa (el café está frío), no el clima."}},
-  {"m":"No me noté que había un viento","s":"No me di cuenta de que ___ viento.","o":["hacía","había un","era"],"a":"hacía","w":"Clima = hacer: hace viento, hacía viento.","x":{"había un":"Así lo dijiste. El clima usa «hacer»: hacía viento, no «había un viento».","era":"«Ser» no se usa para el clima."}}
+  {
+   "m": "mi papá es muy excitado",
+   "s": "Mi papá ___ muy emocionado por el viaje.",
+   "o": [
+    "está",
+    "es",
+    "hace"
+   ],
+   "a": "está",
+   "w": "Una emoción de ahora usa «estar». Y «excited» = emocionado, no excitado.",
+   "x": {
+    "es": "Así lo dijiste. Con emociones (cómo se siente ahora) va «estar».",
+    "hace": "«Hacer» es para el clima (hace frío)."
+   }
+  },
+  {
+   "m": "En invierno es muy frío.",
+   "s": "En invierno ___ mucho frío.",
+   "o": [
+    "hace",
+    "es",
+    "está"
+   ],
+   "a": "hace",
+   "w": "El clima usa «hacer»: hace frío, hace calor, hace viento.",
+   "x": {
+    "es": "Así lo dijiste. El clima no usa «ser»: hace frío.",
+    "está": "«Está frío» es para una cosa (el café está frío), no el clima."
+   }
+  },
+  {
+   "m": "No me noté que había un viento",
+   "s": "No me di cuenta de que ___ viento.",
+   "o": [
+    "hacía",
+    "había un",
+    "era"
+   ],
+   "a": "hacía",
+   "w": "Clima = hacer: hace viento, hacía viento.",
+   "x": {
+    "había un": "Así lo dijiste. El clima usa «hacer»: hacía viento, no «había un viento».",
+    "era": "«Ser» no se usa para el clima."
+   }
+  }
  ],
  "por": [
-  {"m":"cuidar estas cosas para sí mismos","s":"Quieren encargarse de estas cosas ___ sí mismos. (on their own)","o":["por","para","con"],"a":"por","w":"Por sí mismos = on their own. Para sí = for their own benefit.","x":{"para":"Así lo dijiste. «Para sí» = for their own benefit, no «on their own».","con":"«Con sí mismos» no se dice."}},
-  {"m":"Fue hacerle investigación a mi ensayo","s":"Fue hacer la investigación ___ mi ensayo.","o":["para","a","por"],"a":"para","w":"El ensayo es la meta (for my essay): para. Y sin «le».","x":{"a":"Así lo dijiste (con «le... a»). Para la meta o el destino va «para».","por":"«Por» es causa o a través de. El ensayo es la meta: para."}}
+  {
+   "m": "cuidar estas cosas para sí mismos",
+   "s": "Quieren encargarse de estas cosas ___ sí mismos. (on their own)",
+   "o": [
+    "por",
+    "para",
+    "con"
+   ],
+   "a": "por",
+   "w": "Por sí mismos = on their own. Para sí = for their own benefit.",
+   "x": {
+    "para": "Así lo dijiste. «Para sí» = for their own benefit, no «on their own».",
+    "con": "«Con sí mismos» no se dice."
+   }
+  },
+  {
+   "m": "Fue hacerle investigación a mi ensayo",
+   "s": "Fue hacer la investigación ___ mi ensayo.",
+   "o": [
+    "para",
+    "a",
+    "por"
+   ],
+   "a": "para",
+   "w": "El ensayo es la meta (for my essay): para. Y sin «le».",
+   "x": {
+    "a": "Así lo dijiste (con «le... a»). Para la meta o el destino va «para».",
+    "por": "«Por» es causa o a través de. El ensayo es la meta: para."
+   }
+  }
  ],
  "pas": [
-  {"m":"me lo susurrió","s":"Ella me lo ___ al oído. (susurrar, pasado)","o":["susurró","susurrió","susurré"],"a":"susurró","w":"Verbos -ar en pasado, él/ella: -ó. Susurrar → susurró.","x":{"susurrió":"Así lo dijiste. «-ió» es para verbos -er/-ir. Susurrar es -ar: susurró.","susurré":"«Susurré» es yo, no ella."}},
-  {"m":"Hace mucho que he usado eso.","s":"Hace mucho que ___ eso. (it's been a long time since I used it)","o":["no uso","he usado","usaba"],"a":"no uso","w":"Hace mucho que + no + presente = it's been a long time since.","x":{"he usado":"Así lo dijiste. Es inglés palabra por palabra. En español: hace mucho que no uso eso.","usaba":"«Usaba» = I used to use. No dice «hace tiempo que no»."}}
+  {
+   "m": "me lo susurrió",
+   "s": "Ella me lo ___ al oído. (susurrar, pasado)",
+   "o": [
+    "susurró",
+    "susurrió",
+    "susurré"
+   ],
+   "a": "susurró",
+   "w": "Verbos -ar en pasado, él/ella: -ó. Susurrar → susurró.",
+   "x": {
+    "susurrió": "Así lo dijiste. «-ió» es para verbos -er/-ir. Susurrar es -ar: susurró.",
+    "susurré": "«Susurré» es yo, no ella."
+   }
+  },
+  {
+   "m": "Hace mucho que he usado eso.",
+   "s": "Hace mucho que ___ eso. (it's been a long time since I used it)",
+   "o": [
+    "no uso",
+    "he usado",
+    "usaba"
+   ],
+   "a": "no uso",
+   "w": "Hace mucho que + no + presente = it's been a long time since.",
+   "x": {
+    "he usado": "Así lo dijiste. Es inglés palabra por palabra. En español: hace mucho que no uso eso.",
+    "usaba": "«Usaba» = I used to use. No dice «hace tiempo que no»."
+   }
+  }
  ],
  "sub": [
-  {"m":"te recomiendo que tratas nuestra helado","s":"Te recomiendo que ___ nuestro helado.","o":["pruebes","tratas","pruebas"],"a":"pruebes","w":"Recomiendo que + subjuntivo. Y probar = try food.","x":{"tratas":"Así lo dijiste. «Tratar» = try to do something, y falta subjuntivo: pruebes.","pruebas":"Indicativo. Después de «recomiendo que» va subjuntivo: pruebes."}},
-  {"m":"el mandamiento fue no coman del fruto","s":"El mandamiento fue no ___ del fruto.","o":["comer","coman","comen"],"a":"comer","w":"Sin «que» no hay subjuntivo. Después de «fue» va el infinitivo.","x":{"coman":"Así lo dijiste. El subjuntivo necesita «que» + otra persona. Aquí no hay «que»: comer.","comen":"Indicativo. Aquí va el infinitivo: comer."}}
+  {
+   "m": "te recomiendo que tratas nuestra helado",
+   "s": "Te recomiendo que ___ nuestro helado.",
+   "o": [
+    "pruebes",
+    "tratas",
+    "pruebas"
+   ],
+   "a": "pruebes",
+   "w": "Recomiendo que + subjuntivo. Y probar = try food.",
+   "x": {
+    "tratas": "Así lo dijiste. «Tratar» = try to do something, y falta subjuntivo: pruebes.",
+    "pruebas": "Indicativo. Después de «recomiendo que» va subjuntivo: pruebes."
+   }
+  },
+  {
+   "m": "el mandamiento fue no coman del fruto",
+   "s": "El mandamiento fue no ___ del fruto.",
+   "o": [
+    "comer",
+    "coman",
+    "comen"
+   ],
+   "a": "comer",
+   "w": "Sin «que» no hay subjuntivo. Después de «fue» va el infinitivo.",
+   "x": {
+    "coman": "Así lo dijiste. El subjuntivo necesita «que» + otra persona. Aquí no hay «que»: comer.",
+    "comen": "Indicativo. Aquí va el infinitivo: comer."
+   }
+  }
  ],
  "pro": [
-  {"m":"Pegó a mi sobrino","s":"Mi sobrina ___ pegó a mi sobrino.","o":["le","lo","se"],"a":"le","w":"Pegar a alguien lleva «le»: le pegó = she hit him.","x":{"lo":"«Pegar a alguien» usa «le»: le pegó.","se":"«Se pegó» = she hit herself."}},
-  {"m":"Roma le venció a los cartagineses","s":"Roma ___ a los cartagineses.","o":["venció","le venció","les venció"],"a":"venció","w":"Vencer es directo, sin «le»: Roma los venció.","x":{"le venció":"Así lo dijiste. «Vencer» no lleva «le»: Roma los venció.","les venció":"Tampoco «les». Vencer es directo: los venció."}},
-  {"m":"vas a ver a mí","s":"Mañana ___. (you're going to see me)","o":["me vas a ver","vas a ver a mí","vas a mí ver"],"a":"me vas a ver","w":"El pronombre va antes del verbo (me vas a ver) o pegado al final (vas a verme).","x":{"vas a ver a mí":"Así lo dijiste. Falta «me»: me vas a ver, o vas a verme.","vas a mí ver":"«Mí» va después de una preposición. Aquí va «me»."}},
-  {"m":"Como encontró para mí muchísimas cosas","s":"Él ___ encontró muchísimas cosas. (he found lots of things for me)","o":["me","para mí","a mí"],"a":"me","w":"Usa «me», no «para mí»: me encontró muchísimas cosas.","x":{"para mí":"Así lo dijiste. Es inglés («for me»). En español: me encontró.","a mí":"Falta «me». Se puede decir «a mí me encontró», pero el «me» no se va."}}
+  {
+   "m": "Pegó a mi sobrino",
+   "s": "Mi sobrina ___ pegó a mi sobrino.",
+   "o": [
+    "le",
+    "lo",
+    "se"
+   ],
+   "a": "le",
+   "w": "Pegar a alguien lleva «le»: le pegó = she hit him.",
+   "x": {
+    "lo": "«Pegar a alguien» usa «le»: le pegó.",
+    "se": "«Se pegó» = she hit herself."
+   }
+  },
+  {
+   "m": "Roma le venció a los cartagineses",
+   "s": "Roma ___ a los cartagineses.",
+   "o": [
+    "venció",
+    "le venció",
+    "les venció"
+   ],
+   "a": "venció",
+   "w": "Vencer es directo, sin «le»: Roma los venció.",
+   "x": {
+    "le venció": "Así lo dijiste. «Vencer» no lleva «le»: Roma los venció.",
+    "les venció": "Tampoco «les». Vencer es directo: los venció."
+   }
+  },
+  {
+   "m": "vas a ver a mí",
+   "s": "Mañana ___. (you're going to see me)",
+   "o": [
+    "me vas a ver",
+    "vas a ver a mí",
+    "vas a mí ver"
+   ],
+   "a": "me vas a ver",
+   "w": "El pronombre va antes del verbo (me vas a ver) o pegado al final (vas a verme).",
+   "x": {
+    "vas a ver a mí": "Así lo dijiste. Falta «me»: me vas a ver, o vas a verme.",
+    "vas a mí ver": "«Mí» va después de una preposición. Aquí va «me»."
+   }
+  },
+  {
+   "m": "Como encontró para mí muchísimas cosas",
+   "s": "Él ___ encontró muchísimas cosas. (he found lots of things for me)",
+   "o": [
+    "me",
+    "para mí",
+    "a mí"
+   ],
+   "a": "me",
+   "w": "Usa «me», no «para mí»: me encontró muchísimas cosas.",
+   "x": {
+    "para mí": "Así lo dijiste. Es inglés («for me»). En español: me encontró.",
+    "a mí": "Falta «me». Se puede decir «a mí me encontró», pero el «me» no se va."
+   }
+  }
  ],
  "gus": [
-  {"m":"eso es lo que pasó a Dinamarca","s":"Eso es lo que ___ pasó a Dinamarca.","o":["le","lo","se"],"a":"le","w":"Pasar a alguien funciona como gustar: lleva «le».","x":{"lo":"«Pasar a alguien» es como gustar: usa «le», no «lo».","se":"«Se pasó» = went too far, o came by."}},
-  {"m":"llevo mucha vergüenza","s":"Hablar en público ___ mucha vergüenza. (embarrasses me)","o":["me da","llevo","estoy"],"a":"me da","w":"Me da vergüenza funciona como gustar: la cosa me da vergüenza.","x":{"llevo":"Así lo dijiste. «Llevar» no se usa así. Me da vergüenza.","estoy":"«Estoy» necesita un adjetivo: estoy avergonzado."}}
+  {
+   "m": "eso es lo que pasó a Dinamarca",
+   "s": "Eso es lo que ___ pasó a Dinamarca.",
+   "o": [
+    "le",
+    "lo",
+    "se"
+   ],
+   "a": "le",
+   "w": "Pasar a alguien funciona como gustar: lleva «le».",
+   "x": {
+    "lo": "«Pasar a alguien» es como gustar: usa «le», no «lo».",
+    "se": "«Se pasó» = went too far, o came by."
+   }
+  },
+  {
+   "m": "llevo mucha vergüenza",
+   "s": "Hablar en público ___ mucha vergüenza. (embarrasses me)",
+   "o": [
+    "me da",
+    "llevo",
+    "estoy"
+   ],
+   "a": "me da",
+   "w": "Me da vergüenza funciona como gustar: la cosa me da vergüenza.",
+   "x": {
+    "llevo": "Así lo dijiste. «Llevar» no se usa así. Me da vergüenza.",
+    "estoy": "«Estoy» necesita un adjetivo: estoy avergonzado."
+   }
+  }
  ],
  "gen": [
-  {"m":"el salud de sus padres","s":"___ salud de sus padres es importante.","o":["La","El","Lo"],"a":"La","w":"«Salud» es femenino: la salud.","x":{"El":"Así lo dijiste. «Salud» es femenino: la salud.","Lo":"«Lo» no va antes de un sustantivo."}},
-  {"m":"la mapa","s":"Busca el país en ___ mapa.","o":["el","la","lo"],"a":"el","w":"«Mapa» es masculino aunque termina en -a: el mapa.","x":{"la":"Así lo dijiste. «Mapa» es masculino aunque termina en -a.","lo":"«Lo» no va antes de un sustantivo."}},
-  {"m":"un línea cronológica","s":"Hice ___ línea cronológica de Roma.","o":["una","un","uno"],"a":"una","w":"«Línea» es femenino: una línea.","x":{"un":"Así lo dijiste. «Línea» es femenino: una línea.","uno":"«Uno» va solo, sin sustantivo después."}},
-  {"m":"Él no fue el primer persona","s":"César no fue ___ persona en cruzar un río.","o":["la primera","el primer","el primero"],"a":"la primera","w":"«Persona» es femenino, aun para un hombre: la primera persona.","x":{"el primer":"Así lo dijiste. «Persona» siempre es femenino, aun para un hombre.","el primero":"Masculino. «Persona» es femenino: la primera."}},
-  {"m":"una vestida","s":"Mi hermana compró ___ para la boda.","o":["un vestido","una vestida","un vestida"],"a":"un vestido","w":"«Dress» es masculino: el vestido.","x":{"una vestida":"Así lo dijiste. «Vestido» es masculino y termina en -o.","un vestida":"La palabra es «vestido», con -o."}},
-  {"m":"un agüita","s":"¿Me das ___, por favor?","o":["una agüita","un agüita","uno agüita"],"a":"una agüita","w":"«Agüita» es femenino: una agüita. (Solo «el agua» usa «el», por la «a» fuerte.)","x":{"un agüita":"Así lo dijiste. «Agüita» es femenino: una agüita.","uno agüita":"«Uno» va solo, sin sustantivo después."}},
-  {"m":"un orden de caballeros","s":"Los templarios eran ___ de caballeros.","o":["una orden","un orden","unos orden"],"a":"una orden","w":"La orden = grupo religioso o militar. El orden = sequence.","x":{"un orden":"Así lo dijiste. «El orden» = sequence. Un grupo de caballeros es «la orden».","unos orden":"«Unos» es plural; «orden» es singular."}},
-  {"m":"la territoria","s":"Roma controlaba ___ del norte de África.","o":["el territorio","la territoria","el territoria"],"a":"el territorio","w":"La palabra es «territorio», masculino, con -o.","x":{"la territoria":"Así lo dijiste. La palabra es «el territorio», masculino.","el territoria":"La palabra termina en -o: territorio."}},
-  {"m":"Todas las personas quedan abiertos durante todo el día.","s":"Todas las personas se mantienen ___ todo el día.","o":["activas","activos","abiertos"],"a":"activas","w":"«Personas» es femenino: activas. «Abierto» es para cosas (tiendas).","x":{"activos":"«Personas» es femenino: activas.","abiertos":"Así lo dijiste. «Abierto» es para cosas, como tiendas. Y personas es femenino."}},
-  {"m":"con viñetas simple","s":"Te lo pongo con viñetas ___.","o":["simples","simple","simplas"],"a":"simples","w":"El adjetivo va en plural con un sustantivo plural: viñetas simples.","x":{"simple":"Así lo dijiste. «Viñetas» es plural: simples.","simplas":"«Simple» no cambia a -a. Plural: simples."}},
-  {"m":"terminó la República de Romano","s":"Sila vivió al final de la República ___.","o":["romana","de Romano","romano"],"a":"romana","w":"«Romano» es adjetivo: va después y concuerda (la República romana).","x":{"de Romano":"Así lo dijiste. «Romano» es adjetivo, no un nombre: la República romana.","romano":"«República» es femenino: romana."}}
+  {
+   "m": "el salud de sus padres",
+   "s": "___ salud de sus padres es importante.",
+   "o": [
+    "La",
+    "El",
+    "Lo"
+   ],
+   "a": "La",
+   "w": "«Salud» es femenino: la salud.",
+   "x": {
+    "El": "Así lo dijiste. «Salud» es femenino: la salud.",
+    "Lo": "«Lo» no va antes de un sustantivo."
+   }
+  },
+  {
+   "m": "la mapa",
+   "s": "Busca el país en ___ mapa.",
+   "o": [
+    "el",
+    "la",
+    "lo"
+   ],
+   "a": "el",
+   "w": "«Mapa» es masculino aunque termina en -a: el mapa.",
+   "x": {
+    "la": "Así lo dijiste. «Mapa» es masculino aunque termina en -a.",
+    "lo": "«Lo» no va antes de un sustantivo."
+   }
+  },
+  {
+   "m": "un línea cronológica",
+   "s": "Hice ___ línea cronológica de Roma.",
+   "o": [
+    "una",
+    "un",
+    "uno"
+   ],
+   "a": "una",
+   "w": "«Línea» es femenino: una línea.",
+   "x": {
+    "un": "Así lo dijiste. «Línea» es femenino: una línea.",
+    "uno": "«Uno» va solo, sin sustantivo después."
+   }
+  },
+  {
+   "m": "Él no fue el primer persona",
+   "s": "César no fue ___ persona en cruzar un río.",
+   "o": [
+    "la primera",
+    "el primer",
+    "el primero"
+   ],
+   "a": "la primera",
+   "w": "«Persona» es femenino, aun para un hombre: la primera persona.",
+   "x": {
+    "el primer": "Así lo dijiste. «Persona» siempre es femenino, aun para un hombre.",
+    "el primero": "Masculino. «Persona» es femenino: la primera."
+   }
+  },
+  {
+   "m": "una vestida",
+   "s": "Mi hermana compró ___ para la boda.",
+   "o": [
+    "un vestido",
+    "una vestida",
+    "un vestida"
+   ],
+   "a": "un vestido",
+   "w": "«Dress» es masculino: el vestido.",
+   "x": {
+    "una vestida": "Así lo dijiste. «Vestido» es masculino y termina en -o.",
+    "un vestida": "La palabra es «vestido», con -o."
+   }
+  },
+  {
+   "m": "un agüita",
+   "s": "¿Me das ___, por favor?",
+   "o": [
+    "una agüita",
+    "un agüita",
+    "uno agüita"
+   ],
+   "a": "una agüita",
+   "w": "«Agüita» es femenino: una agüita. (Solo «el agua» usa «el», por la «a» fuerte.)",
+   "x": {
+    "un agüita": "Así lo dijiste. «Agüita» es femenino: una agüita.",
+    "uno agüita": "«Uno» va solo, sin sustantivo después."
+   }
+  },
+  {
+   "m": "un orden de caballeros",
+   "s": "Los templarios eran ___ de caballeros.",
+   "o": [
+    "una orden",
+    "un orden",
+    "unos orden"
+   ],
+   "a": "una orden",
+   "w": "La orden = grupo religioso o militar. El orden = sequence.",
+   "x": {
+    "un orden": "Así lo dijiste. «El orden» = sequence. Un grupo de caballeros es «la orden».",
+    "unos orden": "«Unos» es plural; «orden» es singular."
+   }
+  },
+  {
+   "m": "la territoria",
+   "s": "Roma controlaba ___ del norte de África.",
+   "o": [
+    "el territorio",
+    "la territoria",
+    "el territoria"
+   ],
+   "a": "el territorio",
+   "w": "La palabra es «territorio», masculino, con -o.",
+   "x": {
+    "la territoria": "Así lo dijiste. La palabra es «el territorio», masculino.",
+    "el territoria": "La palabra termina en -o: territorio."
+   }
+  },
+  {
+   "m": "Todas las personas quedan abiertos durante todo el día.",
+   "s": "Todas las personas se mantienen ___ todo el día.",
+   "o": [
+    "activas",
+    "activos",
+    "abiertos"
+   ],
+   "a": "activas",
+   "w": "«Personas» es femenino: activas. «Abierto» es para cosas (tiendas).",
+   "x": {
+    "activos": "«Personas» es femenino: activas.",
+    "abiertos": "Así lo dijiste. «Abierto» es para cosas, como tiendas. Y personas es femenino."
+   }
+  },
+  {
+   "m": "con viñetas simple",
+   "s": "Te lo pongo con viñetas ___.",
+   "o": [
+    "simples",
+    "simple",
+    "simplas"
+   ],
+   "a": "simples",
+   "w": "El adjetivo va en plural con un sustantivo plural: viñetas simples.",
+   "x": {
+    "simple": "Así lo dijiste. «Viñetas» es plural: simples.",
+    "simplas": "«Simple» no cambia a -a. Plural: simples."
+   }
+  },
+  {
+   "m": "terminó la República de Romano",
+   "s": "Sila vivió al final de la República ___.",
+   "o": [
+    "romana",
+    "de Romano",
+    "romano"
+   ],
+   "a": "romana",
+   "w": "«Romano» es adjetivo: va después y concuerda (la República romana).",
+   "x": {
+    "de Romano": "Así lo dijiste. «Romano» es adjetivo, no un nombre: la República romana.",
+    "romano": "«República» es femenino: romana."
+   }
+  }
  ],
  "vos": [
-  {"m":"Bueno, agregue eso. (a un amigo)","s":"A un amigo: «Bueno, ___.» (add it)","o":["agrégalo","agregue eso","agréguelo"],"a":"agrégalo","w":"Con amigos va tú: agrégalo.","x":{"agregue eso":"Así lo dijiste. «Agregue» es usted. Con un amigo: agrégalo.","agréguelo":"También es usted. Con un amigo: agrégalo."}},
-  {"m":"vas a tener... le explicaré... sus padres (mixing tú and usted)","s":"A un cliente (usted): «Usted va a tener que ver los bienes de ___ padres.»","o":["sus","tus","vuestros"],"a":"sus","w":"Escoge uno y no lo mezcles. Cliente = usted: usted va a tener... le explico... sus padres.","x":{"tus":"Así lo mezclaste antes. «Tus» es de tú. Con usted va «sus».","vuestros":"Es de vosotros (España)."}},
-  {"m":"Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.","s":"A un amigo: «Puedes evitar la sucesión poniendo ___ bienes en un fideicomiso.»","o":["tus","sus","vuestros"],"a":"tus","w":"Con «puedes» (tú) va «tus».","x":{"sus":"Así lo dijiste. Con «puedes» (tú) va «tus», no «sus».","vuestros":"Es de vosotros (España)."}},
-  {"m":"La planificación patrimonial protege su familia.","s":"A un amigo: «La planificación patrimonial protege ___ familia.»","o":["a tu","su","tu"],"a":"a tu","w":"Dos cosas: la «a» personal (protege A alguien) y «tu» con un amigo.","x":{"su":"Así lo dijiste. Faltan la «a» personal y «tu» (es un amigo).","tu":"Falta la «a» personal: protege A tu familia."}}
+  {
+   "m": "Bueno, agregue eso. (a un amigo)",
+   "s": "A un amigo: «Bueno, ___.» (add it)",
+   "o": [
+    "agrégalo",
+    "agregue eso",
+    "agréguelo"
+   ],
+   "a": "agrégalo",
+   "w": "Con amigos va tú: agrégalo.",
+   "x": {
+    "agregue eso": "Así lo dijiste. «Agregue» es usted. Con un amigo: agrégalo.",
+    "agréguelo": "También es usted. Con un amigo: agrégalo."
+   }
+  },
+  {
+   "m": "vas a tener... le explicaré... sus padres (mixing tú and usted)",
+   "s": "A un cliente (usted): «Usted va a tener que ver los bienes de ___ padres.»",
+   "o": [
+    "sus",
+    "tus",
+    "vuestros"
+   ],
+   "a": "sus",
+   "w": "Escoge uno y no lo mezcles. Cliente = usted: usted va a tener... le explico... sus padres.",
+   "x": {
+    "tus": "Así lo mezclaste antes. «Tus» es de tú. Con usted va «sus».",
+    "vuestros": "Es de vosotros (España)."
+   }
+  },
+  {
+   "m": "Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.",
+   "s": "A un amigo: «Puedes evitar la sucesión poniendo ___ bienes en un fideicomiso.»",
+   "o": [
+    "tus",
+    "sus",
+    "vuestros"
+   ],
+   "a": "tus",
+   "w": "Con «puedes» (tú) va «tus».",
+   "x": {
+    "sus": "Así lo dijiste. Con «puedes» (tú) va «tus», no «sus».",
+    "vuestros": "Es de vosotros (España)."
+   }
+  },
+  {
+   "m": "La planificación patrimonial protege su familia.",
+   "s": "A un amigo: «La planificación patrimonial protege ___ familia.»",
+   "o": [
+    "a tu",
+    "su",
+    "tu"
+   ],
+   "a": "a tu",
+   "w": "Dos cosas: la «a» personal (protege A alguien) y «tu» con un amigo.",
+   "x": {
+    "su": "Así lo dijiste. Faltan la «a» personal y «tu» (es un amigo).",
+    "tu": "Falta la «a» personal: protege A tu familia."
+   }
+  }
  ],
  "prep": [
-  {"m":"Estaba hablando a otro chat.","s":"Estaba hablando ___ otro chat.","o":["con","a","en"],"a":"con","w":"Hablar con alguien.","x":{"a":"Así lo dijiste. Se dice «hablar con» alguien.","en":"«Hablar en» es el lugar o el idioma (en español)."}},
-  {"m":"me di cuenta que dormir poco afecta la memoria","s":"Me di cuenta ___ dormir poco afecta la memoria.","o":["de que","que","en que"],"a":"de que","w":"Darse cuenta siempre lleva «de»: me di cuenta de que...","x":{"que":"Así lo dijiste. Falta «de»: darse cuenta DE que.","en que":"«Darse cuenta» va con «de», no con «en»."}},
-  {"m":"Él no fue la primera persona de cruzar el Rubicón.","s":"Él no fue la primera persona ___ cruzar el Rubicón.","o":["en","de","a"],"a":"en","w":"El primero / el último + en + infinitivo.","x":{"de":"Así lo dijiste. Con «el primero» va «en»: el primero en cruzar.","a":"Con «el primero» va «en», no «a»."}},
-  {"m":"en esa manera","s":"Lo hice ___ esa manera.","o":["de","en","con"],"a":"de","w":"Con «manera» va «de»: de esa manera.","x":{"en":"Así lo dijiste. Con «manera» va «de».","con":"Con «manera» va «de»."}},
-  {"m":"la mejor manera para explicar","s":"Es la mejor manera ___ explicar.","o":["de","para","a"],"a":"de","w":"Manera de + infinitivo.","x":{"para":"Así lo dijiste. Con «manera» va «de»: la manera de explicar.","a":"Con «manera» va «de»."}},
-  {"m":"Es fanática para mis sobrinos","s":"Mi mamá es fanática ___ mis sobrinos. (a fan of)","o":["de","para","por"],"a":"de","w":"Fanática DE algo = a fan of.","x":{"para":"Así lo dijiste. Se dice «fanática de».","por":"Se dice «fanática de»."}},
-  {"m":"Estaba grabando mi celular","s":"Estaba grabando ___ mi celular. (with my phone)","o":["con","a","por"],"a":"con","w":"Falta «con» (with). Sin «con» = grabas el celular mismo.","x":{"a":"Con «a» grabas al celular. Usas el celular: con.","por":"«Por» no. Usas el celular como herramienta: con."}},
-  {"m":"Me estás pidiendo a explicar / de explicar / para explicar","s":"Mi profe me pide ___ explique la regla.","o":["que","a que","de que"],"a":"que","w":"Pedir no lleva a, de ni para: me pide que explique, o me pide explicar.","x":{"a que":"Así lo dijiste (con «a»). «Pedir» no lleva preposición.","de que":"Así lo dijiste (con «de»). «Pedir» no lleva preposición."}},
-  {"m":"vivir con vidas plenas y felices","s":"«Live full, happy lives» en español:","o":["vivir vidas plenas y felices","vivir con vidas plenas y felices","vivir en vidas plenas y felices"],"a":"vivir vidas plenas y felices","w":"Vivir + vida, sin preposición.","x":{"vivir con vidas plenas y felices":"Así lo dijiste. Sin «con»: vivir vidas plenas.","vivir en vidas plenas y felices":"Sin preposición: vivir vidas plenas."}},
-  {"m":"Aprendí sobre, en la historia de Roma de César.","s":"Aprendí ___ la historia romana.","o":["sobre","sobre, en","de en"],"a":"sobre","w":"Una sola preposición: aprendí sobre la historia romana.","x":{"sobre, en":"Así lo dijiste. Solo una preposición: sobre.","de en":"Solo una preposición: sobre."}}
+  {
+   "m": "Estaba hablando a otro chat.",
+   "s": "Estaba hablando ___ otro chat.",
+   "o": [
+    "con",
+    "a",
+    "en"
+   ],
+   "a": "con",
+   "w": "Hablar con alguien.",
+   "x": {
+    "a": "Así lo dijiste. Se dice «hablar con» alguien.",
+    "en": "«Hablar en» es el lugar o el idioma (en español)."
+   }
+  },
+  {
+   "m": "me di cuenta que dormir poco afecta la memoria",
+   "s": "Me di cuenta ___ dormir poco afecta la memoria.",
+   "o": [
+    "de que",
+    "que",
+    "en que"
+   ],
+   "a": "de que",
+   "w": "Darse cuenta siempre lleva «de»: me di cuenta de que...",
+   "x": {
+    "que": "Así lo dijiste. Falta «de»: darse cuenta DE que.",
+    "en que": "«Darse cuenta» va con «de», no con «en»."
+   }
+  },
+  {
+   "m": "Él no fue la primera persona de cruzar el Rubicón.",
+   "s": "Él no fue la primera persona ___ cruzar el Rubicón.",
+   "o": [
+    "en",
+    "de",
+    "a"
+   ],
+   "a": "en",
+   "w": "El primero / el último + en + infinitivo.",
+   "x": {
+    "de": "Así lo dijiste. Con «el primero» va «en»: el primero en cruzar.",
+    "a": "Con «el primero» va «en», no «a»."
+   }
+  },
+  {
+   "m": "en esa manera",
+   "s": "Lo hice ___ esa manera.",
+   "o": [
+    "de",
+    "en",
+    "con"
+   ],
+   "a": "de",
+   "w": "Con «manera» va «de»: de esa manera.",
+   "x": {
+    "en": "Así lo dijiste. Con «manera» va «de».",
+    "con": "Con «manera» va «de»."
+   }
+  },
+  {
+   "m": "la mejor manera para explicar",
+   "s": "Es la mejor manera ___ explicar.",
+   "o": [
+    "de",
+    "para",
+    "a"
+   ],
+   "a": "de",
+   "w": "Manera de + infinitivo.",
+   "x": {
+    "para": "Así lo dijiste. Con «manera» va «de»: la manera de explicar.",
+    "a": "Con «manera» va «de»."
+   }
+  },
+  {
+   "m": "Es fanática para mis sobrinos",
+   "s": "Mi mamá es fanática ___ mis sobrinos. (a fan of)",
+   "o": [
+    "de",
+    "para",
+    "por"
+   ],
+   "a": "de",
+   "w": "Fanática DE algo = a fan of.",
+   "x": {
+    "para": "Así lo dijiste. Se dice «fanática de».",
+    "por": "Se dice «fanática de»."
+   }
+  },
+  {
+   "m": "Estaba grabando mi celular",
+   "s": "Estaba grabando ___ mi celular. (with my phone)",
+   "o": [
+    "con",
+    "a",
+    "por"
+   ],
+   "a": "con",
+   "w": "Falta «con» (with). Sin «con» = grabas el celular mismo.",
+   "x": {
+    "a": "Con «a» grabas al celular. Usas el celular: con.",
+    "por": "«Por» no. Usas el celular como herramienta: con."
+   }
+  },
+  {
+   "m": "Me estás pidiendo a explicar / de explicar / para explicar",
+   "s": "Mi profe me pide ___ explique la regla.",
+   "o": [
+    "que",
+    "a que",
+    "de que"
+   ],
+   "a": "que",
+   "w": "Pedir no lleva a, de ni para: me pide que explique, o me pide explicar.",
+   "x": {
+    "a que": "Así lo dijiste (con «a»). «Pedir» no lleva preposición.",
+    "de que": "Así lo dijiste (con «de»). «Pedir» no lleva preposición."
+   }
+  },
+  {
+   "m": "vivir con vidas plenas y felices",
+   "s": "«Live full, happy lives» en español:",
+   "o": [
+    "vivir vidas plenas y felices",
+    "vivir con vidas plenas y felices",
+    "vivir en vidas plenas y felices"
+   ],
+   "a": "vivir vidas plenas y felices",
+   "w": "Vivir + vida, sin preposición.",
+   "x": {
+    "vivir con vidas plenas y felices": "Así lo dijiste. Sin «con»: vivir vidas plenas.",
+    "vivir en vidas plenas y felices": "Sin preposición: vivir vidas plenas."
+   }
+  },
+  {
+   "m": "Aprendí sobre, en la historia de Roma de César.",
+   "s": "Aprendí ___ la historia romana.",
+   "o": [
+    "sobre",
+    "sobre, en",
+    "de en"
+   ],
+   "a": "sobre",
+   "w": "Una sola preposición: aprendí sobre la historia romana.",
+   "x": {
+    "sobre, en": "Así lo dijiste. Solo una preposición: sobre.",
+    "de en": "Solo una preposición: sobre."
+   }
+  }
  ],
  "verbos": [
-  {"m":"La sucesión puede tomar mucho tiempo.","s":"La sucesión puede ___ mucho tiempo. (take a long time)","o":["tardar","tomar","hacer"],"a":"tardar","w":"«Take time» = tardar (o durar). Tomar = take or drink.","x":{"tomar":"Así lo dijiste. «Tomar tiempo» es inglés. Se dice tardar.","hacer":"«Hacer mucho tiempo» = a long time ago."}},
-  {"m":"El Estado decide quién va hereda sus bienes.","s":"El Estado decide quién va ___ tus bienes.","o":["a heredar","hereda","heredar"],"a":"a heredar","w":"Ir + a + infinitivo: va a heredar.","x":{"hereda":"Así lo dijiste. Después de «va» va «a» + infinitivo.","heredar":"Falta la «a»: va A heredar."}}
+  {
+   "m": "La sucesión puede tomar mucho tiempo.",
+   "s": "La sucesión puede ___ mucho tiempo. (take a long time)",
+   "o": [
+    "tardar",
+    "tomar",
+    "hacer"
+   ],
+   "a": "tardar",
+   "w": "«Take time» = tardar (o durar). Tomar = take or drink.",
+   "x": {
+    "tomar": "Así lo dijiste. «Tomar tiempo» es inglés. Se dice tardar.",
+    "hacer": "«Hacer mucho tiempo» = a long time ago."
+   }
+  },
+  {
+   "m": "El Estado decide quién va hereda sus bienes.",
+   "s": "El Estado decide quién va ___ tus bienes.",
+   "o": [
+    "a heredar",
+    "hereda",
+    "heredar"
+   ],
+   "a": "a heredar",
+   "w": "Ir + a + infinitivo: va a heredar.",
+   "x": {
+    "hereda": "Así lo dijiste. Después de «va» va «a» + infinitivo.",
+    "heredar": "Falta la «a»: va A heredar."
+   }
+  }
  ],
  "falsos": [
-  {"m":"mi papá es muy excitado","s":"Mi papá está muy ___. (excited)","o":["emocionado","excitado","excitante"],"a":"emocionado","w":"Excited = emocionado. «Excitado» es falso amigo (sexual).","x":{"excitado":"Así lo dijiste. «Excitado» es sexual. Excited = emocionado.","excitante":"«Excitante» = exciting (una cosa), y también suena sexual."}},
-  {"m":"¿Puedes sumar la vida de Sila para mí?","s":"¿Puedes ___ la vida de Sila? (summarize)","o":["resumir","sumar","sumarizar"],"a":"resumir","w":"Resumir = summarize. Sumar = add numbers.","x":{"sumar":"Así lo dijiste. «Sumar» = add numbers (2 + 2).","sumarizar":"No existe en español. Se dice resumir."}},
-  {"m":"complementar (to compliment)","s":"Quiero ___ por su vestido. (compliment her)","o":["hacerle un cumplido","complementarla","cumplirla"],"a":"hacerle un cumplido","w":"Compliment = hacerle un cumplido. Complementar = to complement (completar).","x":{"complementarla":"Así lo dijiste. «Complementar» = to complement, no compliment.","cumplirla":"«Cumplir» = to fulfill (cumplir una promesa)."}},
-  {"m":"el recibo / el cuento (the check)","s":"Mesero, ¿nos trae ___, por favor? (the check)","o":["la cuenta","el recibo","el cuento"],"a":"la cuenta","w":"The check = la cuenta.","x":{"el recibo":"Así lo dijiste. «Recibo» = receipt.","el cuento":"Así lo dijiste. «Cuento» = story."}},
-  {"m":"En el colegio, en BYU...","s":"Estudio en ___, en BYU. (college)","o":["la universidad","el colegio","el college"],"a":"la universidad","w":"College = la universidad. Colegio = escuela (K-12).","x":{"el colegio":"Así lo dijiste. «Colegio» = escuela de niños, no college.","el college":"Es inglés. Se dice la universidad."}}
+  {
+   "m": "mi papá es muy excitado",
+   "s": "Mi papá está muy ___. (excited)",
+   "o": [
+    "emocionado",
+    "excitado",
+    "excitante"
+   ],
+   "a": "emocionado",
+   "w": "Excited = emocionado. «Excitado» es falso amigo (sexual).",
+   "x": {
+    "excitado": "Así lo dijiste. «Excitado» es sexual. Excited = emocionado.",
+    "excitante": "«Excitante» = exciting (una cosa), y también suena sexual."
+   }
+  },
+  {
+   "m": "¿Puedes sumar la vida de Sila para mí?",
+   "s": "¿Puedes ___ la vida de Sila? (summarize)",
+   "o": [
+    "resumir",
+    "sumar",
+    "sumarizar"
+   ],
+   "a": "resumir",
+   "w": "Resumir = summarize. Sumar = add numbers.",
+   "x": {
+    "sumar": "Así lo dijiste. «Sumar» = add numbers (2 + 2).",
+    "sumarizar": "No existe en español. Se dice resumir."
+   }
+  },
+  {
+   "m": "complementar (to compliment)",
+   "s": "Quiero ___ por su vestido. (compliment her)",
+   "o": [
+    "hacerle un cumplido",
+    "complementarla",
+    "cumplirla"
+   ],
+   "a": "hacerle un cumplido",
+   "w": "Compliment = hacerle un cumplido. Complementar = to complement (completar).",
+   "x": {
+    "complementarla": "Así lo dijiste. «Complementar» = to complement, no compliment.",
+    "cumplirla": "«Cumplir» = to fulfill (cumplir una promesa)."
+   }
+  },
+  {
+   "m": "el recibo / el cuento (the check)",
+   "s": "Mesero, ¿nos trae ___, por favor? (the check)",
+   "o": [
+    "la cuenta",
+    "el recibo",
+    "el cuento"
+   ],
+   "a": "la cuenta",
+   "w": "The check = la cuenta.",
+   "x": {
+    "el recibo": "Así lo dijiste. «Recibo» = receipt.",
+    "el cuento": "Así lo dijiste. «Cuento» = story."
+   }
+  },
+  {
+   "m": "En el colegio, en BYU...",
+   "s": "Estudio en ___, en BYU. (college)",
+   "o": [
+    "la universidad",
+    "el colegio",
+    "el college"
+   ],
+   "a": "la universidad",
+   "w": "College = la universidad. Colegio = escuela (K-12).",
+   "x": {
+    "el colegio": "Así lo dijiste. «Colegio» = escuela de niños, no college.",
+    "el college": "Es inglés. Se dice la universidad."
+   }
+  }
  ],
  "errores": [
-  {"m":"am... am... (filler while thinking)","s":"Cuando piensas qué decir, ¿qué dices?","o":["este... / pues...","am... am...","uhm, like..."],"a":"este... / pues...","w":"Para pensar en español: este..., eh..., o sea..., pues...","x":{"am... am...":"Así lo dijiste. «Am» suena inglés. Usa «este...» o «pues...».","uhm, like...":"Es inglés. Usa «este...» o «pues...»."}},
-  {"m":"Ellos van a la iglesia mucho.","s":"«They go to church a lot» en español:","o":["Ellos van mucho a la iglesia.","Ellos van a la iglesia mucho.","Ellos mucho van a la iglesia."],"a":"Ellos van mucho a la iglesia.","w":"«Mucho» va justo después del verbo.","x":{"Ellos van a la iglesia mucho.":"Así lo dijiste. Es el orden del inglés. «Mucho» va después del verbo.","Ellos mucho van a la iglesia.":"«Mucho» no va antes del verbo. Va después."}}
+  {
+   "m": "am... am... (filler while thinking)",
+   "s": "Cuando piensas qué decir, ¿qué dices?",
+   "o": [
+    "este... / pues...",
+    "am... am...",
+    "uhm, like..."
+   ],
+   "a": "este... / pues...",
+   "w": "Para pensar en español: este..., eh..., o sea..., pues...",
+   "x": {
+    "am... am...": "Así lo dijiste. «Am» suena inglés. Usa «este...» o «pues...».",
+    "uhm, like...": "Es inglés. Usa «este...» o «pues...»."
+   }
+  },
+  {
+   "m": "Ellos van a la iglesia mucho.",
+   "s": "«They go to church a lot» en español:",
+   "o": [
+    "Ellos van mucho a la iglesia.",
+    "Ellos van a la iglesia mucho.",
+    "Ellos mucho van a la iglesia."
+   ],
+   "a": "Ellos van mucho a la iglesia.",
+   "w": "«Mucho» va justo después del verbo.",
+   "x": {
+    "Ellos van a la iglesia mucho.": "Así lo dijiste. Es el orden del inglés. «Mucho» va después del verbo.",
+    "Ellos mucho van a la iglesia.": "«Mucho» no va antes del verbo. Va después."
+   }
+  }
+ ],
+ "conc": [
+  {
+   "m": "Todas las personas quedan abiertos durante todo el día.",
+   "s": "En esa ciudad las personas están ___ toda la noche. (awake)",
+   "o": [
+    "despiertas",
+    "despiertos",
+    "abiertos"
+   ],
+   "a": "despiertas",
+   "w": "«Personas» es femenino plural: despiertas. «Abierto» es para cosas.",
+   "x": {
+    "despiertos": "«Personas» es femenino: despiertas, aunque haya hombres.",
+    "abiertos": "Así lo dijiste antes («quedan abiertos»). «Abierto» es para cosas, y personas es femenino."
+   }
+  },
+  {
+   "m": "con viñetas simple",
+   "s": "Escríbelo en listas ___, por favor. (short)",
+   "o": [
+    "cortas",
+    "corta",
+    "cortos"
+   ],
+   "a": "cortas",
+   "w": "«Listas» es femenino plural: el adjetivo también: cortas.",
+   "x": {
+    "corta": "Así lo hiciste antes («viñetas simple»). Listas es plural: cortas.",
+    "cortos": "Masculino. «Listas» es femenino: cortas."
+   }
+  },
+  {
+   "m": "Él no fue el primer persona",
+   "s": "Mi papá es una persona muy ___. (generous)",
+   "o": [
+    "generosa",
+    "generoso",
+    "generosas"
+   ],
+   "a": "generosa",
+   "w": "La palabra «persona» manda, y es femenina, aunque sea tu papá: generosa.",
+   "x": {
+    "generoso": "Así lo pensaste antes («el primer persona»). Manda la palabra «persona», que es femenina.",
+    "generosas": "Plural. Es una persona: generosa."
+   }
+  },
+  {
+   "m": "terminó la República de Romano",
+   "s": "Estudiamos la cultura ___. (Roman)",
+   "o": [
+    "romana",
+    "romano",
+    "de Romano"
+   ],
+   "a": "romana",
+   "w": "«Romano» es adjetivo: va después y combina con «cultura» (femenino): romana.",
+   "x": {
+    "romano": "«Cultura» es femenino: romana.",
+    "de Romano": "Así lo dijiste antes («la República de Romano»). Romano es adjetivo: la cultura romana."
+   }
+  },
+  {
+   "m": "te recomiendo que tratas nuestra helado",
+   "s": "Te recomiendo nuestro helado ___. (homemade)",
+   "o": [
+    "casero",
+    "casera",
+    "caseros"
+   ],
+   "a": "casero",
+   "w": "«Helado» es masculino: nuestro helado casero.",
+   "x": {
+    "casera": "Así lo hiciste antes («nuestra helado»). Helado es masculino: casero.",
+    "caseros": "Plural. Es un helado: casero."
+   }
+  }
  ]
 }

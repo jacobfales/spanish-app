@@ -11,7 +11,7 @@ const TEMAS=[
  ['se','1. SE','#f0915a','se'],['ser','2. Ser / estar','#6aa8e0','serestar'],['por','3. Por / para','#6cc070','porpara'],['pas','4. Pretérito / imperfecto','#b597e0','pasado'],
  ['sub','5. Subjuntivo','#e07a7a','subj'],['pro','6. Lo / le','#e0b44a','pron'],['gus','7. Gustar','#5cc8d0','gustar'],['gen','8. Género','#f07aae','genero'],
  ['ace','9. Acentos','#a7b4bf','acentos'],['vos','10. Tú, usted y vos','#8f9fe0','vos'],['con','11. Conectores','#e0b44a','conectores'],['prep','12. Preposiciones','#6cc070','prep'],
- ['verbos','13. Verbos que se confunden','#5cc8d0','verbos'],['falsos','14. Falsos amigos','#e07a7a','falsos'],['errores','15. Errores comunes','#f0915a','errores']
+ ['verbos','13. Verbos que se confunden','#5cc8d0','verbos'],['falsos','14. Falsos amigos','#e07a7a','falsos'],['errores','15. Errores comunes','#f0915a','errores'],['conc','16. Concordancia','#b597e0','concordancia']
 ].map(([k,name,color,anchor])=>({k,name,color,anchor}));
 const MIOS=JSON.parse(fs.readFileSync(QB+'/mios.json','utf8')); // Jacob's real mistakes with Claude (12/2/26)
 const P={}, L={}, norm=s=>s.toLowerCase().replace(/\s+/g,' ').trim();

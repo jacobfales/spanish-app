@@ -1,0 +1,100 @@
+[
+ {
+  "titulo": "A · Cambia al plural",
+  "instr": "Escriba la frase en plural. Todo cambia: artículo, sustantivo y adjetivo. Siga el modelo.",
+  "modelo": "la casa blanca → las casas blancas",
+  "items": [
+   {
+    "c": "el chico alto",
+    "a": [
+     "los chicos altos"
+    ],
+    "w": "el → los, chico → chicos, alto → altos."
+   },
+   {
+    "c": "la clase difícil",
+    "a": [
+     "las clases difíciles"
+    ],
+    "w": "En consonante, plural con -es: difíciles."
+   },
+   {
+    "c": "el problema grave",
+    "a": [
+     "los problemas graves"
+    ],
+    "w": "Problema es masculino: los. Grave → graves."
+   },
+   {
+    "c": "la persona feliz",
+    "a": [
+     "las personas felices"
+    ],
+    "w": "Feliz → felices (z → c)."
+   },
+   {
+    "c": "la foto borrosa",
+    "a": [
+     "las fotos borrosas"
+    ],
+    "w": "Foto es femenino: las fotos borrosas."
+   },
+   {
+    "c": "el idioma bonito",
+    "a": [
+     "los idiomas bonitos"
+    ],
+    "w": "Idioma (-ma) es masculino: los idiomas bonitos."
+   }
+  ]
+ },
+ {
+  "titulo": "B · Cambia la persona",
+  "instr": "Escriba la frase con las palabras entre paréntesis. Cambie todo lo que haga falta. Siga el modelo.",
+  "modelo": "El chico es alto. (la chica) → La chica es alta.",
+  "items": [
+   {
+    "c": "El abogado es simpático. (la abogada)",
+    "a": [
+     "La abogada es simpática."
+    ],
+    "w": "Femenino: la abogada, simpática."
+   },
+   {
+    "c": "Los niños están cansados. (las niñas)",
+    "a": [
+     "Las niñas están cansadas."
+    ],
+    "w": "Femenino plural: cansadas."
+   },
+   {
+    "c": "Mi tío es muy trabajador. (mi tía)",
+    "a": [
+     "Mi tía es muy trabajadora."
+    ],
+    "w": "Trabajador → trabajadora (-or agrega -a)."
+   },
+   {
+    "c": "El juez es justo. (la jueza)",
+    "a": [
+     "La jueza es justa."
+    ],
+    "w": "Femenino: la jueza, justa."
+   },
+   {
+    "c": "Mis hermanos son felices. (mis hermanas)",
+    "a": [
+     "Mis hermanas son felices."
+    ],
+    "w": "Felices no cambia por género."
+   },
+   {
+    "c": "Ese cliente está contento. (esa clienta)",
+    "a": [
+     "Esa clienta está contenta."
+    ],
+    "w": "Femenino: contenta."
+   }
+  ]
+ }
+]

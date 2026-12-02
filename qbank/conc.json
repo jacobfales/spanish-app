@@ -1,0 +1,242 @@
+[
+ {
+  "s": "Las casas ___ son bonitas.",
+  "o": [
+   "blancas",
+   "blancos",
+   "blanca"
+  ],
+  "a": "blancas",
+  "w": "«Casas» es femenino y plural: blancas."
+ },
+ {
+  "s": "El chico es ___.",
+  "o": [
+   "alto",
+   "alta",
+   "altos"
+  ],
+  "a": "alto",
+  "w": "Un chico: masculino y singular: alto."
+ },
+ {
+  "s": "Mis hermanas son muy ___.",
+  "o": [
+   "simpáticas",
+   "simpáticos",
+   "simpática"
+  ],
+  "a": "simpáticas",
+  "w": "Hermanas = femenino plural: simpáticas."
+ },
+ {
+  "s": "Tengo dos clases ___.",
+  "o": [
+   "difíciles",
+   "difícil",
+   "difícils"
+  ],
+  "a": "difíciles",
+  "w": "Adjetivo en consonante: plural con -es. Difícil → difíciles."
+ },
+ {
+  "s": "Juan y María son ___.",
+  "o": [
+   "altos",
+   "altas",
+   "alto"
+  ],
+  "a": "altos",
+  "w": "Un grupo mixto (hombre + mujer) usa masculino plural."
+ },
+ {
+  "s": "La gente ___ muy amable aquí.",
+  "o": [
+   "es",
+   "son",
+   "somos"
+  ],
+  "a": "es",
+  "w": "«Gente» es una palabra singular (como «family»): la gente es."
+ },
+ {
+  "s": "Mi familia ___ en Provo.",
+  "o": [
+   "vive",
+   "viven",
+   "vivimos"
+  ],
+  "a": "vive",
+  "w": "«Familia» es singular: vive."
+ },
+ {
+  "s": "Me ___ los libros de historia.",
+  "o": [
+   "gustan",
+   "gusta",
+   "gusto"
+  ],
+  "a": "gustan",
+  "w": "Con gustar, la cosa manda el verbo. Los libros (plural) → gustan."
+ },
+ {
+  "s": "Se ___ casas en esta calle.",
+  "o": [
+   "venden",
+   "vende",
+   "vendo"
+  ],
+  "a": "venden",
+  "w": "«Casas» es plural: se venden casas."
+ },
+ {
+  "s": "El agua del lago está muy ___.",
+  "o": [
+   "fría",
+   "frío",
+   "fríos"
+  ],
+  "a": "fría",
+  "w": "«Agua» es femenino. Usa «el» solo por la «a» fuerte, pero el adjetivo es femenino: fría."
+ },
+ {
+  "s": "Es un problema muy ___.",
+  "o": [
+   "grave",
+   "graves",
+   "gravo"
+  ],
+  "a": "grave",
+  "w": "Adjetivos en -e no cambian por género. Solo el número: grave / graves."
+ },
+ {
+  "s": "Los problemas del cliente son ___.",
+  "o": [
+   "graves",
+   "grave",
+   "gravos"
+  ],
+  "a": "graves",
+  "w": "Problemas es plural: graves."
+ },
+ {
+  "s": "César fue ___ persona muy ambiciosa.",
+  "o": [
+   "una",
+   "un",
+   "uno"
+  ],
+  "a": "una",
+  "w": "«Persona» siempre es femenino, aun para un hombre: una persona."
+ },
+ {
+  "s": "Hay ___ gente en la plaza.",
+  "o": [
+   "mucha",
+   "mucho",
+   "muchas"
+  ],
+  "a": "mucha",
+  "w": "«Gente» es femenino singular: mucha gente."
+ },
+ {
+  "s": "___ las personas llegaron tarde.",
+  "o": [
+   "Todas",
+   "Todos",
+   "Toda"
+  ],
+  "a": "Todas",
+  "w": "Personas = femenino plural: todas."
+ },
+ {
+  "s": "Tengo la mano ___. (dirty)",
+  "o": [
+   "sucia",
+   "sucio",
+   "sucias"
+  ],
+  "a": "sucia",
+  "w": "«Mano» es femenino aunque termina en -o: la mano sucia."
+ },
+ {
+  "s": "Las personas que conocí eran muy ___. (kind)",
+  "o": [
+   "amables",
+   "amable",
+   "amablas"
+  ],
+  "a": "amables",
+  "w": "Adjetivo en -e: solo cambia el número. Personas → amables."
+ },
+ {
+  "s": "Cada uno de los estudiantes ___ su libro.",
+  "o": [
+   "tiene",
+   "tienen",
+   "tenemos"
+  ],
+  "a": "tiene",
+  "w": "«Cada uno» es singular, aunque hable de muchos: tiene."
+ },
+ {
+  "s": "El sistema es muy ___.",
+  "o": [
+   "complicado",
+   "complicada",
+   "complicados"
+  ],
+  "a": "complicado",
+  "w": "«Sistema» (-ma griega) es masculino: complicado."
+ },
+ {
+  "s": "Las fotos salieron ___. (blurry)",
+  "o": [
+   "borrosas",
+   "borrosos",
+   "borrosa"
+  ],
+  "a": "borrosas",
+  "w": "«Foto» es femenino (viene de fotografía): las fotos borrosas."
+ },
+ {
+  "s": "Las mujeres de mi familia son muy ___. (happy)",
+  "o": [
+   "felices",
+   "felizes",
+   "feliz"
+  ],
+  "a": "felices",
+  "w": "Feliz → felices: la z cambia a c antes de -es."
+ },
+ {
+  "s": "Ella está muy ___. (tired)",
+  "o": [
+   "cansada",
+   "cansado",
+   "cansadas"
+  ],
+  "a": "cansada",
+  "w": "Ella = femenino singular: cansada."
+ },
+ {
+  "s": "Mi abuela y mi tía están ___.",
+  "o": [
+   "contentas",
+   "contentos",
+   "contenta"
+  ],
+  "a": "contentas",
+  "w": "Todas son mujeres: femenino plural."
+ },
+ {
+  "s": "Mi tía y mi tío están ___.",
+  "o": [
+   "contentos",
+   "contentas",
+   "contento"
+  ],
+  "a": "contentos",
+  "w": "Grupo mixto = masculino plural: contentos."
+ }
+]
