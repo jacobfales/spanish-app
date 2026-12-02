@@ -1,0 +1,242 @@
+[
+ {
+  "s": "Che, ¿vos ___ mate? (tomar)",
+  "o": [
+   "tomás",
+   "tomas",
+   "tomáis"
+  ],
+  "a": "tomás",
+  "w": "Vos: quita la -r, pon tilde + s. Tomar → tomás."
+ },
+ {
+  "s": "¿Vos ___ inglés? (hablar)",
+  "o": [
+   "hablás",
+   "hablas",
+   "habláis"
+  ],
+  "a": "hablás",
+  "w": "Hablar → hablás (tilde al final)."
+ },
+ {
+  "s": "¿Dónde ___ vos? (vivir)",
+  "o": [
+   "vivís",
+   "vives",
+   "vivés"
+  ],
+  "a": "vivís",
+  "w": "Verbos -ir: vivir → vivís."
+ },
+ {
+  "s": "¿Vos ___ ir al cine? (querer)",
+  "o": [
+   "querés",
+   "quieres",
+   "quierés"
+  ],
+  "a": "querés",
+  "w": "Con vos la raíz NO cambia: querés, no quieres."
+ },
+ {
+  "s": "¿Vos ___ venir mañana? (poder)",
+  "o": [
+   "podés",
+   "puedes",
+   "puedés"
+  ],
+  "a": "podés",
+  "w": "Con vos la raíz NO cambia: podés."
+ },
+ {
+  "s": "Vos ___ muy buena onda. (ser)",
+  "o": [
+   "sos",
+   "eres",
+   "sois"
+  ],
+  "a": "sos",
+  "w": "Ser con vos es irregular: sos."
+ },
+ {
+  "s": "¿Qué ___ vos este fin de semana? (hacer)",
+  "o": [
+   "hacés",
+   "haces",
+   "hacís"
+  ],
+  "a": "hacés",
+  "w": "Hacer → hacés."
+ },
+ {
+  "s": "¿Vos ___ dónde queda el banco? (saber)",
+  "o": [
+   "sabés",
+   "sabes",
+   "sabís"
+  ],
+  "a": "sabés",
+  "w": "Saber → sabés."
+ },
+ {
+  "s": "¿Vos ___ hambre? (tener)",
+  "o": [
+   "tenés",
+   "tienes",
+   "tienés"
+  ],
+  "a": "tenés",
+  "w": "Con vos la raíz NO cambia: tenés."
+ },
+ {
+  "s": "¿Cómo te ___ vos? (llamarse)",
+  "o": [
+   "llamás",
+   "llamas",
+   "llamáis"
+  ],
+  "a": "llamás",
+  "w": "Llamarse con vos: te llamás. El «te» es igual que tú."
+ },
+ {
+  "s": "¿Vos ___ a la fiesta mañana? (ir)",
+  "o": [
+   "vas",
+   "vais",
+   "vás"
+  ],
+  "a": "vas",
+  "w": "Ir con vos es igual que tú: vas."
+ },
+ {
+  "s": "Mandato con vos: ¡___ acá! (venir)",
+  "o": [
+   "vení",
+   "ven",
+   "vené"
+  ],
+  "a": "vení",
+  "w": "Mandato de vos: quita la -r y pon tilde. Venir → vení."
+ },
+ {
+  "s": "Mandato con vos: ¡___ la verdad! (decir)",
+  "o": [
+   "decí",
+   "di",
+   "decé"
+  ],
+  "a": "decí",
+  "w": "Decir → decí."
+ },
+ {
+  "s": "Mandato con vos: ___ acá, por favor. (sentarse)",
+  "o": [
+   "sentate",
+   "siéntate",
+   "sentáte"
+  ],
+  "a": "sentate",
+  "w": "Mandato de vos + pronombre pegado: la tilde se va. Sentate."
+ },
+ {
+  "s": "Mandato con vos: ¡___ todo! (contar + me)",
+  "o": [
+   "contame",
+   "cuéntame",
+   "contáme"
+  ],
+  "a": "contame",
+  "w": "Contá + me = contame (sin tilde)."
+ },
+ {
+  "s": "En Argentina: «Este regalo es para ___.»",
+  "o": [
+   "vos",
+   "ti",
+   "tú"
+  ],
+  "a": "vos",
+  "w": "Después de una preposición, con vos se dice «vos»: para vos."
+ },
+ {
+  "s": "En Argentina: «¿Puedo ir con ___?»",
+  "o": [
+   "vos",
+   "contigo",
+   "ti"
+  ],
+  "a": "vos",
+  "w": "Con vos: «con vos», no «contigo»."
+ },
+ {
+  "s": "¿Vos me ___ ayer? (llamar, pasado)",
+  "o": [
+   "llamaste",
+   "llamastes",
+   "llamás"
+  ],
+  "a": "llamaste",
+  "w": "El pasado de vos es igual que tú: llamaste."
+ },
+ {
+  "s": "¿Vos ya limpiaste ___ cuarto?",
+  "o": [
+   "tu",
+   "vuestro",
+   "su"
+  ],
+  "a": "tu",
+  "w": "El posesivo de vos es igual que tú: tu."
+ },
+ {
+  "s": "Hablas de vos con un amigo: «___ llamo mañana.»",
+  "o": [
+   "Te",
+   "Vos",
+   "Os"
+  ],
+  "a": "Te",
+  "w": "El pronombre de objeto de vos es «te», igual que tú."
+ },
+ {
+  "s": "Quiero que vos ___ temprano. (venir)",
+  "o": [
+   "vengas",
+   "venís",
+   "venir"
+  ],
+  "a": "vengas",
+  "w": "Después de «quiero que» va subjuntivo: vengas. (En Argentina también se oye «vengás».)"
+ },
+ {
+  "s": "¿Dónde se usa más el vos?",
+  "o": [
+   "Argentina y Uruguay",
+   "México y España",
+   "Puerto Rico y Cuba"
+  ],
+  "a": "Argentina y Uruguay",
+  "w": "Argentina, Uruguay, Paraguay y casi toda Centroamérica."
+ },
+ {
+  "s": "«Vos» es lo mismo que...",
+  "o": [
+   "tú",
+   "vosotros",
+   "usted"
+  ],
+  "a": "tú",
+  "w": "Vos = tú: informal, UNA persona."
+ },
+ {
+  "s": "Un amigo argentino te dice: «¿Sos de acá?» Quiere decir...",
+  "o": [
+   "Are you from here?",
+   "Are you tired?",
+   "Do you know this place?"
+  ],
+  "a": "Are you from here?",
+  "w": "Sos = eres. ¿Sos de acá? = ¿Eres de aquí?"
+ }
+]

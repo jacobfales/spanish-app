@@ -1,0 +1,101 @@
+[
+ {
+  "titulo": "A · De tú a vos",
+  "instr": "Escriba la frase con vos. Siga el modelo.",
+  "modelo": "¿Tú quieres café? → ¿Vos querés café?",
+  "items": [
+   {
+    "c": "Tú tienes razón.",
+    "a": [
+     "Vos tenés razón."
+    ],
+    "w": "Tener → tenés (sin «ie»)."
+   },
+   {
+    "c": "¿Tú puedes venir?",
+    "a": [
+     "¿Vos podés venir?"
+    ],
+    "w": "Poder → podés (sin «ue»)."
+   },
+   {
+    "c": "Tú eres mi amigo.",
+    "a": [
+     "Vos sos mi amigo."
+    ],
+    "w": "Ser → sos."
+   },
+   {
+    "c": "¿Dónde vives tú?",
+    "a": [
+     "¿Dónde vivís vos?"
+    ],
+    "w": "Vivir → vivís."
+   },
+   {
+    "c": "¿Qué haces tú?",
+    "a": [
+     "¿Qué hacés vos?"
+    ],
+    "w": "Hacer → hacés."
+   },
+   {
+    "c": "Tú sabes mucho.",
+    "a": [
+     "Vos sabés mucho."
+    ],
+    "w": "Saber → sabés."
+   }
+  ]
+ },
+ {
+  "titulo": "B · Mandatos con vos",
+  "instr": "Escriba el mandato con vos. Siga el modelo.",
+  "modelo": "Ven acá. → Vení acá.",
+  "items": [
+   {
+    "c": "Habla más despacio.",
+    "a": [
+     "Hablá más despacio."
+    ],
+    "w": "Hablar → hablá."
+   },
+   {
+    "c": "Di la verdad.",
+    "a": [
+     "Decí la verdad."
+    ],
+    "w": "Decir → decí."
+   },
+   {
+    "c": "Siéntate aquí.",
+    "a": [
+     "Sentate aquí.",
+     "Sentate acá."
+    ],
+    "w": "Sentá + te = sentate (sin tilde)."
+   },
+   {
+    "c": "Cuéntame todo.",
+    "a": [
+     "Contame todo."
+    ],
+    "w": "Contá + me = contame."
+   },
+   {
+    "c": "Come algo.",
+    "a": [
+     "Comé algo."
+    ],
+    "w": "Comer → comé."
+   },
+   {
+    "c": "Pon la mesa.",
+    "a": [
+     "Poné la mesa."
+    ],
+    "w": "Poner → poné."
+   }
+  ]
+ }
+]

@@ -2,7 +2,7 @@
 // App menu like an Apple app (Jacob 12/1/26): a sidebar on a wide screen, a tab bar at the bottom on the phone.
 // On the Reglas page it also shows ONE topic at a time (the #hash), with ← → buttons, instead of one long page.
 (function(){
- const TEMAS=[['se','SE','#f0915a'],['serestar','Ser / estar','#6aa8e0'],['porpara','Por / para','#6cc070'],['pasado','Pasado','#b597e0'],['subj','Subjuntivo','#e07a7a'],['pron','Lo / le','#e0b44a'],['gustar','Gustar','#5cc8d0'],['genero','Género','#f07aae'],['acentos','Acentos','#a7b4bf'],['vos','Tú / usted / vos','#8f9fe0'],['conectores','Conectores','#e0b44a'],['prep','Preposiciones','#6cc070'],['verbos','Verbos','#5cc8d0'],['falsos','Falsos amigos','#e07a7a'],['errores','Errores comunes','#f0915a'],['concordancia','Concordancia','#b597e0']];
+ const TEMAS=[['se','SE','#f0915a'],['serestar','Ser / estar','#6aa8e0'],['porpara','Por / para','#6cc070'],['pasado','Pasado','#b597e0'],['subj','Subjuntivo','#e07a7a'],['pron','Lo / le','#e0b44a'],['gustar','Gustar','#5cc8d0'],['genero','Género','#f07aae'],['acentos','Acentos','#a7b4bf'],['vos','Tú / usted / vos','#8f9fe0'],['conectores','Conectores','#e0b44a'],['prep','Preposiciones','#6cc070'],['verbos','Verbos','#5cc8d0'],['falsos','Falsos amigos','#e07a7a'],['errores','Errores comunes','#f0915a'],['concordancia','Concordancia','#b597e0'],['voseo','Voseo','#8f9fe0']];
  const GROUPS=[
   ['Inicio',[['index.html','📅','Hoy'],['index.html#howto-t','🎙️','Hablar'],['index.html#temas-t','📋','Temas para hablar'],['index.html#calma-t','💚','Antes de hablar']]],
   ['Gramática',[['gramatica.html','📖','Todas las reglas']].concat(TEMAS.map(([a,n,c],i)=>['gramatica.html#'+a,c,(i+1)+'. '+n]))],

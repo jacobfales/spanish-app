@@ -1,0 +1,98 @@
+{
+ "Che, ¿vos ___ mate? (tomar)": {
+  "tomas": "Es tú (sin tilde). Con vos: tomás.",
+  "tomáis": "Es vosotros (España). Con vos: tomás."
+ },
+ "¿Vos ___ inglés? (hablar)": {
+  "hablas": "Es tú. Con vos lleva tilde: hablás.",
+  "habláis": "Es vosotros (España), no vos."
+ },
+ "¿Dónde ___ vos? (vivir)": {
+  "vives": "Es tú. Con vos: vivís.",
+  "vivés": "Los verbos -ir terminan en -ís: vivís."
+ },
+ "¿Vos ___ ir al cine? (querer)": {
+  "quieres": "Es tú. Con vos la raíz no cambia: querés.",
+  "quierés": "Con vos no hay «ie»: querés."
+ },
+ "¿Vos ___ venir mañana? (poder)": {
+  "puedes": "Es tú. Con vos: podés.",
+  "puedés": "Con vos no hay «ue»: podés."
+ },
+ "Vos ___ muy buena onda. (ser)": {
+  "eres": "Es tú. Con vos: sos.",
+  "sois": "Es vosotros (España). Con vos: sos."
+ },
+ "¿Qué ___ vos este fin de semana? (hacer)": {
+  "haces": "Es tú. Con vos: hacés.",
+  "hacís": "Hacer es -er: hacés."
+ },
+ "¿Vos ___ dónde queda el banco? (saber)": {
+  "sabes": "Es tú. Con vos: sabés.",
+  "sabís": "Saber es -er: sabés."
+ },
+ "¿Vos ___ hambre? (tener)": {
+  "tienes": "Es tú. Con vos: tenés.",
+  "tienés": "Con vos no hay «ie»: tenés."
+ },
+ "¿Cómo te ___ vos? (llamarse)": {
+  "llamas": "Es tú. Con vos: te llamás.",
+  "llamáis": "Es vosotros (España)."
+ },
+ "¿Vos ___ a la fiesta mañana? (ir)": {
+  "vais": "Es vosotros (España). Con vos: vas.",
+  "vás": "Una sílaba: no lleva tilde. Vas."
+ },
+ "Mandato con vos: ¡___ acá! (venir)": {
+  "ven": "Es el mandato de tú. Con vos: vení.",
+  "vené": "Venir es -ir: vení."
+ },
+ "Mandato con vos: ¡___ la verdad! (decir)": {
+  "di": "Es el mandato de tú. Con vos: decí.",
+  "decé": "Decir es -ir: decí."
+ },
+ "Mandato con vos: ___ acá, por favor. (sentarse)": {
+  "siéntate": "Es tú. Con vos: sentate (sin «ie»).",
+  "sentáte": "Con el pronombre pegado, la tilde se va: sentate."
+ },
+ "Mandato con vos: ¡___ todo! (contar + me)": {
+  "cuéntame": "Es tú. Con vos: contame.",
+  "contáme": "Con el pronombre pegado, la tilde se va: contame."
+ },
+ "En Argentina: «Este regalo es para ___.»": {
+  "ti": "«Ti» es de tú. Con vos: para vos.",
+  "tú": "Después de «para» nunca va «tú». Con vos: para vos."
+ },
+ "En Argentina: «¿Puedo ir con ___?»": {
+  "contigo": "«Contigo» es de tú. Con vos: con vos.",
+  "ti": "«Con ti» no existe. Con vos: con vos."
+ },
+ "¿Vos me ___ ayer? (llamar, pasado)": {
+  "llamastes": "Mucha gente lo dice, pero lo correcto es «llamaste» (sin -s).",
+  "llamás": "Es presente. Ayer = pasado: llamaste."
+ },
+ "¿Vos ya limpiaste ___ cuarto?": {
+  "vuestro": "Es de vosotros (España). Con vos: tu.",
+  "su": "«Su» es de usted. Con vos: tu."
+ },
+ "Hablas de vos con un amigo: «___ llamo mañana.»": {
+  "Vos": "«Vos» es sujeto o va después de preposición. Objeto: te llamo.",
+  "Os": "«Os» es de vosotros (España)."
+ },
+ "Quiero que vos ___ temprano. (venir)": {
+  "venís": "Es indicativo. Después de «quiero que» va subjuntivo: vengas.",
+  "venir": "Hay «que» + otra persona: subjuntivo, vengas."
+ },
+ "¿Dónde se usa más el vos?": {
+  "México y España": "México usa tú (vos solo en Chiapas). España usa tú y vosotros.",
+  "Puerto Rico y Cuba": "El Caribe usa tú."
+ },
+ "«Vos» es lo mismo que...": {
+  "vosotros": "Suena parecido, pero vosotros es plural (España). Vos es una persona.",
+  "usted": "Usted es formal. Vos es informal, como tú."
+ },
+ "Un amigo argentino te dice: «¿Sos de acá?» Quiere decir...": {
+  "Are you tired?": "Tired = cansado. «Sos» es ser: are you.",
+  "Do you know this place?": "Eso sería «¿Conocés este lugar?»."
+ }
+}
