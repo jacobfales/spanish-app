@@ -238,5 +238,85 @@
   ],
   "a": "Are you from here?",
   "w": "Sos = eres. ¿Sos de acá? = ¿Eres de aquí?"
+ },
+ {
+  "s": "Mandato con vos: ¡___ la tarea! (hacer)",
+  "o": [
+   "hacé",
+   "haz",
+   "hací"
+  ],
+  "a": "hacé",
+  "w": "Quita la -r y pon tilde: hacer → hacé."
+ },
+ {
+  "s": "Mandato con vos: ¡___ a la tienda! (ir)",
+  "o": [
+   "andá",
+   "ve",
+   "í"
+  ],
+  "a": "andá",
+  "w": "Ir es el único raro: con vos se usa andar → andá."
+ },
+ {
+  "s": "Mandato con vos: ¡___ de aquí! (irse)",
+  "o": [
+   "andate",
+   "vete",
+   "andáte"
+  ],
+  "a": "andate",
+  "w": "Andá + te = andate. Un pronombre: la tilde se va."
+ },
+ {
+  "s": "Mandato negativo con vos: «No ___ eso.» (decir)",
+  "o": [
+   "digas",
+   "decí",
+   "decís"
+  ],
+  "a": "digas",
+  "w": "«No» + subjuntivo, igual que tú: no digas."
+ },
+ {
+  "s": "Mandato negativo con vos: «No ___ tarde.» (llegar)",
+  "o": [
+   "llegues",
+   "llegá",
+   "llegás"
+  ],
+  "a": "llegues",
+  "w": "«No» + subjuntivo: no llegues."
+ },
+ {
+  "s": "Mandato con vos, dos pronombres: ¡___! (decir + me + lo)",
+  "o": [
+   "decímelo",
+   "decimelo",
+   "dímelo"
+  ],
+  "a": "decímelo",
+  "w": "Con DOS pronombres la tilde vuelve: decímelo."
+ },
+ {
+  "s": "Mandato con vos: ¡___ a la mesa! (sentarse) — ¿Qué pasó con la tilde?",
+  "o": [
+   "sentate: un pronombre, la tilde se va",
+   "sentáte: siempre lleva tilde",
+   "siéntate: igual que tú"
+  ],
+  "a": "sentate: un pronombre, la tilde se va",
+  "w": "Un pronombre pegado → la tilde se va: sentate."
+ },
+ {
+  "s": "Mandato con vos: ¡___ temprano! (salir)",
+  "o": [
+   "salí",
+   "sal",
+   "salé"
+  ],
+  "a": "salí",
+  "w": "Salir es -ir: salí."
  }
 ]

@@ -94,5 +94,37 @@
  "Un amigo argentino te dice: «¿Sos de acá?» Quiere decir...": {
   "Are you tired?": "Tired = cansado. «Sos» es ser: are you.",
   "Do you know this place?": "Eso sería «¿Conocés este lugar?»."
+ },
+ "Mandato con vos: ¡___ la tarea! (hacer)": {
+  "haz": "Es el mandato de tú (raro). Vos es regular: hacé.",
+  "hací": "Hacer es -er: hacé."
+ },
+ "Mandato con vos: ¡___ a la tienda! (ir)": {
+  "ve": "Es el mandato de tú. Con vos: andá.",
+  "í": "No existe. Ir con vos es «andá»."
+ },
+ "Mandato con vos: ¡___ de aquí! (irse)": {
+  "vete": "Es tú. Con vos: andate.",
+  "andáte": "Con un pronombre pegado, la tilde se va: andate."
+ },
+ "Mandato negativo con vos: «No ___ eso.» (decir)": {
+  "decí": "Con «no» no va el mandato de vos. No + subjuntivo: no digas.",
+  "decís": "Es presente (vos decís). La orden negativa es «no digas»."
+ },
+ "Mandato negativo con vos: «No ___ tarde.» (llegar)": {
+  "llegá": "Con «no» no va el mandato de vos. No llegues.",
+  "llegás": "Es presente. La orden negativa es «no llegues»."
+ },
+ "Mandato con vos, dos pronombres: ¡___! (decir + me + lo)": {
+  "decimelo": "Con dos pronombres la tilde vuelve: decímelo.",
+  "dímelo": "Es tú. Con vos: decímelo."
+ },
+ "Mandato con vos: ¡___ a la mesa! (sentarse) — ¿Qué pasó con la tilde?": {
+  "sentáte: siempre lleva tilde": "La tilde se va cuando pegas UN pronombre: sentate.",
+  "siéntate: igual que tú": "Siéntate es tú. Vos: sentate."
+ },
+ "Mandato con vos: ¡___ temprano! (salir)": {
+  "sal": "Es el mandato de tú (raro). Vos es regular: salí.",
+  "salé": "Salir es -ir: salí."
  }
 }

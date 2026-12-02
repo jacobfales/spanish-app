@@ -97,5 +97,54 @@
     "w": "Poner → poné."
    }
   ]
+ },
+ {
+  "titulo": "C · Mandatos: sí, no y pronombres",
+  "instr": "Escriba la orden con vos. Siga el modelo.",
+  "modelo": "(venir, sí) → Vení. · (venir, no) → No vengas.",
+  "items": [
+   {
+    "c": "(hacer la tarea, sí)",
+    "a": [
+     "Hacé la tarea."
+    ],
+    "w": "Regla 1: hacer → hacé."
+   },
+   {
+    "c": "(hacer la tarea, no)",
+    "a": [
+     "No hagas la tarea."
+    ],
+    "w": "Regla 2: no + subjuntivo."
+   },
+   {
+    "c": "(ir a casa, sí)",
+    "a": [
+     "Andá a casa."
+    ],
+    "w": "El único raro: ir → andá."
+   },
+   {
+    "c": "(acordarse, sí)",
+    "a": [
+     "Acordate."
+    ],
+    "w": "Regla 3: un pronombre, sin tilde."
+   },
+   {
+    "c": "(decir + me + lo, sí)",
+    "a": [
+     "Decímelo."
+    ],
+    "w": "Dos pronombres: la tilde vuelve."
+   },
+   {
+    "c": "(salir tarde, no)",
+    "a": [
+     "No salgas tarde."
+    ],
+    "w": "No + subjuntivo: no salgas."
+   }
+  ]
  }
 ]
