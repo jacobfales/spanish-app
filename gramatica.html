@@ -310,6 +310,16 @@ section{scroll-margin-top:80px}
 .hoy a{font-weight:800;color:inherit}
 .hoy small{color:var(--muted)}
 .toc ol a.today{font-weight:800;text-decoration:underline}
+.cal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:16px;max-width:420px}
+.cal-top{display:flex;align-items:center;justify-content:space-between;font:800 16px var(--display)}
+.cal-nav{background:none;border:0;color:var(--muted);font:700 22px var(--body);min-width:44px;min-height:36px;cursor:pointer}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center;margin-top:6px}
+.cal-grid i{font:700 12px var(--body);font-style:normal;color:var(--muted)}
+.cal-grid .d{font:600 14px/32px var(--body);height:32px;border-radius:50%;color:var(--muted)}
+.cal-grid .d.on{background:var(--ok);color:var(--card);font-weight:800}
+.cal-grid .d.hoy{box-shadow:inset 0 0 0 2px var(--fg);color:var(--fg)}
+.cal-grid .d.on.hoy{color:var(--card)}
+.cal-sum{margin:8px 0 0;color:var(--muted);font-size:14px}
 </style>
 </head><body>
 <div class="app-bar"><a href="index.html">← Hablar</a><span>Reglas del Español</span></div>
@@ -317,6 +327,7 @@ section{scroll-margin-top:80px}
 <header>
   <h1>Reglas del Español</h1>
   <p>Toca un tema. Cada uno tiene la regla, un dibujo, <b>tus errores</b> y práctica.</p>
+  <div id="cal" class="cal" aria-label="Días que practiqué"></div>
   <p id="hoy" class="hoy"></p>
   <nav class="toc" aria-label="Temas">
   <ol><li><a href="#se"><span class="dot" style="--c:var(--se)"></span><span class="n">1</span>SE</a></li><li><a href="#serestar"><span class="dot" style="--c:var(--ser)"></span><span class="n">2</span>Ser / estar</a></li><li><a href="#porpara"><span class="dot" style="--c:var(--por)"></span><span class="n">3</span>Por / para</a></li><li><a href="#pasado"><span class="dot" style="--c:var(--pas)"></span><span class="n">4</span>Pasado</a></li><li><a href="#subj"><span class="dot" style="--c:var(--sub)"></span><span class="n">5</span>Subjuntivo</a></li><li><a href="#pron"><span class="dot" style="--c:var(--pro)"></span><span class="n">6</span>Lo / le</a></li><li><a href="#gustar"><span class="dot" style="--c:var(--gus)"></span><span class="n">7</span>Gustar</a></li><li><a href="#genero"><span class="dot" style="--c:var(--gen)"></span><span class="n">8</span>Género</a></li><li><a href="#acentos"><span class="dot" style="--c:var(--ace)"></span><span class="n">9</span>Acentos</a></li><li><a href="#vos"><span class="dot" style="--c:var(--ver)"></span><span class="n">10</span>Tú / usted / vos</a></li><li><a href="#conectores"><span class="dot" style="--c:var(--pro)"></span><span class="n">11</span>Conectores</a></li><li><a href="#prep"><span class="dot" style="--c:var(--por)"></span><span class="n">12</span>Preposiciones</a></li><li><a href="#verbos"><span class="dot" style="--c:var(--gus)"></span><span class="n">13</span>Verbos</a></li><li><a href="#falsos"><span class="dot" style="--c:var(--sub)"></span><span class="n">14</span>Falsos amigos</a></li><li><a href="#errores"><span class="dot" style="--c:var(--se)"></span><span class="n">15</span>Errores comunes</a></li></ol>
@@ -790,6 +801,7 @@ section{scroll-margin-top:80px}
 
 <script src="preguntas.js"></script>
 <script src="hoy.js"></script>
+<script src="dias.js"></script>
 <script src="reglas-page.js"></script>
 
 <script>

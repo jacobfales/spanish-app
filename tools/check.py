@@ -53,6 +53,10 @@ try:
 for(const qs of Object.values(window.PREGUNTAS))for(const q of qs)for(const o of q.o)if(o!==q.a&&!(window.PORQUE[q.s]||{})[o]){n++;console.log(q.s+" -> "+o)}'''], cwd=R, capture_output=True, text=True)
     need(miss.returncode == 0 and not miss.stdout.strip(), 'porque.js: wrong options with no "why": ' + (miss.stdout.strip().splitlines() or [miss.stderr.strip()])[0])
 except FileNotFoundError: pass
+# Practice calendar on top of Reglas (Jacob 12/1)
+need('id="cal"' in gram and 'dias.js' in gram, 'gramatica.html: practice calendar missing')
+need(txt('practica.html').count('DIAS.mark()') >= 2, 'practica.html: answering must mark the day')
+need(app.count('DIAS.mark()') >= 2, 'app.js: voice buttons must mark the day')
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:

@@ -60,6 +60,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--fg);outline-offset:
 <main id="app"></main>
 <script src="preguntas.js"></script>
 <script src="porque.js"></script>
+<script src="dias.js"></script>
 <script>
 (function(){
 const $=id=>document.getElementById(id), app=$('app');
@@ -131,7 +132,7 @@ function run(set, list){
         [...opts.children].forEach(c=>{c.disabled=true;if(c.textContent===q.a)c.classList.add('right')});
         const ok=o===q.a; if(!ok)b.classList.add('wrong');
         const miss=store.get(K).filter(s=>s!==q.s); if(!ok)miss.push(q.s); store.set(K,miss);
-        if(ok)right++; i++; score();
+        if(ok)right++; i++; score(); DIAS.mark();
         const fb=el('div','fb '+(ok?'ok':'no'));
         const no=!ok&&((q.x&&q.x[o])||(window.PORQUE&&PORQUE[q.s]&&PORQUE[q.s][o]));
         if(no){const tu=el('p','tu');tu.append(el('b',null,'Tú: «'+o+'». '),document.createTextNode(no));fb.append(tu)}
@@ -154,7 +155,7 @@ function run(set, list){
       const exact=q.a.some(a=>norm(a)===norm(v)), near=!exact&&q.a.some(a=>bare(a)===bare(v));
       const ok=exact||(near&&!/^l-ace/.test(set.id));
       const miss=store.get(K).filter(s=>s!==q.c); if(!ok)miss.push(q.c); store.set(K,miss);
-      if(ok)right++; i++; score();
+      if(ok)right++; i++; score(); DIAS.mark();
       const fb=el('div','fb '+(ok?'ok':'no'));
       fb.append(el('b',null,exact?'¡Correcto! ':near?'Casi: revisa las tildes. ':'Respuesta: '),document.createTextNode((exact?'':'«'+q.a[0]+'» ')+(q.w||'')));
       const next=el('button','btn',i<qs.length?'Siguiente →':'Ver resultado');next.type='button';next.onclick=show;

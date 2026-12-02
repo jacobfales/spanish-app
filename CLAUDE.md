@@ -50,6 +50,10 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Typed answers beat multiple choice. Mix rules in one session. Missed items come back later (spacing).
 - Use his own mistakes as practice. Keep sessions about 10 minutes.
 
+## Practice calendar (Jacob 12/1)
+- Month calendar at the top of Reglas (`dias.js`, `id="cal"`). Green day = he answered a quiz or tapped a voice button that day.
+- Saved on the phone only (localStorage `dias-practica`). Dec 1 is seeded as practiced.
+
 ## Why you're wrong (Jacob 12/1)
 - A wrong tap shows "Tú: «X». …" (why HIS pick is wrong) above the right answer.
 - Reasons live in `qbank/porque_<topic>.json` → `node tools/build_porque.js` makes `porque.js`. New quiz questions need reasons too, or check.py fails.
