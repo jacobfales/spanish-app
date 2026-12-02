@@ -64,6 +64,9 @@ need("DIAS.mark('h')" in app, 'app.js: starting a voice session must check off H
 need(all(s in txt('dias.js') for s in ['🗣️ Hablar', '📘 Gramática', '🃏 Anki', 'anki_days.json']), 'dias.js: the 3 daily checks (Hablar, Gramática, Anki) missing')
 need('DIAS.topic()' in txt('hoy.js'), 'hoy.js: grammar topic must go in order (from dias.js), not by date')
 need('sync_anki_days.py' in txt('tools/auto_sync.sh'), 'auto_sync.sh: must refresh anki_days.json')
+# Apple-style menu (Jacob 12/1): sidebar on wide screens, tab bar on the phone, Reglas one topic at a time
+for f in ['index.html', 'gramatica.html', 'practica.html']: need('nav.js' in txt(f), f'{f}: app menu (nav.js) missing')
+need('body.one' in txt('nav.js') and 'pager' in txt('nav.js'), 'nav.js: Reglas must show one topic at a time with ← → buttons')
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:

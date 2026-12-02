@@ -575,4 +575,6 @@ footer {
 .cal-hoy li.si{color:var(--muted)}
 .cal-hoy a{font-weight:800;color:inherit}
 .cal-hoy small{color:var(--muted)}
-.cal-grid .d.on.hoy{color:var(--ink)}
+.cal-grid .d.td{box-shadow:inset 0 0 0 2px var(--fg);color:var(--fg)}
+.cal-grid .d.on.td{color:var(--ink)}
+.cal-sum{margin:8px 0 0;color:var(--muted);font-size:14px}

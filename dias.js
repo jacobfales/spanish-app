@@ -30,7 +30,7 @@
    const first=new Date(y,m,1), pad=(first.getDay()+6)%7, days=new Date(y,m+1,0).getDate(); let full=0,h='';
    for(let i=0;i<pad;i++)h+='<span></span>';
    for(let d=1;d<=days;d++){const k=key(new Date(y,m,d)), g=got(k), all=g.h&&g.g&&g.a; if(all)full++;
-    h+='<span class="d'+(all?' on':'')+(k===hoy?' hoy':'')+'"><b>'+d+'</b><i class="dots">'+['h','g','a'].map(x=>'<u class="'+(g[x]?'si':'')+'"></u>').join('')+'</i></span>'}
+    h+='<span class="d'+(all?' on':'')+(k===hoy?' td':'')+'"><b>'+d+'</b><i class="dots">'+['h','g','a'].map(x=>'<u class="'+(g[x]?'si':'')+'"></u>').join('')+'</i></span>'}
    const t=got(hoy), row=(ok,txt)=>'<li class="'+(ok?'si':'')+'">'+(ok?'✅':'⬜')+' '+txt+'</li>';
    box.innerHTML='<b class="cal-h">Hoy</b><ul class="cal-hoy">'
     +row(t.h,'🗣️ Hablar')
