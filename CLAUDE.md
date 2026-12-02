@@ -59,6 +59,11 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Grammar goes IN ORDER, one topic a day (1 → 15 → 1). It moves to the next topic only after he finishes one. A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
 - Hablar and Gramática are saved on the phone only (localStorage `dias-log`).
 
+## Daily text (Jacob 12/1)
+- launchd `com.jacobfales.spanish-text` runs `~/Code/spanish-text/daily_text.py` every 15 min. It texts Jacob ONCE a day, 9 AM to 9 PM: the 3 checks + the app link.
+- Runs 12/2/2026 to 2/1/2027 only (2 months). Repo copy: `tools/daily_text.py`. After an edit, copy it to ~/Code/spanish-text.
+- Log: `~/Library/Logs/spanish-text.log`. Days already texted: `~/Library/Logs/spanish-text.json`.
+
 ## Why you're wrong (Jacob 12/1)
 - A wrong tap shows "Tú: «X». …" (why HIS pick is wrong) above the right answer.
 - Reasons live in `qbank/porque_<topic>.json` → `node tools/build_porque.js` makes `porque.js`. New quiz questions need reasons too, or check.py fails.

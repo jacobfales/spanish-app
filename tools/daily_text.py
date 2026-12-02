@@ -2,7 +2,7 @@
 """Daily Spanish text to Jacob (Jacob 12/1/26: "something to me every day, like the workout text").
 launchd com.jacobfales.spanish-text runs this every 15 min. It texts ONCE a day, 9 AM to 9 PM,
 the 3 daily checks + the app link. Runs for 2 months only: stops after END (Jacob 12/1/26).
-It runs from the robot's copy (~/Code/spanish-app-sync), because launchd can't read ~/Documents.
+Live copy: ~/Code/spanish-text/daily_text.py (launchd can't read ~/Documents). Copy it there after edits.
 Usage: daily_text.py [--dry-run]"""
 import json, subprocess, sys, datetime as dt
 from pathlib import Path
