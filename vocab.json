@@ -4,7 +4,7 @@
 "en": "exactly like that / that's it (Mexico)",
 "top": "Natural",
 "tema": "Jerga mexicana",
-"ej": "¡Exacto, así mero!"
+"ej": "¡Exacto, así mero!    🔑 mero = 'just exactly', so así mero = just like that"
 },
 {
 "es": "cuates",
@@ -24,7 +24,7 @@
 "en": "yes / yeah / for sure (Mexican slang)",
 "top": "Natural",
 "tema": "Jerga mexicana",
-"ej": "¿Vamos? ¡Simón!"
+"ej": "¿Vamos? ¡Simón!    🔑 'Simón says' YES"
 },
 {
 "es": "¡órale!",
@@ -269,7 +269,8 @@
 "es": "conjeturar",
 "en": "to conjecture / guess",
 "top": "Natural",
-"tema": "Escuela y trabajo"
+"tema": "Escuela y trabajo",
+"ej": "Solo podemos conjeturar qué pasó.    🔑 CONJECTURE + -ar"
 },
 {
 "es": "viñetas",
@@ -691,13 +692,15 @@
 "es": "juzgado",
 "en": "courthouse / the judge's court",
 "top": "Legal",
-"tema": "La corte y el juicio"
+"tema": "La corte y el juicio",
+"ej": "Tengo que ir al juzgado el lunes.    🔑 juzgar = to judge, so juzgado = the judging place"
 },
 {
 "es": "juzgado de lo civil",
 "en": "civil court",
 "top": "Legal",
-"tema": "La corte y el juicio"
+"tema": "La corte y el juicio",
+"ej": "La demanda se presentó en el juzgado de lo civil.    🔑 juzgar = to judge, so juzgado = the place you get judged"
 },
 {
 "es": "la audiencia",
@@ -745,7 +748,8 @@
 "es": "el jurado dicta sentencia",
 "en": "the jury hands down a verdict",
 "top": "Legal",
-"tema": "La corte y el juicio"
+"tema": "La corte y el juicio",
+"ej": "Mañana el jurado dicta sentencia.    🔑 jurado = JURY, dicta = DICTATES the SENTENCE"
 },
 {
 "es": "la apelación",
@@ -770,7 +774,8 @@
 "es": "calabozo",
 "en": "dungeon",
 "top": "Legal",
-"tema": "Crimen y cárcel"
+"tema": "Crimen y cárcel",
+"ej": "Lo encerraron en el calabozo.    🔑 English slang 'calaboose' (jail) comes from this word"
 },
 {
 "es": "ir preso / la cárcel",
@@ -794,7 +799,8 @@
 "es": "testaferro",
 "en": "front man / straw man",
 "top": "Legal",
-"tema": "Crimen y cárcel"
+"tema": "Crimen y cárcel",
+"ej": "Usó a su primo como testaferro.    🔑 testa (head) + ferro: a fake 'head' put in front of the real boss"
 },
 {
 "es": "la fianza",
@@ -814,7 +820,7 @@
 "en": "thugs / bullies / hired goons",
 "top": "Legal",
 "tema": "Crimen y cárcel",
-"ej": "singular: matón"
+"ej": "singular: matón     Mandaron a unos matones.    🔑 matar = to kill, so matón = a thug"
 },
 {
 "es": "Permanecerá bajo custodia.",
@@ -850,7 +856,8 @@
 "es": "planificación patrimonial",
 "en": "estate planning",
 "top": "Legal",
-"tema": "Herencias y testamentos"
+"tema": "Herencias y testamentos",
+"ej": "Contraté a un abogado para la planificación patrimonial.    🔑 patrimonio = everything you own (patrimony), plan it = estate planning"
 },
 {
 "es": "costos de sucesión",
@@ -862,7 +869,8 @@
 "es": "evitar la tutela",
 "en": "to avoid guardianship / conservatorship",
 "top": "Legal",
-"tema": "Herencias y testamentos"
+"tema": "Herencias y testamentos",
+"ej": "Un buen plan ayuda a evitar la tutela.    🔑 evitar = avoid (in-EVITable); tutela = TUTOR-ship, someone runs your life"
 },
 {
 "es": "la sucesión",
@@ -874,7 +882,8 @@
 "es": "pólizas de seguro",
 "en": "insurance policies",
 "top": "Legal",
-"tema": "Herencias y testamentos"
+"tema": "Herencias y testamentos",
+"ej": "Revisa tus pólizas de seguro.    🔑 póliza = POLICY, seguro = SECURE = insurance"
 },
 {
 "es": "soporte vital",
@@ -934,7 +943,8 @@
 "es": "desglosar",
 "en": "to break down / itemize",
 "top": "Legal",
-"tema": "Contratos y dinero"
+"tema": "Contratos y dinero",
+"ej": "¿Me puedes desglosar la factura?    🔑 des + GLOSS: explain the total line by line"
 },
 {
 "es": "hay una tarifa",
@@ -958,7 +968,8 @@
 "es": "exenciones fiscales",
 "en": "tax exemptions",
 "top": "Legal",
-"tema": "Contratos y dinero"
+"tema": "Contratos y dinero",
+"ej": "La empresa recibió exenciones fiscales.    🔑 exención = EXEMPTION, fiscal = tax (like 'fiscal year')"
 },
 {
 "es": "inversionista en la bolsa",
@@ -982,7 +993,20 @@
 "es": "arancel",
 "en": "tariff",
 "top": "Legal",
-"tema": "Contratos y dinero"
+"tema": "Contratos y dinero",
+"ej": "Subieron el arancel a los autos importados.    🔑 a RANCH-el selling cows abroad pays a tariff"
+},
+{
+"es": "La sucesión puede tomar mucho tiempo.",
+"en": "La sucesión puede tardar mucho tiempo. (\"take time\" = tardar/durar, no tomar)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.",
+"en": "…poniendo tus bienes en un fideicomiso en vida. (con \"tú\" va \"tus\")",
+"top": "Correcciones",
+"tema": "Mis correcciones"
 },
 {
 "es": "am... am... (filler while thinking)",
@@ -1021,20 +1045,8 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "La sucesión puede tomar mucho tiempo.",
-"en": "La sucesión puede tardar mucho tiempo. (\"take time\" = tardar/durar, no tomar)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "Me estás pidiendo a explicar / de explicar / para explicar",
 "en": "Me pide explicar · Me pide que explique. Pedir takes NO a/de/para. Pedir = ask FOR (do something) · preguntar = ask a question.",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.",
-"en": "…poniendo tus bienes en un fideicomiso en vida. (con \"tú\" va \"tus\")",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
