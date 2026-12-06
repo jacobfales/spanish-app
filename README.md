@@ -8,7 +8,7 @@ python3 -m http.server 8000
 
 Abre `http://localhost:8000`. Para instalarla en iPhone, sirve estos archivos por **HTTPS**, abre la página en Safari y elige **Compartir → Añadir a pantalla de inicio → Abrir como app web**. En Mac, abre la página en Safari y elige **Archivo → Añadir al Dock**. El modo de instalación depende de la versión del sistema. No basta con abrir `index.html` desde Archivos: los service workers requieren HTTPS (o localhost para pruebas).
 
-Una primera visita con conexión guarda todos los archivos necesarios. Después la app funciona sin conexión. No envía datos ni hace solicitudes a terceros; el enlace del chat solo se abre al pulsarlo. El temporizador guarda su estado localmente y calcula el tiempo transcurrido al volver. El sistema puede silenciar el sonido y la vibración en segundo plano; Safari de iPhone no admite `navigator.vibrate`.
+Una primera visita con conexión guarda todos los archivos necesarios. Después la app funciona sin conexión. No envía datos ni hace solicitudes a terceros; el enlace del chat solo se abre al pulsarlo. No hay temporizador: Claude avisa cuando se acaba el tiempo.
 
 ## Actualizar vocabulario
 

@@ -29,6 +29,10 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - New topics go in the `F` object in app.js. They show up in the list automatically.
 - Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
 
+## Time (Jacob 12/6/26: "I can't keep track of the timer")
+- NO timer in the app. Claude keeps the time and says «Se acabó el tiempo» by itself. `TIME` in app.js goes in EVERY prompt: full session, car, and each step.
+- The prayer is the one exception: it ends with «amén», not the clock.
+
 ## App menu (Jacob 12/1): "like an Apple app"
 - `nav.js` on every page. Wide screen = left sidebar (Inicio / Gramática / Práctica / Vocabulario). Phone = bottom tab bar (Hoy, Reglas, Práctica, Vocab).
 - Reglas shows ONE section at a time from the #hash, with ← Anterior / Siguiente → buttons. No hash = title, menu and "Todas las reglas".
