@@ -9,14 +9,16 @@ def need(cond, msg):
 def txt(f): return (R / f).read_text(encoding='utf-8')
 
 app, idx, gram, sw = txt('app.js'), txt('index.html'), txt('gramatica.html'), txt('sw.js')
-# Corrections at the end: top 5, guess first, bullets, never read rules aloud, save to Anki
-for s, why in [('SOLO mis 5 errores MÁS IMPORTANTES', 'corrections = only top 5'),
-               ('Nunca más de 5', 'never more than 5'),
-               ('«Dijiste: …»', 'shows the piece of his sentence'),
-               ('«¿Cómo se dice bien?»', 'asks him to guess first'),
-               ('Déjame adivinar', 'waits for his guess'),
+# Corrections (Jacob 12/6): 3 at the end of each section, he finds the mistake, then the lesson explains it. Checklist.
+for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end of each section'),
+               ('Nunca más de 3', 'never more than 3'),
+               ('¿Los puedes encontrar?', 'asks him to find them'),
+               ('Dime SOLO mi frase', 'gives only his sentence, no answer'),
+               ('☐ Error 1', 'checklist form'),
                ('• Mejor:', 'answer in bullets (Mejor)'),
+               ('• Lección:', 'names the grammar lesson'),
                ('• Por qué:', 'answer in bullets (Por qué)'),
+               ('const LESSONS', 'explains with the grammar lessons'),
                ('No me leas estas reglas', 'never reads rules aloud'),
                ('anki_add_cards', 'saves to Anki'),
                ('SI YO TE PIDO UNA CORRECCIÓN, DÁMELA. SIEMPRE.', 'REGLA #1: when he asks for a correction, give it'),

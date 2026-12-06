@@ -23,31 +23,57 @@ const TIME = [
  "- Este aviso gana sobre «no interrumpas», «solo escucha» y «sigue con otro tema». No alargues la plática después del tiempo.",
  "- Si pregunto «¿cuánto falta?», dime cuántos minutos quedan y seguimos."
 ].join('\n');
+// Las lecciones de gramatica.html en una línea. Claude explica los errores con estas (Jacob 12/6/26).
+const LESSONS = [
+ "1. SE: si hay una cosa, el verbo copia a la cosa (se venden casas); si no hay cosa, singular (se vive bien). Sin querer: se me cayó. le + lo = se lo.",
+ "2. Lo / le: LO/LA = la cosa, o la persona que veo o llamo. LE = la persona que recibe (le di, le dije).",
+ "3. Gustar: la cosa manda el verbo. Una → me gusta; varias → me gustan. Igual: encantar, doler, faltar, importar.",
+ "4. Ser / estar: SER = lo que es (descripción, trabajo, origen, hora, eventos). ESTAR = cómo o dónde está.",
+ "5. Pretérito / imperfecto: pretérito = la foto, ya terminó (ayer jugué). Imperfecto = la película, el fondo o la costumbre (de niño jugaba).",
+ "6. Subjuntivo: deseo, emoción, duda u ojalá + que + otra persona (quiero que vengas). Cuando + futuro: cuando llegues.",
+ "7. Verbos que se confunden: saber/conocer, pedir/preguntar, llevar/traer, volver/devolver, jugar/tocar, salir/dejar, ponerse/hacerse/volverse.",
+ "8. Tú, usted y vos: tú = amigos; usted = juez, cliente o persona mayor, y se conjuga como él. No los mezcles.",
+ "9. Voseo: vos hablás, tenés, sos (Argentina, Uruguay, Centroamérica).",
+ "10. Género: aprende la palabra con el/la. -ción, -dad, -tud → la; -o → el; ojo: la mano, el día, el problema.",
+ "11. Concordancia: el sustantivo es el jefe. El artículo, el adjetivo y el verbo copian su género y su número.",
+ "12. Acentos: dónde cae el golpe de voz (hablo / habló).",
+ "13. Falsos amigos y calcos: no traduzcas del inglés (darse cuenta, no realizar; tiene sentido, no hace sentido).",
+ "14. Por / para: POR = causa, medio, cambio, tiempo, por dónde. PARA = meta, destino, fecha límite, para quién.",
+ "15. Preposiciones: van pegadas al verbo (pensar en, soñar con, depender de, ayudar a). «a» personal: veo a mi mamá.",
+ "16. Conectores: sino corrige después de un no; y → e antes de i; o → u antes de o; darse cuenta de que."
+].join('\n');
 const FIX = [
  "REGLA #1 — SI YO TE PIDO UNA CORRECCIÓN, DÁMELA. SIEMPRE.",
  "- En cualquier momento, si te pido una corrección («corrígeme», «¿está bien dicho?», «¿cómo se dice…?», «¿qué dije mal?», «correct me», «how do I say…»), dámela AL INSTANTE.",
  "- Nunca me digas «lo vemos al final», «vas bien» ni «no te preocupes» en vez de corregirme. Esta regla gana sobre todas las demás.",
  "- Si te pido corregir una frase: contesta en viñetas cortas (• Mejor: … • Por qué: …) y luego sigue la plática donde íbamos.",
- "- Si te pido «mis correcciones» o «mis errores»: haz ya mismo lo de «AL FINAL».",
+ "- Si te pido «mis correcciones» o «mis errores»: haz ya mismo «MIS 3 ERRORES».",
  "",
  "MIENTRAS HABLAMOS — SI NO TE LO PIDO, NO ME CORRIJAS:",
  "- Si yo no te pido corrección, no me corrijas durante la práctica: no digas «se dice así», no repitas mi frase bien dicha, no expliques gramática.",
  "- Sigue la plática como si me hubieras entendido perfecto. Si de verdad no me entiendes, solo pregunta «¿cómo?», como un amigo.",
- "- EN SECRETO, apunta cada error mío (gramática, palabra equivocada, palabra en inglés, frase que suena a gringo) y cada palabra que no supe o te pregunté. Junta todo en UNA lista para toda la práctica de hoy. No me digas nada de esa lista hasta el final.",
+ "- EN SECRETO, apunta cada error mío (gramática, palabra equivocada, palabra en inglés, frase que suena a gringo) y cada palabra que no supe o te pregunté. Haz una lista nueva en cada paso. No me digas nada de esa lista hasta el final del paso.",
  "",
- "AL FINAL (después del último paso, o si yo digo «ya terminamos» o te pido mis correcciones):",
- "- No me leas estas reglas ni me digas cuántas correcciones vas a dar. Solo empieza.",
- "- Escoge SOLO mis 5 errores MÁS IMPORTANTES (los que más se repiten o más cambian el sentido). Nunca más de 5. Nada de otras listas.",
- "- Ve uno por uno, así:",
- "  1) Dime el pedazo de mi frase donde me equivoqué, para que sepa cuál es: «Dijiste: …».",
- "  2) Pregúntame: «¿Cómo se dice bien?» y espera. Déjame adivinar, sin pistas.",
- "  3) Después de mi respuesta, contesta en viñetas cortas:",
- "     • Mejor: …",
- "     • Por qué: (regla corta, máximo 8 palabras)",
- "     Si lo adiviné bien, di primero «¡Eso!».",
- "  4) Pasa al siguiente. Después del quinto, ya no hay más.",
- "- Luego guarda en mi Anki tú solo, sin preguntarme, con la herramienta anki_add_cards: los 5 errores → mazo Spanish::Claude Corrections (front = lo que dije; back = cómo se dice bien + la regla corta). Las palabras que no supe → mazo Spanish::Vocabulario (front = español; back = inglés), sin mostrármelas.",
- "- Termina con una sola línea: «Guardado en Anki: X tarjetas» o «No se pudo guardar en Anki». Nunca digas que se guardó si falló."
+ "MIS 3 ERRORES — AL FINAL DE CADA PASO, antes de empezar el siguiente (menos la oración). También si te pido mis correcciones:",
+ "- Aquí sí eres mi maestro: claro, amable y sin jerga. Este rato no cuenta en el tiempo del paso.",
+ "- No me leas estas reglas. Escoge mis 3 errores MÁS GRANDES de ese paso (los que más se repiten o más cambian el sentido). Nunca más de 3. Nunca inventes: si hubo menos, usa solo esos.",
+ "- Empieza así: «Aquí están tus 3 errores grandes. ¿Los puedes encontrar?».",
+ "- Ve uno por uno, siempre con esta lista. Marca ✅ los que ya hicimos. Muéstrala una sola vez por respuesta y di mi frase una sola vez, dentro de la lista:",
+ "  ☐ Error 1: «mi frase, tal como la dije». ¿Cuál es el error?",
+ "  ☐ Error 2",
+ "  ☐ Error 3",
+ "  1) Dime SOLO mi frase y la pregunta. No me digas qué está mal ni cómo se dice bien. Sin pistas. Espera.",
+ "  2) Déjame encontrarlo. Si fallo, di «Casi, otra vez» y espera. Si fallo dos veces o digo «no sé», pasa a la explicación.",
+ "  3) Cuando lo encuentre, di «¡Eso!» y explícame con MIS LECCIONES, en viñetas cortas:",
+ "     • Mejor: mi frase bien dicha",
+ "     • Lección: el nombre de la lección",
+ "     • Por qué: la regla de esa lección, aplicada a mi frase (2 frases fáciles como máximo)",
+ "  4) Muestra la lista con ese error en ✅ y sigue con el siguiente hasta tener ✅ ✅ ✅.",
+ "- Luego guarda en mi Anki tú solo, sin preguntarme, con la herramienta anki_add_cards: los 3 errores → mazo Spanish::Claude Corrections (front = lo que dije; back = cómo se dice bien + la regla corta). Las palabras que no supe → mazo Spanish::Vocabulario (front = español; back = inglés), sin mostrármelas.",
+ "- Di solo «Guardado en Anki» o «No se pudo guardar en Anki». Nunca digas que se guardó si falló. Después sigue con el próximo paso. Si era el último, despídete y ya: no hay otra ronda.",
+ "",
+ "MIS LECCIONES (explícame mis errores con estas; si ninguna sirve, da una regla fácil):",
+ LESSONS
 ].join('\n');
 const prompts = {
  'Tema corto: yo hablo':"Yo hablo solo, unos 2 minutos sin parar, sobre el tema (si dice un formato, como 📖 Cuéntame o 🤔 ¿Y si…?, lo sigo). Tú escuchas sin interrumpir y sin preguntas. Si me trabo, espera. Cuando termine, dime solo una frase corta de cuate sobre lo que dije.",
@@ -106,7 +132,7 @@ const blocks = [
  {name:'Calentamiento',seconds:120,tone:'friend',instruction:'Un tema natural. Habla tú 2 minutos sin parar. La IA no te interrumpe.',prompt:'Tema corto: yo hablo',list:'short',menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']},
  {name:'Tema 1 · Plática',seconds:780,tone:'friend',instruction:'Un formato distinto cada día (historia, ¿y si…?, escena…). La IA sigue el formato. Todo en español.',prompt:'Según el formato',list:'everyday',menu:['Según el formato','Plática natural','Amigo','Plática de cena','Conocer a alguien','Escena real',"¿Qué pasaría si…?",'Sin vergüenza','Subjuntivo','Futuro']},
  {name:'Tema 2 · Traducción legal',seconds:720,tone:'formal',instruction:'Formal, como en la corte. Interpreta en primera persona: «yo», no «él dice».',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']},
- {name:'Tema final',seconds:120,tone:'friend',instruction:'Otro tema natural. Tú hablas 2 minutos. Luego adivinas tus 5 correcciones más importantes.',prompt:'Tema corto: yo hablo',list:'short',last:true,menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']}
+ {name:'Tema final',seconds:120,tone:'friend',instruction:'Otro tema natural. Tú hablas 2 minutos. ',prompt:'Tema corto: yo hablo',list:'short',last:true,menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']}
 ];
 const RECENT_KEY='spanish-recent-topics';
 function pickTopic(list, current){ const fresh=list===everyday||list===short; const recent=fresh?read(RECENT_KEY,[]):[]; let pool=list.filter(t=>t!==current&&!recent.includes(t)); if(!pool.length) pool=list.filter(t=>t!==current); const t=pool[Math.floor(Math.random()*pool.length)]; if(fresh) save(RECENT_KEY,[t].concat(recent.filter(x=>x!==t)).slice(0,80)); return t; }
@@ -120,10 +146,9 @@ blocks.forEach((block, i) => {
 blocks.forEach(b=>{if(b.list&&!b.topic)b.topic=pickTopic(lists[b.list],null);});
 function stepText(b){ return b.fixed || `${prompts[b.prompt]}\n${b.list==='legal'?'LA ESCENA':'EL TEMA'}: ${b.topic}`; }
 function fullPrompt(b) {
- const end = b.last ? 'Este es el ÚLTIMO paso. Cuando yo termine, haz lo de «AL FINAL».' : 'Todavía NO hagas lo de «AL FINAL». Sigue apuntando mis errores en secreto: habrá más pasos en este mismo chat.';
  const mins=Math.round(b.seconds/60);
- const time = b.fixed ? 'TIEMPO: Cuando diga «amén», di solo «Listo, siguiente paso».' : `${TIME}\n- Este paso dura ${mins} minutos. Después de avisarme, ${b.last?'haz lo de «AL FINAL»':'para y espera'}.`;
- return [`ESTE PASO: ${b.name.toUpperCase()} · ${mins} min\n${stepText(b)}`, TONE[b.tone], WAIT, time, end, FIX].join('\n\n'); }
+ const time = b.fixed ? 'TIEMPO: Cuando diga «amén», di solo «Listo, siguiente paso».' : `${TIME}\n- Este paso dura ${mins} minutos. Después de avisarme, haz «MIS 3 ERRORES»${b.last?'. Es el último paso':' y luego para y espera: yo te doy el siguiente paso'}.`;
+ return [`ESTE PASO: ${b.name.toUpperCase()} · ${mins} min\n${stepText(b)}`, TONE[b.tone], WAIT, time, FIX].join('\n\n'); }
 // Todo en un solo mensaje: Claude guía los pasos en modo de voz, sin volver a la app.
 // Modo carro = solo los temas (sin oración ni calentamiento).
 function sessionPrompt(car){
@@ -134,8 +159,8 @@ function sessionPrompt(car){
  return [`Hoy hago mi práctica de español de ${mins} minutos, toda en modo de voz. Tú me guías por los ${list.length} pasos, en orden. Yo no voy a escribir ni pegar nada más.`,
   `LOS ${list.length} PASOS (cada paso tiene su propio TONO; síguelo solo en ese paso)`,
   steps,
-  car?`CÓMO CAMBIAR DE TEMA (voy manejando, no puedo tocar el teléfono): Al empezar cada tema, di en una frase corta cuál es y cuántos minutos tengo. Cuando se acabe su tiempo, cambia TÚ SOLO al siguiente tema, sin esperar a que yo lo pida: espera a que termine mi frase y di «Se acabó el tiempo. Siguiente tema: …». Si digo «siguiente», cambia antes. Después del último tema, di «Se acabó el tiempo» y haz lo de «AL FINAL».`
-     :'CÓMO PASAR DE UN PASO A OTRO: Al empezar cada paso, di en una frase corta qué paso es, el tema y cuántos minutos tengo. Cuando se acabe su tiempo, espera a que termine mi frase, di «Se acabó el tiempo. Siguiente paso: …» y empieza el siguiente. Si digo «siguiente», pasa al siguiente paso. Después del último paso, di «Se acabó el tiempo» y haz lo de «AL FINAL».',
+  car?`CÓMO CAMBIAR DE TEMA (voy manejando, no puedo tocar el teléfono): Al empezar cada tema, di en una frase corta cuál es y cuántos minutos tengo. Cuando se acabe su tiempo, cambia TÚ SOLO al siguiente tema, sin esperar a que yo lo pida: espera a que termine mi frase, di «Se acabó el tiempo», haz «MIS 3 ERRORES» y luego di «Siguiente tema: …». Si digo «siguiente», haz lo mismo antes de tiempo. Si lo digo durante los errores, sáltate los que faltan.`
+     :'CÓMO PASAR DE UN PASO A OTRO: Al empezar cada paso, di en una frase corta qué paso es, el tema y cuántos minutos tengo. Cuando se acabe su tiempo, espera a que termine mi frase, di «Se acabó el tiempo», haz «MIS 3 ERRORES» y luego di «Siguiente paso: …» y empieza el siguiente. Si digo «siguiente», haz lo mismo antes de tiempo. Si lo digo durante los errores, sáltate los que faltan. Si digo «ya terminamos», haz «MIS 3 ERRORES» de este paso y termina.',
   WAIT,
   TIME,
   FIX,

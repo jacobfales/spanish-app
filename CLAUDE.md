@@ -14,17 +14,17 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Corrections (`FIX` in app.js), Jacob 11/30
 - **REGLA #1 (top of FIX): whenever he ASKS for a correction ("corrígeme", "¿está bien dicho?", "¿cómo se dice…?"), Claude gives it RIGHT AWAY. It never says "we'll do it at the end." This beats every other rule.**
-- ONLY his 5 biggest mistakes. Never more than 5. No other lists (no new-words list, no legal list).
-- One at a time: say the piece of his sentence ("Dijiste: …"), ask "¿Cómo se dice bien?", WAIT for his guess, no hints.
-- After his guess, answer in short bullets: "Mejor: …" and "Por qué: …" (rule in 8 words or fewer). Say "¡Eso!" if he got it right.
-- Never read the rules out loud. Never say "only 5" or "keep it to five." Just do it.
-- Starts after the last step, when he says "ya terminamos", or when he asks for his corrections.
-- Save the 5 to Anki with `anki_add_cards` (deck `Spanish::Claude Corrections`). New words go to `Spanish::Vocabulario` without being shown. Never claim it saved if it failed.
+- **Changed by Jacob 12/6: 3 errors at the END OF EACH SECTION** (not 5 at the very end). Never more than 3, never invented, no other lists. Not after the prayer.
+- Opens with "Aquí están tus 3 errores grandes. ¿Los puedes encontrar?" Checklist form (☐ → ✅), one at a time.
+- Claude gives ONLY his sentence. He finds the mistake himself, no hints. One retry, then it explains.
+- After he finds it: short bullets "Mejor", "Lección", "Por qué", using the app's grammar lessons (`LESSONS` in app.js = one line per topic of gramatica.html; keep them in step).
+- Never read the rules out loud.
+- After each section's 3, save them to Anki with `anki_add_cards` (deck `Spanish::Claude Corrections`). New words go to `Spanish::Vocabulario` without being shown. Never claim it saved if it failed.
 - If he does NOT ask, never correct him DURING practice.
 
 ## Home page (index.html)
 - Blue button "🎙️ Empezar en voz" = the full session in one paste.
-- "🚗 Modo carro" button = ONLY the 2 long temas (Tema 1 Plática + Tema 2 Legal). No Oración, no Calentamiento, no Tema final (Jacob 11/30). Claude switches topics BY ITSELF when each tema's time is up (he is driving). Corrections come after Tema 2. Keep it one simple button.
+- "🚗 Modo carro" button = ONLY the 2 long temas (Tema 1 Plática + Tema 2 Legal). No Oración, no Calentamiento, no Tema final (Jacob 11/30). Claude switches topics BY ITSELF when each tema's time is up (he is driving). 3 errors after each tema. Keep it one simple button.
 - "📋 Todos los temas" = every topic grouped by format. Tapping one sets Tema 1; legal topics set Tema 2.
 - New topics go in the `F` object in app.js. They show up in the list automatically.
 - Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
