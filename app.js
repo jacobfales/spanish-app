@@ -31,7 +31,7 @@ const LESSONS = [
  "4. Ser / estar: SER = lo que es (descripción, trabajo, origen, hora, eventos). ESTAR = cómo o dónde está.",
  "5. Pretérito / imperfecto: pretérito = la foto, ya terminó (ayer jugué). Imperfecto = la película, el fondo o la costumbre (de niño jugaba).",
  "6. Subjuntivo: deseo, emoción, duda u ojalá + que + otra persona (quiero que vengas). Cuando + futuro: cuando llegues.",
- "7. Verbos que se confunden: saber/conocer, pedir/preguntar, llevar/traer, volver/devolver, jugar/tocar, salir/dejar, ponerse/hacerse/volverse.",
+ "7. Verbos que se confunden: ir (to go) / irse (to leave: me fui, vámonos), saber/conocer, pedir/preguntar, llevar/traer, volver/devolver, jugar/tocar, salir/dejar, ponerse/hacerse/volverse.",
  "8. Tú, usted y vos: tú = amigos; usted = juez, cliente o persona mayor, y se conjuga como él. No los mezcles.",
  "9. Voseo: vos hablás, tenés, sos (Argentina, Uruguay, Centroamérica).",
  "10. Género: aprende la palabra con el/la. -ción, -dad, -tud → la; -o → el; ojo: la mano, el día, el problema.",
