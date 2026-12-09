@@ -21,6 +21,7 @@ for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end 
                ('const LESSONS', 'explains with the grammar lessons'),
                ('No me leas estas reglas', 'never reads rules aloud'),
                ('anki_add_cards', 'saves to Anki'),
+               ('Anki Inbox - ', 'saves through Google Drive when voice has no Anki tool'),
                ('SI YO TE PIDO UNA CORRECCIÓN, DÁMELA. SIEMPRE.', 'REGLA #1: when he asks for a correction, give it'),
                ('dámela AL INSTANTE', 'correction given right away when asked'),
                ('Esta regla gana sobre todas las demás', 'asking for a correction beats every other rule'),

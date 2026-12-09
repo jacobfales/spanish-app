@@ -53,6 +53,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## Anki from the phone
 - Claude's Anki connector uses the permanent address `https://anki-jacob.tail227099.ts.net/<secret>/mcp`. That is Tailscale Funnel on port 443 from a 2nd node (launchd `com.jacobfales.anki-ts`) → `~/.claude/mcp/anki/http.js`.
 - It must stay on port 443. claude.ai can't reach other ports.
+- Voice backup (12/8/26): phone voice chat often can't see custom connectors like Anki (Claude bug anthropics/claude-ai-mcp#1368), but it can use Google Drive. So the prompt tells it to make a Drive file "Anki Inbox - <date>" with `ERROR: x = y` / `PALABRA: x = y` lines. `~/.claude/mcp/anki/inbox_watch.py` (launchd `com.jacobfales.anki-inbox`, every 2 min) adds them to Anki, then trashes the file.
 - Never go back to cloudflared quick tunnels. Their URL changed about twice a day and broke the phone connector.
 
 ## Practice design (research 11/30: `~/Documents/Research/2026-11-30-spanish-grammar-practice.md`)
