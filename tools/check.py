@@ -12,6 +12,8 @@ app, idx, gram, sw = txt('app.js'), txt('index.html'), txt('gramatica.html'), tx
 # Corrections (Jacob 12/6): 3 at the end of each section, he finds the mistake, then the lesson explains it. Checklist.
 for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end of each section'),
                ('Nunca más de 3', 'never more than 3'),
+               ('Solo errores graves', 'only bad errors count'),
+               ('SOLO esos errores graves, ninguno más', 'Anki gets only those errors'),
                ('¿Los puedes encontrar?', 'asks him to find them'),
                ('Dime SOLO mi frase', 'gives only his sentence, no answer'),
                ('☐ Error 1', 'checklist form'),

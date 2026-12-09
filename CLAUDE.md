@@ -19,6 +19,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Claude gives ONLY his sentence. He finds the mistake himself, no hints. One retry, then it explains.
 - After he finds it: short bullets "Mejor", "Lección", "Por qué", using the app's grammar lessons (`LESSONS` in app.js = one line per topic of gramatica.html; keep them in step).
 - Never read the rules out loud.
+- **Jacob 12/8: Anki gets ONLY those errors, and only if they were pretty bad** (change the meaning, sound very wrong, or keep repeating). Max 3 per section. None bad = save none.
 - After each section's 3, save them to Anki with `anki_add_cards` (deck `Spanish::Claude Corrections`). New words go to `Spanish::Vocabulario` without being shown. Never claim it saved if it failed.
 - If he does NOT ask, never correct him DURING practice.
 
