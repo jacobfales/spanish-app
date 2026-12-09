@@ -67,6 +67,13 @@
 "ej": "Me cancelaron el viaje. ¡Qué gacho!"
 },
 {
+"es": "ahorita",
+"en": "right now / in a little bit (Mexico: often means 'later, eventually')",
+"top": "Natural",
+"tema": "Jerga mexicana",
+"ej": "Ahorita voy, déjame terminar esto."
+},
+{
 "es": "dale / de acuerdo",
 "en": "okay",
 "top": "Natural",
@@ -460,6 +467,20 @@
 "top": "Natural",
 "tema": "Hablar y platicar",
 "ej": "Ahora sabes con quién te metes."
+},
+{
+"es": "Que te vaya bien.",
+"en": "Take care / hope it goes well (common goodbye)",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "Bueno, me voy. Que te vaya bien."
+},
+{
+"es": "¡Que te vaya chido!",
+"en": "Have a good one! (Mexican slang, friends only)",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "Nos vemos, güey, ¡que te vaya chido!"
 },
 {
 "es": "Carlomagno",
