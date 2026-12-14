@@ -175,6 +175,12 @@
 "tema": "Salud y cuerpo"
 },
 {
+"es": "La ley HIPAA no permite compartir información médica.",
+"en": "HIPAA law doesn't allow sharing medical information.",
+"top": "Natural",
+"tema": "Salud y cuerpo"
+},
+{
 "es": "calcetín",
 "en": "sock",
 "top": "Natural",
@@ -504,6 +510,20 @@
 "ej": "Nos vemos, güey, ¡que te vaya chido!"
 },
 {
+"es": "Noto algo",
+"en": "I notice something",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "Noto algo raro en su voz."
+},
+{
+"es": "¿Qué notaste?",
+"en": "What did you notice?",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "¿Qué notaste en la llamada?"
+},
+{
 "es": "Carlomagno",
 "en": "Charlemagne",
 "top": "Natural",
@@ -657,6 +677,48 @@
 "top": "Natural",
 "tema": "Lugares y cosas",
 "ej": "La Bufadora, cerca de Ensenada, sopla agua del mar muy alto."
+},
+{
+"es": "los anuncios",
+"en": "ads",
+"top": "Natural",
+"tema": "Dinero y estafas",
+"ej": "Vi muchos anuncios en Instagram."
+},
+{
+"es": "Me estafaron",
+"en": "I got scammed",
+"top": "Natural",
+"tema": "Dinero y estafas",
+"ej": "Me estafaron en Facebook Marketplace."
+},
+{
+"es": "No me engañes",
+"en": "Don't trick me / don't lie to me",
+"top": "Natural",
+"tema": "Dinero y estafas",
+"ej": "No me engañes, dime la verdad."
+},
+{
+"es": "No me estafes",
+"en": "Don't scam me (money)",
+"top": "Natural",
+"tema": "Dinero y estafas",
+"ej": "No me estafes, sé que ese precio es falso."
+},
+{
+"es": "Quedé atrapado",
+"en": "I got stuck / trapped (physically)",
+"top": "Natural",
+"tema": "Dinero y estafas",
+"ej": "Quedé atrapado en el elevador."
+},
+{
+"es": "Caí en una estafa",
+"en": "I fell for a scam",
+"top": "Natural",
+"tema": "Dinero y estafas",
+"ej": "Caí en una estafa por un anuncio."
 },
 {
 "es": "el abogado / la abogada",
@@ -1117,6 +1179,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "Quería, atraparon en un scam",
+"en": "Me estafaron. (scam = estafa; atrapar = physically trap)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "vas a tener... le explicaré... sus padres (mixing tú and usted)",
 "en": "Pick one. Client = usted: usted va a tener... le explico... sus padres. Friend = tú: vas a tener... te explico... tus padres.",
 "top": "Correcciones",
@@ -1155,6 +1223,12 @@
 {
 "es": "¿Qué hablas de?",
 "en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué noto? (to ask what someone noticed)",
+"en": "¿Qué notaste? (noto = I notice, now)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
