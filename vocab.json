@@ -1209,6 +1209,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "¿Que qualification me didi?",
+"en": "¿Qué calificación me darías? (darías = conditional of dar, \"would give\")",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "¿Quién se lo diste a?",
 "en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
 "top": "Correcciones",
@@ -1235,6 +1241,12 @@
 {
 "es": "¿Qué noto? (to ask what someone noticed)",
 "en": "¿Qué notaste? (noto = I notice, now)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué tal mi papel?",
+"en": "¿Qué tal mi trabajo? (papel = sheet of paper, not a school paper)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
