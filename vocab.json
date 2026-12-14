@@ -317,6 +317,20 @@
 "ej": "No se puede reducir a la fonología."
 },
 {
+"es": "el artefacto",
+"en": "artifact (also: a page/app Claude makes)",
+"top": "Natural",
+"tema": "Escuela y trabajo",
+"ej": "Claude me hizo un artefacto: una prueba de práctica."
+},
+{
+"es": "la prueba de práctica",
+"en": "practice test",
+"top": "Natural",
+"tema": "Escuela y trabajo",
+"ej": "(también: el examen de práctica)"
+},
+{
 "es": "la redacción",
 "en": "the writing / wording (how a text is written)",
 "top": "Natural",
