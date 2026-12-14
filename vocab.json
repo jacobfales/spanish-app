@@ -1037,6 +1037,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "El costo de el caso.",
+"en": "El costo del caso. (de + el = del, always)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "El Estado decide quién va hereda sus bienes.",
 "en": "El Estado decide quién va a heredar tus bienes. (ir + a + infinitivo)",
 "top": "Correcciones",
@@ -1045,6 +1051,12 @@
 {
 "es": "el salud de sus padres",
 "en": "LA salud de sus padres. (salud is feminine)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "El trabajo consiste de tres partes.",
+"en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -1073,6 +1085,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "Pedí un hispanohablante de Colombia.",
+"en": "Le pedí ayuda a un hispanohablante de Colombia. (personal \"a\" before a person)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.",
 "en": "…poniendo tus bienes en un fideicomiso en vida. (con \"tú\" va \"tus\")",
 "top": "Correcciones",
@@ -1087,6 +1105,18 @@
 {
 "es": "vas a ver a mí",
 "en": "me vas a ver / vas a venir a verme. (pronoun goes before the verb or on the end: verme)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Dónde eres de?",
+"en": "¿De dónde eres? (preposition goes first, never at the end)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Quién vas con?",
+"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
