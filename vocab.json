@@ -1067,6 +1067,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "La persona que trabajo con.",
+"en": "La persona con la que trabajo. (\"the person I work with\": never end with a preposition)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "La planificación patrimonial protege su familia.",
 "en": "La planificación patrimonial protege a tu familia. (\"a\" personal + tu)",
 "top": "Correcciones",
@@ -1115,8 +1121,26 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "¿Quién se lo diste a?",
+"en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "¿Quién vas con?",
 "en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué es para?",
+"en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué hablas de?",
+"en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
