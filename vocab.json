@@ -344,6 +344,13 @@
 "ej": "El lenguaje legal es difícil por la mala redacción."
 },
 {
+"es": "si lo son",
+"en": "if they are",
+"top": "Natural",
+"tema": "Escuela y trabajo",
+"ej": "Quiero saber si las oraciones son más claras; si lo son, voy a usarlas."
+},
+{
 "es": "atónito",
 "en": "stunned, speechless",
 "top": "Natural",
@@ -1137,6 +1144,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "Es como si quieran otro idioma para separarse unos de otros",
+"en": "Es como si crearan otro idioma para separarse unos de otros • \"como si\" (as if) + crearan, never present (quieran/creen) • separarse unos de otros = separate from each other",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "Estaba hablando a otro chat.",
 "en": "Estaba hablando con otro chat. (hablar con alguien)",
 "top": "Correcciones",
@@ -1169,6 +1182,12 @@
 {
 "es": "Me estás pidiendo a explicar / de explicar / para explicar",
 "en": "Me pide explicar · Me pide que explique. Pedir takes NO a/de/para. Pedir = ask FOR (do something) · preguntar = ask a question.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Otro ejemplo que hablamos de en clase / de qué hablamos",
+"en": "Otro ejemplo del que hablamos en clase • the \"de\" goes BEFORE \"que\": del que = that we talked about • no accent on que here (not a question)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
