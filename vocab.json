@@ -101,6 +101,13 @@
 "ej": "Te mandé el documento, échale un vistazo."
 },
 {
+"es": "wachín (Argentina)",
+"en": "street kid / kid (slang, a bit rude)",
+"top": "Natural",
+"tema": "Jerga mexicana",
+"ej": "\"Che, wachín.\""
+},
+{
 "es": "me duele el cuerpo",
 "en": "my body aches / I ache all over",
 "top": "Natural",
@@ -1115,92 +1122,8 @@
 "ej": "Subieron el arancel a los autos importados.    🔑 a RANCH-el selling cows abroad pays a tariff"
 },
 {
-"es": "am... am... (filler while thinking)",
-"en": "este... / eh... / o sea... / pues... ('am' sounds English)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "cuidar estas cosas para sí mismos",
-"en": "encargarse de estas cosas por sí mismos. (por sí mismos = on their own; para sí = for their own benefit)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "El costo de el caso.",
-"en": "El costo del caso. (de + el = del, always)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "El Estado decide quién va hereda sus bienes.",
-"en": "El Estado decide quién va a heredar tus bienes. (ir + a + infinitivo)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "el salud de sus padres",
-"en": "LA salud de sus padres. (salud is feminine)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "El trabajo consiste de tres partes.",
-"en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Es como si quieran otro idioma para separarse unos de otros",
-"en": "Es como si crearan otro idioma para separarse unos de otros • \"como si\" (as if) + crearan, never present (quieran/creen) • separarse unos de otros = separate from each other",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Estaba hablando a otro chat.",
-"en": "Estaba hablando con otro chat. (hablar con alguien)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "La persona que trabajo con.",
-"en": "La persona con la que trabajo. (\"the person I work with\": never end with a preposition)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "La planificación patrimonial protege su familia.",
-"en": "La planificación patrimonial protege a tu familia. (\"a\" personal + tu)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "La sucesión puede tomar mucho tiempo.",
 "en": "La sucesión puede tardar mucho tiempo. (\"take time\" = tardar/durar, no tomar)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "la versión mejor",
-"en": "la mejor versión (mejor goes before the noun)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Me estás pidiendo a explicar / de explicar / para explicar",
-"en": "Me pide explicar · Me pide que explique. Pedir takes NO a/de/para. Pedir = ask FOR (do something) · preguntar = ask a question.",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Otro ejemplo que hablamos de en clase / de qué hablamos",
-"en": "Otro ejemplo del que hablamos en clase • the \"de\" goes BEFORE \"que\": del que = that we talked about • no accent on que here (not a question)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Pedí un hispanohablante de Colombia.",
-"en": "Le pedí ayuda a un hispanohablante de Colombia. (personal \"a\" before a person)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -1211,32 +1134,8 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "Quería, atraparon en un scam",
-"en": "Me estafaron. (scam = estafa; atrapar = physically trap)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "vas a tener... le explicaré... sus padres (mixing tú and usted)",
-"en": "Pick one. Client = usted: usted va a tener... le explico... sus padres. Friend = tú: vas a tener... te explico... tus padres.",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "vas a ver a mí",
-"en": "me vas a ver / vas a venir a verme. (pronoun goes before the verb or on the end: verme)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "¿Dónde eres de?",
 "en": "¿De dónde eres? (preposition goes first, never at the end)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Que qualification me didi?",
-"en": "¿Qué calificación me darías? (darías = conditional of dar, \"would give\")",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -1265,20 +1164,170 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "¿Qué noto? (to ask what someone noticed)",
-"en": "¿Qué notaste? (noto = I notice, now)",
+"es": "La persona que trabajo con.",
+"en": "La persona con la que trabajo. (\"the person I work with\": never end with a preposition)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "¿Qué tal mi papel?",
-"en": "¿Qué tal mi trabajo? (papel = sheet of paper, not a school paper)",
+"es": "No tengo algo con que pueda tomar",
+"en": "No tengo con quién tomarlo • con quién = with whom • más corto y natural",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Otro ejemplo que hablamos de en clase / de qué hablamos",
+"en": "Otro ejemplo del que hablamos en clase • the \"de\" goes BEFORE \"que\": del que = that we talked about • no accent on que here (not a question)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "cuidar estas cosas para sí mismos",
+"en": "encargarse de estas cosas por sí mismos. (por sí mismos = on their own; para sí = for their own benefit)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "El costo de el caso.",
+"en": "El costo del caso. (de + el = del, always)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "El trabajo consiste de tres partes.",
+"en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Estaba hablando a otro chat.",
+"en": "Estaba hablando con otro chat. (hablar con alguien)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Me estás pidiendo a explicar / de explicar / para explicar",
+"en": "Me pide explicar · Me pide que explique. Pedir takes NO a/de/para. Pedir = ask FOR (do something) · preguntar = ask a question.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Aprendí sobre, en la historia de Roma de César.",
+"en": "Aprendí sobre la historia romana. (una sola preposición)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "en esa manera",
+"en": "de esa manera (con 'manera' va 'de')",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "la mejor manera para explicar",
+"en": "la mejor manera de explicar (manera de + infinitivo)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "me di cuenta que dormir poco afecta la memoria",
+"en": "me di cuenta de que... (darse cuenta siempre lleva \"de\")",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Él no fue la primera persona de cruzar el Rubicón.",
+"en": "Él no fue la primera persona en cruzar el Rubicón. (el primero/último + en + infinitivo)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Es fanática para mis sobrinos",
+"en": "Es fanática de mis sobrinos • fanática DE algo • = she's a fan of",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Estaba grabando mi celular",
+"en": "Estaba grabando con mi celular • Falta \"con\" (with) • Sin \"con\" = grabando el celular mismo",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "No me noté que había un viento",
+"en": "No me di cuenta de que hacía viento • to notice = darse cuenta de • Clima: hace viento, no \"hay un viento\"",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "vivir con vidas plenas y felices",
+"en": "vivir vidas plenas y felices (vivir + vida, sin \"con\")",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
 "es": "eso es lo que pasó a Dinamarca",
 "en": "eso es lo que LE pasó a Dinamarca (pasar a alguien lleva 'le')",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "La planificación patrimonial protege su familia.",
+"en": "La planificación patrimonial protege a tu familia. (\"a\" personal + tu)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Mi madre se le olvidó",
+"en": "A mi madre se le olvidó • Falta la \"a\" antes de la persona • a + persona + se le + verbo",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Pedí un hispanohablante de Colombia.",
+"en": "Le pedí ayuda a un hispanohablante de Colombia. (personal \"a\" before a person)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "vas a ver a mí",
+"en": "me vas a ver / vas a venir a verme. (pronoun goes before the verb or on the end: verme)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Como encontró para mí muchísimas cosas",
+"en": "Porque me encontró muchísimas cosas • Usa \"me\", no \"para mí\" • porque = because (\"como\" va al inicio)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Ella se le olvidó",
+"en": "A ella se le olvidó • Falta la \"a\": a ella se le • a + persona + se le + verbo",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Fue hacerle investigación a mi ensayo",
+"en": "Fue hacer la investigación para mi ensayo • Sin \"le\" • para = for (my essay)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Pegó a mi sobrino",
+"en": "Le pegó a mi sobrino • Pegar a alguien lleva \"le\" • le pegó = he/she hit him",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Roma le venció a los cartagineses",
+"en": "Roma venció a los cartagineses • Sin \"le\": vencer es directo • Roma los venció",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "el salud de sus padres",
+"en": "LA salud de sus padres. (salud is feminine)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -1307,140 +1356,14 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "Aprendí sobre, en la historia de Roma de César.",
-"en": "Aprendí sobre la historia romana. (una sola preposición)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "el mandamiento fue no coman del fruto",
-"en": "el mandamiento fue no COMER del fruto (después de 'fue' va infinitivo)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "en esa manera",
-"en": "de esa manera (con 'manera' va 'de')",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "me di cuenta que dormir poco afecta la memoria",
-"en": "me di cuenta de que... (darse cuenta siempre lleva \"de\")",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Él no fue la primera persona de cruzar el Rubicón.",
-"en": "Él no fue la primera persona en cruzar el Rubicón. (el primero/último + en + infinitivo)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Bueno, agregue eso. (a un amigo)",
-"en": "Bueno, agrégalo. (tú, no usted, con amigos)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "con viñetas simple",
 "en": "con viñetas simples (el adjetivo concuerda en número)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "la mejor manera para explicar",
-"en": "la mejor manera de explicar (manera de + infinitivo)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "terminó la República de Romano",
-"en": "puso fin a la República romana (romano es adjetivo y va después)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Puedes sumar la vida de Sila para mí?",
-"en": "¿Puedes resumir la vida de Sila? (sumar = add numbers; resumir = summarize)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Ellos van a la iglesia mucho.",
-"en": "Ellos van mucho a la iglesia. (mucho va justo después del verbo)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "En invierno es muy frío.",
-"en": "En invierno hace mucho frío. (clima = hacer)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Hace mucho que he usado eso.",
-"en": "Hace mucho que no uso eso. (hace mucho que + no + presente = it's been a long time since)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "Todas las personas quedan abiertos durante todo el día.",
 "en": "Todas las personas se mantienen activas (o despiertas) todo el día. (personas es femenino; abierto es para cosas)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Él no fue el primer persona",
-"en": "Él no fue la primera persona (persona es femenino)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "En el colegio, en BYU...",
-"en": "En la universidad, en BYU... (colegio = escuela, no college)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "me lo susurrió",
-"en": "me lo susurró (pasado de \"susurrar\")",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "mi papá es muy excitado",
-"en": "mi papá está muy emocionado (\"excitado\" es falso amigo; con emociones se usa \"estar\")",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "No me gusta levantar tan tarde.",
-"en": "No me gusta levantarme tan tarde. (levantarse = get up; levantar = lift something)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "vivir con vidas plenas y felices",
-"en": "vivir vidas plenas y felices (vivir + vida, sin \"con\")",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "complementar (to compliment)",
-"en": "hacerle un cumplido (\"complementar\" = to complement)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "el recibo (the check)",
-"en": "la cuenta (\"recibo\" = receipt)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "te recomiendo que tratas nuestra helado",
-"en": "te recomiendo que pruebes nuestro helado (\"probar\" = to try food; después de \"recomiendo que\" va subjuntivo; \"helado\" es masculino)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -1457,62 +1380,68 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "Él no fue el primer persona",
+"en": "Él no fue la primera persona (persona es femenino)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "am... am... (filler while thinking)",
+"en": "este... / eh... / o sea... / pues... ('am' sounds English)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Quería, atraparon en un scam",
+"en": "Me estafaron. (scam = estafa; atrapar = physically trap)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Puedes sumar la vida de Sila para mí?",
+"en": "¿Puedes resumir la vida de Sila? (sumar = add numbers; resumir = summarize)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué tal mi papel?",
+"en": "¿Qué tal mi trabajo? (papel = sheet of paper, not a school paper)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "complementar (to compliment)",
+"en": "hacerle un cumplido (\"complementar\" = to complement)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "el recibo (the check)",
+"en": "la cuenta (\"recibo\" = receipt)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "En el colegio, en BYU...",
+"en": "En la universidad, en BYU... (colegio = escuela, no college)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "mi papá es muy excitado",
+"en": "mi papá está muy emocionado (\"excitado\" es falso amigo; con emociones se usa \"estar\")",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "te recomiendo que tratas nuestra helado",
+"en": "te recomiendo que pruebes nuestro helado (\"probar\" = to try food; después de \"recomiendo que\" va subjuntivo; \"helado\" es masculino)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "el cuento (the check)",
 "en": "la cuenta (\"cuento\" = story)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Ella se le olvidó",
-"en": "A ella se le olvidó • Falta la \"a\": a ella se le • a + persona + se le + verbo",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "llevo mucha vergüenza",
-"en": "me da mucha vergüenza (\"llevar\" no se usa así)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Mi madre se le olvidó",
-"en": "A mi madre se le olvidó • Falta la \"a\" antes de la persona • a + persona + se le + verbo",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Y se me olvidé",
-"en": "Y se me olvidó • \"Olvidó\" va con la cosa olvidada, no con \"yo\" • se me olvidó = I forgot",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Como encontró para mí muchísimas cosas",
-"en": "Porque me encontró muchísimas cosas • Usa \"me\", no \"para mí\" • porque = because (\"como\" va al inicio)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Es fanática para mis sobrinos",
-"en": "Es fanática de mis sobrinos • fanática DE algo • = she's a fan of",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Fue hacerle investigación a mi ensayo",
-"en": "Fue hacer la investigación para mi ensayo • Sin \"le\" • para = for (my essay)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Pegó a mi sobrino",
-"en": "Le pegó a mi sobrino • Pegar a alguien lleva \"le\" • le pegó = he/she hit him",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Roma le venció a los cartagineses",
-"en": "Roma venció a los cartagineses • Sin \"le\": vencer es directo • Roma los venció",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -1523,20 +1452,98 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "Estaba grabando mi celular",
-"en": "Estaba grabando con mi celular • Falta \"con\" (with) • Sin \"con\" = grabando el celular mismo",
+"es": "llevo mucha vergüenza",
+"en": "me da mucha vergüenza (\"llevar\" no se usa así)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "No me noté que había un viento",
-"en": "No me di cuenta de que hacía viento • to notice = darse cuenta de • Clima: hace viento, no \"hay un viento\"",
+"es": "El Estado decide quién va hereda sus bienes.",
+"en": "El Estado decide quién va a heredar tus bienes. (ir + a + infinitivo)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "No tengo algo con que pueda tomar",
-"en": "No tengo con quién tomarlo • con quién = with whom • más corto y natural",
+"es": "el mandamiento fue no coman del fruto",
+"en": "el mandamiento fue no COMER del fruto (después de 'fue' va infinitivo)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Es como si quieran otro idioma para separarse unos de otros",
+"en": "Es como si crearan otro idioma para separarse unos de otros • \"como si\" (as if) + crearan, never present (quieran/creen) • separarse unos de otros = separate from each other",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Que qualification me didi?",
+"en": "¿Qué calificación me darías? (darías = conditional of dar, \"would give\")",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué noto? (to ask what someone noticed)",
+"en": "¿Qué notaste? (noto = I notice, now)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "En invierno es muy frío.",
+"en": "En invierno hace mucho frío. (clima = hacer)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Hace mucho que he usado eso.",
+"en": "Hace mucho que no uso eso. (hace mucho que + no + presente = it's been a long time since)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "me lo susurrió",
+"en": "me lo susurró (pasado de \"susurrar\")",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "No me gusta levantar tan tarde.",
+"en": "No me gusta levantarme tan tarde. (levantarse = get up; levantar = lift something)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Y se me olvidé",
+"en": "Y se me olvidó • \"Olvidó\" va con la cosa olvidada, no con \"yo\" • se me olvidó = I forgot",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Ellos van a la iglesia mucho.",
+"en": "Ellos van mucho a la iglesia. (mucho va justo después del verbo)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "la versión mejor",
+"en": "la mejor versión (mejor goes before the noun)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "terminó la República de Romano",
+"en": "puso fin a la República romana (romano es adjetivo y va después)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Bueno, agregue eso. (a un amigo)",
+"en": "Bueno, agrégalo. (tú, no usted, con amigos)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "vas a tener... le explicaré... sus padres (mixing tú and usted)",
+"en": "Pick one. Client = usted: usted va a tener... le explico... sus padres. Friend = tú: vas a tener... te explico... tus padres.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 }
