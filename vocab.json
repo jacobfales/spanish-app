@@ -182,8 +182,21 @@
 "tema": "Salud y cuerpo"
 },
 {
+"es": "hormigueo",
+"en": "tingling, pins and needles",
+"top": "Natural",
+"tema": "Salud y cuerpo",
+"ej": "Siento hormigueo en las manos."
+},
+{
 "es": "La ley HIPAA no permite compartir información médica.",
 "en": "HIPAA law doesn't allow sharing medical information.",
+"top": "Natural",
+"tema": "Salud y cuerpo"
+},
+{
+"es": "press de banca",
+"en": "bench press",
 "top": "Natural",
 "tema": "Salud y cuerpo"
 },
@@ -1580,6 +1593,24 @@
 {
 "es": "225 libras en el bench press fue un peso imposible de levantar",
 "en": "...era un peso imposible de levantar. Descripción de fondo = imperfecto.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Lo dejé en mi cuello (la barra, sin querer)",
+"en": "Se me cayó en el cuello. Algo que pasa sin querer = se me + verbo.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Me siento hormigueo en mi cuello",
+"en": "Siento hormigueo en el cuello. Sentir algo en el cuerpo = sin \"me\"; partes del cuerpo con \"el\".",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Sí, pero estabas aquí en México (hablando de ahora, los dos)",
+"en": "Pero estamos aquí. Ahora + los dos = \"estamos\", presente.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
