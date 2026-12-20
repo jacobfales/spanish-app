@@ -1188,12 +1188,6 @@
 "ej": "Subieron el arancel a los autos importados.    🔑 a RANCH-el selling cows abroad pays a tariff"
 },
 {
-"es": "Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.",
-"en": "…poniendo tus bienes en un fideicomiso en vida. (con \"tú\" va \"tus\")",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "¿Dónde eres de?",
 "en": "¿De dónde eres? (preposition goes first, never at the end)",
 "top": "Correcciones",
@@ -1584,6 +1578,18 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "225 libras en el bench press fue un peso imposible de levantar",
+"en": "...era un peso imposible de levantar. Descripción de fondo = imperfecto.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Algo que creer imposible?",
+"en": "¿Algo que creía imposible? Conjuga el verbo; lo que pensabas antes = imperfecto.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "Ellos van a la iglesia mucho.",
 "en": "Ellos van mucho a la iglesia. (mucho va justo después del verbo)",
 "top": "Correcciones",
@@ -1604,6 +1610,12 @@
 {
 "es": "Bueno, agregue eso. (a un amigo)",
 "en": "Bueno, agrégalo. (tú, no usted, con amigos)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.",
+"en": "…poniendo tus bienes en un fideicomiso en vida. (con \"tú\" va \"tus\")",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
