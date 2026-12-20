@@ -742,6 +742,72 @@
 "ej": "Caí en una estafa por un anuncio."
 },
 {
+"es": "Por favor, bendice a nuestros amigos y ayúdanos.",
+"en": "Please bless our friends and help us.",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Querido Dios",
+"en": "Dear God",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Querido Padre Celestial",
+"en": "Dear Heavenly Father",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Te damos gracias por nuestra familia y por este día.",
+"en": "We thank you for our family and for this day.",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Te pedimos que bendigas a nuestros amigos.",
+"en": "We ask you to bless our friends.",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Ayúdanos a…",
+"en": "Help us to…",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "En el nombre de Jesucristo, amén.",
+"en": "In the name of Jesus Christ, amen.",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Por favor, bendice a nuestros amigos",
+"en": "Please bless our friends",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Te damos gracias por…",
+"en": "We thank you for…",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "Te pedimos que bendigas a…",
+"en": "We ask you to bless…",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
+"es": "En el nombre de Jesucristo, amén",
+"en": "In the name of Jesus Christ, amen",
+"top": "Natural",
+"tema": "Nuevas (sin tema)"
+},
+{
 "es": "el abogado / la abogada",
 "en": "lawyer",
 "top": "Legal",
@@ -1122,12 +1188,6 @@
 "ej": "Subieron el arancel a los autos importados.    🔑 a RANCH-el selling cows abroad pays a tariff"
 },
 {
-"es": "La sucesión puede tomar mucho tiempo.",
-"en": "La sucesión puede tardar mucho tiempo. (\"take time\" = tardar/durar, no tomar)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "Puedes evitar la sucesión poniendo sus cosas en un fideicomiso.",
 "en": "…poniendo tus bienes en un fideicomiso en vida. (con \"tú\" va \"tus\")",
 "top": "Correcciones",
@@ -1388,6 +1448,12 @@
 {
 "es": "am... am... (filler while thinking)",
 "en": "este... / eh... / o sea... / pues... ('am' sounds English)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "La sucesión puede tomar mucho tiempo.",
+"en": "La sucesión puede tardar mucho tiempo. (\"take time\" = tardar/durar, no tomar)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
