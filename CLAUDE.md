@@ -51,7 +51,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Sonar más mexicano (gramatica.html#mexicano, Jacob 12/21/26)
 - He asked for the 3 best tips to sound more Mexican, NOT pronunciation, plus how to say "side note". Opens from one row on Hoy (under Hablar sin vergüenza) and the Hoja de repaso. Not a tab, not a daily topic.
-- 3 habits (thinking words, soft asking, whole phrases) + «Side note». Same row format as the lessons (`.rg`). Never add a slang list or accent tips.
+- 3 habits (thinking words, soft asking, whole phrases) + «Side note». Same row format as the lessons (`.rg`). Never add a slang list.
+- Later the same day he asked for the accent too, simple ("los gringos hablan en la garganta"): last part, 5 rows (tongue, r, vowels, p/t/k, s). The advice is FORWARD in the mouth, not in the throat.
 - Research: `~/Documents/Research/2026-12-21-sound-more-mexican.md`.
 
 ## Vocabulary and corrections sync (HARD RULE, 11/30)
