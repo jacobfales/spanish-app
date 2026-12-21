@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="look.css">
 <script src="app.js" defer></script>
 <script src="dias.js" defer></script>
+<script src="mover.js" defer></script>
 <script src="nav.js" defer></script>
 </head>
 <body class="home">
@@ -55,6 +56,16 @@
 </ul>
 </div></details>
 <a class="fold" href="gramatica.html#verguenza"><h2>Hablar sin vergüenza</h2></a>
+<details class="fold" id="mover"><summary><h2>Mover mis días</h2><span class="meta">Ícono nuevo</span></summary><div class="in">
+<ol class="steps-how">
+<li><span class="sh"><b>App vieja:</b> toca Copiar.</span></li>
+<li><span class="sh"><b>App nueva:</b> toca Pegar.</span></li>
+</ol>
+<button type="button" id="mover-c" class="copy go">Copiar mis días</button>
+<button type="button" id="mover-p" class="copy">Pegar mis días</button>
+<textarea id="mover-t" hidden rows="3" aria-label="Mis días" style="width:100%;margin-top:12px;font-size:16px"></textarea>
+<p id="mover-s" role="status"></p>
+</div></details>
 <footer>Habla despacio. Tómate tu tiempo. Sigue mañana.</footer>
 <noscript>Activa JavaScript para usar los textos y la referencia.</noscript>
 </main>

@@ -85,6 +85,10 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Grammar goes IN ORDER, one topic a day (1 → 15 → 1). It moves to the next topic only after he finishes one. A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
 - Hablar and Gramática are saved on the phone only (localStorage `dias-log`).
 
+## Mover mis días (Jacob 12/21/26)
+- The iPhone keeps the old icon until the app is added again, and each home screen icon has its OWN saved days. `mover.js` + the last folded row on Hoy: Copiar in the old app, Pegar in the new one. It adds days, never deletes.
+- Once he says he moved them, the row can go. Never tell him to delete the old app before the new one shows his days.
+
 ## Daily text (Jacob 12/1)
 - launchd `com.jacobfales.spanish-text` runs `~/Code/spanish-text/daily_text.py` every 15 min. It texts Jacob ONCE a day, 9 AM to 9 PM: the 3 checks + the app link.
 - Runs 12/2/2026 to 2/1/2027 only (2 months). Repo copy: `tools/daily_text.py`. After an edit, copy it to ~/Code/spanish-text.
