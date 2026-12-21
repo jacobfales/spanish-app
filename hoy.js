@@ -3,6 +3,6 @@
 (function(){
  const box=document.getElementById('hoy'); if(!box||!window.DIAS) return;
  const tp=DIAS.topic(); if(!tp) return;
- box.innerHTML='Recordatorio: un tema de gramática al día, en orden. Hoy: <a href="#'+tp.t.anchor+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a>'+(tp.done?' ✅':'')+'.';
- const a=document.querySelector('.toc a[href="#'+tp.t.anchor+'"]'); if(a) a.classList.add('today');
+ box.innerHTML='Un tema al día, en orden. Hoy: <a href="#'+tp.t.anchor+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a>'+(tp.done?', ya hecho':'')+'.';
+ const a=document.querySelector('.toc a[href="#'+tp.t.anchor+'"]'); if(a){a.classList.add('today');if(tp.done)a.classList.add('done');const h=document.createElement('span');h.className='hoy-tag';h.textContent=tp.done?'✓ Hoy':'Hoy';a.append(h)}
 })();

@@ -40,12 +40,12 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## App menu (Jacob 12/1): "like an Apple app"
 - `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar (Hoy, Reglas, Práctica). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
 - Reglas shows ONE section at a time from the #hash, with ← Anterior / Siguiente → buttons. No hash = title, menu and "Todas las reglas".
-- New Reglas section = add it to TEMAS or the label list in nav.js, plus the topic menu (`.toc`) and the "Hoja de repaso" in gramatica.html.
+- New Reglas section = add it to TEMAS or the label list in nav.js, plus the topic menu (`.toc`, with its example) and the "Hoja de repaso" in gramatica.html.
 - No duplicate buttons (Jacob 12/2): each speaking step has ONE button ("Copiar y abrir chat"). No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. The topic list lives at the top of the Reglas page on every screen size.
 
 ## Reglas page (gramatica.html)
-- RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the mini lesson. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Recordatorio: un tema de gramática al día. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
-- The top menu is plain numbered rows in groups, no box, no dots. "Hoja de repaso" (all rules on one page) is folded under it. Never go back to rows of colorful bubbles.
+- RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the mini lesson. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Un tema al día, en orden. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
+- The top menu is numbered rows in groups, no box, no dots. Each row = number, topic, and one short example with the key word in color. ONE color per group (Jacob 12/20/26: "make it look better", the plain grey list was too flat). "Hoja de repaso" (all rules on one page) is folded under it. Never go back to rows of colorful bubbles.
 - Each rule has "🎯 Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
 
 ## Vocabulary and corrections sync (HARD RULE, 11/30)
