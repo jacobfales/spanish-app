@@ -29,17 +29,29 @@ for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end 
                ('Esta regla gana sobre todas las demás', 'asking for a correction beats every other rule'),
                ('Si yo no te pido corrección, no me corrijas', 'no corrections during practice unless he asks')]:
     need(s in app, f'app.js FIX: {why} (missing "{s}")')
-# One hands-free session (Jacob 12/20/26): prayer, Tema 1 legal, Tema 2 plática. One button, always car mode.
-need('id="all-voice"' in idx and 'id="car-voice"' not in idx, 'index.html: ONE start button (it is always car mode)')
+# Two 30-minute sessions (Jacob 12/21/26: "mi plan es 2 sesiones de práctica de 30 minutos", goal June 1, 2027).
+need(idx.count('big-voice') == 1 and 'id="go"' in idx and 'onDias' in app and 'onDias' in txt('dias.js'), 'index.html: ONE blue button, always the next thing to do today')
 _b = app[app.index('const blocks = ['):]; _b = _b[:_b.index('];')]
-need(re.findall(r"name:'([^']+)'", _b) == ['Oración', 'Tema 1 · Legal', 'Tema 2 · Plática'], 'app.js: the session is ONLY Oración, Tema 1 Legal, Tema 2 Plática (no warm-up, no closing tema)')
-need('VOY MANEJANDO' in app and '  HANDS,\n' in app, 'app.js: the session must be hands-free (car mode)')
-need('cambia TÚ SOLO al siguiente tema' in app, 'car mode switches topics by itself when time is up')
-need('PARTE A · NOS CONOCEMOS' in app and 'PARTE B · EL TEMA' in app and 'const PEOPLE' in app, 'app.js: Tema 2 starts with meeting someone new (small talk), then the tema')
-need(app.count("{t:'") == 5, 'app.js: TALK stays at 5 simple reusable topics')
+need(re.findall(r"name:'([^']+)'", _b) == ['Sesión 1 · Hablar', 'Sesión 2 · Legal'] and _b.count('seconds:1800') == 2, 'app.js: exactly 2 sessions of 30 min, Hablar then Legal')
+need('ORACIÓN\\n${ORACION}' in app, 'app.js: Sesión 1 starts with the prayer')
+need('VOY MANEJANDO' in app and '  HANDS,\n' in app, 'app.js: both sessions must be hands-free (car mode)')
+need('cambia TÚ SOLO al siguiente tema' in app, 'car mode switches parts by itself when time is up')
+need('PARTE A · NOS CONOCEMOS' in app and 'PARTE B · EL TEMA' in app and 'const PEOPLE' in app, 'app.js: Sesión 1 starts with meeting someone new (small talk), then the tema')
+need(all(x in app for x in ['1) CUÉNTAME', '2) OPINO', '3) ¿Y SI…?']) and "'Entrevista de práctica'" in app, 'app.js: every tema climbs 3 steps (story, opinion, what if) and there is a practice interview')
+need(app.count("{t:'") == 5, 'app.js: the 5 easy topics stay (for a tired day)')
+_s = subprocess.run(['node', '-e', 'global.window={};require("./temas.js");require("./palabras.js");const S=window.SUBIR,P=window.PALABRAS,w=P.flatMap(x=>x.w);if(S.length!==30||S.some(x=>!x.c||!x.o||!x.z||!x.y))console.log("temas.js: 30 topics, each with c, o, z, y");if(P.length!==14||P.some(x=>x.w.length!==20||x.w.some(y=>y.length!==4||y.some(z=>!z))))console.log("palabras.js: 14 temas x 20 words, each with Spanish, English, example, hint");if(new Set(w.map(x=>x[0])).size!==w.length)console.log("palabras.js: repeated word")'], cwd=R, capture_output=True, text=True)
+need(_s.returncode == 0 and not _s.stdout.strip(), 'temas/palabras: ' + (_s.stdout.strip() or _s.stderr.strip()[:300]))
+sys.path.insert(0, str(R / 'tools')); import build_palabras
+need(all(f'"{f}"' in p for f in ['temas.js', 'palabras.js'] for p in [idx, txt('examen.html'), sw.replace("'", '"')]), 'temas.js and palabras.js must load in index.html and examen.html and be cached in sw.js')
+need("rol,'c')" in txt('examen.js') and "DIAS.mark('c')" in txt('examen.js') and 'x.w&&x.x&&x.c' in txt('dias.js'), 'the 3 legal steps (w, x, c) must check off Legal')
+for f in sorted(R.glob('*.js')):
+    _n = subprocess.run(['node', '--check', str(f)], capture_output=True, text=True); need(_n.returncode == 0, f'{f.name}: syntax error ' + _n.stderr.strip()[:200])
+_js = txt('palabras.js'); need(json.loads(_js[_js.index('window.PALABRAS=') + 16:].rstrip().rstrip(';')) == build_palabras.load(), 'palabras.js is old: run python3 tools/build_palabras.py')
 need('cuenta MIS respuestas' in app and 'cuánto queda' in app, 'app.js: Claude needs a way to keep time without a clock (count my answers)')
+# The goal and the dates, and the mindset section (Jacob 12/21/26: "temo que no voy a ser capaz")
+need('data-d="2027-06-01"' in idx and 'id="meta-l"' in idx and 'id="calma-t"' in idx and 'Actitud mental' in idx, 'index.html: the June 1 goal, the dates or Actitud mental are missing')
 # Claude keeps the time, no timer in the app (Jacob 12/6/26)
-need('avísame TÚ, sin que yo pregunte' in app and '${TIME}' in app and '  TIME,\n' in app, 'app.js: every prompt must tell Claude to say when time is up (TIME)')
+need('avísame TÚ, sin que yo pregunte' in app and '  TIME,\n' in app, 'app.js: every prompt must tell Claude to say when time is up (TIME)')
 need('id="clock"' not in idx and 'makeTimer' not in app, 'index.html/app.js: the timer came back (Claude keeps the time now)')
 # One grammar topic a day (Jacob 11/30)
 need('hoy.js' not in idx, 'index.html: daily reminder belongs only on the Reglas page')
@@ -81,8 +93,8 @@ need(_l.returncode == 0 and not _l.stdout.strip(), 'lecciones.js: every topic ne
 need("{tipo:'regla'}" in txt('practica.html') and "{tipo:'dilo'}" in txt('practica.html') and 'otra:true' in txt('practica.html'), 'practica.html: mini lesson = try, short rule, practice, missed ones again, say it aloud')
 need('dibujaRegla(' in txt('practica.html') and 'dibujaRegla(' in txt('reglas-page.js') and 'lecciones.js' in gram, 'lesson and Reglas page must draw the rule the same way (dibujaRegla)')
 need("'lecciones.js'" in sw, 'sw.js: lecciones.js must be cached for offline')
-need("DIAS.mark('h')" in app, 'app.js: starting a voice session must check off Hablar')
-need(all(s in txt('dias.js') for s in ["'Hablar'", "'Gramática'", "'Anki'", 'anki_days.json']), 'dias.js: the 3 daily checks (Hablar, Gramática, Anki) missing')
+need("$('all-status'),go,'h')" in app and "'l');openChat()" in txt('examen.js') and "DIAS.mark('w')" in txt('examen.js') and "DIAS.mark('x')" in txt('examen.js'), 'starting Sesión 1 checks off Hablar; the 3 steps (or the car version) check off Legal')
+need(all(s in txt('dias.js') for s in ['Sesión 1 · Hablar', 'Sesión 2 · Legal', "'Gramática'", 'Anki', 'anki_days.json', 'Con un nativo']), 'dias.js: the daily checks (Hablar, Legal, Gramática, Anki) or the weekly native speaker count are missing')
 need('DIAS.topic()' in txt('hoy.js'), 'hoy.js: grammar topic must go in order (from dias.js), not by date')
 need('sync_anki_days.py' in txt('tools/auto_sync.sh'), 'auto_sync.sh: must refresh anki_days.json')
 # Apple-style menu (Jacob 12/1): sidebar on wide screens, tab bar on the phone, Reglas one topic at a time
@@ -108,7 +120,7 @@ need(_m.stdout.strip().isdigit() and int(_m.stdout.strip()) >= 50, 'preguntas.js
 need('controllerchange' in txt('nav.js'), 'nav.js: must reload once when a new version takes over')
 
 # Interpreter exam (Jacob 12/21/26): opens from Hoy, the menu stays at 3, every spoken line has its audio
-need('href="examen.html"' in idx and 'nav.js' in txt('examen.html'), 'index.html: the Examen de intérprete row is missing')
+need('href="examen.html"' in txt('dias.js') and 'nav.js' in txt('examen.html'), 'dias.js: Sesión 2 must open examen.html')
 need(0 < txt('examen.html').find('look.css') and txt('examen.html').rfind('<style>') < txt('examen.html').find('look.css'), 'examen.html: look.css (the calm look) must load last')
 need(all(f"'{f}'" in sw for f in ['examen.html', 'examen.js', 'examen-datos.js']), 'sw.js: the exam pages must be cached for offline')
 _e = sp.run(['node', '-e', '''global.window={};require("./examen-datos.js");const fs=require("fs"),E=window.EXAMEN,p=window.examenPlano,w=s=>p(s).split(/\\s+/).length,bad=(c,m)=>{if(c)console.log(m)};

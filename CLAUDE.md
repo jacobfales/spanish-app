@@ -23,25 +23,33 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - After each section's 3, save them to Anki with `anki_add_cards` (deck `Spanish::Claude Corrections`). New words go to `Spanish::Vocabulario` without being shown. Never claim it saved if it failed.
 - If he does NOT ask, never correct him DURING practice.
 
+## The plan (Jacob 12/21/26: "rehacer toda la app") — read this first
+- **Goal: the Spanish phone interview (ACTFL OPI, "Superior") on June 1, 2027 = Approved court interpreter. Then the oral exam Nov 15-19, 2027 = Certified.** He was Advanced Low in Nov 2025, so 3 levels up.
+- **Every day: 2 sessions of 30 minutes.** Sesión 1 = talking, to go up 3 levels. Sesión 2 = legal translation. After that: the grammar lesson and Anki. Plus a native speaker twice a week (no iTalki).
+- This replaced the old single 30-minute session (Oración, Tema 1 Legal 14, Tema 2 Plática 15). To see the old one: git tag `before-two-sessions`.
+- Research: `~/Documents/Research/2026-12-21-legal-words-and-superior-spanish.md` and `2026-12-21-legal-interpreter-test.md`.
+
 ## Home page (index.html)
-- Order: title, the 3 checks, ONE blue button, the calendar, "El plan de hoy" (3 steps, always visible), then folded rows (Cómo usarla, Antes de hablar, Hablar sin vergüenza).
-- **The session is ONLY 3 parts, in this order (Jacob 12/20/26: "legal first... no warm up, only prayer and 2 temas"):** Oración → Tema 1 Legal (14 min) → Tema 2 Plática (15 min). Never add a warm-up or a closing tema back.
-- **One button, always car mode ("carro mode, all at once with a timer").** One paste, hands-free. Claude switches parts BY ITSELF, 3 errors after each tema, never asks him to look at the phone.
-- **Tema 2 has two parts:** A = meet someone new, small talk (4 min; `PEOPLE`, 11 people, one a day). B = the tema (11 min), same person.
-- **Tema 2 has 5 reusable topics (`TALK`), not a long list ("simple, something I will use all the time"):** Mi día, Una historia, Mi opinión, Algo que vi o aprendí, Mis planes. One a day in order; he can tap another inside the step. The old topics are the hidden `ideas` Claude offers if he gets stuck. Research: `~/Documents/Research/2026-12-20-daily-speaking-prompts.md`.
-- Removed 12/20/26: Todos los temas list, Calentamiento, Tema final, separate car button, Escena con sorpresa, Pónganse de acuerdo, Adivina qué es, Como si hubieras estado ahí, 4-3-2 (he rejected 4-3-2 on 10/21).
-- Tema 1 = 45 legal scenes (`legalTopics`), next one each day; "Otra escena" and "Más opciones" inside the step.
-- Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
+- Order: title, the goal line (days left) and the next date, the checks, ONE blue button, the calendar, "El plan de hoy" (2 steps), then folded rows: Mi meta y las fechas, Actitud mental, Cómo subir 3 niveles, Hablar con un nativo, Sonar más mexicano, Cómo usarla, Mover mis días.
+- **The blue button (`#go`, `onDias` in app.js) is always the NEXT thing: Sesión 1 → Sesión 2 → Gramática → "Solo falta Anki".**
+- **Sesión 1 · Hablar (30 min, one paste, hands-free):** Oración → meet someone new, small talk (4 min; `PEOPLE`, one a day) → the tema in 3 steps (21 min) → 3 errors.
+  - `temas.js` = 30 topics. Each climbs like the real interview: c = tell me (story), o = your opinion, z = the other side (said calmly, never a fight), y = what if. No debates as a game (11/20), no Rome topics, no mission-style examples (11/25).
+  - `FOCO` = each month leans on one step. From April there is a practice interview (`Entrevista de práctica`): Sundays in April, Sundays and Wednesdays in May. He can pick it any day under "Otro tema".
+  - The 5 easy topics (`TALK`) stay under "Otro tema" for a tired day.
+- **Sesión 2 · Legal** opens `examen.html` (below). In the car: one paste with the day's 10 words and a scene.
+- Dates live in `#fechas` (data-d = last useful day, data-s = the short line on top). Check them when Utah posts changes. The English test is only Feb 4-5 or Aug 5-6; there is none in March.
+- "Actitud mental" (he is afraid he can't do it): only sourced, honest lines. Never promise he will pass. No empathy rules in the prompts (11/25).
+- Removed for good: warm-up, closing tema, 4-3-2, Escena con sorpresa, Pónganse de acuerdo.
 
 ## Time (Jacob 12/6/26: "I can't keep track of the timer")
-- NO timer in the app. Claude keeps the time and says «Se acabó el tiempo» by itself. `TIME` in app.js goes in EVERY prompt: the full session and each step. Voice Claude may have no clock, so each part says about how many of HIS answers fit, and Claude counts them. It also says how much is left at the halfway point.
+- NO timer in the app. Claude keeps the time and says «Se acabó el tiempo» by itself. `TIME` in app.js goes in both sessions. Voice Claude may have no clock, so each part says about how many of HIS answers fit, and Claude counts them. It also says how much is left at the halfway point.
 - The prayer is the one exception: it ends with «amén», not the clock.
 
 ## App menu (Jacob 12/1): "like an Apple app"
 - `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar (Hoy, Reglas, Práctica). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
 - Reglas shows ONE section at a time from the #hash, with ← Anterior / Siguiente → buttons. No hash = title, menu and "Todas las reglas".
 - New Reglas section = add it to TEMAS or the label list in nav.js, plus the topic menu (`.toc`, with its example) and the "Hoja de repaso" in gramatica.html.
-- No duplicate buttons (Jacob 12/2): each speaking step has ONE button ("Copiar y abrir chat"). No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. The topic list lives at the top of the Reglas page on every screen size.
+- No duplicate buttons (Jacob 12/2): one blue button per screen; each step has one "Copiar y abrir chat". No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. The topic list lives at the top of the Reglas page on every screen size.
 
 ## Reglas page (gramatica.html)
 - RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the mini lesson. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Un tema al día, en orden. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
@@ -82,30 +90,29 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Typed answers beat multiple choice. Mix rules in one session. Missed items come back later (spacing).
 - Use his own mistakes as practice. Keep sessions about 10 minutes.
 
-## Practice calendar (Jacob 12/1)
-- Top of the HOME page, under the title (`index.html` `id="cal"`, `dias.js`, CSS in app.css; Jacob 12/1 moved it from Reglas): a "Hoy" checklist (✅/⬜) + a month calendar. Each day has 3 checks, like the lifting tracker:
-  - 🗣️ Hablar = he tapped any "start speaking" copy button (copyText in app.js).
-  - 📘 Gramática = he finished today's mini lesson.
-  - 🃏 Anki = he reviewed a `Spanish` deck that day. `tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min (Mac awake + Anki open).
-- Green day = all 3. Small dots = which ones he did.
-- Grammar goes IN ORDER, one topic a day (1 → 15 → 1). It moves to the next topic only after he finishes one. A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
-- Hablar and Gramática are saved on the phone only (localStorage `dias-log`).
+## Practice calendar (Jacob 12/1, changed 12/21/26)
+- `dias.js`. From 12/22/2026 a day has 4 checks; green = all 4. Days before that keep the old 3 (no Legal).
+  - h = Sesión 1 (tapped the button). l = Sesión 2 (did the 3 steps w, x, c, or used the car version). g = finished today's mini lesson. Anki = reviewed any `Spanish` deck (`tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min).
+  - n = talked with a native speaker ("Hoy sí" button), counted Monday to Sunday, goal 2. It does not change the green days.
+- Grammar goes IN ORDER, one topic a day (1 → 17 → 1). A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
+- Saved on the phone only (localStorage `dias-log`). The screen is drawn first and Anki after, so the button works on weak signal.
 
-## Examen de intérprete (`examen.html`, Jacob 12/21/26: "add a section... to get good at" the legal translation test)
-- Prep for Utah's court interpreter ORAL exam (NCSC). One row on Hoy opens it. The menu stays at 3 places. Research: `~/Documents/Research/2026-12-21-legal-interpreter-test.md`.
-- 3 parts like the real test: A la vista (read, then say it), Consecutiva (witness Q&A, 2 repeats), Simultánea (100 → 110 → 120 words a minute). One blue button = the part he has done least.
-- Same loop every time: do it → tap the scoring units he missed → % against 70 → say the missed ones aloud. Scores stay on the device (`examen-log`).
-- The time runs by itself (a bar, no numbers) and the screen changes alone. His recording never leaves the phone and is gone when he leaves the page.
-- Texts live in `examen-datos.js` (all invented; never copy NCSC scripts). Spanish answers must be checked by a second reviewer before shipping. After changing a spoken line run `python3 tools/build_examen_audio.py`.
-- "Juego de roles" = Claude plays the lawyer (English) and the witness (Spanish); it uses FIX like every prompt.
-- Fechas de Utah are the 2027 ones. Update them when Utah posts 2028.
+## Sesión 2 · Legal (`examen.html`, Jacob 12/21/26)
+- For Utah's court interpreter ORAL exam (NCSC). The menu stays at 3 places. 3 steps, one blue button = the next one:
+  1. **10 palabras** (5 min): sees English, says Spanish, taps Ver, La supe / Otra vez. Missed ones come back. 280 words = 28 days, in order (moves on only after a day that was done).
+  2. **Una parte del examen** (10 min), the one he has done least: A la vista, Consecutiva (2 repeats), Simultánea (100 → 110 → 120 words a minute). Do it → tap the units he missed → % against 70 → say the missed ones aloud. Scores in `examen-log`.
+  3. **Escena con Claude** (15 min) with the day's words; every 3rd day a video to translate.
+- **Words: edit `qbank/legal.txt`, then `python3 tools/build_palabras.py` (makes `palabras.js`), then `python3 tools/legal_to_anki.py` (adds only new ones to `Spanish::Legal`, groups of 5, English first).** The real test's words are secret; never say these are "the" words. Chosen from the California, Oregon, Washington and Massachusetts court lists plus idioms, false friends and spoken words, because the exam scores those too.
+- Legal has its own Anki limit (10 new a day, preset "Examen legal · 10 nuevas"). The other Spanish decks stay at 5.
+- The time runs by itself (a bar, no numbers). His recording never leaves the phone.
+- Texts live in `examen-datos.js` (all invented; never copy NCSC scripts). Spanish must be checked by a second reviewer before shipping. After changing a spoken line run `python3 tools/build_examen_audio.py`.
 
 ## Mover mis días (Jacob 12/21/26)
 - The iPhone keeps the old icon until the app is added again, and each home screen icon has its OWN saved days. `mover.js` + the last folded row on Hoy: Copiar in the old app, Pegar in the new one. It adds days, never deletes.
 - Once he says he moved them, the row can go. Never tell him to delete the old app before the new one shows his days.
 
 ## Daily text (Jacob 12/1)
-- launchd `com.jacobfales.spanish-text` runs `~/Code/spanish-text/daily_text.py` every 15 min. It texts Jacob ONCE a day, 9 AM to 9 PM: the 3 checks + the app link.
+- launchd `com.jacobfales.spanish-text` runs `~/Code/spanish-text/daily_text.py` every 15 min. It texts Jacob ONCE a day, 9 AM to 9 PM: the 4 checks + the app link.
 - Runs 12/2/2026 to 2/1/2027 only (2 months). Repo copy: `tools/daily_text.py`. After an edit, copy it to ~/Code/spanish-text.
 - Log: `~/Library/Logs/spanish-text.log`. Days already texted: `~/Library/Logs/spanish-text.json`.
 

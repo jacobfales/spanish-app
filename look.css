@@ -368,3 +368,41 @@ figure{gap:14px;overflow:visible}
 .ex.run .btn[hidden]{display:none}
 .ex.run .btn{width:100%;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center}
 .ex.run .q>.btn+.btn{margin-top:-8px}
+
+/* ---------- Dos sesiones (Jacob 12/21/26): la meta, el botón que sigue, las filas de consejos y fechas ---------- */
+.home header>.muted+.muted{margin-top:2px}
+.go-nota{margin:10px 0 0;color:var(--muted);font-size:15px}
+.cal-hoy small{font-size:15px}
+.cal-hoy .nat{grid-template-columns:24px minmax(0,1fr) auto}
+.cal-hoy .nat button{min-height:44px;padding:0 0 0 16px;background:none;border:0;color:var(--fg);text-decoration:underline;text-underline-offset:3px;font:500 16px/1 var(--sans);cursor:pointer}
+#plan>.muted{margin:0 0 12px}
+#plan>.muted:empty{display:none}
+.copy.go.quieto{background:none;border:1px solid var(--line);color:var(--fg);margin-top:0}
+a.copy.go{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.lbl2{margin:22px 0 0;color:var(--muted);font-size:15px}
+.filas{list-style:none!important;margin:0 0 16px;padding:0!important;display:block!important}
+.filas li{display:grid;gap:2px;padding:12px 0;margin:0}
+.filas li+li{border-top:1px solid var(--line)}
+.filas b{font-weight:600}
+.filas span{color:var(--muted);font-size:16px;line-height:1.45}
+.fold .in h3{font:600 19px/1.3 var(--serif);margin:24px 0 4px}
+#fechas .ya{opacity:.45}
+#fechas .sigue b::after{content:" · sigue";color:var(--green);font-weight:600}
+.pasos{width:100%;margin:0 0 6px!important;font-size:18px!important}
+.pasos li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:68px;border-bottom:1px solid var(--line)}
+.pasos .ck{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--muted);display:grid;place-items:center;font-size:13px;font-weight:800;line-height:1;color:transparent}
+.pasos .si .ck{background:var(--ok);border-color:var(--ok);color:var(--bg)}
+.pasos a{font-weight:600;text-decoration:none}
+.pasos em{display:block;font-style:normal;font-size:15px;color:var(--muted)}
+.pasos small{color:var(--muted);font-size:15px}
+.ex .list a small{color:var(--muted)}
+.ex .fold .in .list{margin-bottom:8px}
+.ex.run .pal-es{font:600 30px/1.25 var(--serif);color:var(--ok)}
+.ex.run .pal-ej{font:400 20px/1.45 var(--serif)}
+.ex.run .esc h2{margin:28px 0 -8px;padding-top:24px;border-top:1px solid var(--line)}
+@media(max-width:899px){.quiz.run .q.esc>.btn{margin-top:0}}
+.ex .pasos{padding:0;list-style:none}
+#plan>h2{font:600 28px/1.2 var(--serif);letter-spacing:-.01em}
+.fold .in a:not(.btn):not(.copy){color:inherit;text-underline-offset:3px}
+.quiz .hoy-l .btn{width:100%;box-sizing:border-box}
+@media(min-width:900px){.quiz .hoy-l .btn{width:auto}}

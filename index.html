@@ -8,13 +8,15 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Spanish">
-<meta name="description" content="Tu práctica diaria de español. Treinta minutos, un paso a la vez.">
+<meta name="description" content="Tu práctica diaria de español. Dos sesiones de treinta minutos.">
 <title>Spanish · Práctica diaria</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png?v=103">
 <link rel="icon" href="icons/icon-192.png?v=103">
 <link rel="stylesheet" href="app.css">
 <link rel="stylesheet" href="look.css">
+<script src="temas.js" defer></script>
+<script src="palabras.js" defer></script>
 <script src="app.js" defer></script>
 <script src="dias.js" defer></script>
 <script src="mover.js" defer></script>
@@ -22,42 +24,92 @@
 </head>
 <body class="home">
 <main>
-<header><h1>Práctica de Español Diaria</h1><p class="muted">Oración y 2 temas. 30 minutos seguidos, sin tocar nada.</p></header>
+<header><h1>Práctica de Español Diaria</h1><p class="muted" id="meta-l">Meta: entrevista de español, 1 de junio.</p><p class="muted" id="sigue-l"></p></header>
 <section class="top" aria-label="Hoy">
 <div>
 <ul id="hoy-checks" class="cal-hoy"></ul>
-<button id="all-voice" class="copy go big-voice">Empezar · modo carro</button>
+<button id="go" class="copy go big-voice">Empezar sesión 1 · Hablar</button>
+<p id="go-nota" class="go-nota"></p>
 <p id="all-status" class="copy-status" role="status"></p>
 <a class="chat only" href="https://claude.ai/new" target="_blank" rel="noopener">Solo abrir Claude</a>
 </div>
 <div id="cal" class="cal" aria-label="Días que practiqué"></div>
 </section>
-<section id="plan" aria-label="El plan de hoy"><h2>El plan de hoy</h2>
+<section id="plan" aria-label="El plan de hoy"><h2>El plan de hoy</h2><p class="muted" id="foco-l"></p>
 <div id="blocks" class="stack"></div>
 </section>
-<a class="fold" href="examen.html"><h2>Examen de intérprete</h2></a>
+<details class="fold" id="meta-t"><summary><h2>Mi meta y las fechas</h2><span class="meta">2027</span></summary><div class="in">
+<p>Dos pasos: <b>Aprobado</b> en junio y <b>Certificado</b> en noviembre.</p>
+<ul class="filas" id="fechas">
+<li data-d="2027-01-06" data-s="manda tu solicitud y la revisión de antecedentes."><b>Antes de la orientación</b><span>Manda tu solicitud y la revisión de antecedentes.</span></li>
+<li data-d="2027-01-07" data-s="inscríbete a la orientación, a más tardar el 7 de enero."><b>7 de enero</b><span>Último día para inscribirte a la orientación.</span></li>
+<li data-d="2027-01-15" data-s="orientación y prueba de ética, 14 y 15 de enero."><b>14 y 15 de enero</b><span>Orientación y prueba de ética, en Salt Lake City. Son 2 días enteros.</span></li>
+<li data-d="2027-01-28" data-s="inscríbete al examen de inglés, a más tardar el 28 de enero."><b>28 de enero</b><span>Último día para inscribirte al examen de inglés.</span></li>
+<li data-d="2027-02-05" data-s="examen escrito de inglés, 4 y 5 de febrero."><b>4 y 5 de febrero</b><span>Examen escrito, en inglés. Pasas con 80%. No hay en marzo: la otra fecha es el 5 y 6 de agosto.</span></li>
+<li data-d="2027-04-30" data-s="10 horas de observación en la corte, antes de mayo."><b>Febrero a abril</b><span>Observa 10 horas a intérpretes certificados en la corte. En abril, pide la fecha de tu entrevista.</span></li>
+<li data-d="2027-06-01" data-s="la entrevista de español, 1 de junio."><b>1 de junio</b><span>Tu meta: la entrevista de español por teléfono. Con «Superior» y los demás requisitos quedas Aprobado.</span></li>
+<li data-d="2027-08-11" data-s="inscríbete al taller, a más tardar el 11 de agosto."><b>11 de agosto</b><span>Último día para inscribirte al taller. Es del 18 al 20 de agosto.</span></li>
+<li data-d="2027-09-09" data-s="inscríbete a la preparación, a más tardar el 9 de septiembre."><b>9 de septiembre</b><span>Último día para la preparación del examen. Es el 16 y 17 de septiembre.</span></li>
+<li data-d="2027-10-18" data-s="inscríbete al examen oral, a más tardar el 18 de octubre."><b>18 de octubre</b><span>Último día para inscribirte al examen oral. Cuesta $200.</span></li>
+<li data-d="2027-11-19" data-s="el examen oral, 15 al 19 de noviembre."><b>15 al 19 de noviembre</b><span>El examen grande. Con 70% en cada parte quedas Certificado.</span></li>
+</ul>
+<p><a href="https://www.utcourts.gov/en/court-records-publications/resources/court-interpreters/faq.html" target="_blank" rel="noopener">Página oficial de Utah</a></p>
+</div></details>
+<details class="fold calma" id="calma-t"><summary><h2>Actitud mental</h2><span class="meta">¿Soy capaz?</span></summary><div class="in">
+<ul class="filas">
+<li><b>Es difícil para todos.</b><span>En BYU, solo el 6% de los 391 exmisioneros de un estudio llegó a Superior. Si te cuesta, no es porque te falte algo. <a href="https://speeches.byu.edu/talks/ray-t-clifford/language-learning-truly-educational-experience/" target="_blank" rel="noopener">Ray Clifford, BYU</a></span></li>
+<li><b>La confianza y el nivel van juntos.</b><span>Quien cree que puede, por lo general rinde mejor. Se gana con logros pequeños. Hoy: una sesión. <a href="https://pressto.amu.edu.pl/index.php/ssllt/article/view/34236" target="_blank" rel="noopener">Goetze y Driver, 2022</a></span></li>
+<li><b>Di «estoy emocionado», no «cálmate».</b><span>Así los nervios se sienten como ganas. En el primer estudio también rindieron mejor. Otro de 2025 no lo confirmó: la nota sale de la práctica. <a href="https://pubmed.ncbi.nlm.nih.gov/24364682/" target="_blank" rel="noopener">Brooks, 2014</a></span></li>
+<li><b>Practica con nervios.</b><span>Haz entrevistas de práctica y habla con nativos. El día de la entrevista ya no será la primera vez.</span></li>
+<li><b>El 1 de junio lo escogiste tú.</b><span>Es una meta, no tu única oportunidad. Si necesitas más tiempo, la mueves.</span></li>
+</ul>
+<h3>Si te trabas al hablar</h3>
+<ul class="filas">
+<li><b>Gana tiempo</b><span>«A ver, déjeme pensarlo.» «Lo veo de dos maneras.»</span></li>
+<li><b>Dilo de otra forma</b><span>«Es como…», «lo que quiero decir es…». Explicar una palabra también suma.</span></li>
+<li><b>Sigue</b><span>Un error suelto no te baja. Quedarte callado muchas veces, sí.</span></li>
+</ul>
+<details class="more"><summary>Más consejos de expertos</summary>
+<ul class="filas">
+<li><b>Preocuparte por cada error da más miedo.</b><span>Los perfeccionistas sienten más miedo al hablar. <a href="https://coerll.utexas.edu/methods/modules/learners/03" target="_blank" rel="noopener">Gregersen y Horwitz, 2002</a></span></li>
+<li><b>Ponte metas realistas.</b><span>Si piensas que «deberías» hablar mejor, te trabas por vergüenza. <a href="https://www.psychologytoday.com/blog/life-bilingual/201608/foreign-language-learning-is-dating-it-spurs-anxiety" target="_blank" rel="noopener">Aneta Pavlenko</a></span></li>
+<li><b>Suelta el error y sigue.</b><span>Preocuparte por los errores sube los nervios. <a href="https://link.springer.com/article/10.1007/s12144-022-04114-7" target="_blank" rel="noopener">Estudio de 2022</a></span></li>
+</ul>
+<p><a href="gramatica.html#verguenza">Hablar sin vergüenza</a></p>
+</details>
+</div></details>
+<details class="fold" id="subir-t"><summary><h2>Cómo subir 3 niveles</h2><span class="meta">Consejos</span></summary><div class="in">
+<p>Estás en Avanzado bajo. Faltan Avanzado medio, Avanzado alto y Superior.</p>
+<ul class="filas">
+<li><b>Contesta en párrafos</b><span>Un minuto o más por respuesta, con ejemplo y detalles.</span></li>
+<li><b>Opina en 5 partes</b><span>Cuál es el problema. Un lado, con ejemplo. El otro lado. Qué piensas y por qué. Qué significa para la gente.</span></li>
+<li><b>Termina con «¿y si…?»</b><span>«Si tuviéramos más jueces, los casos irían más rápido.»</span></li>
+<li><b>Une tus ideas</b><span>Sin embargo, por un lado, por otro lado, aunque, por lo tanto, a pesar de que.</span></li>
+<li><b>Que no se repita el mismo error</b><span>Un error suelto no importa. El mismo error muchas veces, sí. Para eso son tus 3 errores y la gramática.</span></li>
+<li><b>Lee opiniones en voz alta</b><span>Una columna del periódico en español. Ciérrala y cuenta el argumento con tus palabras.</span></li>
+</ul>
+<p class="muted small">De la guía de preparación de BYU para la entrevista. <a href="https://www.youtube.com/watch?v=OLHn9WPv29k" target="_blank" rel="noopener">Así suena un Superior (1 min)</a></p>
+</div></details>
+<details class="fold" id="nativo-t"><summary><h2>Hablar con un nativo</h2><span class="meta">2 por semana</span></summary><div class="in">
+<ul class="filas">
+<li><b><a href="https://yserve.byu.edu/language-interpreters" target="_blank" rel="noopener">Intérprete voluntario, BYU Y-Serve</a></b><span>Interpretas para familias en escuelas. Es gratis y es justo lo que quieres hacer.</span></li>
+<li><b><a href="https://spanishrc.byu.edu/en/events" target="_blank" rel="noopener">Eventos del Spanish Resource Center</a></b><span>En BYU, gratis.</span></li>
+<li><b>Un barrio hispano en Provo</b><span>Llega temprano y quédate a platicar 30 minutos.</span></li>
+<li><b><a href="https://www.hellotalk.com" target="_blank" rel="noopener">HelloTalk</a></b><span>App gratis para llamar a gente de México. Tú le ayudas con el inglés.</span></li>
+</ul>
+<p>Pídeles: «Háblame solo en español, aunque me trabe».</p>
+</div></details>
+<a class="fold" href="gramatica.html#mexicano"><h2>Sonar más mexicano</h2></a>
 <details class="fold" id="howto-t"><summary><h2>Cómo usarla</h2><span class="meta">5 toques</span></summary><div class="in">
 <ol class="steps-how">
 <li><span class="sh"><b>Toca el botón azul.</b> Se copia todo y se abre Claude.</span></li>
 <li><span class="sh"><b>Toca ✏️</b> (chat nuevo, arriba a la derecha).</span></li>
 <li><span class="sh"><b>Pega y envía.</b></span></li>
 <li><span class="sh"><b>Toca las ondas</b> (modo de voz, al lado del micrófono).</span></li>
-<li><span class="sh"><b>Habla.</b> Claude lleva el tiempo y cambia de tema solo. Al final de cada tema, encuentras tus 3 errores más grandes.</span></li>
+<li><span class="sh"><b>Habla.</b> Claude lleva el tiempo y cambia de parte solo. Al final encuentras tus 3 errores más grandes.</span></li>
 </ol>
-<p class="muted small">¿Quieres otro tema? Ábrelo en <b>El plan de hoy</b> y escoge otro antes de tocar el botón azul.</p>
+<p class="muted small">Vuelve a la app después: el botón azul ya dice lo que sigue. ¿Quieres otro tema? Está en <b>El plan de hoy</b>.</p>
 </div></details>
-<details class="fold calma" id="calma-t"><summary><h2>Antes de hablar</h2><span class="meta">Consejos</span></summary><div class="in">
-<p class="muted small">Lo que dicen los expertos.</p>
-<ul>
-<li><b>El miedo viene de tu estándar, no de tu nivel.</b> Los perfeccionistas sienten más miedo al hablar. <a href="https://coerll.utexas.edu/methods/modules/learners/03" target="_blank" rel="noopener">Gregersen y Horwitz, 2002</a></li>
-<li><b>Ponte metas realistas.</b> Si piensas que «deberías» hablar mejor, te trabas por vergüenza. <a href="https://www.psychologytoday.com/blog/life-bilingual/201608/foreign-language-learning-is-dating-it-spurs-anxiety" target="_blank" rel="noopener">Aneta Pavlenko, Psychology Today</a></li>
-<li><b>Un poco de nervios no te hace daño.</b> Te ayuda a concentrarte. <a href="https://www.psychologytoday.com/blog/life-bilingual/201608/foreign-language-learning-is-dating-it-spurs-anxiety" target="_blank" rel="noopener">Pavlenko</a></li>
-<li><b>Los errores son parte normal de aprender.</b> Acéptalos y sigue. <a href="https://link.springer.com/article/10.1007/s12144-022-04114-7" target="_blank" rel="noopener">Estudio de perfeccionismo y ansiedad, 2022</a></li>
-<li><b>Busca progreso, no hablar perfecto.</b> Lleva un diario de errores: tu lista de Anki ya lo es. <a href="https://polyglottistlanguageacademy.com/language-culture-travelling-blog/2025/2/17/overcoming-perfectionism-in-language-learning-how-to-make-progress-without-fear" target="_blank" rel="noopener">Polyglottist Language Academy</a></li>
-</ul>
-</div></details>
-<a class="fold" href="gramatica.html#verguenza"><h2>Hablar sin vergüenza</h2></a>
-<a class="fold" href="gramatica.html#mexicano"><h2>Sonar más mexicano</h2></a>
 <details class="fold" id="mover"><summary><h2>Mover mis días</h2><span class="meta">Ícono nuevo</span></summary><div class="in">
 <ol class="steps-how">
 <li><span class="sh"><b>App vieja:</b> toca Copiar.</span></li>

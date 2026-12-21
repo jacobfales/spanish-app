@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Daily Spanish text to Jacob (Jacob 12/1/26: "something to me every day, like the workout text").
 launchd com.jacobfales.spanish-text runs this every 15 min. It texts ONCE a day, 9 AM to 9 PM,
-the 3 daily checks + the app link. Runs for 2 months only: stops after END (Jacob 12/1/26).
+the 4 daily checks + the app link. Runs for 2 months only: stops after END (Jacob 12/1/26).
 Live copy: ~/Code/spanish-text/daily_text.py (launchd can't read ~/Documents). Copy it there after edits.
 Usage: daily_text.py [--dry-run]"""
 import json, subprocess, sys, datetime as dt
@@ -16,7 +16,8 @@ URL = "https://jacobfales.github.io/spanish-app/"
 def message(today):
     left = (END - today).days
     return ("🇪🇸 Español de hoy\n"
-            "⬜ 🗣️ Hablar\n"
+            "⬜ 🗣️ Sesión 1: Hablar, 30 minutos\n"
+            "⬜ ⚖️ Sesión 2: Legal, 30 minutos\n"
             "⬜ 📘 Gramática (la lección de hoy, 5 minutos)\n"
             "⬜ 🃏 Anki\n"
             f"👉 {URL}"

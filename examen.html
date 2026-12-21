@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="icons/icon-180.png?v=103">
 <link rel="icon" href="icons/icon-192.png?v=103">
 <style>
-/* Práctica para el examen oral de intérprete de la corte (Jacob 12/21/26). El resto del estilo viene de look.css. */
+/* Sesión 2: práctica legal y examen oral de intérprete de la corte (Jacob 12/21/26). El resto del estilo viene de look.css. */
 :root{--bg:#1a1a19;--card:#262725;--fg:#f2f1e9;--muted:#b4b8ad;--line:#3a3d37;--c:#8f9fe0;--ok:#7fd08a;--ok-bg:#1d3320;--bad:#f08a8a;--bad-bg:#3a1f1f;color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.5 var(--sans);padding:0 max(16px,env(safe-area-inset-left)) 60px max(16px,env(safe-area-inset-right))}
@@ -35,49 +35,55 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var
 <div class="bar" id="bar" hidden><a href="examen.html" aria-label="Salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a><div class="prog"><b id="prog"></b></div></div>
 <main id="app">
 <section class="hoy-l">
-<h1>Examen de intérprete</h1>
-<p class="sub">Hoy</p>
-<p class="hoy-t" id="hoy-p"></p>
-<p class="sub" id="hoy-s"></p>
+<h1>Sesión 2 · Legal</h1>
+<ul class="cal-hoy pasos" id="pasos"></ul>
 <a class="btn" id="hoy-go">Empezar</a>
+<p class="sub" id="hoy-s"></p>
 </section>
-<section class="ex-partes" aria-label="Las 3 partes"><div class="list" id="partes"></div></section>
-<details class="fold"><summary><h2>Juego de roles con Claude</h2><span class="meta">10 min</span></summary><div class="in">
-<p>Claude es la abogada y la testigo. Tú eres el intérprete.</p>
-<button type="button" id="rol" class="btn ghost">Copiar y abrir chat</button>
-<p id="rol-s" class="inst" role="status"></p>
+<details class="fold"><summary><h2>En el carro</h2><span class="meta">30 min</span></summary><div class="in">
+<p>Toda la sesión con Claude, por voz: las palabras de hoy y una escena.</p>
+<button type="button" id="carro" class="btn ghost">Copiar y abrir chat</button>
+<p id="carro-s" class="inst" role="status"></p>
 </div></details>
-<details class="fold"><summary><h2>Cómo es el examen</h2><span class="meta">3 partes</span></summary><div class="in">
+<details class="fold"><summary><h2>Las 3 partes del examen</h2><span class="meta">Tu nota</span></summary><div class="in">
+<div class="list ex-partes" id="partes"></div>
+</div></details>
+<details class="fold"><summary><h2>Todas las palabras</h2><span class="meta" id="pal-n"></span></summary><div class="in">
+<p>No hay una lista oficial: el examen es secreto. La base son las listas de las cortes de California, Oregón, Washington y Massachusetts.</p>
+<div class="list" id="temas-p"></div>
+</div></details>
+<details class="fold"><summary><h2>Videos para traducir</h2><span class="meta">Gratis</span></summary><div class="in">
+<ol class="filas">
+<li><b>Primero, frase por frase</b><span>Escucha una frase, pausa el video y dila en el otro idioma.</span></li>
+<li><b>Después, sin parar</b><span>Baja la velocidad a 0.75 y habla un poco después de la voz.</span></li>
+</ol>
+<h3>Del inglés al español</h3><div class="list" id="v-en"></div>
+<h3>Del español al inglés</h3><div class="list" id="v-es"></div>
+<h3>Práctica como el examen</h3><div class="list" id="v-ex"></div>
+<h3>Para aprender la técnica</h3><div class="list" id="v-tip"></div>
+<p style="margin-top:20px"><a href="https://nationalcenterforstatecourts.app.box.com/s/as3xwo7xo645bpayr1qsad7qrw1wiwib" target="_blank" rel="noopener">Materiales oficiales de práctica (NCSC)</a></p>
+</div></details>
+<details class="fold"><summary><h2>Cómo es el examen y cómo pasar</h2><span class="meta">Consejos</span></summary><div class="in">
 <ul class="ex-f">
 <li><b>A la vista</b><span>Lees un documento y lo dices en el otro idioma. 225 palabras, 6 minutos. Uno en cada idioma.</span></li>
 <li><b>Consecutiva</b><span>Preguntas y respuestas de un testigo. Hasta 45 palabras seguidas. Puedes tomar notas y pedir 2 repeticiones.</span></li>
 <li><b>Simultánea</b><span>Oyes inglés y hablas español al mismo tiempo. 7 minutos, 120 palabras por minuto.</span></li>
 <li><b>Para pasar</b><span>70% en cada parte. No tienen que ser el mismo día: hay 2 años para pasar las tres.</span></li>
-<li><b>Lo que más quita puntos</b><span>Números mal, dejar algo fuera, traducir palabra por palabra, resumir y falsos amigos.</span></li>
 </ul>
-</div></details>
-<details class="fold"><summary><h2>Fechas de Utah</h2><span class="meta">2027</span></summary><div class="in">
+<h3>Los mejores consejos</h3>
 <ul class="ex-f">
-<li><b>14 y 15 de enero</b><span>Orientación y prueba de ética. Inscríbete a más tardar el 7 de enero.</span></li>
-<li><b>4 y 5 de febrero</b><span>Examen escrito de inglés, 80% para pasar. Inscríbete a más tardar el 28 de enero.</span></li>
-<li><b>Cuando quieras</b><span>Solicitud, revisión de antecedentes y 10 horas de observar intérpretes. Después, la entrevista oral de español.</span></li>
-<li><b>17 al 19 de febrero</b><span>Taller de 3 días. Inscríbete a más tardar el 10 de febrero.</span></li>
-<li><b>18 y 19 de marzo</b><span>Preparación para el examen. Inscríbete a más tardar el 11 de marzo.</span></li>
-<li><b>17 al 21 de mayo</b><span>Examen oral, $200. Inscríbete a más tardar el 19 de abril.</span></li>
-<li><b>15 al 19 de noviembre</b><span>Segunda fecha del examen oral. Inscríbete a más tardar el 18 de octubre.</span></li>
+<li><b>Habla como si fueras la persona</b><span>«Yo vi el carro», nunca «dice que vio el carro».</span></li>
+<li><b>Apunta números, nombres y fechas</b><span>Es lo que más se pierde. Lo demás, guárdalo en la memoria.</span></li>
+<li><b>Traduce la idea, no la palabra</b><span>«He was busted» no es «fue roto». Es «lo agarraron».</span></li>
+<li><b>No limpies lo que dicen</b><span>Si el testigo duda o dice una grosería, tú también. Cuenta para la nota.</span></li>
+<li><b>No resumas</b><span>Se califican palabras escogidas. Si dejas una fuera, pierdes ese punto.</span></li>
+<li><b>Si se te va algo, sigue</b><span>Una frase perdida cuesta poco. Quedarte parado cuesta mucho más.</span></li>
 </ul>
-<p><a href="https://www.utcourts.gov/en/court-records-publications/resources/court-interpreters/faq.html" target="_blank" rel="noopener">Página oficial e inscripción</a></p>
-</div></details>
-<details class="fold"><summary><h2>Videos para practicar</h2><span class="meta">Gratis</span></summary><div class="in">
-<div class="list">
-<a href="https://www.youtube.com/watch?v=k28NMpEkuRU" target="_blank" rel="noopener">Consecutiva, inglés y español<small>Texto de NCSC</small></a>
-<a href="https://www.youtube.com/watch?v=DelhQUg8eH4" target="_blank" rel="noopener">Simultánea, discurso inicial<small>Texto de NCSC</small></a>
-<a href="https://www.youtube.com/watch?v=ddVkfzimBWA" target="_blank" rel="noopener">Examen de práctica<small>Interprepedia</small></a>
-<a href="https://www.youtube.com/watch?v=1Z-AmvDMDN8" target="_blank" rel="noopener">Cómo tomar notas<small>Consecutiva</small></a>
-<a href="https://nationalcenterforstatecourts.app.box.com/s/as3xwo7xo645bpayr1qsad7qrw1wiwib" target="_blank" rel="noopener">Materiales oficiales de práctica<small>NCSC</small></a>
-</div>
+<p><a href="index.html#meta-t">Fechas de Utah</a></p>
 </div></details>
 </main>
+<script src="temas.js"></script>
+<script src="palabras.js"></script>
 <script src="app.js"></script>
 <script src="dias.js"></script>
 <script src="examen-datos.js"></script>

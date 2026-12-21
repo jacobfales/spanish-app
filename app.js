@@ -9,7 +9,7 @@ function openChat(){ if(IOS) location.href = CHAT; else window.open(CHAT,'_blank
 document.querySelectorAll('a.chat').forEach(a=>{ a.href = CHAT; if(IOS){ a.removeAttribute('target'); a.onclick = e => { e.preventDefault(); openChat(); }; } });
 // Reglas que valen para toda la práctica. Escritas en partes con título para que la IA las siga bien.
 const TONE = {
- quiet: "TONO: Solo escucha en silencio.",
+ quietFormal: "TONO: Profesional y amable, de usted. Sin jerga.",
  talk: "TONO: Eres una persona de verdad que acabo de conocer, NO mi maestro ni un asistente. Español natural y relajado, nada de lenguaje de libro. Al principio, amable. Cuando agarremos confianza, más jerga de México (la neta, qué onda, no manches, qué padre, órale, ¿a poco?).",
  formal: "TONO: En este tema NADA de jerga. Habla formal y profesional, como en una corte o un despacho de abogados: «usted», frases completas y vocabulario legal correcto."
 };
@@ -83,7 +83,7 @@ const prompts = {
  'Intérprete legal':"Tú eres un abogado (en inglés) y también un cliente hispano (en español). Hablen de un poder notarial, una directiva médica o un formulario HIPAA. Yo interpreto los dos lados.",
  'Cliente':"Eres un señor hispano de 65 años que viene a mi oficina para hacer un fideicomiso. Habla como cliente de verdad: con dudas, historias de tu familia y preguntas sobre testamentos, poderes y qué pasa cuando uno muere.",
  'Inglés → Español':"Dime frases en inglés, de las que dice la gente en la vida diaria. Yo las digo en español y tú sigues con la siguiente. Sube la dificultad poco a poco.",
- 'Español → Inglés':"Dime frases en español rápido y natural, como habla la gente en la calle. Yo las digo en inglés. Así entreno el oído."
+ 'Español → Inglés':"Dime frases en español rápido y natural, como habla la gente en la calle. Yo las digo en inglés. Así entreno el oído. En este modo sí hablas rápido y con modismos."
 };
 const legalTopics = ["Lectura de cargos: el juez le explica al acusado de qué lo acusan.", "Audiencia de fianza: el juez decide si el acusado sale y con qué condiciones.", "Derechos del acusado: guardar silencio y tener un abogado.", "El acusado pide un abogado de oficio porque no puede pagar uno.", "Acuerdo de culpabilidad: el juez se asegura de que el acusado entiende lo que firma.", "Sentencia: el juez da la pena y las reglas de libertad condicional.", "Violación de libertad condicional: el oficial explica qué hizo mal el acusado.", "Testigo de un accidente de carro: el abogado le pregunta qué vio.", "Contrainterrogatorio: el abogado defensor ataca la historia del testigo.", "Un testigo nervioso que no entiende la pregunta.", "Víctima de un robo en una tienda cuenta lo que pasó.", "Un policía explica cómo hizo el arresto.", "Manejar bajo la influencia (DUI): la prueba de alcohol en la carretera.", "Corte de tránsito: multa por manejar sin licencia.", "Un médico explica las heridas de la víctima.", "Instrucciones del juez al jurado.", "Orden de protección por violencia doméstica.", "Custodia de los hijos en un divorcio.", "Manutención de los hijos: cuánto paga cada papá.", "Desalojo: el dueño y el inquilino discuten la renta.", "Reclamos menores: un mecánico no arregló el carro.", "Un trabajador dice que su patrón no le pagó las horas extra.", "Accidente en el trabajo: el trabajador se cayó de una escalera.", "Un cliente de 65 años quiere hacer su testamento.", "Explicar un fideicomiso en vida a una familia.", "Poder notarial: la hija va a manejar el dinero de su mamá enferma.", "Sucesión (probate): la familia reparte la herencia del abuelo.", "Directiva médica: qué pasa si el cliente no puede decidir en el hospital.", "Tutela: los papás nombran a quién cuida a sus hijos si les pasa algo.", "Firma de documentos con un notario.", "Un cliente firmó un contrato de carro sin leerlo y ahora no puede pagar.", "Demanda por negligencia: un perro mordió a un niño.", "Una caída en el piso mojado de un supermercado.", "Robo de identidad: alguien abrió tarjetas de crédito a nombre del cliente.", "Audiencia de inmigración: el juez pregunta por qué la persona pide asilo.", "Entrevista de visa U para una víctima de un crimen.", "Un menor de edad en corte juvenil con su mamá.", "Deposición: el abogado toma la declaración jurada de un testigo.", "Lectura de una orden de cateo (registro) de la policía.", "Un reporte de policía de un choque en la intersección.", "El juez explica qué es una apelación y el plazo para apelar.", "Mediación: dos vecinos pelean por una cerca.", "Bancarrota: el abogado explica qué deudas se pueden borrar.", "Un cliente pregunta si necesita una LLC para su negocio de jardinería.", "Un inquilino dice que el dueño no arregla la calefacción."];
 // Plática = 5 temas que sirven todos los días, uno por día en orden (Jacob 12/20/26: "simple, something I will use all the time").
@@ -121,66 +121,116 @@ const PEOPLE = [
  'Valeria, 26 años, enfermera, de Colombia. Estamos en la fiesta de un amigo. Me hablas de tú.',
  'Javier, 35 años, cocinero, de Argentina. Estamos en una clase de cocina. Me hablas de vos.'
 ];
-const topicName=x=>x.t+' · '+x.s;
-const lists = {legal:legalTopics, talk:TALK.map(topicName)};
+const SUBIR=window.SUBIR||[], EASY=x=>'Fácil: '+x.t;
+const lists = {legal:legalTopics, talk:[...SUBIR.map(x=>x.t),...TALK.map(EASY)]};
 const rand3=a=>a.slice().sort(()=>Math.random()-.5).slice(0,3);
 function read(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
 function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* La sesión sigue aunque el almacenamiento esté bloqueado. */ } }
+// Dos sesiones de 30 minutos (Jacob 12/21/26): 1 = hablar para subir 3 niveles, 2 = traducción legal (examen.html; aquí, la del carro).
 const blocks = [
- {name:'Oración',seconds:60,tone:'quiet',instruction:'Ora en voz alta en español. La IA solo escucha.',fixed:'Voy a orar en voz alta en español. Escucha en silencio hasta que diga «amén», aunque haga pausas largas. No comentes la oración. Aquí no hay reloj ni errores: termina con mi «amén».'},
- {name:'Tema 1 · Legal',seconds:840,turns:25,tone:'formal',instruction:'Tú eres el intérprete en la corte. Di «yo», no «él dice».',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']},
- {name:'Tema 2 · Plática',seconds:900,turns:19,tone:'talk',instruction:'Primero conoces a alguien (4 min). Luego platican del tema (11 min).',prompt:'Plática',list:'talk',last:true}
+ {k:'h',name:'Sesión 1 · Hablar',seconds:1800,tone:'talk',instruction:'Oración, conocer a alguien y un tema en 3 pasos: cuéntame, opina, ¿y si…?',prompt:'Plática',list:'talk',menu:['Plática','Entrevista de práctica']},
+ {k:'l',name:'Sesión 2 · Legal',seconds:1800,tone:'formal',instruction:'Palabras, una parte del examen y una escena.',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']}
 ];
-// Cada día toca el siguiente, en orden: 5 pláticas y 45 escenas. Si escoges otro, se queda solo por hoy.
-const NOW=new Date(), TODAY=NOW.toDateString();
+// Cada día toca el siguiente, en orden: 30 temas y 45 escenas. Si escoges otro, se queda solo por hoy.
+const NOW=new Date(), TODAY=NOW.toDateString(), MES=NOW.getMonth()+1;
 const DAY=Math.floor(Date.UTC(NOW.getFullYear(),NOW.getMonth(),NOW.getDate())/864e5);
-const choices = read('spanish-choices-day','')===TODAY ? read('spanish-choices-v5', []) : [];
-const person=PEOPLE[DAY%PEOPLE.length];
-blocks.forEach((b,i)=>{ if(!b.list) return; const l=lists[b.list], c=choices[i]||{};
- b.topic=l.includes(c.topic)?c.topic:l[DAY%l.length]; if(b.menu&&b.menu.includes(c.prompt)) b.prompt=c.prompt; });
-function stepText(b){
- if(b.fixed) return b.fixed;
- if(b.list==='legal') return `${prompts[b.prompt]}\nLA ESCENA: ${b.topic}`;
- const x=TALK.find(t=>topicName(t)===b.topic);
- return `PARTE A · NOS CONOCEMOS · 4 min (unas 8 respuestas mías)
+const choices = read('spanish-choices-day','')===TODAY ? read('spanish-choices-v6', []) : [];
+const person=PEOPLE[DAY%PEOPLE.length], foco=window.FOCO?FOCO(MES):{d:'',p:''};
+// Entrevista de práctica: domingo en abril, domingo y miércoles en mayo.
+const ENTREVISTA=NOW.getFullYear()===2027&&((MES===4&&NOW.getDay()===0)||(MES===5&&[0,3].includes(NOW.getDay())));
+blocks.forEach((b,i)=>{ const l=lists[b.list], c=choices[i]||{}, n=b.list==='talk'?SUBIR.length||l.length:l.length;
+ b.topic=l.includes(c.topic)?c.topic:l[DAY%n]; if(b.list==='talk'&&ENTREVISTA)b.prompt='Entrevista de práctica'; if(b.menu.includes(c.prompt)) b.prompt=c.prompt; });
+// Las 10 palabras de hoy van en orden: 280 palabras = 28 días y vuelve a empezar (dias.js cuenta los días hechos).
+const PAL=(window.PALABRAS||[]).flatMap(x=>[0,10].map(i=>({t:x.t,w:x.w.slice(i,i+10)})));
+const palabrasHoy=()=>PAL.length?PAL[(window.DIAS?DIAS.cuenta('w'):0)%PAL.length]:null;
+const ORACION='Voy a orar en voz alta en español. Escucha en silencio hasta que diga «amén», aunque haga pausas largas. No comentes la oración. Aquí no hay reloj ni errores: termina con mi «amén».';
+const conocer=()=>`PARTE A · NOS CONOCEMOS · 4 min (unas 8 respuestas mías)
 Haz el papel de ${person}
 - No nos conocemos. Salúdame tú primero con algo del lugar donde estamos y espera.
 - Plática ligera, como con cualquier desconocido: nombres, de dónde somos, trabajo o estudios, familia, gustos.
 - Una frase corta tuya y UNA pregunta sobre lo que yo dije. Nunca hagas varias preguntas seguidas.
-- Quiero practicar hacer preguntas también. Cada dos o tres turnos, cuenta algo tuyo SIN pregunta, para que yo te pregunte a ti.
-
-PARTE B · EL TEMA · 11 min (unas 11 respuestas mías)
-Sigues siendo la misma persona. Pasa al tema de forma natural («Oye, y hablando de eso…»), sin anunciar otra parte.
-${prompts[b.prompt]}
-EL TEMA: ${x.t}. ${x.s}
+- Quiero practicar hacer preguntas también. Cada dos o tres turnos, cuenta algo tuyo SIN pregunta, para que yo te pregunte a ti.`;
+function tema(b){
+ const facil=TALK.find(t=>EASY(t)===b.topic), cab='PARTE B · EL TEMA · 21 min (unas 15 respuestas mías, largas)\nSigues siendo la misma persona. Pasa al tema de forma natural («Oye, y hablando de eso…»), sin anunciar otra parte ni el tiempo: «Se acabó el tiempo» se dice solo al final de la sesión. Haz las preguntas con el trato de tu personaje (tú, usted o vos).';
+ if(facil) return `${cab}
+${prompts['Plática']}
+EL TEMA: ${facil.t}. ${facil.s}
 LAS PREGUNTAS:
-${x.q.map(q=>'- '+q).join('\n')}
-LAS IDEAS (solo si me trabo): ${rand3(x.ideas).join(' / ')}`;
+${facil.q.map(q=>'- '+q).join('\n')}
+LAS IDEAS (solo si me trabo): ${rand3(facil.ideas).join(' / ')}`;
+ const x=SUBIR.find(t=>t.t===b.topic)||SUBIR[0];
+ return `${cab}
+MI META: pasar de Avanzado bajo a Superior en la entrevista oral de ACTFL. Yo hablo casi todo el tiempo, todo en español. Quiero contestar en párrafos, no en frases sueltas.
+EL TEMA: ${x.t}. Tiene 3 momentos. Hazlos en orden, sin decir sus nombres:
+1) CUÉNTAME (6 min, unas 4 respuestas largas). Empieza con: «${x.c}». Pídeme detalles: quién, dónde, cómo era, qué pasó antes y después.
+2) OPINO (8 min, unas 6 respuestas largas). Pregunta: «${x.o}». Luego, una por una: por qué, un ejemplo de mi vida y qué significa para la gente en general. Después el otro lado: «${x.z}» (si yo ya pienso eso, dame la idea contraria). Pregúntame qué les contestaría.
+3) ¿Y SI…? (7 min, unas 4 respuestas largas). Pregunta: «${x.y}». Luego: qué pasaría después, a quién ayudaría y a quién no.
+CÓMO PREGUNTAS:
+- Una pregunta a la vez. Reacciona corto a lo que YO dije.
+- Si contesto con menos de tres frases, di «cuéntame más» o «¿por qué?» y espera.
+- No es pelea: el otro lado lo cuentas tú con calma, como algo que piensa otra gente.
+- Si no sé una palabra, no me la des: dime «dilo con otras palabras». Si te pido la palabra, dámela.
+- Si me trabo con una idea, haz la misma pregunta más fácil.${foco.p?'\nEL FOCO: '+foco.p:''}`;
 }
-function fullPrompt(b) {
- const mins=Math.round(b.seconds/60);
- const time = b.fixed ? 'TIEMPO: Cuando diga «amén», di solo «Listo, siguiente paso».' : `${TIME}\n- Este paso dura ${mins} minutos (unas ${b.turns} respuestas mías). Después de avisarme, haz «MIS 3 ERRORES»${b.last?'. Es el último paso':' y luego para y espera: yo te doy el siguiente paso'}.`;
- return [`ESTE PASO: ${b.name.toUpperCase()} · ${mins} min\n${stepText(b)}`, TONE[b.tone], WAIT, time, FIX].join('\n\n'); }
-// UN solo mensaje, siempre en modo carro (Jacob 12/20/26: "carro mode, all at once with a timer").
-// Claude lleva el reloj y cambia de parte solo. Oración → Tema 1 legal → Tema 2 plática (conocerse + tema).
+const ENTREV=()=>`ENTREVISTA DE PRÁCTICA · 25 min (unas 18 respuestas mías)
+Eres quien hace la entrevista oral de ACTFL (OPI), por teléfono. Amable, profesional y de usted. Esta parte NO es plática de amigos: nada de jerga.
+- Empieza con 3 minutos fáciles (unas 3 respuestas): quién soy, qué hago, qué me gusta. Escoge tus temas de lo que YO diga ahí.
+- Sube poco a poco con cada tema: descríbeme → cuénteme qué pasó → ¿qué opina y por qué? → ¿qué dicen los que no están de acuerdo? → ¿y si…?
+- Toca por lo menos 4 temas distintos. Uno debe ser sobre la sociedad (educación, leyes, trabajo o tecnología). Si te sirve, usa este: ${b0Topic()}.
+- Una vez, a la mitad, una situación con un problema: yo tengo que resolverlo hablando contigo.
+- Una pregunta a la vez. No me ayudes ni me des palabras, a menos que te lo pida, y no digas si voy bien.
+- Termina con 2 minutos fáciles (unas 2 respuestas) y despídete.
+- Después, antes de los errores, dime en 2 frases: qué sostuve bien (historia, opinión, el otro lado o ¿y si…?) y qué no pude sostener. No me des un nivel oficial: eso solo lo da ACTFL.`;
+const b0Topic=()=>blocks[0].topic.replace('Fácil: ','');
+function palabrasTexto(){const p=palabrasHoy();return p?`LAS PALABRAS DE HOY (${p.t}):\n${p.w.map(w=>`- ${w[1]} = ${w[0]}`).join('\n')}`:''}
+function legal(b){
+ return `PARTE A · PALABRAS · 5 min (las 10 palabras y el repaso)
+Esto es repaso de palabras: aquí sí me corriges sin que te lo pida.
+Dime cada palabra en inglés, una a la vez, y espera. Yo la digo en español. Si está bien, di «sí» y sigue. Si no, dime la correcta, yo la repito y sigues. Otra forma correcta también cuenta. Al final repite las que fallé.
+${palabrasTexto()}
+
+PARTE B · LA ESCENA · 21 min (unas 28 respuestas mías)
+${prompts[b.prompt]}
+${b.prompt==='Traducción legal'?`LA ESCENA: ${b.topic}\n`:''}- Mete por lo menos 6 de LAS PALABRAS DE HOY en los turnos, sin avisarme.${/^(Traducción|Intérprete) legal$/.test(b.prompt)?'\n- Los turnos sí pueden ser largos.\n- Si digo «el intérprete solicita una repetición», repite el turno ENTERO, igual. Solo tengo 2.':''}`;
+}
 const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
-function sessionPrompt(){
- const mins=b=>Math.round(b.seconds/60), total=blocks.reduce((t,b)=>t+mins(b),0);
- const steps=blocks.map(b=>`${b.name.toUpperCase()} · ${b.fixed?'hasta «amén»':`${mins(b)} min${b.list==='legal'?` (unas ${b.turns} respuestas mías)`:''}`}\n${TONE[b.tone]}\n${stepText(b)}`).join('\n\n');
- return [`Hoy hago mi práctica de español de ${total} minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
+// UN solo mensaje por sesión, siempre en modo carro. Claude lleva el reloj y cambia de parte solo.
+function sessionPrompt(b){
+ const uno=b.k==='h', ent=b.prompt==='Entrevista de práctica';
+ const plan=uno?(ent?['Oración, hasta que diga «amén».','Entrevista de práctica: 25 minutos.','Mis 3 errores y nos despedimos.']
+   :['Oración, hasta que diga «amén».','Nos conocemos: 4 minutos.','El tema en 3 pasos: 21 minutos.','Mis 3 errores y nos despedimos.'])
+  :['Las 10 palabras de hoy: 5 minutos.','La escena: 21 minutos.','Mis 3 errores y nos despedimos.'];
+ const cuerpo=uno?[`ORACIÓN\n${ORACION}`,...(ent?[TONE.quietFormal,ENTREV()]:[TONE.talk,conocer(),tema(b)])]:[TONE.formal,legal(b)];
+ return [`Hoy hago mi ${b.name.toLowerCase().replace(' · ',' de español, ')}: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
   HANDS,
-  `EL PLAN, en este orden:\n1. Oración, hasta que diga «amén».\n2. Tema 1, legal: ${mins(blocks[1])} minutos. Luego mis 3 errores.\n3. Tema 2, plática: ${mins(blocks[2])} minutos. Primero nos conocemos y luego el tema. Al final, mis 3 errores y nos despedimos.`,
-  'CÓMO CAMBIAR DE UNA PARTE A OTRA: cuando se acabe el tiempo de un tema, cambia TÚ SOLO al siguiente tema, sin esperar a que yo lo pida. Espera a que termine mi frase, di «Se acabó el tiempo», haz «MIS 3 ERRORES» y sigue. Al empezar cada tema, di en UNA frase corta cuál es y cuántos minutos tengo, y en ese mismo turno empieza tú. Después de «amén», pasa directo al Tema 1. Si digo «siguiente», cambia antes de tiempo. Si lo digo durante los errores, sáltate los que faltan. Si digo «ya terminamos», haz «MIS 3 ERRORES» de ese tema y termina.',
-  steps,
+  `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
+  `CÓMO CAMBIAR DE UNA PARTE A OTRA: cuando se acabe el tiempo de una parte, cambia TÚ SOLO al siguiente tema o parte, sin esperar a que yo lo pida. Espera a que termine mi frase. Si digo «siguiente», cambia antes de tiempo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
+  ...cuerpo,
   WAIT,
   TIME,
   FIX,
-  'EMPIEZA AHORA: di solo «Listo. Empieza tu oración cuando quieras.» y espera.'].join('\n\n');
+  uno?'EMPIEZA AHORA: di solo «Listo, treinta minutos. Empieza tu oración cuando quieras.» y espera.':'EMPIEZA AHORA: di «Listo, treinta minutos» y la primera palabra en inglés.'].join('\n\n');
 }
-if($('all-voice')){$('all-voice').onclick=()=>{const b=$('all-voice');copyText(sessionPrompt(),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
-function storeChoices(){save('spanish-choices-v5',blocks.map(b=>({topic:b.topic,prompt:b.prompt})));save('spanish-choices-day',TODAY);}
-async function copyText(text, area, status, button) {
- window.DIAS&&DIAS.mark('h'); // calendario: hoy hablaste
+const NADA={closest:()=>({}),focus(){},select(){}};
+// El botón azul siempre es lo que sigue hoy. dias.js lo llama cada vez que cambia algo.
+let toque=0;
+window.onDias=t=>{
+ const go=$('go'), nota=$('go-nota'); if(!go||go.textContent==='¡Copiado!'){if(go)setTimeout(()=>DIAS.refresh(),2300);return;}
+ const S=[[!t.h,'Empezar sesión 1 · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()},'Abre Claude: pega el texto y prende la voz.'],
+  [!t.l,'Empezar sesión 2 · Legal',()=>{location.href='examen.html'},'Palabras, examen y una escena.'],
+  [!t.g,'Gramática de hoy',()=>{location.href='practica.html'+(t.tema?'?t='+t.tema:'')},'La lección corta, 5 minutos.']].find(x=>x[0]);
+ go.hidden=!S; nota.textContent=S?S[3]:t.a?'Día completo. Descansa.':'Solo falta Anki. Empieza con el mazo Legal.';
+ if(S){go.textContent=go.dataset.label=S[1];go.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();S[2]()}} // el segundo toque seguido no cuenta
+};
+// La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
+(function(){const m=$('meta-l');if(!m)return;
+ const hoy=[NOW.getFullYear(),MES,NOW.getDate()].map(n=>String(n).padStart(2,'0')).join('-'), dias=d=>Math.round((Date.UTC(...d.split('-').map((n,i)=>i===1?n-1:+n))-Date.UTC(NOW.getFullYear(),NOW.getMonth(),NOW.getDate()))/864e5);
+ const f=dias('2027-06-01'); m.textContent=f>0?`Meta: entrevista de español, 1 de junio. ${f===1?'Falta 1 día':`Faltan ${f} días`}.`:f===0?'Hoy es la entrevista de español.':'Meta: examen oral, 15 al 19 de noviembre.';
+ let s=false; document.querySelectorAll('#fechas li').forEach(li=>{if(li.dataset.d<hoy)li.classList.add('ya');else if(!s){s=true;li.classList.add('sigue');const n=$('sigue-l');if(n){n.textContent='Sigue: '+li.dataset.s}}});
+ const p=$('foco-l');if(p)p.textContent=foco.d;})();
+function storeChoices(){save('spanish-choices-v6',blocks.map(b=>({topic:b.topic,prompt:b.prompt})));save('spanish-choices-day',TODAY);}
+async function copyText(text, area, status, button, what) {
+ if(what&&window.DIAS)DIAS.mark(what); // calendario: h = sesión 1, l = sesión 2
  let copied=false;
  try { if(navigator.clipboard?.writeText) {await navigator.clipboard.writeText(text);copied=true;} } catch { /* Se intenta el método de Safari. */ }
  if(!copied) {
@@ -194,35 +244,30 @@ async function copyText(text, area, status, button) {
 }
 if($('blocks'))blocks.forEach((b,i)=>{
  const fold=document.createElement('details');fold.className='step';fold.id=`block-${i}`;
- fold.innerHTML=`<summary><h3>${b.name}<small></small></h3><span class="duration">${Math.round(b.seconds/60)} min</span></summary><div class="in"><p class="muted">${b.instruction}</p></div>`;
- const card=fold.querySelector('.in'), line=fold.querySelector('small');
- if(b.topic){
-  const list=lists[b.list], pick=(t,box)=>{b.topic=t;mark();update();storeChoices();if(box)box.open=false;};
-  const btn=(t,label,box)=>{const x=document.createElement('button');x.className='tema-pick';x.dataset.t=t;x.append(...label);x.onclick=()=>pick(t,box);return x;};
-  const mark=()=>card.querySelectorAll('.tema-pick').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.t===b.topic)));
-  if(b.list==='talk'){const w=document.createElement('p');w.className='who-t';w.textContent='Hoy conoces a '+person.replace(/ Me hablas de .*/,'');card.append(w);}
-  if(b.list==='talk')TALK.forEach(x=>{const n=document.createElement('b'),d=document.createElement('span');n.textContent=x.t;d.textContent=x.s;card.append(btn(topicName(x),[n,d]));});
-  else{
-   const topic=document.createElement('p');topic.className='topic';card.append(topic);b.show=()=>{topic.textContent=b.topic;};
-   const change=document.createElement('button');change.className='secondary topic-change';change.textContent='Otra escena';change.onclick=()=>pick(list[(list.indexOf(b.topic)+1)%list.length]);card.append(change);
-   const more=document.createElement('details');more.className='more';const sm=document.createElement('summary');sm.textContent='Más opciones';more.append(sm);
-   const label=document.createElement('label');label.htmlFor=`prompt-${i}`;label.textContent='Cómo practicar';
-   const select=document.createElement('select');select.id=label.htmlFor;
-   b.menu.forEach(name=>{const o=document.createElement('option');o.value=o.textContent=name;select.append(o);});select.value=b.prompt;
-   select.onchange=()=>{b.prompt=select.value;update();storeChoices();};
-   const h=document.createElement('p');h.className='lbl';h.textContent=`Las ${list.length} escenas`;more.append(label,select,h);
-   list.forEach(t=>more.append(btn(t,[t],more)));b.more=more;
-  }
-  mark();
- }
- const status=document.createElement('p');status.className='copy-status';status.setAttribute('role','status');
- const go=document.createElement('button');go.className='copy go';go.textContent='Copiar y abrir chat';go.setAttribute('aria-label',`Copiar texto de ${b.name} y abrir el chat`);
- const details=document.createElement('details');details.className='prompt-view';
- const summary=document.createElement('summary');summary.textContent='Ver texto';
- const area=document.createElement('textarea');area.readOnly=true;area.setAttribute('aria-label',`Texto de ${b.name}`);
- details.append(summary,area);card.append(go,status);if(b.more)card.append(b.more);card.append(details);$('blocks').append(fold);
- function update(){line.textContent=b.topic||'';if(b.show)b.show();area.value=fullPrompt(b);status.textContent='';}update();
- go.onclick=()=>{copyText(fullPrompt(b),area,status,go);openChat();};
+ fold.innerHTML=`<summary><h3>${b.name}<small></small></h3><span class="duration">30 min</span></summary><div class="in"><p class="muted">${b.instruction}</p></div>`;
+ const card=fold.querySelector('.in'), line=fold.querySelector('small'), list=lists[b.list], talk=b.list==='talk';
+ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
+ const topic=el('p','topic'), who=el('p','who-t',talk?'Hoy conoces a '+person.replace(/ Me hablas de .*/,''):'');
+ const pick=(t,box)=>{b.topic=t;mark();update();storeChoices();if(box)box.open=false;};
+ const mark=()=>card.querySelectorAll('.tema-pick').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.t===b.topic)));
+ const status=el('p','copy-status');status.setAttribute('role','status');
+ const go=el('button','copy go','Copiar y abrir chat');go.setAttribute('aria-label',`Copiar texto de ${b.name} y abrir el chat`);
+ if(!talk){const w=el('a','copy go','Abrir la sesión legal');w.href='examen.html';w.style.textAlign='center';card.append(w,el('p','lbl2','En el carro, toda con Claude:'));go.classList.add('quieto');}
+ card.append(topic);if(talk)card.append(who);
+ card.append(go,status);
+ const more=el('details','more');more.append(el('summary',null,talk?'Otro tema':'Otra escena'));
+ const label=el('label',null,'Cómo practicar');label.htmlFor=`prompt-${i}`;
+ const select=el('select');select.id=label.htmlFor;
+ b.menu.forEach(name=>{const o=el('option',null,name==='Plática'?'Plática en 3 pasos':name);o.value=name;select.append(o);});select.value=b.prompt;
+ select.onchange=()=>{b.prompt=select.value;update();storeChoices();};
+ more.append(label,select,el('p','lbl',talk?`${SUBIR.length} temas para subir de nivel`:`${list.length} escenas`));
+ list.forEach((t,n)=>{if(talk&&n===SUBIR.length)more.append(el('p','lbl','Temas fáciles, para un día cansado'));const x=el('button','tema-pick',t.replace('Fácil: ',''));x.dataset.t=t;x.onclick=()=>pick(t,more);more.append(x);});
+ const details=el('details','prompt-view');details.append(el('summary',null,'Ver texto'));
+ const area=el('textarea');area.readOnly=true;area.setAttribute('aria-label',`Texto de ${b.name}`);details.append(area);
+ card.append(more,details);$('blocks').append(fold);mark();
+ function update(){const e=!['Plática','Traducción legal'].includes(b.prompt);line.textContent=topic.textContent=e?b.prompt:b.topic.replace('Fácil: ','');who.hidden=e;area.value=sessionPrompt(b);status.textContent='';}update();
+ fold.addEventListener('toggle',()=>{area.value=sessionPrompt(b);});
+ go.onclick=()=>{area.value=sessionPrompt(b);copyText(area.value,area,status,go,b.k);openChat();};
 });
 function format(s){s=Math.max(0,Math.ceil(s));return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
 let vocabulary=[],filter='';
