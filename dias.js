@@ -31,12 +31,11 @@
    for(let i=0;i<pad;i++)h+='<span></span>';
    for(let d=1;d<=days;d++){const k=key(new Date(y,m,d)), g=got(k), all=g.h&&g.g&&g.a; if(all)full++;
     h+='<span class="d'+(all?' on':'')+(k===hoy?' td':'')+'"><b>'+d+'</b><i class="dots">'+['h','g','a'].map(x=>'<u class="'+(g[x]?'si':'')+'"></u>').join('')+'</i></span>'}
-   const t=got(hoy), row=(ok,txt)=>'<li class="'+(ok?'si':'')+'">'+(ok?'✅':'⬜')+' '+txt+'</li>';
-   box.innerHTML='<b class="cal-h">Hoy</b><ul class="cal-hoy">'
-    +row(t.h,'🗣️ Hablar')
-    +row(t.g,'📘 Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>(hasta el final)</small>':''))
-    +row(t.a,'🃏 Anki')+'</ul>'
-    +'<div class="cal-top"><button type="button" class="cal-nav" data-m="-1" aria-label="Mes anterior">‹</button><b>'+MES[m]+' '+y+'</b><button type="button" class="cal-nav" data-m="1" aria-label="Mes siguiente">›</button></div>'
+   const t=got(hoy), row=(ok,txt)=>'<li class="'+(ok?'si':'')+'"><span class="ck" role="img" aria-label="'+(ok?'Hecho':'Falta')+'">✓</span><span>'+txt+'</span></li>';
+   const checks=document.getElementById('hoy-checks'); if(checks)checks.innerHTML=row(t.h,'Hablar')
+    +row(t.g,'Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>(hasta el final)</small>':''))
+    +row(t.a,'Anki');
+   box.innerHTML='<div class="cal-top"><button type="button" class="cal-nav" data-m="-1" aria-label="Mes anterior">‹</button><b>'+MES[m]+' '+y+'</b><button type="button" class="cal-nav" data-m="1" aria-label="Mes siguiente">›</button></div>'
     +'<div class="cal-grid"><i>L</i><i>M</i><i>M</i><i>J</i><i>V</i><i>S</i><i>D</i>'+h+'</div>'
     +'<p class="cal-sum">Puntos: hablar · gramática · anki. Verde = los 3. '+full+(full===1?' día completo':' días completos')+' este mes.</p>';
    box.querySelectorAll('.cal-nav').forEach(b=>b.onclick=()=>{m+=+b.dataset.m;if(m<0){m=11;y--}if(m>11){m=0;y++}draw()});

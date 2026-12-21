@@ -184,8 +184,9 @@ async function copyText(text, area, status, button) {
  else {area.closest('details').open=true;area.focus();area.select();status.textContent='Mantén pulsado el texto y elige Copiar.';}
 }
 if($('blocks'))blocks.forEach((b,i)=>{
- const card=document.createElement('article');card.className='panel block';card.id=`block-${i}`;
- card.innerHTML=`<div class="block-heading"><h3>${b.name}</h3><span class="duration">${format(b.seconds)}</span></div><p class="muted">${b.instruction}</p>`;
+ const fold=document.createElement('details');fold.className='step';fold.id=`block-${i}`;
+ fold.innerHTML=`<summary><h3>${b.name}<small></small></h3><span class="duration">${Math.round(b.seconds/60)} min</span></summary><div class="in"><p class="muted">${b.instruction}</p></div>`;
+ const card=fold.querySelector('.in'), line=fold.querySelector('small');
  if(b.topic){
   const topic=document.createElement('p');topic.className='topic';topic.textContent=b.topic;card.append(topic);
   const list=lists[b.list];
@@ -199,11 +200,11 @@ if($('blocks'))blocks.forEach((b,i)=>{
  }
  const status=document.createElement('p');status.className='copy-status';status.setAttribute('role','status');
  const go=document.createElement('button');go.className='copy go';go.textContent='Copiar y abrir chat';go.setAttribute('aria-label',`Copiar texto de ${b.name} y abrir el chat`);
- const details=document.createElement('details');details.className='prompt-view';details.open=true;
+ const details=document.createElement('details');details.className='prompt-view';
  const summary=document.createElement('summary');summary.textContent='Ver texto';
  const area=document.createElement('textarea');area.readOnly=true;area.setAttribute('aria-label',`Texto de ${b.name}`);
- details.append(summary,area);card.append(go,status,details);$('blocks').append(card);
- function update(){area.value=fullPrompt(b);status.textContent='';}update();
+ details.append(summary,area);card.append(go,status,details);$('blocks').append(fold);
+ function update(){line.textContent=b.topic||'';area.value=fullPrompt(b);status.textContent='';}update();
  go.onclick=()=>{copyText(fullPrompt(b),area,status,go);openChat();};
 });
 // Todos los temas por sección: tocas uno y se pone en Tema 1 (o Tema 2 si es legal).

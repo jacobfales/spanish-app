@@ -4,16 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Práctica</title>
-<meta name="theme-color" content="#151918">
+<meta name="theme-color" content="#1a1a19">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&display=swap">
 <style>
 /* Practice page: one question at a time for one topic (grammar ?t=key, vocab ?v=Natural&tema=…). Always dark. */
-:root{--bg:#151918;--card:#1e2422;--fg:#e8ecea;--muted:#a3aeaa;--line:#323b38;--c:#8f9fe0;
+:root{--bg:#1a1a19;--card:#262725;--fg:#f2f1e9;--muted:#b4b8ad;--line:#3a3d37;--c:#8f9fe0;
  --ok:#7fd08a;--ok-bg:#1d3320;--bad:#f08a8a;--bad-bg:#3a1f1f;color-scheme:dark;
  --display:"Archivo",Arial,sans-serif;--body:"Source Sans 3",Arial,sans-serif}
 *{box-sizing:border-box}
@@ -57,8 +56,9 @@ h1{font:800 clamp(26px,6vw,36px)/1.1 var(--display);margin:0;color:var(--c);text
 .list a small{display:block;color:var(--muted);font-weight:600}
 a:focus-visible,button:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="look.css">
 </head>
-<body>
+<body class="quiz">
 <div class="bar"><a id="back" href="gramatica.html">← Reglas</a><span class="score" id="score"></span></div>
 <main id="app"></main>
 <script src="preguntas.js"></script>
@@ -146,7 +146,7 @@ function run(set, list){
         fb.append(el('b',null,ok?'¡Correcto! ':'Es «'+q.a+'». '),document.createTextNode(q.w||''));
         if(q.m){const an=el('p','antes');an.append(el('b',null,'🎯 Antes le dijiste a Claude: '),document.createTextNode('«'+q.m+'»'+(ok?'. ¡Ya no! 💪':'.')));fb.append(an)}
         const next=el('button','btn',i<qs.length?'Siguiente →':'Ver resultado');next.type='button';next.onclick=show;
-        card.append(fb,next);next.focus({preventScroll:true});
+        card.append(fb,next);next.focus({preventScroll:true});next.scrollIntoView({block:'nearest'});
       };opts.append(b)});
     card.append(opts);box.replaceChildren(card);score();
   }
@@ -167,7 +167,7 @@ function run(set, list){
       const fb=el('div','fb '+(ok?'ok':'no'));
       fb.append(el('b',null,exact?'¡Correcto! ':near?'Casi: revisa las tildes. ':'Respuesta: '),document.createTextNode((exact?'':'«'+q.a[0]+'» ')+(q.w||'')));
       const next=el('button','btn',i<qs.length?'Siguiente →':'Ver resultado');next.type='button';next.onclick=show;
-      card.append(fb,next);next.focus({preventScroll:true});
+      card.append(fb,next);next.focus({preventScroll:true});next.scrollIntoView({block:'nearest'});
     };
     go.onclick=check; inp.onkeydown=e=>{if(e.key==='Enter')check()};
     const r=el('div','row');r.append(go);card.append(inp,r);box.replaceChildren(card);score();inp.focus({preventScroll:true});

@@ -3,21 +3,14 @@
 // On the Reglas page it also shows ONE topic at a time (the #hash), with ← → buttons, instead of one long page.
 (function(){
  const TEMAS=[["se","SE","#f0915a","Pronombres"],["pron","Lo / le","#e0b44a","Pronombres"],["gustar","Gustar","#5cc8d0","Pronombres"],["serestar","Ser / estar","#6aa8e0","Verbos"],["pasado","Pasado","#b597e0","Verbos"],["subj","Subjuntivo","#e07a7a","Verbos"],["verbos","Verbos","#5cc8d0","Verbos"],["vos","Tú / usted / vos","#8f9fe0","Tú, usted y vos"],["voseo","Voseo","#8f9fe0","Tú, usted y vos"],["genero","Género","#f07aae","Palabras"],["concordancia","Concordancia","#b597e0","Palabras"],["acentos","Acentos","#a7b4bf","Palabras"],["falsos","Falsos amigos","#e07a7a","Palabras"],["porpara","Por / para","#6cc070","Palabras que unen"],["prep","Preposiciones","#6cc070","Palabras que unen"],["conectores","Conectores","#e0b44a","Palabras que unen"],["errores","Errores comunes","#f0915a","Repaso"]]; // [anchor, name, color, group] in daily order (Jacob 12/2/26: grouped)
- const GROUPS=[
-  ['Inicio',[['index.html','📅','Hoy'],['index.html#howto-t','🎙️','Hablar'],['index.html#temas-t','📋','Temas para hablar'],['index.html#calma-t','💚','Antes de hablar']]],
-  ['Gramática',[['gramatica.html','📖','Todas las reglas']]],
-  ...[...new Set(TEMAS.map(t=>t[3]))].map(g=>[g,TEMAS.map((t,i)=>[t,i]).filter(([t])=>t[3]===g).map(([[a,n,c],i])=>['gramatica.html#'+a,c,(i+1)+'. '+n]),'sub']),
-  ['Práctica',[['gramatica.html#practicas','📝','Todas las prácticas']]],
-  ['Vocabulario',[['gramatica.html#vocab','📚','Vocabulario'],['gramatica.html#verguenza','💚','Sin vergüenza']]]];
- const TABS=[['index.html','📅','Hoy'],['gramatica.html','📖','Reglas'],['gramatica.html#practicas','📝','Práctica'],['gramatica.html#vocab','📚','Vocab']];
+ // 4 places, same on the Mac and the phone (Jacob 12/20/26: "too much in the sidebar"). Topics are listed on the Reglas page.
+ const svg=d=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
+ const TABS=[
+  ['index.html',svg('<rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>'),'Hoy'],
+  ['gramatica.html',svg('<path d="M12 6.5C10 5 7 4.500 4 5v13.500c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500V20"/>'),'Reglas'],
+  ['gramatica.html#practicas',svg('<path d="M5 19l1-4L16.500 4.500l3 3L9 18z"/><path d="M13 20h7"/>'),'Práctica'],
+  ['gramatica.html#vocab',svg('<path d="M5 19L10 5l5 14M6.800 14h6.400"/><path d="M19.500 13v6"/><circle cx="17.500" cy="16" r="2.500"/>'),'Vocabulario']];
  const page=()=>location.pathname.split('/').pop()||'index.html';
- const here=()=>page()+(page()==='practica.html'?location.search:location.hash);
- function isOn(href){
-  const h=here(), p=page();
-  if(p==='practica.html') return href==='gramatica.html#practicas'&&!/t=todo/.test(h) || href===h;
-  if(p==='index.html') return href===(location.hash?'index.html'+location.hash:'index.html');
-  return href===(h==='gramatica.html#reglas'?'gramatica.html':h);
- }
  function tabOn(href){
   const p=page(), h=location.hash;
   if(p==='index.html') return href==='index.html';
@@ -28,27 +21,21 @@
  const css=`
 .side{display:none}
 .tabs{display:none}
+.side svg,.tabs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
 @media (min-width:900px){
- body{padding-left:calc(260px + 24px)!important}
- .side{display:flex;flex-direction:column;position:fixed;inset:0 auto 0 0;width:260px;overflow-y:auto;background:var(--card);border-right:1px solid var(--line);padding:max(18px,env(safe-area-inset-top)) 10px 28px;z-index:50;font:15px/1.3 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;box-sizing:border-box}
- .side .brand{font:800 19px/1.2 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:var(--fg);padding:4px 10px 6px;text-decoration:none}
- .side h6{font:700 11px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin:18px 10px 6px}
- .side a.it{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:8px;color:var(--fg);text-decoration:none;font-weight:600}
- .side a.it:hover{background:rgba(127,127,127,.14)}
- .side a.it.on{background:#396ed0;color:#fff}
- .side .ic{width:20px;text-align:center;flex:none}
- .side h6.sub{font:700 12px/1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;letter-spacing:0;text-transform:none;margin:12px 10px 4px 12px;opacity:.85}
- .side .dot{width:9px;height:9px;border-radius:50%;margin:0 5px;flex:none}
+ body{padding-left:calc(208px + 40px)!important;padding-right:40px!important;padding-top:44px!important}
+ .side{display:block;position:fixed;inset:0 auto 0 0;width:208px;border-right:1px solid var(--line);padding:40px 12px;z-index:50;font:500 16px/1.3 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;box-sizing:border-box}
+ .side .brand{display:block;font:600 20px/1.2 ui-serif,"New York",Georgia,serif;color:var(--fg);padding:0 12px 20px;text-decoration:none}
+ .side a.it{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 12px;border-radius:10px;color:var(--muted);text-decoration:none}
+ .side a.it:hover{color:var(--fg)}
+ .side a.it.on{background:var(--card);color:var(--fg)}
 }
 @media (max-width:899px){
  body{padding-bottom:calc(84px + env(safe-area-inset-bottom))!important}
- .tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--card);border-top:1px solid var(--line);padding:6px 4px max(8px,env(safe-area-inset-bottom))}
- .tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;min-height:48px;justify-content:center;color:var(--muted);text-decoration:none;font:600 11px/1.1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
- .tabs a .ic{font-size:22px;line-height:1;filter:grayscale(1);opacity:.7}
- .tabs a.on{color:#6f9cf0}
- .tabs a.on .ic{filter:none;opacity:1}
+ .tabs{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--bg);border-top:1px solid var(--line);padding:6px 4px max(8px,env(safe-area-inset-bottom))}
+ .tabs a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;min-height:48px;justify-content:center;color:var(--muted);text-decoration:none;font:500 11px/1.1 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}
+ .tabs a.on{color:var(--fg);font-weight:700}
 }
-@media (min-width:900px){.wrap>header .toc{display:none}} /* the sidebar already lists the topics */
 body.one .wrap>section{display:none}
 body.one .wrap>section.show{display:flex}
 body.one.topic .wrap>header{display:none}
@@ -60,12 +47,9 @@ body.one.topic .wrap>header{display:none}
  const side=document.createElement('div');side.className='side';side.setAttribute('role','navigation');side.setAttribute('aria-label','Menú');
  const tabs=document.createElement('div');tabs.className='tabs';tabs.setAttribute('role','navigation');tabs.setAttribute('aria-label','Pestañas');
  function build(){
-  let h='<a class="brand" href="index.html">🇪🇸 Spanish</a>';
-  GROUPS.forEach(([g,items,sub])=>{h+='<h6'+(sub?' class="sub"':'')+'>'+g+'</h6>';items.forEach(([href,ic,name])=>{
-   const icon=ic.startsWith('#')?'<span class="dot" style="background:'+ic+'"></span>':'<span class="ic">'+ic+'</span>';
-   h+='<a class="it'+(isOn(href)?' on':'')+'" href="'+href+'"'+(isOn(href)?' aria-current="page"':'')+'>'+icon+'<span>'+name+'</span></a>'})});
-  side.innerHTML=h;
-  tabs.innerHTML=TABS.map(([href,ic,name])=>'<a class="'+(tabOn(href)?'on':'')+'" href="'+href+'"><span class="ic">'+ic+'</span>'+name+'</a>').join('');
+  const items=cls=>TABS.map(([href,ic,name])=>{const on=tabOn(href);return '<a class="'+cls+(on?' on':'')+'" href="'+href+'"'+(on?' aria-current="page"':'')+'>'+ic+'<span>'+name+'</span></a>'}).join('');
+  side.innerHTML='<a class="brand" href="index.html">Spanish</a>'+items('it');
+  tabs.innerHTML=items('');
  }
  build(); document.body.append(side,tabs);
  // New version (Jacob 12/2/26: "where is it"): when the updated app takes over, reload once so he sees it right away.
@@ -85,5 +69,9 @@ body.one.topic .wrap>header{display:none}
    window.scrollTo(0,0); build();
   };
   show(); addEventListener('hashchange',show);
- } else addEventListener('hashchange',build);
+ } else {
+  // index.html#temas-t and friends: open that folded row.
+  const open=()=>{const d=location.hash&&document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){d.open=true;d.scrollIntoView()}};
+  open(); addEventListener('hashchange',()=>{build();open()});
+ }
 })();

@@ -14,16 +14,34 @@
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="look.css">
 <script src="app.js" defer></script>
 <script src="dias.js" defer></script>
 <script src="nav.js" defer></script>
 </head>
-<body>
+<body class="home">
 <main>
-<header><p class="eyebrow">UN POCO CADA DÍA</p><h1>Práctica de<br>Español Diaria</h1><p class="muted">30 minutos de hablar. Claude te guía y te avisa cuando se acaba el tiempo.</p>
-<div id="cal" class="cal panel" aria-label="Días que practiqué"></div>
-<section class="howto panel" aria-labelledby="howto-t">
-<h2 id="howto-t">Cómo usarla</h2>
+<header><h1>Práctica de Español Diaria</h1><p class="muted">Un poco cada día. 30 minutos de hablar. Claude te guía y te avisa cuando se acaba el tiempo.</p></header>
+<section class="top" aria-label="Hoy">
+<div>
+<ul id="hoy-checks" class="cal-hoy"></ul>
+<button id="all-voice" class="copy go big-voice">Empezar en voz · todo de una vez</button>
+<button id="car-voice" class="copy big-voice">Modo carro · 2 temas largos</button>
+<p id="all-status" class="copy-status" role="status"></p>
+<a class="chat only" href="https://claude.ai/new" target="_blank" rel="noopener">Solo abrir Claude</a>
+</div>
+<div id="cal" class="cal" aria-label="Días que practiqué"></div>
+</section>
+<details class="fold" id="plan"><summary><h2>El plan de hoy</h2><span class="meta">5 pasos</span></summary><div class="in">
+<p class="muted small plan-note">Aquí ves los temas de hoy. Los botones de cada paso son <b>opcionales</b>: úsalos solo si quieres hacer un paso a la vez en vez del botón azul.</p>
+<div id="blocks" class="stack"></div>
+</div></details>
+<details class="fold" id="temas-t"><summary><h2>Todos los temas</h2><span class="meta">Escoge otro</span></summary><div class="in">
+<p class="muted small">Toca uno y se pone en Tema 1. Los legales van a Tema 2.</p>
+<p id="topics-status" class="copy-status" role="status"></p>
+<div id="all-topics"></div>
+</div></details>
+<details class="fold" id="howto-t"><summary><h2>Cómo usarla</h2><span class="meta">5 toques</span></summary><div class="in">
 <ol class="steps-how">
 <li><span class="sh"><b>Toca el botón azul.</b> Se copia todo y se abre Claude.</span></li>
 <li><span class="sh"><b>Toca ✏️</b> (chat nuevo, arriba a la derecha).</span></li>
@@ -31,13 +49,10 @@
 <li><span class="sh"><b>Toca las ondas</b> (modo de voz, al lado del micrófono).</span></li>
 <li><span class="sh"><b>Habla.</b> Claude te guía. Al final de cada paso, encuentras tus 3 errores más grandes.</span></li>
 </ol>
-<button id="all-voice" class="copy go big-voice">🎙️ Empezar en voz · todo de una vez</button>
-<button id="car-voice" class="copy go big-voice">🚗 Modo carro · 2 temas largos</button>
-<p id="all-status" class="copy-status" role="status"></p>
-<p class="muted small">¿No te gusta un tema? Antes de tocar el botón, baja a ese paso y toca <b>Otro tema</b>.</p>
-</section>
-<section class="calma panel" aria-labelledby="calma-t">
-<h2 id="calma-t">💚 Antes de hablar · lo que dicen los expertos</h2>
+<p class="muted small">¿No te gusta un tema? Antes de tocar el botón, abre <b>El plan de hoy</b>, abre ese paso y toca <b>Otro tema</b>.</p>
+</div></details>
+<details class="fold calma" id="calma-t"><summary><h2>Antes de hablar</h2><span class="meta">Consejos</span></summary><div class="in">
+<p class="muted small">Lo que dicen los expertos.</p>
 <ul>
 <li><b>El miedo viene de tu estándar, no de tu nivel.</b> Los perfeccionistas sienten más miedo al hablar. <a href="https://coerll.utexas.edu/methods/modules/learners/03" target="_blank" rel="noopener">Gregersen y Horwitz, 2002</a></li>
 <li><b>Ponte metas realistas.</b> Si piensas que «deberías» hablar mejor, te trabas por vergüenza. <a href="https://www.psychologytoday.com/blog/life-bilingual/201608/foreign-language-learning-is-dating-it-spurs-anxiety" target="_blank" rel="noopener">Aneta Pavlenko, Psychology Today</a></li>
@@ -45,23 +60,8 @@
 <li><b>Los errores son parte normal de aprender.</b> Acéptalos y sigue. <a href="https://link.springer.com/article/10.1007/s12144-022-04114-7" target="_blank" rel="noopener">Estudio de perfeccionismo y ansiedad, 2022</a></li>
 <li><b>Busca progreso, no hablar perfecto.</b> Lleva un diario de errores: tu lista de Anki ya lo es. <a href="https://polyglottistlanguageacademy.com/language-culture-travelling-blog/2025/2/17/overcoming-perfectionism-in-language-learning-how-to-make-progress-without-fear" target="_blank" rel="noopener">Polyglottist Language Academy</a></li>
 </ul>
-</section>
-<nav class="top-links" aria-label="Recursos">
-<a class="chat" href="https://claude.ai/new" target="_blank" rel="noopener">🗣️ Solo abrir Claude <span aria-hidden="true">↗</span></a>
-</nav></header>
-<div class="practice-layout solo"><section class="practice" aria-label="Práctica diaria">
-<h2 class="plan-h">El plan de hoy</h2>
-<p class="muted small plan-note">Aquí ves los temas de hoy. Los botones de cada paso son <b>opcionales</b>: úsalos solo si quieres hacer un paso a la vez en vez del botón azul.</p>
-<div id="blocks" class="stack"></div>
-<section class="panel" aria-labelledby="temas-t">
-<h2 id="temas-t">📋 Todos los temas</h2>
-<p class="muted small">Toca uno y se pone en Tema 1. Los legales van a Tema 2.</p>
-<p id="topics-status" class="copy-status" role="status"></p>
-<div id="all-topics"></div>
-</section>
-</section></div>
-
-
+</div></details>
+<a class="fold" href="gramatica.html#verguenza"><h2>Hablar sin vergüenza</h2></a>
 <footer>Habla despacio. Tómate tu tiempo. Sigue mañana.</footer>
 <noscript>Activa JavaScript para usar los textos y la referencia.</noscript>
 </main>

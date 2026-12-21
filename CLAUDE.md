@@ -24,9 +24,10 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - If he does NOT ask, never correct him DURING practice.
 
 ## Home page (index.html)
-- Blue button "🎙️ Empezar en voz" = the full session in one paste.
-- "🚗 Modo carro" button = ONLY the 2 long temas (Tema 1 Plática + Tema 2 Legal). No Oración, no Calentamiento, no Tema final (Jacob 11/30). Claude switches topics BY ITSELF when each tema's time is up (he is driving). 3 errors after each tema. Keep it one simple button.
-- "📋 Todos los temas" = every topic grouped by format. Tapping one sets Tema 1; legal topics set Tema 2.
+- Order: title, the 3 checks, the 2 buttons, the calendar, then folded rows (El plan de hoy, Todos los temas, Cómo usarla, Antes de hablar, Hablar sin vergüenza). Rows start closed.
+- Blue button "Empezar en voz" = the full session in one paste.
+- "Modo carro" button = ONLY the 2 long temas (Tema 1 Plática + Tema 2 Legal). No Oración, no Calentamiento, no Tema final (Jacob 11/30). Claude switches topics BY ITSELF when each tema's time is up (he is driving). 3 errors after each tema. Keep it one simple button.
+- "Todos los temas" = every topic grouped by format. Tapping one sets Tema 1; legal topics set Tema 2.
 - New topics go in the `F` object in app.js. They show up in the list automatically.
 - Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
 
@@ -35,14 +36,14 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - The prayer is the one exception: it ends with «amén», not the clock.
 
 ## App menu (Jacob 12/1): "like an Apple app"
-- `nav.js` on every page. Wide screen = left sidebar (Inicio / Gramática / Práctica / Vocabulario). Phone = bottom tab bar (Hoy, Reglas, Práctica, Vocab).
+- `nav.js` on every page: the SAME 4 places on both. Wide screen = left sidebar, phone = bottom tab bar (Hoy, Reglas, Práctica, Vocabulario). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
 - Reglas shows ONE section at a time from the #hash, with ← Anterior / Siguiente → buttons. No hash = title, menu and "Todas las reglas".
-- New Reglas section = add it to TEMAS or the label list in nav.js.
-- No duplicate buttons (Jacob 12/2): each speaking step has ONE button ("Copiar y abrir chat"). No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. On a wide screen the topic grid is hidden because the sidebar lists the topics.
+- New Reglas section = add it to TEMAS or the label list in nav.js, plus the topic menu (`.toc`) and the "Hoja de repaso" in gramatica.html.
+- No duplicate buttons (Jacob 12/2): each speaking step has ONE button ("Copiar y abrir chat"). No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. The topic list lives at the top of the Reglas page on every screen size.
 
 ## Reglas page (gramatica.html)
 - RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the quiz. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Recordatorio: un tema de gramática al día. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
-- The top menu is ONE calm box: numbered list with small color dots, plus 3 plain links. Never go back to rows of colorful bubbles.
+- The top menu is plain numbered rows in groups, no box, no dots. "Hoja de repaso" (all rules on one page) is folded under it. Never go back to rows of colorful bubbles.
 - Each rule has "🎯 Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
 
 ## Vocabulary and corrections sync (HARD RULE, 11/30)
@@ -82,6 +83,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Vocab and Mis errores quizzes make their reasons on the fly (word meaning / "Así lo dijiste antes").
 
 ## Style
+- **`look.css` is the look (Jacob 12/20/26: "too many boxes... I need everything to simplify"). It loads LAST on every page.** Group with space and thin lines, not boxes. Never a box inside a box. Serif titles, one blue button per screen, no emoji in menus or buttons. Color only on grammar parts (it teaches) or green = done. At most one soft filled box per lesson (the big idea).
+- To go back to the old look: git tag `before-calm-look`.
 - Calm and simple. No clutter, no new colors, no extra screens unless he asks.
 - Keep the app text in Spanish. Explain changes to Jacob in short, plain-English bullets.
 
