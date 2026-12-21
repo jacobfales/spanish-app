@@ -76,9 +76,10 @@ need(all(f'"k":"{x["k"]}"' in txt('dias.js') for x in json.loads(_t)), 'dias.js:
 need('DIAS.finished(' in txt('practica.html'), 'practica.html: finishing today\'s quiz must check off Gramática')
 # Mini lesson (Jacob 12/20/26: "cycle the grammar lessons and practices... good and look simple")
 _l = sp.run(['node', '-e', '''global.window={};require("./preguntas.js");require("./lecciones.js");
-for(const t of window.TEMAS){const x=window.LECCIONES[t.k];if(!x||!x.r||!x.o||!x.d||x.e.length!==3)console.log(t.k)}'''], cwd=R, capture_output=True, text=True)
-need(_l.returncode == 0 and not _l.stdout.strip(), 'lecciones.js: every topic needs a mini lesson (r, 3 examples, o, d). Missing: ' + (_l.stdout.strip() or _l.stderr.strip()[:200]))
+for(const t of window.TEMAS){const x=window.LECCIONES[t.k];if(!x||!x.no||!x.si||!x.d||x.f.length!==3||x.f.some(r=>r.length!==4||r[0].length+r[1].length>46||r[2].length>50||!/\\*.+\\*/.test(r[2])))console.log(t.k)}'''], cwd=R, capture_output=True, text=True)
+need(_l.returncode == 0 and not _l.stdout.strip(), 'lecciones.js: every topic needs the same clean lesson: 3 short rows [key, what it does, example with *key part*, English], no, si, d (Jacob 12/20/26). Broken: ' + (_l.stdout.strip() or _l.stderr.strip()[:200]))
 need("{tipo:'regla'}" in txt('practica.html') and "{tipo:'dilo'}" in txt('practica.html') and 'otra:true' in txt('practica.html'), 'practica.html: mini lesson = try, short rule, practice, missed ones again, say it aloud')
+need('dibujaRegla(' in txt('practica.html') and 'dibujaRegla(' in txt('reglas-page.js') and 'lecciones.js' in gram, 'lesson and Reglas page must draw the rule the same way (dibujaRegla)')
 need("'lecciones.js'" in sw, 'sw.js: lecciones.js must be cached for offline')
 need("DIAS.mark('h')" in app, 'app.js: starting a voice session must check off Hablar')
 need(all(s in txt('dias.js') for s in ["'Hablar'", "'Gramática'", "'Anki'", 'anki_days.json']), 'dias.js: the 3 daily checks (Hablar, Gramática, Anki) missing')

@@ -206,8 +206,8 @@ figure{margin:0;background:var(--card);border:1px solid var(--line);border-radiu
 .brick small{font:800 12px var(--display);color:var(--muted);text-align:center;line-height:1.2}
 .eq{font:800 26px var(--display);color:var(--muted);align-self:center}
 .arrows{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center;text-align:center}
-.arrows .side{background:var(--tint);border:2px solid var(--k);border-radius:10px;padding:12px;min-width:0}
-.arrows .side b{display:block;font:800 26px var(--display);color:var(--k)}
+.arrows .lado{background:var(--tint);border:2px solid var(--k);border-radius:10px;padding:12px;min-width:0}
+.arrows .lado b{display:block;font:800 26px var(--display);color:var(--k)}
 .arrows .mid{font:800 16px var(--display);background:var(--fg);color:var(--bg);border-radius:10px;padding:12px}
 @media (max-width:560px){.arrows{grid-template-columns:1fr}}
 .acr{display:flex;flex-direction:column;gap:4px}
@@ -409,7 +409,7 @@ section{scroll-margin-top:80px}
     <p class="gold-q">Después del verbo, <b>¿hay una COSA?</b></p>
     <div class="fork">
       <div class="branch" style="--k:var(--por);--kt:var(--t-por)">
-        <div class="bh"><span class="ans">SÍ, hay cosa</span><b>🏷️ Pasiva</b></div>
+        <div class="bh"><span class="ans">SÍ, hay cosa</span><b>Pasiva</b></div>
         <ul class="rule">
           <li>El verbo <b>copia</b> a la cosa</li>
           <li>1 cosa → singular · 2+ → plural</li>
@@ -421,7 +421,7 @@ section{scroll-margin-top:80px}
         <p class="en">houses <b>are</b> sold</p>
       </div>
       <div class="branch" style="--k:var(--pro);--kt:var(--t-pro)">
-        <div class="bh"><span class="ans">NO hay cosa</span><b>👥 Impersonal</b></div>
+        <div class="bh"><span class="ans">NO hay cosa</span><b>Impersonal</b></div>
         <ul class="rule">
           <li>El verbo va <b>siempre en singular</b></li>
           <li>Significa "la gente" / "uno"</li>
@@ -433,9 +433,8 @@ section{scroll-margin-top:80px}
         <p class="en">people live well here</p>
       </div>
     </div>
-    <div class="note"><span><b>Un solo caso raro:</b> una <b>persona con "a"</b> no cuenta como cosa, así que el verbo queda singular.</span>
+    <div class="note"><span><b>Un caso raro:</b> una persona con «a» no cuenta como cosa. Verbo en singular.</span>
       <span class="f sm"><i class="t se">se</i><i class="t v">busc<b>a</b></i><i class="t none">a los niños</i></span></div>
-    <p class="calm">✅ Eso es todo. No necesitas saber el nombre técnico para hablar bien: <b>si hay cosa, copia; si no, singular.</b></p>
   </div>
 
   <!-- ===== B. LOS 7 DE UN VISTAZO ===== -->
@@ -454,12 +453,12 @@ section{scroll-margin-top:80px}
   <!-- ===== C. ¿CUÁL ES? ===== -->
   <h3>¿Cuál es? Sigue las flechas</h3>
   <ol class="flow2">
-    <li style="--k:var(--ser)"><span class="fq2"><i>1</i><span>¿Sigue <b>lo / la</b>?</span></span><span class="go">Sí →</span><span class="res">🎭 Le disfrazado</span></li>
-    <li style="--k:var(--sub)"><span class="fq2"><i>2</i><span>¿Sigue <b>me / te / le</b> y fue <b>sin querer</b>?</span></span><span class="go">Sí →</span><span class="res">🙅 Accidental</span></li>
-    <li style="--k:var(--por)"><span class="fq2"><i>3</i><span>¿Significa <b>"la gente"</b>? → usa la pregunta de arriba</span></span><span class="go">Sí →</span><span class="res duo"><span>🏷️ Pasiva <small>hay cosa</small></span><span style="--k:var(--pro)">👥 Impersonal <small>no hay cosa</small></span></span></li>
-    <li style="--k:var(--gus)"><span class="fq2"><i>4</i><span>¿Tiene sentido <b>"a sí mismo"</b>?</span></span><span class="go">Sí →</span><span class="res">🪃 Reflexivo</span></li>
-    <li style="--k:var(--pas)"><span class="fq2"><i>5</i><span>¿Tiene sentido <b>"el uno al otro"</b>?</span></span><span class="go">Sí →</span><span class="res">🙌 Recíproco</span></li>
-    <li style="--k:var(--gen)" class="last"><span class="fq2"><i>6</i><span>¿Nada de lo anterior?</span></span><span class="go">→</span><span class="res">📖 Verbo con se</span></li>
+    <li style="--k:var(--ser)"><span class="fq2"><i>1</i><span>¿Sigue <b>lo / la</b>?</span></span><span class="go">Sí →</span><span class="res">Le disfrazado</span></li>
+    <li style="--k:var(--sub)"><span class="fq2"><i>2</i><span>¿Sigue <b>me / te / le</b> y fue <b>sin querer</b>?</span></span><span class="go">Sí →</span><span class="res">Accidental</span></li>
+    <li style="--k:var(--por)"><span class="fq2"><i>3</i><span>¿Significa <b>"la gente"</b>? → usa la pregunta de arriba</span></span><span class="go">Sí →</span><span class="res duo"><span>Pasiva <small>hay cosa</small></span><span style="--k:var(--pro)">Impersonal <small>no hay cosa</small></span></span></li>
+    <li style="--k:var(--gus)"><span class="fq2"><i>4</i><span>¿Tiene sentido <b>"a sí mismo"</b>?</span></span><span class="go">Sí →</span><span class="res">Reflexivo</span></li>
+    <li style="--k:var(--pas)"><span class="fq2"><i>5</i><span>¿Tiene sentido <b>"el uno al otro"</b>?</span></span><span class="go">Sí →</span><span class="res">Recíproco</span></li>
+    <li style="--k:var(--gen)" class="last"><span class="fq2"><i>6</i><span>¿Nada de lo anterior?</span></span><span class="go">→</span><span class="res">Verbo con se</span></li>
   </ol>
 
   <!-- ===== D. CADA UNO ===== -->
@@ -531,7 +530,7 @@ section{scroll-margin-top:80px}
     <li><a href="https://www.spanishdict.com/guide/impersonal-se-vs-passive-se" target="_blank" rel="noopener">SpanishDict: impersonal vs. passive se</a></li>
     <li><a href="https://progress.lawlessspanish.com/revision/lessons/different-uses-of-se-in-spanish" target="_blank" rel="noopener">Lawless Spanish: different uses of se</a></li>
   </ul></details>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>Y se me olvidé</s> → <span class="ok">Y se me olvidó</span></li><li><s>Mi madre se le olvidó</s> → <span class="ok">A mi madre se le olvidó</span></li><li><s>No me gusta levantar tan tarde</s> → <span class="ok">No me gusta levantarme tan tarde</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>Y se me olvidé</s><span class="ok">Y se me olvidó</span></li><li><s>Mi madre se le olvidó</s><span class="ok">A mi madre se le olvidó</span></li><li><s>No me gusta levantar tan tarde</s><span class="ok">No me gusta levantarme tan tarde</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=se" data-t="se"><span>Practicar: SE<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=se&amp;modo=libro" data-l="se"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -539,14 +538,14 @@ section{scroll-margin-top:80px}
   <div class="bar">2. Lo y le<small>Qué cosa, o a quién le llega</small></div>
   <figure><div class="cap">Quién da · qué cosa · a quién</div>
     <div class="lego">
-      <div class="brick" style="--b:var(--ace)"><span class="p">🙋‍♂️ Yo</span><small>QUIEN DA</small></div>
-      <div class="brick" style="--b:var(--pro)"><span class="p">📕 LO</span><small>LA COSA</small></div>
-      <div class="brick" style="--b:var(--pas)"><span class="p">👩 LE</span><small>LA PERSONA</small></div>
+      <div class="brick" style="--b:var(--ace)"><span class="p">🙋‍♂️ Yo</span><small>Quien da</small></div>
+      <div class="brick" style="--b:var(--pro)"><span class="p">📕 LO</span><small>La cosa</small></div>
+      <div class="brick" style="--b:var(--pas)"><span class="p">👩 LE</span><small>La persona</small></div>
     </div>
     <div class="lego">
-      <div class="brick" style="--b:var(--pas)"><span class="p">le</span><small>A ANA</small></div><span class="eq">+</span>
-      <div class="brick" style="--b:var(--pro)"><span class="p">lo</span><small>EL LIBRO</small></div><span class="eq">=</span>
-      <div class="brick" style="--b:var(--se)"><span class="p">se lo</span><small>SE LO DI</small></div>
+      <div class="brick" style="--b:var(--pas)"><span class="p">le</span><small>A Ana</small></div><span class="eq">+</span>
+      <div class="brick" style="--b:var(--pro)"><span class="p">lo</span><small>El libro</small></div><span class="eq">=</span>
+      <div class="brick" style="--b:var(--se)"><span class="p">se lo</span><small>Se lo di</small></div>
     </div></figure>
   <div class="vs">
     <div class="box"><b class="t">LO / LA / LOS / LAS = la cosa</b><ul><li>Pregunta: ¿qué? ¿a quién veo, llamo?</li><li>Cambia: lo (m), la (f), los, las</li><li>Compré el carro → <b>Lo</b> compré</li><li>Veo a María → <b>La</b> veo</li></ul></div>
@@ -556,8 +555,8 @@ section{scroll-margin-top:80px}
     <div class="box"><b class="t">Verbos con lo / la</b><ul><li>ver, llamar, conocer, ayudar, buscar</li><li>¿Llamaste a tu mamá? Sí, <b>la</b> llamé</li></ul></div>
     <div class="box" style="--c:var(--pas);--tint:var(--t-pas)"><b class="t">Verbos con le</b><ul><li>dar, decir, mandar, preguntar, pedir, explicar, gustar</li><li>¿Le dijiste la verdad? Sí, <b>se la</b> dije</li></ul></div>
   </div>
-  <div class="trick"><b>Truco:</b> LO es la cosa en tus manos. LE es la persona que la recibe. Orden: persona primero, cosa después (me lo, te la, se los).</div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>Pegó a mi sobrino</s> → <span class="ok">Le pegó a mi sobrino</span></li><li><s>Roma le venció a los cartagineses</s> → <span class="ok">Roma venció a los cartagineses (Roma los venció)</span></li><li><s>vas a ver a mí</s> → <span class="ok">me vas a ver</span></li></ul></div>
+  <div class="trick"><b>El orden</b><ul><li>Persona primero, cosa después</li><li>me lo · te la · se los</li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>Pegó a mi sobrino</s><span class="ok">Le pegó a mi sobrino</span></li><li><s>Roma le venció a los cartagineses</s><span class="ok">Roma venció a los cartagineses (Roma los venció)</span></li><li><s>vas a ver a mí</s><span class="ok">me vas a ver</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=pro" data-t="pro"><span>Practicar: Lo / le<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=pro&amp;modo=libro" data-l="pro"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -565,15 +564,15 @@ section{scroll-margin-top:80px}
   <div class="bar">3. Verbos como gustar<small>La cosa manda el verbo</small></div>
   <figure><div class="cap">La cosa → el verbo → la persona</div>
     <div class="lego">
-      <div class="brick" style="--b:var(--gus)"><span class="p">🌮🌮 los tacos</span><small>LA COSA (2)</small></div><span class="eq">→</span>
-      <div class="brick" style="--b:var(--sub)"><span class="p">gustan</span><small>PLURAL</small></div><span class="eq">→</span>
-      <div class="brick" style="--b:var(--ace)"><span class="p">me</span><small>A MÍ</small></div>
+      <div class="brick" style="--b:var(--gus)"><span class="p">🌮🌮 los tacos</span><small>La cosa (2)</small></div><span class="eq">→</span>
+      <div class="brick" style="--b:var(--sub)"><span class="p">gustan</span><small>Plural</small></div><span class="eq">→</span>
+      <div class="brick" style="--b:var(--ace)"><span class="p">me</span><small>A mí</small></div>
     </div></figure>
   <div class="vs">
     <div class="box"><b class="t">Una cosa → gusta</b><ul><li>Me <b>gusta</b> el fútbol</li><li>Le <b>duele</b> la cabeza</li><li>Nos <b>falta</b> tiempo</li></ul></div>
     <div class="box"><b class="t">Varias → gustan</b><ul><li>Me <b>gustan</b> los tacos</li><li>Le <b>duelen</b> los pies</li><li>Igual: encantar, importar, molestar, interesar</li></ul></div>
   </div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>eso es lo que pasó a Dinamarca</s> → <span class="ok">eso es lo que le pasó a Dinamarca</span></li><li><s>llevo mucha vergüenza</s> → <span class="ok">me da mucha vergüenza</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>eso es lo que pasó a Dinamarca</s><span class="ok">eso es lo que le pasó a Dinamarca</span></li><li><s>llevo mucha vergüenza</s><span class="ok">me da mucha vergüenza</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=gus" data-t="gus"><span>Practicar: Gustar<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=gus&amp;modo=libro" data-l="gus"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -581,17 +580,17 @@ section{scroll-margin-top:80px}
   <div class="bar">4. Ser y estar<small>Lo que algo ES, o cómo y dónde ESTÁ</small></div>
   <figure><div class="cap">DOCTOR y PLACE</div>
     <div class="vs">
-      <div class="box"><b class="t">SER 🪪 = DOCTOR</b><div class="acr">
+      <div class="box"><b class="t">SER = DOCTOR</b><div class="acr">
         <div><b>D</b>Descripción · es alto</div><div><b>O</b>Ocupación · es abogado</div><div><b>C</b>Característica · es amable</div><div><b>T</b>Tiempo · son las tres</div><div><b>O</b>Origen · es de Utah</div><div><b>R</b>Relación · es mi esposa</div></div></div>
-      <div class="box" style="--c:var(--por);--tint:var(--t-por)"><b class="t">ESTAR 📍 = PLACE</b><div class="acr">
+      <div class="box" style="--c:var(--por);--tint:var(--t-por)"><b class="t">ESTAR = PLACE</b><div class="acr">
         <div><b>P</b>Posición · está sentado</div><div><b>L</b>Lugar · está en Provo</div><div><b>A</b>Acción · está hablando</div><div><b>C</b>Condición · está cansado</div><div><b>E</b>Emoción · está feliz</div></div></div>
     </div></figure>
   <div class="vs">
     <div class="box"><b class="t">Cambian de sentido</b><ul><li>ser listo = smart · estar listo = ready</li><li>ser aburrido = boring · estar aburrido = bored</li><li>ser malo = bad · estar malo = sick</li></ul></div>
     <div class="box"><b class="t">La trampa</b><ul><li>Un evento usa SER aunque sea lugar</li><li>La fiesta <b>es</b> en mi casa</li><li>Pero: mi casa <b>está</b> en Provo</li></ul></div>
   </div>
-  <div class="trick"><b>Truco:</b> "Cómo te sientes y dónde estás, siempre usas estar."</div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>mi papá es muy excitado</s> → <span class="ok">mi papá está muy emocionado</span></li><li><s>En invierno es muy frío</s> → <span class="ok">En invierno hace mucho frío</span></li></ul></div>
+  <div class="trick"><b>Truco</b><ul><li>Cómo te sientes y dónde estás: siempre estar</li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>mi papá es muy excitado</s><span class="ok">mi papá está muy emocionado</span></li><li><s>En invierno es muy frío</s><span class="ok">En invierno hace mucho frío</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=ser" data-t="ser"><span>Practicar: Ser / estar<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=ser&amp;modo=libro" data-l="ser"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -607,10 +606,10 @@ section{scroll-margin-top:80px}
       <text x="330" y="138" text-anchor="middle" fill="var(--se)" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="16">PRETÉRITO · llegué (la foto)</text>
     </svg></figure>
   <div class="vs">
-    <div class="box" style="--c:var(--se);--tint:var(--t-se)"><b class="t">Pretérito 📸</b><ul><li>Terminó, con principio o fin</li><li>ayer, una vez, de repente</li><li>Ayer <b>jugué</b> dos horas</li></ul></div>
-    <div class="box"><b class="t">Imperfecto 🎞️</b><ul><li>El fondo: lo que pasaba</li><li>siempre, cada día, de niño</li><li>Edad, hora, cómo era</li><li>De niño <b>jugaba</b> fútbol</li></ul></div>
+    <div class="box" style="--c:var(--se);--tint:var(--t-se)"><b class="t">Pretérito</b><ul><li>Terminó, con principio o fin</li><li>ayer, una vez, de repente</li><li>Ayer <b>jugué</b> dos horas</li></ul></div>
+    <div class="box"><b class="t">Imperfecto</b><ul><li>El fondo: lo que pasaba</li><li>siempre, cada día, de niño</li><li>Edad, hora, cómo era</li><li>De niño <b>jugaba</b> fútbol</li></ul></div>
   </div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>me lo susurrió</s> → <span class="ok">me lo susurró</span></li><li><s>Hace mucho que he usado eso</s> → <span class="ok">Hace mucho que no uso eso</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>me lo susurrió</s><span class="ok">me lo susurró</span></li><li><s>Hace mucho que he usado eso</s><span class="ok">Hace mucho que no uso eso</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=pas" data-t="pas"><span>Practicar: Pretérito / imperfecto<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=pas&amp;modo=libro" data-l="pas"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -622,16 +621,16 @@ section{scroll-margin-top:80px}
       <div><b>R</b><small>Recomendar<br>te pido que</small></div><div><b>D</b><small>Duda<br>dudo que</small></div><div><b>O</b><small>Ojalá<br>ojalá que</small></div>
     </div>
     <div class="lego">
-      <div class="brick" style="--b:var(--sub)"><span class="p">Quiero</span><small>WEIRDO</small></div>
-      <div class="brick" style="--b:var(--ace)"><span class="p">que</span><small>QUE</small></div>
-      <div class="brick" style="--b:var(--ser)"><span class="p">tú</span><small>OTRA PERSONA</small></div>
-      <div class="brick" style="--b:var(--por)"><span class="p">vengas</span><small>SUBJUNTIVO</small></div>
+      <div class="brick" style="--b:var(--sub)"><span class="p">Quiero</span><small>Weirdo</small></div>
+      <div class="brick" style="--b:var(--ace)"><span class="p">que</span><small>Que</small></div>
+      <div class="brick" style="--b:var(--ser)"><span class="p">tú</span><small>Otra persona</small></div>
+      <div class="brick" style="--b:var(--por)"><span class="p">vengas</span><small>Subjuntivo</small></div>
     </div></figure>
   <div class="vs">
     <div class="box"><b class="t">Sí subjuntivo</b><ul><li>Espero que <b>tengas</b> un buen día</li><li>Dudo que <b>sea</b> verdad</li><li>Cuando <b>llegues</b>, llámame (futuro)</li></ul></div>
     <div class="box" style="--c:var(--por);--tint:var(--t-por)"><b class="t">No subjuntivo</b><ul><li>Misma persona: Quiero <b>ir</b></li><li>Estás seguro: Creo que <b>es</b> verdad</li><li>Hábito: Cuando <b>llego</b>, como</li></ul></div>
   </div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>te recomiendo que tratas nuestra helado</s> → <span class="ok">te recomiendo que pruebes nuestro helado</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>te recomiendo que tratas nuestra helado</s><span class="ok">te recomiendo que pruebes nuestro helado</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=sub" data-t="sub"><span>Practicar: Subjuntivo<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=sub&amp;modo=libro" data-l="sub"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -646,7 +645,7 @@ section{scroll-margin-top:80px}
     <div class="box"><b class="t">Jugar / tocar · salir / dejar</b><ul><li>jugar fútbol · tocar la guitarra</li><li>salir de casa · dejar algo (o a alguien)</li></ul></div>
     <div class="box"><b class="t">«Become»</b><ul><li><b>ponerse</b> = emoción rápida: se puso rojo</li><li><b>hacerse</b> = por esfuerzo: se hizo abogado</li><li><b>volverse</b> = cambio fuerte: se volvió loco</li></ul></div>
   </div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>Me estás pidiendo a explicar</s> → <span class="ok">Me pides que explique</span></li><li><s>La sucesión puede tomar mucho tiempo</s> → <span class="ok">La sucesión puede tardar mucho tiempo</span></li><li><s>quién va hereda</s> → <span class="ok">quién va a heredar</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>Me estás pidiendo a explicar</s><span class="ok">Me pides que explique</span></li><li><s>La sucesión puede tomar mucho tiempo</s><span class="ok">La sucesión puede tardar mucho tiempo</span></li><li><s>quién va hereda</s><span class="ok">quién va a heredar</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=verbos" data-t="verbos"><span>Practicar: Verbos que se confunden<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=verbos&amp;modo=libro" data-l="verbos"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -662,23 +661,23 @@ section{scroll-margin-top:80px}
   </div>
   <figure><div class="cap">Cómo se forma vos (presente)</div>
     <div class="lego">
-      <div class="brick" style="--b:var(--ace)"><span class="p">hablar</span><small>QUITA LA R</small></div><span class="eq">→</span>
-      <div class="brick" style="--b:var(--ver)"><span class="p">hablás</span><small>TILDE + S</small></div>
+      <div class="brick" style="--b:var(--ace)"><span class="p">hablar</span><small>Quita la r</small></div><span class="eq">→</span>
+      <div class="brick" style="--b:var(--ver)"><span class="p">hablás</span><small>Tilde + s</small></div>
     </div>
     <div class="vs"><div class="box"><ul><li>comer → <b>comés</b> · vivir → <b>vivís</b></li><li>querer → <b>querés</b> (no «quieres»)</li></ul></div><div class="box"><ul><li>ser → <b>sos</b> · tener → <b>tenés</b> · ir → <b>vas</b></li><li>Mandatos: hablá, vení, decí, andá</li></ul></div></div>
   </figure>
-  <div class="trick"><b>Para ti:</b> tú con amigos, <b>usted</b> en la corte y con clientes. Si oyes «sos» o «tenés», es alguien diciendo «tú». Con usted: <b>le</b> y <b>su</b>, no te ni tu. Todo sobre vos: <a href="#voseo">9. Voseo</a>.</div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>vas a tener… le explicaré… sus padres</s> → <span class="ok">escoge uno: tú (vas, te, tus) o usted (va, le, sus)</span></li><li><s>Bueno, agregue eso (a un amigo)</s> → <span class="ok">Bueno, agrégalo</span></li></ul></div>
+  <div class="trick"><b>Para ti</b><ul><li><b>tú</b> con amigos</li><li><b>usted</b> en la corte y con clientes</li><li>Con usted: <b>le</b> y <b>su</b>, no «te» ni «tu»</li><li>Todo sobre vos: <a href="#voseo">9. Voseo</a></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>vas a tener… le explicaré… sus padres</s><span class="ok">escoge uno: tú (vas, te, tus) o usted (va, le, sus)</span></li><li><s>Bueno, agregue eso (a un amigo)</s><span class="ok">Bueno, agrégalo</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=vos" data-t="vos"><span>Practicar: Tú, usted y vos<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=vos&amp;modo=libro" data-l="vos"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
 <section id="voseo" style="--c:var(--ver);--tint:var(--t-ver)">
   <div class="bar">9. Voseo<small>Vos = tú, en Argentina, Uruguay y Centroamérica</small></div>
-  <div class="trick"><b>Qué es:</b> «vos» es otra forma de decir <b>tú</b>: informal, a UNA persona. No es «vosotros» (eso es plural, de España). Es correcto y normal, no es jerga.</div>
+  <div class="trick"><b>Qué es</b><ul><li>Otra forma de decir <b>tú</b>, a una persona</li><li>No es «vosotros» (plural, de España)</li><li>Es correcto y normal, no es jerga</li></ul></div>
   <figure><div class="cap">Presente: quita la -r, pon tilde + s</div>
     <div class="lego">
-      <div class="brick" style="--b:var(--ace)"><span class="p">hablar</span><small>QUITA LA R</small></div><span class="eq">→</span>
-      <div class="brick" style="--b:var(--ver)"><span class="p">hablás</span><small>TILDE + S</small></div>
+      <div class="brick" style="--b:var(--ace)"><span class="p">hablar</span><small>Quita la r</small></div><span class="eq">→</span>
+      <div class="brick" style="--b:var(--ver)"><span class="p">hablás</span><small>Tilde + s</small></div>
     </div>
     <div class="vs"><div class="box"><ul><li>comer → <b>comés</b> · vivir → <b>vivís</b></li><li>La raíz NO cambia: <b>querés</b>, <b>podés</b>, <b>tenés</b></li></ul></div><div class="box"><ul><li>Raros: ser → <b>sos</b> · ir → <b>vas</b></li><li>Te llamás · te acordás (el «te» no cambia)</li></ul></div></div>
   </figure>
@@ -686,33 +685,33 @@ section{scroll-margin-top:80px}
   <div class="bar" style="font-size:20px">Mandatos con vos<small>Cómo darle una orden a un amigo de vos</small></div>
   <figure><div class="cap">Regla 1 · Sí: quita la -r, pon tilde al final</div>
     <div class="lego">
-      <div class="brick" style="--b:var(--ace)"><span class="p">hablar</span><small>1. EL VERBO</small></div><span class="eq">→</span>
-      <div class="brick" style="--b:var(--ace)"><span class="p">habla</span><small>2. QUITA LA R</small></div><span class="eq">→</span>
-      <div class="brick" style="--b:var(--ver)"><span class="p">¡hablá!</span><small>3. TILDE AL FINAL</small></div>
+      <div class="brick" style="--b:var(--ace)"><span class="p">hablar</span><small>1. El verbo</small></div><span class="eq">→</span>
+      <div class="brick" style="--b:var(--ace)"><span class="p">habla</span><small>2. Quita la r</small></div><span class="eq">→</span>
+      <div class="brick" style="--b:var(--ver)"><span class="p">¡hablá!</span><small>3. Tilde al final</small></div>
     </div>
     <div class="vs"><div class="box"><ul><li>comer → <b>¡comé!</b></li><li>vivir → <b>¡viví!</b></li><li>esperar → <b>¡esperá!</b></li></ul></div><div class="box"><ul><li>Siempre funciona. La voz sube al final: ha-BLÁ.</li><li>Tú dice «¡habla!» (HA-bla). Vos dice «¡hablá!» (ha-BLÁ).</li></ul></div></div>
   </figure>
   <div class="vs">
-    <div class="box" style="--c:var(--por);--tint:var(--t-por)"><b class="t">Tú tiene raros. Vos casi no.</b><ul><li>ven → <b>vení</b></li><li>di → <b>decí</b></li><li>pon → <b>poné</b></li><li>sal → <b>salí</b></li><li>ten → <b>tené</b></li><li>haz → <b>hacé</b></li><li>ve → <b>andá</b> ⚠️ el único raro</li></ul></div>
-    <div class="box" style="--c:var(--sub);--tint:var(--t-sub)"><b class="t">Regla 2 · No: igual que tú</b><ul><li>«No» + subjuntivo, como con tú:</li><li><b>no hables</b> · <b>no vengas</b> · <b>no me digas</b></li><li>En Argentina también se oye: no hablés, no vengás. Las dos sirven.</li><li>❌ Nunca «no hablá». Con «no» no va el mandato de vos.</li></ul></div>
+    <div class="box" style="--c:var(--por);--tint:var(--t-por)"><b class="t">Tú tiene raros. Vos casi no.</b><ul><li>ven → <b>vení</b></li><li>di → <b>decí</b></li><li>pon → <b>poné</b></li><li>sal → <b>salí</b></li><li>ten → <b>tené</b></li><li>haz → <b>hacé</b></li><li>ve → <b>andá</b> (el único raro)</li></ul></div>
+    <div class="box" style="--c:var(--sub);--tint:var(--t-sub)"><b class="t">Regla 2 · No: igual que tú</b><ul><li>«No» + subjuntivo, como con tú:</li><li><b>no hables</b> · <b>no vengas</b> · <b>no me digas</b></li><li>En Argentina también se oye: no hablés, no vengás. Las dos sirven.</li><li>Nunca «no hablá». Con «no» no va el mandato de vos.</li></ul></div>
   </div>
   <div class="box" style="--c:var(--gus);--tint:var(--t-gus)"><b class="t">Regla 3 · Con pronombre: pégalo al final</b><ul><li><b>UN</b> pronombre → la tilde se va: sentá + te = <b>sentate</b> · decí + me = <b>decime</b> · contá + me = <b>contame</b> · andá + te = <b>andate</b></li><li><b>DOS</b> pronombres → la tilde vuelve: decí + me + lo = <b>decímelo</b> · da + me + lo = <b>dámelo</b></li><li>¿Por qué? La voz no se mueve (sen-TA-te). Con un pronombre la palabra ya suena bien sin tilde. Con dos, necesita la tilde otra vez.</li></ul></div>
-  <div class="trick"><b>En 3 líneas:</b> ✅ Sí: quita la -r + tilde (¡vení!). 🚫 No: igual que tú (no vengas). 📎 Pronombre: pegado, sin tilde (sentate). Solo un raro: ir → <b>andá</b>.</div>
+  <div class="trick"><b>En resumen</b><ul><li>Sí: quita la -r, pon tilde (¡vení!)</li><li>No: igual que tú (no vengas)</li><li>Pronombre: pegado, sin tilde (sentate)</li><li>Solo un raro: ir → <b>andá</b></li></ul></div>
   <div class="vs">
     <div class="box" style="--c:var(--gus);--tint:var(--t-gus)"><b class="t">Igual que tú</b><ul><li>Pasado: <b>hablaste</b>, comiste (no «hablastes»)</li><li>Futuro: hablarás</li><li>Subjuntivo: que <b>vengas</b> (en Argentina también: vengás)</li><li><b>te</b> llamo · <b>tu</b> casa · es <b>tuyo</b></li></ul></div>
     <div class="box" style="--c:var(--sub);--tint:var(--t-sub)"><b class="t">Distinto a tú</b><ul><li>Sujeto: <b>vos</b> sabés</li><li>Después de preposición: para <b>vos</b>, con <b>vos</b>, a <b>vos</b></li><li>NO «ti», NO «contigo»</li></ul></div>
   </div>
   <div class="box"><b class="t">Dónde se usa</b><ul><li><b>Siempre:</b> Argentina, Uruguay, Paraguay</li><li><b>Mucho:</b> Centroamérica (Guatemala, Honduras, El Salvador, Nicaragua, Costa Rica)</li><li><b>En partes:</b> Colombia (Medellín), Venezuela (Zulia), Bolivia, Ecuador</li><li><b>Chile:</b> dice tú, pero con verbos de vos: «¿cómo estái?», «¿qué querís?»</li><li><b>México y España:</b> casi nunca (en México solo Chiapas)</li></ul></div>
-  <div class="trick"><b>Para ti:</b> no tienes que hablar de vos. Pero si oyes <b>sos</b>, <b>tenés</b> o <b>vení</b>, ya sabes: es «tú». Si un amigo argentino te habla de vos, contéstale de vos. Le va a gustar.</div>
+  <div class="trick"><b>Para ti</b><ul><li>No tienes que hablar de vos</li><li>Si oyes <b>sos</b>, <b>tenés</b> o <b>vení</b>, es «tú»</li><li>Si un amigo te habla de vos, contéstale de vos</li></ul></div>
   <p class="ex" style="font-size:14px">Fuente: RAE, <i>Diccionario panhispánico de dudas</i>, «voseo».</p>
   <div class="pl2"><a class="plink" href="practica.html?t=voseo" data-t="voseo"><span>Practicar: Voseo<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=voseo&amp;modo=libro" data-l="voseo"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
 <section id="genero" style="--c:var(--gen);--tint:var(--t-gen)">
   <div class="bar">10. Género<small>El, la y las trampas</small></div>
-  <div class="bigidea"><p><b>🏆 El mejor truco: nunca aprendas «mano». Aprende «la mano».</b></p><p>Pega el/la a cada palabra, como si fuera una sola: <b>lamano, elmapa, lasalud</b>. Dilo en voz alta. Así no tienes que adivinar después.</p></div>
-  <div class="box"><b class="t">¿Palabra nueva y no sabes? Mira el final (2 segundos)</b><ul class="num"><li><b>1.</b> -ción, -sión, -dad, -tad, -tud, -umbre → <b>LA</b> siempre (la canción, la verdad, <b>la salud</b> 🎯)</li><li><b>2.</b> -o → <b>EL</b> (99 de 100). Ojo: la mano, la foto</li><li><b>3.</b> -a → <b>LA</b> (97 de 100). Ojo: el día, el mapa, y palabras de idea: el problema, el tema, el sistema (pero la cama, la forma)</li><li><b>4.</b> -e u otra letra → no adivines. Aprende el/la (la clase, la noche, el coche)</li></ul></div>
-  <div class="trick"><b>Truco extra:</b> pega un adjetivo y oyes el género dos veces: <b>el planeta rojo</b>, <b>la mano fría</b>, <b>el agua fría</b>.</div>
+  <div class="bigidea"><p><b>No aprendas «mano». Aprende «la mano».</b></p><p>Dilo pegado, en voz alta: <b>lamano, elmapa, lasalud</b>.</p></div>
+  <div class="box"><b class="t">¿Palabra nueva y no sabes? Mira el final (2 segundos)</b><ul class="num"><li><b>1.</b> -ción, -sión, -dad, -tad, -tud, -umbre → <b>LA</b> siempre (la canción, la verdad, <b>la salud</b>)</li><li><b>2.</b> -o → <b>EL</b> (99 de 100). Ojo: la mano, la foto</li><li><b>3.</b> -a → <b>LA</b> (97 de 100). Ojo: el día, el mapa, y palabras de idea: el problema, el tema, el sistema (pero la cama, la forma)</li><li><b>4.</b> -e u otra letra → no adivines. Aprende el/la (la clase, la noche, el coche)</li></ul></div>
+  <div class="trick"><b>Pega un adjetivo y oyes el género dos veces</b><ul><li>el planeta roj<b>o</b></li><li>la mano frí<b>a</b></li><li>el agua frí<b>a</b></li></ul></div>
   <figure><div class="cap">Las terminaciones mandan</div>
     <div class="lego">
       <div class="brick" style="--b:var(--ser)"><span class="p">-ma</span><small>EL<br>problema, tema</small></div>
@@ -725,8 +724,8 @@ section{scroll-margin-top:80px}
     <div class="box" style="--c:var(--ser);--tint:var(--t-ser)"><b class="t">EL ♂ (aunque termine en -a)</b><ul><li>el problema, el sistema, el idioma, el programa</li><li>el día, el mapa, el planeta</li><li>el agua, el alma, el águila</li></ul></div>
     <div class="box"><b class="t">LA ♀ (aunque termine en -o)</b><ul><li>la mano, la foto, la moto, la radio</li><li>las aguas: en plural vuelve a "las"</li></ul></div>
   </div>
-  <div class="trick"><b>Truco:</b> "-ma griega, masculina": el problema del sistema es el tema.</div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>el salud</s> → <span class="ok">la salud</span></li><li><s>la mapa</s> → <span class="ok">el mapa</span></li><li><s>el primer persona</s> → <span class="ok">la primera persona</span></li></ul></div>
+  <div class="trick"><b>Truco para -ma</b><ul><li>«El problema del sistema es el tema»</li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>el salud</s><span class="ok">la salud</span></li><li><s>la mapa</s><span class="ok">el mapa</span></li><li><s>el primer persona</s><span class="ok">la primera persona</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=gen" data-t="gen"><span>Practicar: Género<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=gen&amp;modo=libro" data-l="gen"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -735,21 +734,21 @@ section{scroll-margin-top:80px}
   <figure><div class="cap">El jefe manda, todos se visten igual</div>
     <div class="lego">
       <div class="brick" style="--b:var(--gen)"><span class="p">las</span><small>artículo</small></div>
-      <div class="brick" style="--b:var(--pas)"><span class="p">casas</span><small>👑 JEFE<br>♀ · varias</small></div>
+      <div class="brick" style="--b:var(--pas)"><span class="p">casas</span><small>JEFE<br>♀ · varias</small></div>
       <div class="brick" style="--b:var(--gen)"><span class="p">blancas</span><small>adjetivo</small></div>
       <div class="brick" style="--b:var(--ser)"><span class="p">son</span><small>verbo<br>(varias)</small></div>
       <div class="brick" style="--b:var(--gen)"><span class="p">bonitas</span><small>adjetivo</small></div>
     </div></figure>
-  <div class="trick"><b>Qué es:</b> en inglés, «the white houses are pretty» no cambia nada. En español, el sustantivo (la cosa o persona) es el jefe. Todo lo que lo toca copia su <b>género</b> (♂ o ♀) y su <b>número</b> (uno o varios).</div>
+  <div class="trick"><b>Qué es</b><ul><li>El sustantivo (la cosa o persona) es el jefe</li><li>Los demás copian su <b>género</b> (♂ o ♀)</li><li>Y su <b>número</b> (uno o varios)</li></ul></div>
   <div class="box"><b class="t">Paso a paso, cada vez</b><ul class="num"><li><b>1.</b> Busca el jefe: el sustantivo (casa, persona, problema).</li><li><b>2.</b> Pregúntale: ¿él o ella? (♂ / ♀)</li><li><b>3.</b> ¿Uno o varios?</li><li><b>4.</b> Cambia todo lo que lo toca: el/la/los/las, el adjetivo, y el verbo.</li></ul></div>
   <div class="vs">
     <div class="box"><b class="t">1. Sustantivo + adjetivo</b><ul><li>el chico alt<b>o</b> · la chica alt<b>a</b></li><li>los chicos alt<b>os</b> · las chicas alt<b>as</b></li><li>Termina en -e o consonante: solo cambia el número. una clase difícil → dos clases difícil<b>es</b> · viñetas simpl<b>es</b></li><li>feliz → feli<b>ces</b> (z → c)</li></ul></div>
     <div class="box" style="--c:var(--ser);--tint:var(--t-ser)"><b class="t">2. Sujeto + verbo</b><ul><li>Uno → verbo de uno: mi familia viv<b>e</b></li><li>Varios → verbo de varios: mis padres viv<b>en</b></li><li>La gente <b>es</b> (gente es UNA palabra singular)</li><li>Cada uno <b>tiene</b> · Me gust<b>an</b> los libros · Se vend<b>en</b> casas</li></ul></div>
   </div>
-  <div class="trick"><b>Truco:</b> lee la frase y señala al jefe. Luego mira cada palabra que lo toca y pregúntale: «¿te vestiste igual que tu jefe?»</div>
-  <div class="box traps" style="--c:var(--sub);--tint:var(--t-sub)"><b class="t">🪤 Las 12 trampas más comunes (frases completas)</b><ol><li><b>persona siempre es ♀</b><span class="no">❌ Mi papá es una persona muy generoso.</span><span class="si">✅ Mi papá es una persona muy generos<b>a</b>.</span><small>Manda la palabra «persona», no tu papá.</small></li><li><b>el agua es ♀</b><span class="no">❌ El agua está frío.</span><span class="si">✅ El agua está frí<b>a</b>.</span><small>«El» engaña. Agua es ♀.</small></li><li><b>-ma es ♂</b><span class="no">❌ El sistema es muy complicada.</span><span class="si">✅ El sistema es muy complicad<b>o</b>.</span><small>problema, tema, sistema = ♂.</small></li><li><b>-o pero ♀</b><span class="no">❌ La mano está sucio.</span><span class="si">✅ La mano está suci<b>a</b>.</span><small>la mano, la foto, la moto = ♀.</small></li><li><b>la gente = UNA cosa</b><span class="no">❌ La gente son muy simpáticos.</span><span class="si">✅ La gente <b>es</b> muy simpátic<b>a</b>.</span><small>Gente es singular y ♀.</small></li><li><b>la familia = UNA cosa</b><span class="no">❌ Mi familia viven en Provo.</span><span class="si">✅ Mi familia viv<b>e</b> en Provo.</span><small>Familia es una: verbo de uno.</small></li><li><b>-e o consonante: solo el número</b><span class="no">❌ Las clases son difícil.</span><span class="si">✅ Las clases son difícil<b>es</b>.</span><small>No cambia ♂/♀, solo uno/varios.</small></li><li><b>un hombre en el grupo → ♂</b><span class="no">❌ Mi tía y mi tío están cansadas.</span><span class="si">✅ Mi tía y mi tío están cansad<b>os</b>.</span><small>Con un solo hombre, todo va ♂.</small></li><li><b>el jefe está lejos</b><span class="no">❌ Las casas que compramos el año pasado son bonitos.</span><span class="si">✅ Las casas que compramos el año pasado son bonit<b>as</b>.</span><small>Aunque esté lejos, el jefe sigue mandando.</small></li><li><b>nuestro copia la COSA</b><span class="no">❌ Mi mamá y yo lavamos nuestra carro.</span><span class="si">✅ Mi mamá y yo lavamos nuestr<b>o</b> carro.</span><small>Carro es ♂. No importa quién es el dueño.</small></li><li><b>todo / mucho también copian</b><span class="no">❌ Todos las personas tienen muchos ideas.</span><span class="si">✅ Tod<b>as</b> las personas tienen much<b>as</b> ideas.</span><small>todo, mucho, otro, poco = se visten como el jefe.</small></li><li><b>nacionalidad = adjetivo</b><span class="no">❌ Me gusta la comida mexicano.</span><span class="si">✅ Me gusta la comida mexican<b>a</b>.</span><small>Va después y copia al jefe.</small></li></ol></div>
-  <div class="mine traps"><b class="t">🎯 Tus errores reales de concordancia (todos)</b><ol><li><span class="no">❌ <s>Todas las personas quedan abiertos durante todo el día.</s></span><span class="si">✅ Todas las personas se mantienen activ<b>as</b> todo el día.</span><small>👑 Jefe: personas (♀, varias)</small></li><li><span class="no">❌ <s>Él no fue el primer persona.</s></span><span class="si">✅ Él no fue <b>la primera</b> persona.</span><small>👑 Jefe: persona (♀)</small></li><li><span class="no">❌ <s>con viñetas simple</s></span><span class="si">✅ con viñetas simple<b>s</b></span><small>👑 Jefe: viñetas (varias)</small></li><li><span class="no">❌ <s>te recomiendo que tratas nuestra helado</s></span><span class="si">✅ te recomiendo que pruebes nuestr<b>o</b> helado</span><small>👑 Jefe: helado (♂)</small></li><li><span class="no">❌ <s>terminó la República de Romano</s></span><span class="si">✅ puso fin a la República roman<b>a</b></span><small>👑 Jefe: República (♀)</small></li><li><span class="no">❌ <s>un línea cronológica</s></span><span class="si">✅ un<b>a</b> línea cronológica</span><small>👑 Jefe: línea (♀)</small></li><li><span class="no">❌ <s>una vestida</s></span><span class="si">✅ <b>un vestido</b></span><small>👑 Jefe: vestido (♂)</small></li><li><span class="no">❌ <s>la territoria</s></span><span class="si">✅ <b>el territorio</b></span><small>👑 Jefe: territorio (♂)</small></li></ol></div>
-  <div class="trick"><b>Tu patrón:</b> en «una vestida» y «la territoria» cambiaste el jefe para que combinara con el artículo. Al revés: <b>el jefe nunca cambia</b>. Cambian los demás.</div>
+  <div class="trick"><b>Truco</b><ul><li>Lee la frase y señala al jefe</li><li>Pregunta a cada palabra: «¿te vestiste igual que tu jefe?»</li></ul></div>
+  <div class="box traps" style="--c:var(--sub);--tint:var(--t-sub)"><b class="t">Las 12 trampas más comunes (frases completas)</b><ol><li><b>persona siempre es ♀</b><span class="no">Mi papá es una persona muy generoso.</span><span class="si">Mi papá es una persona muy generos<b>a</b>.</span><small>Manda la palabra «persona», no tu papá.</small></li><li><b>el agua es ♀</b><span class="no">El agua está frío.</span><span class="si">El agua está frí<b>a</b>.</span><small>«El» engaña. Agua es ♀.</small></li><li><b>-ma es ♂</b><span class="no">El sistema es muy complicada.</span><span class="si">El sistema es muy complicad<b>o</b>.</span><small>problema, tema, sistema = ♂.</small></li><li><b>-o pero ♀</b><span class="no">La mano está sucio.</span><span class="si">La mano está suci<b>a</b>.</span><small>la mano, la foto, la moto = ♀.</small></li><li><b>la gente = UNA cosa</b><span class="no">La gente son muy simpáticos.</span><span class="si">La gente <b>es</b> muy simpátic<b>a</b>.</span><small>Gente es singular y ♀.</small></li><li><b>la familia = UNA cosa</b><span class="no">Mi familia viven en Provo.</span><span class="si">Mi familia viv<b>e</b> en Provo.</span><small>Familia es una: verbo de uno.</small></li><li><b>-e o consonante: solo el número</b><span class="no">Las clases son difícil.</span><span class="si">Las clases son difícil<b>es</b>.</span><small>No cambia ♂/♀, solo uno/varios.</small></li><li><b>un hombre en el grupo → ♂</b><span class="no">Mi tía y mi tío están cansadas.</span><span class="si">Mi tía y mi tío están cansad<b>os</b>.</span><small>Con un solo hombre, todo va ♂.</small></li><li><b>el jefe está lejos</b><span class="no">Las casas que compramos el año pasado son bonitos.</span><span class="si">Las casas que compramos el año pasado son bonit<b>as</b>.</span><small>Aunque esté lejos, el jefe sigue mandando.</small></li><li><b>nuestro copia la COSA</b><span class="no">Mi mamá y yo lavamos nuestra carro.</span><span class="si">Mi mamá y yo lavamos nuestr<b>o</b> carro.</span><small>Carro es ♂. No importa quién es el dueño.</small></li><li><b>todo / mucho también copian</b><span class="no">Todos las personas tienen muchos ideas.</span><span class="si">Tod<b>as</b> las personas tienen much<b>as</b> ideas.</span><small>todo, mucho, otro, poco = se visten como el jefe.</small></li><li><b>nacionalidad = adjetivo</b><span class="no">Me gusta la comida mexicano.</span><span class="si">Me gusta la comida mexican<b>a</b>.</span><small>Va después y copia al jefe.</small></li></ol></div>
+  <div class="mine traps"><b class="t">Tus errores reales</b><ol><li><span class="no"><s>Todas las personas quedan abiertos durante todo el día.</s></span><span class="si">Todas las personas se mantienen activ<b>as</b> todo el día.</span><small>Jefe: personas (♀, varias)</small></li><li><span class="no"><s>Él no fue el primer persona.</s></span><span class="si">Él no fue <b>la primera</b> persona.</span><small>Jefe: persona (♀)</small></li><li><span class="no"><s>con viñetas simple</s></span><span class="si">con viñetas simple<b>s</b></span><small>Jefe: viñetas (varias)</small></li><li><span class="no"><s>te recomiendo que tratas nuestra helado</s></span><span class="si">te recomiendo que pruebes nuestr<b>o</b> helado</span><small>Jefe: helado (♂)</small></li><li><span class="no"><s>terminó la República de Romano</s></span><span class="si">puso fin a la República roman<b>a</b></span><small>Jefe: República (♀)</small></li><li><span class="no"><s>un línea cronológica</s></span><span class="si">un<b>a</b> línea cronológica</span><small>Jefe: línea (♀)</small></li><li><span class="no"><s>una vestida</s></span><span class="si"><b>un vestido</b></span><small>Jefe: vestido (♂)</small></li><li><span class="no"><s>la territoria</s></span><span class="si"><b>el territorio</b></span><small>Jefe: territorio (♂)</small></li></ol></div>
+  <div class="trick"><b>Tu patrón</b><ul><li>En «una vestida» y «la territoria» cambiaste el jefe</li><li><b>El jefe nunca cambia</b>. Cambian los demás</li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=conc" data-t="conc"><span>Practicar: Concordancia<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=conc&amp;modo=libro" data-l="conc"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -781,7 +780,7 @@ section{scroll-margin-top:80px}
     <div><span class="no">asistir (to help)</span><span class="ar2">→</span><span class="yes">ayudar · asistir = ir a</span></div>
     <div><span class="no">éxito (exit)</span><span class="ar2">→</span><span class="yes">salida · éxito = success</span></div>
   </div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>¿Puedes sumar la vida de Sila?</s> → <span class="ok">¿Puedes resumir la vida de Sila?</span></li><li><s>En el colegio, en BYU</s> → <span class="ok">En la universidad, en BYU</span></li><li><s>el recibo (the check)</s> → <span class="ok">la cuenta</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>¿Puedes sumar la vida de Sila?</s><span class="ok">¿Puedes resumir la vida de Sila?</span></li><li><s>En el colegio, en BYU</s><span class="ok">En la universidad, en BYU</span></li><li><s>el recibo (the check)</s><span class="ok">la cuenta</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=falsos" data-t="falsos"><span>Practicar: Falsos amigos<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=falsos&amp;modo=libro" data-l="falsos"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -789,15 +788,15 @@ section{scroll-margin-top:80px}
   <div class="bar">14. Por y para<small>De dónde viene, o adónde va</small></div>
   <figure><div class="cap">La flecha</div>
     <div class="arrows">
-      <div class="side" style="--k:var(--sub);--tint:var(--t-sub)"><b>← POR</b>la causa, el camino</div>
+      <div class="lado" style="--k:var(--sub);--tint:var(--t-sub)"><b>← POR</b>la causa, el camino</div>
       <div class="mid">LA ACCIÓN</div>
-      <div class="side" style="--k:var(--por)"><b>PARA →</b>la meta, el destino</div>
+      <div class="lado" style="--k:var(--por)"><b>PARA →</b>la meta, el destino</div>
     </div></figure>
   <div class="vs">
     <div class="box" style="--c:var(--sub);--tint:var(--t-sub)"><b class="t">POR</b><ul><li>Razón: gracias <b>por</b> todo</li><li>Medio: <b>por</b> teléfono</li><li>Cambio: $20 <b>por</b> el libro</li><li>Tiempo: <b>por</b> dos horas</li><li>A través: caminé <b>por</b> el parque</li></ul></div>
     <div class="box"><b class="t">PARA</b><ul><li>Meta: estudio <b>para</b> ser abogado</li><li>Fecha límite: <b>para</b> el viernes</li><li>Destino: salgo <b>para</b> Provo</li><li>Para quién: es <b>para</b> ti</li><li>Opinión: <b>para</b> mí, es fácil</li></ul></div>
   </div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>cuidar estas cosas para sí mismos</s> → <span class="ok">encargarse de estas cosas por sí mismos</span></li><li><s>Fue hacerle investigación a mi ensayo</s> → <span class="ok">Fue hacer la investigación para mi ensayo</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>cuidar estas cosas para sí mismos</s><span class="ok">encargarse de estas cosas por sí mismos</span></li><li><s>Fue hacerle investigación a mi ensayo</s><span class="ok">Fue hacer la investigación para mi ensayo</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=por" data-t="por"><span>Practicar: Por / para<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=por&amp;modo=libro" data-l="por"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -811,15 +810,15 @@ section{scroll-margin-top:80px}
     <div class="box"><b class="t">Comparar con números e ideas</b><ul><li>más <b>de</b> cien · más <b>de</b> lo que pensaba</li><li>más alto <b>que</b> yo (personas y cosas)</li></ul></div>
     <div class="box"><b class="t">Ojo con el inglés</b><ul><li>esperar el bus (no «esperar <s>por</s>»)</li><li>buscar las llaves (no «buscar <s>por</s>»)</li><li>pedir ayuda (no «pedir <s>por</s>»)</li></ul></div>
   </div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>Estaba hablando a otro chat</s> → <span class="ok">Estaba hablando con otro chat</span></li><li><s>en esa manera</s> → <span class="ok">de esa manera</span></li><li><s>la primera persona de cruzar</s> → <span class="ok">la primera persona en cruzar</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>Estaba hablando a otro chat</s><span class="ok">Estaba hablando con otro chat</span></li><li><s>en esa manera</s><span class="ok">de esa manera</span></li><li><s>la primera persona de cruzar</s><span class="ok">la primera persona en cruzar</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=prep" data-t="prep"><span>Practicar: Preposiciones<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=prep&amp;modo=libro" data-l="prep"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
 <section id="conectores" style="--c:var(--pro);--tint:var(--t-pro)">
   <div class="bar">16. Conectores<small>Palabras pequeñas para unir tus ideas</small></div>
   <div class="vs" id="con-groups"></div>
-  <div class="trick"><b>Truco:</b> «sino» corrige después de un no (no es X, <b>sino</b> Y). «y» → <b>e</b> antes de i-/hi-; «o» → <b>u</b> antes de o-/ho-.</div>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>me di cuenta que…</s> → <span class="ok">me di cuenta de que…</span></li><li><s>Como encontró para mí muchísimas cosas</s> → <span class="ok">Porque me encontró muchísimas cosas</span></li></ul></div>
+  <div class="trick"><b>Ojo</b><ul><li><b>sino</b> corrige un no: no es X, sino Y</li><li>y → <b>e</b> antes de i-, hi-</li><li>o → <b>u</b> antes de o-, ho-</li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>me di cuenta que…</s><span class="ok">me di cuenta de que…</span></li><li><s>Como encontró para mí muchísimas cosas</s><span class="ok">Porque me encontró muchísimas cosas</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=con" data-t="con"><span>Practicar: Conectores<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=con&amp;modo=libro" data-l="con"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -838,7 +837,7 @@ section{scroll-margin-top:80px}
 <h4>Calcos del inglés</h4><div class="fix"><div><span class="no">¿Puedo tener un café?</span><span class="ar2">→</span><span class="yes">¿Me trae un café?</span></div><div><span class="no">Tener un buen tiempo</span><span class="ar2">→</span><span class="yes">Pasarla bien</span></div><div><span class="no">Hace sentido</span><span class="ar2">→</span><span class="yes">Tiene sentido</span></div></div>
 </div>
 <p class="ex" style="font-size:14px">Fuentes: Babbel, don Quijote, RAE (Diccionario panhispánico de dudas), Revista Nebrija (estudio de errores con pronombres), r/Spanish y el capítulo 28 «¡Ojo! Common Errors» de <i>The Ultimate Spanish Review and Practice</i> (Gordon y Stillman).</p>
-  <div class="mine"><b class="t">🎯 Tus errores reales</b><ul><li><s>am… am…</s> → <span class="ok">este… / pues… / o sea…</span></li><li><s>Ellos van a la iglesia mucho</s> → <span class="ok">Ellos van mucho a la iglesia</span></li><li><s>Estaba grabando mi celular</s> → <span class="ok">Estaba grabando con mi celular</span></li></ul></div>
+  <div class="mine"><b class="t">Tus errores reales</b><ul><li><s>am… am…</s><span class="ok">este… / pues… / o sea…</span></li><li><s>Ellos van a la iglesia mucho</s><span class="ok">Ellos van mucho a la iglesia</span></li><li><s>Estaba grabando mi celular</s><span class="ok">Estaba grabando con mi celular</span></li></ul></div>
   <div class="pl2"><a class="plink" href="practica.html?t=errores" data-t="errores"><span>Practicar: Errores comunes<small class="pc">Mini lección · 5 minutos</small></span><span class="go2">→</span></a><a class="plink" href="practica.html?t=errores&amp;modo=libro" data-l="errores"><span>Ejercicios (escribe)<small class="lc">Como el libro: sigue el modelo</small></span><span class="go2">→</span></a></div>
 </section>
 
@@ -901,6 +900,7 @@ section{scroll-margin-top:80px}
 <script src="preguntas.js"></script>
 <script src="dias.js"></script>
 <script src="hoy.js"></script>
+<script src="lecciones.js"></script>
 <script src="reglas-page.js"></script>
 <script src="nav.js"></script>
 

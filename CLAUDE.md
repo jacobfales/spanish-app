@@ -46,7 +46,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## Reglas page (gramatica.html)
 - RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the mini lesson. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Un tema al día, en orden. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
 - The top menu is numbered rows in groups, no box, no dots. Each row = number, topic, and one short example with the key word in color. ONE color per group (Jacob 12/20/26: "make it look better", the plain grey list was too flat). "Hoja de repaso" (all rules on one page) is folded under it. Never go back to rows of colorful bubbles.
-- Each rule has "🎯 Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
+- Each topic page = title, the 3 rows and the trap, his mistakes, practice buttons, then "Más detalles" folded (all the older drawings, tables and lists; reglas-page.js folds them). New extra content goes in there, as rows, never as a paragraph.
+- Each rule has "Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
 
 ## Vocabulary and corrections sync (HARD RULE, 11/30)
 - No Vocabulario tab (Jacob 12/20/26: "do we really need the vocab on the app if it's all going to Anki anyway"). Anki is where he studies words. The list stays one tap in: Práctica → Más práctica → Palabras y mis correcciones.
@@ -63,8 +64,10 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Mini lesson (`practica.html?t=key`, Jacob 12/20/26: "cycle the grammar lessons and practices... good and look simple")
 - Práctica tab = today's lesson with one blue button. Everything else is folded (Todos los temas, Más práctica).
-- One lesson = about 5 min, one thing per screen: 1 question to try → the short rule (`lecciones.js`: r = rule, e = 3 examples, o = trap, d = say it aloud) → 5 more on the topic (1 typed) → 2 review questions from other topics → missed ones again until right → say it out loud.
+- One lesson = about 5 min, one thing per screen: 1 question to try → the short rule (`lecciones.js`: f = 3 short rows [key word, what it does, example with the *key part*, English], no / si = the trap, d = say it aloud) → 5 more on the topic (1 typed) → 2 review questions from other topics → missed ones again until right → say it out loud.
 - Order inside a topic: due misses, his real mistakes, never seen, oldest. So each cycle (17 days) shows new questions. Saved on the device (`practica-mem`). A miss comes back the next day, then +3, then +7.
+- **One clean format for all 17 (Jacob 12/20/26: "this is not clean enough").** Never a rule written as a sentence. `dibujaRegla()` in lecciones.js draws the 3 rows and the trap, the same in the lesson and at the top of each Reglas topic.
+- While he is in a lesson or quiz there are no tabs: ✕, the progress bar, one thing, one button at the bottom. After he answers, the blank fills in and the reason comes in short labeled rows.
 - Finishing the mini lesson checks off Gramática. The long sets are optional: `&modo=todas` (all questions) and `&modo=libro` (writing).
 - New topic = add it to lecciones.js too (check.py enforces it). Research: `~/Documents/Research/2026-12-20-grammar-mini-lessons.md`.
 

@@ -29,3 +29,15 @@ if(box) fetch('vocab.json').then(r=>r.json()).then(words=>{
 }).catch(()=>{box.textContent='No se pudo cargar el vocabulario.';});
 })();
 if(window.LIBRO)document.querySelectorAll('.plink[data-l]').forEach(a=>{const sets=LIBRO[a.dataset.l];if(!sets){a.remove();return}const n=sets.reduce((x,s)=>x+s.items.length,0);a.querySelector('.lc').textContent=n+' frases para escribir · como el libro';});
+
+// Cada regla = el mismo formato limpio (Jacob 12/20/26): la regla en 3 filas, la trampa, tus errores, practicar.
+// Todo lo demás (dibujos, tablas, listas) queda doblado en «Más detalles». No se borra nada.
+if(window.LECCIONES&&window.TEMAS)TEMAS.forEach(m=>{
+  const s=document.getElementById(m.anchor), bar=s&&s.querySelector('.bar'); if(!bar)return;
+  s.style.setProperty('--c1',GRUPOS[m.g]);
+  const mine=[...s.children].filter(x=>x.classList.contains('mine')), pl=s.querySelector('.pl2');
+  const more=document.createElement('details'), sm=document.createElement('summary'), h=document.createElement('h2'), inn=document.createElement('div');
+  more.className='fold det';inn.className='in';h.textContent='Más detalles';sm.append(h);more.append(sm,inn);
+  [...s.children].forEach(x=>{if(x!==bar&&x!==pl&&!mine.includes(x))inn.append(x)});
+  bar.after(dibujaRegla(m.k),...mine,...(pl?[pl]:[]),more);
+});
