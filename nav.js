@@ -57,7 +57,7 @@ body.one.topic .wrap>header{display:none}
  if(page()==='gramatica.html'){
   if(location.hash==='#practicas'){location.replace('practica.html');return}
   const secs=[...document.querySelectorAll('.wrap>section[id]')], ids=secs.map(s=>s.id);
-  const label=id=>{const t=TEMAS.findIndex(x=>x[0]===id);if(t>=0)return (t+1)+'. '+TEMAS[t][1];return {reglas:'Todas las reglas',vocab:'Vocabulario',verguenza:'Sin vergüenza'}[id]||id};
+  const label=id=>{const t=TEMAS.findIndex(x=>x[0]===id);if(t>=0)return (t+1)+'. '+TEMAS[t][1];return {reglas:'Todas las reglas',palacio:'Palacio de la memoria',vocab:'Vocabulario',verguenza:'Sin vergüenza'}[id]||id};
   secs.forEach((s,i)=>{if(s.id==='reglas')return;const p=document.createElement('div');p.className='pager';
    const prev=ids[i-1], next=ids[i+1];
    p.innerHTML=(prev?'<a class="prev" href="#'+prev+'"><small>← Anterior</small>'+label(prev)+'</a>':'')+(next?'<a class="next" href="#'+next+'"><small>Siguiente →</small>'+label(next)+'</a>':'');

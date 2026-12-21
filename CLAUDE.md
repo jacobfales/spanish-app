@@ -46,8 +46,15 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## Reglas page (gramatica.html)
 - RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the mini lesson. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Un tema al día, en orden. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
 - The top menu is numbered rows in groups, no box, no dots. Each row = number, topic, and one short example with the key word in color. ONE color per group (Jacob 12/20/26: "make it look better", the plain grey list was too flat). "Hoja de repaso" (all rules on one page) is folded under it. Never go back to rows of colorful bubbles.
-- Each topic page = title, the 3 rows and the trap, his mistakes, practice buttons, then "Más detalles" folded (all the older drawings, tables and lists; reglas-page.js folds them). New extra content goes in there, as rows, never as a paragraph.
+- Each topic page = title, the 3 rows and the trap, its stop in the memory palace, his mistakes, practice buttons, then "Más detalles" folded (all the older drawings, tables and lists; reglas-page.js folds them). New extra content goes in there, as rows, never as a paragraph.
 - Each rule has "Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
+
+## Memory palace (`palacio.js`, `#palacio` on Reglas, Jacob 12/20/26)
+- "Instead of the memory trick, have a memory palace, and you can leave the tricks there too." Same idea as his Roman History (house) and Religion (zoo, hotel, stadium) apps. This one is an airport trip to Buenos Aires.
+- 6 places = the 6 groups. 17 stops = the 17 topics in daily order. Each scene starts from the last one. Everyday words. The bold words ARE the grammar.
+- Each stop = one picture (named in its scene), 3 short lines, and the old trick under it. The tricks in "Más detalles" stay too.
+- "Practicar sin mirar" hides the pictures; he taps each stop to check.
+- The scenes are Claude's. If he makes up a better one, use his. New topic = new stop (check.py enforces it).
 
 ## Vocabulary and corrections sync (HARD RULE, 11/30)
 - No Vocabulario tab (Jacob 12/20/26: "do we really need the vocab on the app if it's all going to Anki anyway"). Anki is where he studies words. The list stays one tap in: Práctica → Más práctica → Palabras y mis correcciones.
