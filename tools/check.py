@@ -114,6 +114,8 @@ try:
     app_files = [f for f in changed if f.endswith(('.html', '.js', '.css', '.json')) and not f.startswith(('tools/', '.github/'))]
     need(not app_files or 'sw.js' in changed, f'changed {app_files} without bumping CACHE in sw.js')
 except Exception: pass
+# Sonar más mexicano (Jacob 12/21/26): 3 habits + side note, no pronunciation
+need('id="mexicano"' in gram and 'gramatica.html#mexicano' in idx, 'Sonar más mexicano section or its home row is missing')
 if fails:
     print('❌ HARD RULE broken (see CLAUDE.md):'); [print('  -', f) for f in fails]; sys.exit(1)
 print('✅ All hard rules OK')

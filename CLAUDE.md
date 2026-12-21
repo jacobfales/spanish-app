@@ -49,6 +49,11 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Each topic page = title, the 3 rows and the trap, his mistakes, practice buttons, then "Más detalles" folded (all the older drawings, tables and lists; reglas-page.js folds them). New extra content goes in there, as rows, never as a paragraph.
 - Each rule has "Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
 
+## Sonar más mexicano (gramatica.html#mexicano, Jacob 12/21/26)
+- He asked for the 3 best tips to sound more Mexican, NOT pronunciation, plus how to say "side note". Opens from one row on Hoy (under Hablar sin vergüenza) and the Hoja de repaso. Not a tab, not a daily topic.
+- 3 habits (thinking words, soft asking, whole phrases) + «Side note». Same row format as the lessons (`.rg`). Never add a slang list or accent tips.
+- Research: `~/Documents/Research/2026-12-21-sound-more-mexican.md`.
+
 ## Vocabulary and corrections sync (HARD RULE, 11/30)
 - No Vocabulario tab (Jacob 12/20/26: "do we really need the vocab on the app if it's all going to Anki anyway"). Anki is where he studies words. The list stays one tap in: Práctica → Más práctica → Palabras y mis correcciones.
 - `vocab.json` is MADE by `tools/sync_vocab.py` from Anki. Don't hand-edit it.
