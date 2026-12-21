@@ -1208,12 +1208,6 @@
 "ej": "Subieron el arancel a los autos importados.    🔑 a RANCH-el selling cows abroad pays a tariff"
 },
 {
-"es": "El trabajo consiste de tres partes.",
-"en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "¿Dónde eres de?",
 "en": "¿De dónde eres? (preposition goes first, never at the end)",
 "top": "Correcciones",
@@ -1270,6 +1264,12 @@
 {
 "es": "El costo de el caso.",
 "en": "El costo del caso. (de + el = del, always)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "El trabajo consiste de tres partes.",
+"en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
