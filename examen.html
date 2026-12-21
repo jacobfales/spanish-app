@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Examen de intérprete</title>
+<meta name="theme-color" content="#1a1a19">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png?v=103">
+<link rel="icon" href="icons/icon-192.png?v=103">
+<style>
+/* Práctica para el examen oral de intérprete de la corte (Jacob 12/21/26). El resto del estilo viene de look.css. */
+:root{--bg:#1a1a19;--card:#262725;--fg:#f2f1e9;--muted:#b4b8ad;--line:#3a3d37;--c:#8f9fe0;--ok:#7fd08a;--ok-bg:#1d3320;--bad:#f08a8a;--bad-bg:#3a1f1f;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.5 var(--sans);padding:0 max(16px,env(safe-area-inset-left)) 60px max(16px,env(safe-area-inset-right))}
+.bar{display:flex;align-items:center;max-width:680px;margin:0 auto}
+.prog{overflow:hidden;background:var(--line)}
+.prog b{display:block;height:100%;width:0}
+main{margin:0 auto;display:flex;flex-direction:column;padding-top:20px}
+.q{display:flex;flex-direction:column}
+.count,.inst{color:var(--muted);margin:0}
+.btn{cursor:pointer;font:650 17px/1.3 var(--sans)}
+.done{display:flex;flex-direction:column}
+.fold{border-top:1px solid var(--line)}
+a{color:inherit;text-underline-offset:3px}
+.list a{text-decoration:none}
+audio{width:100%}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+</style>
+<link rel="stylesheet" href="look.css">
+</head>
+<body class="quiz ex">
+<div class="bar" id="bar" hidden><a href="examen.html" aria-label="Salir"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></a><div class="prog"><b id="prog"></b></div></div>
+<main id="app">
+<section class="hoy-l">
+<h1>Examen de intérprete</h1>
+<p class="sub">Hoy</p>
+<p class="hoy-t" id="hoy-p"></p>
+<p class="sub" id="hoy-s"></p>
+<a class="btn" id="hoy-go">Empezar</a>
+</section>
+<section class="ex-partes" aria-label="Las 3 partes"><div class="list" id="partes"></div></section>
+<details class="fold"><summary><h2>Juego de roles con Claude</h2><span class="meta">10 min</span></summary><div class="in">
+<p>Claude es la abogada y la testigo. Tú eres el intérprete.</p>
+<button type="button" id="rol" class="btn ghost">Copiar y abrir chat</button>
+<p id="rol-s" class="inst" role="status"></p>
+</div></details>
+<details class="fold"><summary><h2>Cómo es el examen</h2><span class="meta">3 partes</span></summary><div class="in">
+<ul class="ex-f">
+<li><b>A la vista</b><span>Lees un documento y lo dices en el otro idioma. 225 palabras, 6 minutos. Uno en cada idioma.</span></li>
+<li><b>Consecutiva</b><span>Preguntas y respuestas de un testigo. Hasta 45 palabras seguidas. Puedes tomar notas y pedir 2 repeticiones.</span></li>
+<li><b>Simultánea</b><span>Oyes inglés y hablas español al mismo tiempo. 7 minutos, 120 palabras por minuto.</span></li>
+<li><b>Para pasar</b><span>70% en cada parte. No tienen que ser el mismo día: hay 2 años para pasar las tres.</span></li>
+<li><b>Lo que más quita puntos</b><span>Números mal, dejar algo fuera, traducir palabra por palabra, resumir y falsos amigos.</span></li>
+</ul>
+</div></details>
+<details class="fold"><summary><h2>Fechas de Utah</h2><span class="meta">2027</span></summary><div class="in">
+<ul class="ex-f">
+<li><b>14 y 15 de enero</b><span>Orientación y prueba de ética. Inscríbete a más tardar el 7 de enero.</span></li>
+<li><b>4 y 5 de febrero</b><span>Examen escrito de inglés, 80% para pasar. Inscríbete a más tardar el 28 de enero.</span></li>
+<li><b>Cuando quieras</b><span>Solicitud, revisión de antecedentes y 10 horas de observar intérpretes. Después, la entrevista oral de español.</span></li>
+<li><b>17 al 19 de febrero</b><span>Taller de 3 días. Inscríbete a más tardar el 10 de febrero.</span></li>
+<li><b>18 y 19 de marzo</b><span>Preparación para el examen. Inscríbete a más tardar el 11 de marzo.</span></li>
+<li><b>17 al 21 de mayo</b><span>Examen oral, $200. Inscríbete a más tardar el 19 de abril.</span></li>
+<li><b>15 al 19 de noviembre</b><span>Segunda fecha del examen oral. Inscríbete a más tardar el 18 de octubre.</span></li>
+</ul>
+<p><a href="https://www.utcourts.gov/en/court-records-publications/resources/court-interpreters/faq.html" target="_blank" rel="noopener">Página oficial e inscripción</a></p>
+</div></details>
+<details class="fold"><summary><h2>Videos para practicar</h2><span class="meta">Gratis</span></summary><div class="in">
+<div class="list">
+<a href="https://www.youtube.com/watch?v=k28NMpEkuRU" target="_blank" rel="noopener">Consecutiva, inglés y español<small>Texto de NCSC</small></a>
+<a href="https://www.youtube.com/watch?v=DelhQUg8eH4" target="_blank" rel="noopener">Simultánea, discurso inicial<small>Texto de NCSC</small></a>
+<a href="https://www.youtube.com/watch?v=ddVkfzimBWA" target="_blank" rel="noopener">Examen de práctica<small>Interprepedia</small></a>
+<a href="https://www.youtube.com/watch?v=1Z-AmvDMDN8" target="_blank" rel="noopener">Cómo tomar notas<small>Consecutiva</small></a>
+<a href="https://nationalcenterforstatecourts.app.box.com/s/as3xwo7xo645bpayr1qsad7qrw1wiwib" target="_blank" rel="noopener">Materiales oficiales de práctica<small>NCSC</small></a>
+</div>
+</div></details>
+</main>
+<script src="app.js"></script>
+<script src="dias.js"></script>
+<script src="examen-datos.js"></script>
+<script src="examen.js"></script>
+<script src="nav.js"></script>
+</body>
+</html>

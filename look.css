@@ -339,3 +339,32 @@ figure{gap:14px;overflow:visible}
 .traps .si{color:var(--ok);font-weight:600}
 .traps small{color:var(--muted);font-size:15px}
 @media(max-width:560px){.det .lego{flex-wrap:nowrap;gap:12px}.det .brick span.p{font-size:19px;white-space:nowrap}.det .eq{font-size:18px}.arrows .mid{display:none}.arrows .lado b{font-size:22px}}
+
+/* ---------- Examen de intérprete (examen.html, Jacob 12/21/26) ---------- */
+.ex .fold .in p{margin:0 0 14px}
+.ex-partes{margin-bottom:44px}
+.quiz .ex-partes a{min-height:68px}
+.quiz .ex-partes a:first-child{border-top:1px solid var(--line)}
+.ex-partes em{display:block;font-style:normal;font-weight:400;font-size:15px;color:var(--muted)}
+.quiz .ex-partes small.baja{color:#e0b44a}
+.ex-f,.ex-m{list-style:none;margin:0 0 16px;padding:0}
+.ex-f li,.ex-m li{display:grid;gap:2px;padding:12px 0}
+.ex-f li+li,.ex-m li+li{border-top:1px solid var(--line)}
+.ex-f b{font-weight:600}
+.ex-f span{color:var(--muted);font-size:16px}
+.ex.run .q p{margin:0}
+.ex.run h1{margin:0}
+.ex.run h2{font:600 21px/1.25 var(--serif);margin:12px 0 -8px}
+.ex-t{display:grid;gap:18px;font:400 20px/1.6 var(--serif)}
+.ex .ex-o{color:var(--muted);font-size:16px}
+.ex .ex-d{font:600 22px/1.4 var(--serif)}
+.ex .more p{margin:0 0 14px}
+.ex-u button{display:grid;grid-template-columns:minmax(0,1fr) 22px;gap:0 14px;align-items:center;width:100%;min-height:60px;padding:10px 0;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--fg);cursor:pointer;font:400 17px/1.4 var(--sans)}
+.ex-u small,.ex-m small{color:var(--muted);font-size:15px;line-height:1.4}
+.ex-u b,.ex-m b{font-weight:600;grid-column:1}
+.ex-u button::after{content:"✓";grid-column:2;grid-row:1/span 2;color:var(--ok);font-weight:700}
+.ex-u button[aria-pressed=true]::after{content:"✕";color:var(--bad)}
+.ex-u button[aria-pressed=true] b{color:var(--bad)}
+.ex.run .btn[hidden]{display:none}
+.ex.run .btn{width:100%;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center}
+.ex.run .q>.btn+.btn{margin-top:-8px}

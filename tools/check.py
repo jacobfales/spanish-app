@@ -107,6 +107,18 @@ need(_m.stdout.strip().isdigit() and int(_m.stdout.strip()) >= 50, 'preguntas.js
 # New versions show without a second reload (Jacob 12/2/26)
 need('controllerchange' in txt('nav.js'), 'nav.js: must reload once when a new version takes over')
 
+# Interpreter exam (Jacob 12/21/26): opens from Hoy, the menu stays at 3, every spoken line has its audio
+need('href="examen.html"' in idx and 'nav.js' in txt('examen.html'), 'index.html: the Examen de intérprete row is missing')
+need(0 < txt('examen.html').find('look.css') and txt('examen.html').rfind('<style>') < txt('examen.html').find('look.css'), 'examen.html: look.css (the calm look) must load last')
+need(all(f"'{f}'" in sw for f in ['examen.html', 'examen.js', 'examen-datos.js']), 'sw.js: the exam pages must be cached for offline')
+_e = sp.run(['node', '-e', '''global.window={};require("./examen-datos.js");const fs=require("fs"),E=window.EXAMEN,p=window.examenPlano,w=s=>p(s).split(/\\s+/).length,bad=(c,m)=>{if(c)console.log(m)};
+const voz=JSON.parse(fs.readFileSync("audio/hechos.json"));
+for(const x of [...E.vista,...E.simultanea]){bad(x.texto.length!==x.modelo.length,x.id+": texto and modelo need the same paragraphs");bad(/\\[\\[|\\]\\]/.test(p(x.texto.join(" "))),x.id+": broken [[ ]] mark")}
+for(const x of E.vista)bad(w(x.texto.join(" "))<190||w(x.texto.join(" "))>240,x.id+": must be about 200-225 words");
+for(const x of E.simultanea){bad(!fs.existsSync("audio/"+x.id+".m4a"),x.id+": no audio");bad(Math.abs((voz[x.id]||[0,0])[1]-x.ppm)>4,x.id+": audio is not at "+x.ppm+" words per minute")}
+for(const x of E.consecutiva)x.seg.forEach((s,i)=>{bad(w(s.s)>45,x.id+"-"+(i+1)+": over 45 words");bad(!s.m,x.id+"-"+(i+1)+": no translation");bad(!fs.existsSync("audio/"+x.id+"-"+(i+1)+".m4a"),x.id+"-"+(i+1)+": no audio")})'''], cwd=R, capture_output=True, text=True)
+need(_e.returncode == 0 and not _e.stdout.strip(), 'examen-datos.js: ' + (_e.stdout.strip() or _e.stderr.strip()[:300]) + ' (audio: python3 tools/build_examen_audio.py)')
+
 # Cache bump: app files changed in the last commit → sw.js must change too
 need(re.search(r"CACHE = 'spanish-v\d+'", sw), 'sw.js: CACHE line missing')
 try:

@@ -13,6 +13,7 @@
  function tabOn(href){
   const p=page(), h=location.hash;
   if(p==='index.html') return href==='index.html';
+  if(p==='examen.html') return href==='index.html'; // se abre desde Hoy
   if(p==='practica.html') return href==='practica.html';
   if(h==='#vocab') return href==='practica.html';
   return href==='gramatica.html';

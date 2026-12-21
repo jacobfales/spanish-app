@@ -91,6 +91,15 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Grammar goes IN ORDER, one topic a day (1 → 15 → 1). It moves to the next topic only after he finishes one. A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
 - Hablar and Gramática are saved on the phone only (localStorage `dias-log`).
 
+## Examen de intérprete (`examen.html`, Jacob 12/21/26: "add a section... to get good at" the legal translation test)
+- Prep for Utah's court interpreter ORAL exam (NCSC). One row on Hoy opens it. The menu stays at 3 places. Research: `~/Documents/Research/2026-12-21-legal-interpreter-test.md`.
+- 3 parts like the real test: A la vista (read, then say it), Consecutiva (witness Q&A, 2 repeats), Simultánea (100 → 110 → 120 words a minute). One blue button = the part he has done least.
+- Same loop every time: do it → tap the scoring units he missed → % against 70 → say the missed ones aloud. Scores stay on the device (`examen-log`).
+- The time runs by itself (a bar, no numbers) and the screen changes alone. His recording never leaves the phone and is gone when he leaves the page.
+- Texts live in `examen-datos.js` (all invented; never copy NCSC scripts). Spanish answers must be checked by a second reviewer before shipping. After changing a spoken line run `python3 tools/build_examen_audio.py`.
+- "Juego de roles" = Claude plays the lawyer (English) and the witness (Spanish); it uses FIX like every prompt.
+- Fechas de Utah are the 2027 ones. Update them when Utah posts 2028.
+
 ## Mover mis días (Jacob 12/21/26)
 - The iPhone keeps the old icon until the app is added again, and each home screen icon has its OWN saved days. `mover.js` + the last folded row on Hoy: Copiar in the old app, Pegar in the new one. It adds days, never deletes.
 - Once he says he moved them, the row can go. Never tell him to delete the old app before the new one shows his days.
