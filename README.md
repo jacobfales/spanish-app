@@ -22,4 +22,4 @@ Cada entrada requiere `es`, `en` y `grupo`. Los grupos son `Vocabulario`, `Legal
 
 Al cambiar el código o los iconos, aumenta `CACHE` en `sw.js`. Cierra y vuelve a abrir la app después de cargar la nueva versión. Las palabras y correcciones de Anki se solicitan en el texto del chat; esta app no se conecta a Anki. El chat solo puede guardarlas si dispone de esa función.
 
-Icon photo: "Sagrada Familia 03" by Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0 (cropped, brighter colors).
+Icon photo: "Toro Osborne Cabezas de San Juan" by Grez, Wikimedia Commons, CC BY-SA 3.0 (cropped, brighter colors).
