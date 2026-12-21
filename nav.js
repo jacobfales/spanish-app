@@ -3,19 +3,18 @@
 // On the Reglas page it also shows ONE topic at a time (the #hash), with ← → buttons, instead of one long page.
 (function(){
  const TEMAS=[["se","SE","#f0915a","Pronombres"],["pron","Lo / le","#e0b44a","Pronombres"],["gustar","Gustar","#5cc8d0","Pronombres"],["serestar","Ser / estar","#6aa8e0","Verbos"],["pasado","Pasado","#b597e0","Verbos"],["subj","Subjuntivo","#e07a7a","Verbos"],["verbos","Verbos","#5cc8d0","Verbos"],["vos","Tú / usted / vos","#8f9fe0","Tú, usted y vos"],["voseo","Voseo","#8f9fe0","Tú, usted y vos"],["genero","Género","#f07aae","Palabras"],["concordancia","Concordancia","#b597e0","Palabras"],["acentos","Acentos","#a7b4bf","Palabras"],["falsos","Falsos amigos","#e07a7a","Palabras"],["porpara","Por / para","#6cc070","Palabras que unen"],["prep","Preposiciones","#6cc070","Palabras que unen"],["conectores","Conectores","#e0b44a","Palabras que unen"],["errores","Errores comunes","#f0915a","Repaso"]]; // [anchor, name, color, group] in daily order (Jacob 12/2/26: grouped)
- // 4 places, same on the Mac and the phone (Jacob 12/20/26: "too much in the sidebar"). Topics are listed on the Reglas page.
+ // 3 places, same on the Mac and the phone (Jacob 12/20/26: "too much in the sidebar"; vocab lives in Anki, so no tab). Topics are listed on the Reglas page.
  const svg=d=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
  const TABS=[
   ['index.html',svg('<rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>'),'Hoy'],
   ['gramatica.html',svg('<path d="M12 6.5C10 5 7 4.500 4 5v13.500c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500V20"/>'),'Reglas'],
-  ['gramatica.html#practicas',svg('<path d="M5 19l1-4L16.500 4.500l3 3L9 18z"/><path d="M13 20h7"/>'),'Práctica'],
-  ['gramatica.html#vocab',svg('<path d="M5 19L10 5l5 14M6.800 14h6.400"/><path d="M19.500 13v6"/><circle cx="17.500" cy="16" r="2.500"/>'),'Vocabulario']];
+  ['practica.html',svg('<path d="M5 19l1-4L16.500 4.500l3 3L9 18z"/><path d="M13 20h7"/>'),'Práctica']];
  const page=()=>location.pathname.split('/').pop()||'index.html';
  function tabOn(href){
   const p=page(), h=location.hash;
   if(p==='index.html') return href==='index.html';
-  if(p==='practica.html') return href==='gramatica.html#practicas';
-  if(h==='#practicas'||h==='#vocab') return href==='gramatica.html'+h;
+  if(p==='practica.html') return href==='practica.html';
+  if(h==='#vocab') return href==='practica.html';
   return href==='gramatica.html';
  }
  const css=`
@@ -56,8 +55,9 @@ body.one.topic .wrap>header{display:none}
  if('serviceWorker' in navigator&&navigator.serviceWorker.controller){let done=0;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!done){done=1;location.reload()}})}
  // Reglas page: one topic at a time.
  if(page()==='gramatica.html'){
+  if(location.hash==='#practicas'){location.replace('practica.html');return}
   const secs=[...document.querySelectorAll('.wrap>section[id]')], ids=secs.map(s=>s.id);
-  const label=id=>{const t=TEMAS.findIndex(x=>x[0]===id);if(t>=0)return (t+1)+'. '+TEMAS[t][1];return {reglas:'Todas las reglas',vocab:'Vocabulario',verguenza:'Sin vergüenza',practicas:'Todas las prácticas'}[id]||id};
+  const label=id=>{const t=TEMAS.findIndex(x=>x[0]===id);if(t>=0)return (t+1)+'. '+TEMAS[t][1];return {reglas:'Todas las reglas',vocab:'Vocabulario',verguenza:'Sin vergüenza'}[id]||id};
   secs.forEach((s,i)=>{if(s.id==='reglas')return;const p=document.createElement('div');p.className='pager';
    const prev=ids[i-1], next=ids[i+1];
    p.innerHTML=(prev?'<a class="prev" href="#'+prev+'"><small>← Anterior</small>'+label(prev)+'</a>':'')+(next?'<a class="next" href="#'+next+'"><small>Siguiente →</small>'+label(next)+'</a>':'');

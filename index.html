@@ -21,35 +21,28 @@
 </head>
 <body class="home">
 <main>
-<header><h1>Práctica de Español Diaria</h1><p class="muted">Un poco cada día. 30 minutos de hablar. Claude te guía y te avisa cuando se acaba el tiempo.</p></header>
+<header><h1>Práctica de Español Diaria</h1><p class="muted">Oración y 2 temas. 30 minutos seguidos, sin tocar nada.</p></header>
 <section class="top" aria-label="Hoy">
 <div>
 <ul id="hoy-checks" class="cal-hoy"></ul>
-<button id="all-voice" class="copy go big-voice">Empezar en voz · todo de una vez</button>
-<button id="car-voice" class="copy big-voice">Modo carro · 2 temas largos</button>
+<button id="all-voice" class="copy go big-voice">Empezar · modo carro</button>
 <p id="all-status" class="copy-status" role="status"></p>
 <a class="chat only" href="https://claude.ai/new" target="_blank" rel="noopener">Solo abrir Claude</a>
 </div>
 <div id="cal" class="cal" aria-label="Días que practiqué"></div>
 </section>
-<details class="fold" id="plan"><summary><h2>El plan de hoy</h2><span class="meta">5 pasos</span></summary><div class="in">
-<p class="muted small plan-note">Aquí ves los temas de hoy. Los botones de cada paso son <b>opcionales</b>: úsalos solo si quieres hacer un paso a la vez en vez del botón azul.</p>
+<section id="plan" aria-label="El plan de hoy"><h2>El plan de hoy</h2>
 <div id="blocks" class="stack"></div>
-</div></details>
-<details class="fold" id="temas-t"><summary><h2>Todos los temas</h2><span class="meta">Escoge otro</span></summary><div class="in">
-<p class="muted small">Toca uno y se pone en Tema 1. Los legales van a Tema 2.</p>
-<p id="topics-status" class="copy-status" role="status"></p>
-<div id="all-topics"></div>
-</div></details>
+</section>
 <details class="fold" id="howto-t"><summary><h2>Cómo usarla</h2><span class="meta">5 toques</span></summary><div class="in">
 <ol class="steps-how">
 <li><span class="sh"><b>Toca el botón azul.</b> Se copia todo y se abre Claude.</span></li>
 <li><span class="sh"><b>Toca ✏️</b> (chat nuevo, arriba a la derecha).</span></li>
 <li><span class="sh"><b>Pega y envía.</b></span></li>
 <li><span class="sh"><b>Toca las ondas</b> (modo de voz, al lado del micrófono).</span></li>
-<li><span class="sh"><b>Habla.</b> Claude te guía. Al final de cada paso, encuentras tus 3 errores más grandes.</span></li>
+<li><span class="sh"><b>Habla.</b> Claude lleva el tiempo y cambia de tema solo. Al final de cada tema, encuentras tus 3 errores más grandes.</span></li>
 </ol>
-<p class="muted small">¿No te gusta un tema? Antes de tocar el botón, abre <b>El plan de hoy</b>, abre ese paso y toca <b>Otro tema</b>.</p>
+<p class="muted small">¿Quieres otro tema? Ábrelo en <b>El plan de hoy</b> y escoge otro antes de tocar el botón azul.</p>
 </div></details>
 <details class="fold calma" id="calma-t"><summary><h2>Antes de hablar</h2><span class="meta">Consejos</span></summary><div class="in">
 <p class="muted small">Lo que dicen los expertos.</p>

@@ -59,10 +59,11 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--fg);outline-offset:
 <link rel="stylesheet" href="look.css">
 </head>
 <body class="quiz">
-<div class="bar"><a id="back" href="gramatica.html">← Reglas</a><span class="score" id="score"></span></div>
+<div class="bar" id="bar"><a id="back" href="practica.html">← Práctica</a><span class="score" id="score"></span></div>
 <main id="app"></main>
 <script src="preguntas.js"></script>
 <script src="porque.js"></script>
+<script src="lecciones.js"></script>
 <script src="dias.js"></script>
 <script>
 (function(){
@@ -79,10 +80,11 @@ async function load(){
     const qs=LIBRO[t].flatMap(set=>set.items.map(it=>Object.assign({tipo:'escribe',set},it)));
     return {id:'l-'+t,title:meta.name+' · ejercicios',color:meta.color,back:'gramatica.html#'+meta.anchor,qs,libro:true};
   }
+  if(t && PREGUNTAS[t] && P.get('modo')!=='todas') return mini(t);
   if(t && (PREGUNTAS[t] || t==='todo')){
-    const meta=TEMAS.find(x=>x.k===t)||{name:'Todo mezclado',color:'#8f9fe0',anchor:'practicas'};
+    const meta=TEMAS.find(x=>x.k===t)||{name:'Todo mezclado',color:'#8f9fe0',anchor:''};
     const qs=t==='todo'?shuffle(Object.values(PREGUNTAS).flat()).slice(0,30):PREGUNTAS[t];
-    return {id:'g-'+t,title:meta.name,color:meta.color,back:'gramatica.html#'+meta.anchor,qs};
+    return {id:'g-'+t,title:meta.name,color:meta.color,back:t==='todo'?'practica.html':'gramatica.html#'+meta.anchor,qs};
   }
   if(v && tema){
     let words=[];try{words=await (await fetch('vocab.json')).json()}catch(e){}
@@ -104,14 +106,44 @@ async function load(){
   return null;
 }
 
+// ---------- Mini lección (Jacob 12/20/26: "cycle the grammar lessons... good and look simple") ----------
+// Investigación: ~/Documents/Research/2026-12-20-grammar-mini-lessons.md
+// 1 pregunta para probar → la regla corta → 5 del tema (1 escrita) → 2 de repaso de otros temas → dilo en voz alta.
+// Lo que fallas sale otra vez al final, y vuelve otro día (mañana, a los 3 días, a los 7).
+const MEM='practica-mem', DAY=864e5, today=()=>Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/DAY);
+const mem=()=>{try{return JSON.parse(localStorage.getItem(MEM))||{}}catch(e){return{}}};
+const nameOf=m=>m.name.replace(/^\d+\.\s*/,'');
+// n = veces vista, d = último día, w = pasos que faltan (3 = recién fallada, 0 = ya la sabe), v = día en que vuelve
+function remember(id,ok){const all=mem(),x=all[id]||{n:0,w:0},t=today();
+  if(!ok){x.w=3;x.v=t+1}else if(x.w&&t>=x.v){x.w--;x.v=t+(x.w===2?3:7)}
+  x.n++;x.d=t;all[id]=x;try{localStorage.setItem(MEM,JSON.stringify(all))}catch(e){}}
+function mini(k){
+  const M=mem(), t=today(), meta=TEMAS.find(x=>x.k===k), key=q=>q.s||q.c;
+  const old=q=>{const x=M[key(q)];if(!x)return q.m?-2:-1;return x.w&&x.v<=t?-3:x.d*100+x.n}; // primero lo que toca repasar, luego sus errores reales, luego lo nuevo
+  const order=a=>shuffle(a).sort((p,q)=>old(p)-old(q));
+  const mine=order(PREGUNTAS[k]), wr=window.LIBRO&&LIBRO[k]?order(LIBRO[k].flatMap(set=>set.items.map(it=>Object.assign({tipo:'escribe',set},it))))[0]:null;
+  const pick=mine.slice(0,wr?5:6), rest=mine.slice(wr?5:6);
+  const others=TEMAS.filter(x=>x.k!==k).flatMap(x=>PREGUNTAS[x.k].map(q=>Object.assign({de:nameOf(x)},q)));
+  const due=shuffle(others.filter(q=>{const x=M[q.s];return x&&x.w&&x.v<=t})), seen=shuffle(others.filter(q=>M[q.s]&&!due.some(y=>y.s===q.s)));
+  let rep=due.concat(seen).slice(0,2); if(rep.length<2) rep=rep.concat(rest.slice(0,2-rep.length));
+  const first=pick.shift();
+  return {id:'m-'+k,k,mini:true,title:nameOf(meta),color:meta.color,back:'practica.html',qs:[first,{tipo:'regla'},...pick.slice(0,2),...(wr?[wr]:[]),...pick.slice(2),...rep,{tipo:'dilo'}]};
+}
 function menu(){
-  document.title='Práctica';
-  app.append(el('h1',null,'Práctica'),el('p','sub','Escoge un tema.'));
-  let g=null, lastG; // grouped like the Reglas page (Jacob 12/2/26)
-  TEMAS.forEach(m=>{
-    if(!g||m.g!==lastG){lastG=m.g;if(m.g)app.append(el('h2','tg',m.g));g=el('div','list');app.append(g)}
-    const a=el('a');a.href='?t='+m.k;a.style.setProperty('--k',m.color);a.textContent=m.name;
-    const n=PREGUNTAS[m.k].filter(q=>q.m).length, s=el('small',null,PREGUNTAS[m.k].length+' preguntas'+(n?' · 🎯 '+n+' errores tuyos':''));a.append(s);g.append(a)});
+  document.title='Práctica'; $('bar').hidden=true; document.body.classList.add('home-p');
+  const tp=DIAS.topic(), n=TEMAS.findIndex(x=>x.k===tp.t.k), nx=TEMAS[(n+1)%TEMAS.length];
+  const top=el('section','hoy-l');
+  top.append(el('h1',null,'Práctica'));
+  if(tp.done)top.append(el('p','sub','✓ Lección de hoy hecha: '+nameOf(tp.t)),el('p','sub','Mañana: '+nameOf(nx)));
+  else top.append(el('p','sub','Lección de hoy'),el('p','hoy-t',nameOf(tp.t)),el('p','sub','5 minutos · tema '+(n+1)+' de '+TEMAS.length));
+  const go=el('a','btn'+(tp.done?' ghost':''),tp.done?'Hacer otra: '+nameOf(nx):'Empezar');go.href='?t='+(tp.done?nx.k:tp.t.k);top.append(go);app.append(top);
+  const fold=(name,meta)=>{const d=el('details','fold'),sm=el('summary');sm.append(el('h2',null,name),el('span','meta',meta));const i=el('div','in');d.append(sm,i);app.append(d);return i};
+  const row=(box,href,txt,small)=>{const a=el('a');a.href=href;a.append(document.createTextNode(txt));if(small)a.append(el('small',null,small));box.append(a)};
+  const all=fold('Todos los temas',TEMAS.length+' lecciones'); let g,last;
+  const done=DIAS.cycle();
+  TEMAS.forEach(m=>{if(m.g!==last){last=m.g;all.append(el('h3','tg',m.g));g=el('div','list');all.append(g)}row(g,'?t='+m.k,nameOf(m),m.k===tp.t.k&&!tp.done?'Hoy':done.has(m.k)?'✓':'')});
+  const more=el('div','list');fold('Más práctica','Opcional').append(more);
+  row(more,'?t=todo','Todo mezclado','30 preguntas');row(more,'gramatica.html#vocab','Palabras y mis correcciones','Por tema');
 }
 
 function run(set, list){
@@ -119,39 +151,55 @@ function run(set, list){
   document.documentElement.style.setProperty('--c',set.color);
   $('back').href=set.back;
   const K='practica-miss-'+set.id;
-  let qs=set.libro?list.slice():shuffle(list), i=0, right=0;
-  const head=el('div');head.append(el('h1',null,set.title),el('p','sub',qs.length+(set.libro?' frases · escribe la respuesta y toca Revisar':' preguntas · toca la respuesta y te dice por qué')));
+  const mini=set.mini;
+  let qs=set.libro||mini?list.slice():shuffle(list), i=0, right=0, first=0;
+  const total=qs.filter(q=>q.tipo!=='regla'&&q.tipo!=='dilo').length, num=()=>qs.slice(0,i+1).filter(q=>q.tipo!=='regla'&&q.tipo!=='dilo').length;
+  const head=el('div');if(mini)$('score').textContent=set.title;else head.append(el('h1',null,set.title),el('p','sub',qs.length+(set.libro?' frases · escribe la respuesta y toca Revisar':' preguntas · toca la respuesta y te dice por qué')));
   const prog=el('div','prog'),bar=el('b');prog.append(bar);
   const box=el('div');
-  app.replaceChildren(head,prog,box);
-  function score(){$('score').textContent=right+' / '+i}
+  app.replaceChildren(...(mini?[prog,box]:[head,prog,box]));
+  function score(){if(!mini)$('score').textContent=right+' / '+i}
+  const count=q=>!mini?'Pregunta '+(i+1)+' de '+qs.length:q.otra?'Otra vez':q.de?'Repaso · '+q.de:i===0?'Primero, prueba':'Pregunta '+num()+' de '+total;
+  function saved(q,ok){ // guarda el resultado; en la mini lección, lo que fallas sale otra vez al final
+    const id=q.s||q.c; if(!q.otra)remember(id,ok);
+    if(!mini){const miss=store.get(K).filter(s=>s!==id); if(!ok)miss.push(id); store.set(K,miss);return}
+    if(ok&&!q.otra)first++; if(!ok)qs.splice(qs.length-1,0,Object.assign({},q,{otra:true}));
+  }
+  function step(card,label){const b=el('button','btn',label);b.type='button';b.onclick=()=>{i++;show()};card.append(b);box.replaceChildren(card);window.scrollTo(0,0);b.focus({preventScroll:true})}
+  function showRule(){const L=LECCIONES[set.k],c=el('div','q regla');c.append(el('span','count','La regla'),el('p','r',L.r));
+    const ul=el('ul','ejs');L.e.forEach(([es,en])=>{const li=el('li');li.append(el('b',null,es),el('small',null,en));ul.append(li)});
+    const o=el('p','ojo');o.append(el('b',null,'Ojo: '),document.createTextNode(L.o));
+    const a=el('a','mas','Ver la lección completa');a.href='gramatica.html#'+TEMAS.find(x=>x.k===set.k).anchor;c.append(ul,o);step(c,'Practicar');c.append(a)}
+  function showSay(){const c=el('div','q regla');c.append(el('span','count','Dilo en voz alta'),el('p','r',LECCIONES[set.k].d),el('p','inst','Una o dos frases. Sin escribir.'));step(c,'Ya lo dije')}
   function show(){
     if(i>=qs.length) return end();
     bar.style.width=(100*i/qs.length)+'%';
     const q=qs[i], card=el('div','q');
+    if(q.tipo==='regla') return showRule();
+    if(q.tipo==='dilo') return showSay();
     if(q.tipo==='escribe') return showTyped(q,card);
-    card.append(el('span','count','Pregunta '+(i+1)+' de '+qs.length));
-    if(q.m)card.append(el('span','mio','🎯 Ya cometiste este error con Claude')); // Jacob 12/2/26: his real mistakes are marked
+    card.append(el('span','count',count(q)));
+    if(q.m)card.append(el('span','mio','Ya cometiste este error con Claude')); // Jacob 12/2/26: his real mistakes are marked
     card.append(el('div','stem',q.s));
     const opts=el('div','opts');
     shuffle(q.o).forEach(o=>{const b=el('button','opt',o);b.type='button';
       b.onclick=()=>{
         [...opts.children].forEach(c=>{c.disabled=true;if(c.textContent===q.a)c.classList.add('right')});
         const ok=o===q.a; if(!ok)b.classList.add('wrong');
-        const miss=store.get(K).filter(s=>s!==q.s); if(!ok)miss.push(q.s); store.set(K,miss);
+        saved(q,ok);
         if(ok)right++; i++; score();
         const fb=el('div','fb '+(ok?'ok':'no'));
         const no=!ok&&((q.x&&q.x[o])||(window.PORQUE&&PORQUE[q.s]&&PORQUE[q.s][o]));
         if(no){const tu=el('p','tu');tu.append(el('b',null,'Tú: «'+o+'». '),document.createTextNode(no));fb.append(tu)}
         fb.append(el('b',null,ok?'¡Correcto! ':'Es «'+q.a+'». '),document.createTextNode(q.w||''));
-        if(q.m){const an=el('p','antes');an.append(el('b',null,'🎯 Antes le dijiste a Claude: '),document.createTextNode('«'+q.m+'»'+(ok?'. ¡Ya no! 💪':'.')));fb.append(an)}
-        const next=el('button','btn',i<qs.length?'Siguiente →':'Ver resultado');next.type='button';next.onclick=show;
+        if(q.m){const an=el('p','antes');an.append(el('b',null,'Antes le dijiste a Claude: '),document.createTextNode('«'+q.m+'»'+(ok?'. ¡Ya no!':'.')));fb.append(an)}
+        const next=el('button','btn',i<qs.length?'Siguiente':'Ver resultado');next.type='button';next.onclick=show;
         card.append(fb,next);next.focus({preventScroll:true});next.scrollIntoView({block:'nearest'});
       };opts.append(b)});
     card.append(opts);box.replaceChildren(card);score();
   }
   function showTyped(q,card){
-    card.append(el('span','count',q.set.titulo+' · '+(i+1)+' de '+qs.length),el('p','inst',q.set.instr));
+    card.append(el('span','count',mini?(q.otra?'Otra vez':'Escribe · '+num()+' de '+total):q.set.titulo+' · '+(i+1)+' de '+qs.length),el('p','inst',q.set.instr));
     const m=el('div','model');m.append(el('b',null,'MODELO'),document.createTextNode(q.set.modelo));card.append(m,el('div','stem',q.c));
     const inp=el('input','type');inp.setAttribute('autocomplete','off');inp.setAttribute('autocapitalize','off');inp.setAttribute('spellcheck','false');inp.placeholder='Escribe tu respuesta';
     const go=el('button','btn','Revisar');go.type='button';
@@ -161,24 +209,34 @@ function run(set, list){
       if(go.disabled)return; const v=inp.value; if(!v.trim()){inp.focus();return}
       go.disabled=true;inp.disabled=true;
       const exact=q.a.some(a=>norm(a)===norm(v)), near=!exact&&q.a.some(a=>bare(a)===bare(v));
-      const ok=exact||(near&&!/^l-ace/.test(set.id));
-      const miss=store.get(K).filter(s=>s!==q.c); if(!ok)miss.push(q.c); store.set(K,miss);
+      const ok=exact||(near&&!/-ace$/.test(set.id));
+      saved(q,ok);
       if(ok)right++; i++; score();
       const fb=el('div','fb '+(ok?'ok':'no'));
       fb.append(el('b',null,exact?'¡Correcto! ':near?'Casi: revisa las tildes. ':'Respuesta: '),document.createTextNode((exact?'':'«'+q.a[0]+'» ')+(q.w||'')));
-      const next=el('button','btn',i<qs.length?'Siguiente →':'Ver resultado');next.type='button';next.onclick=show;
+      const next=el('button','btn',i<qs.length?'Siguiente':'Ver resultado');next.type='button';next.onclick=show;
       card.append(fb,next);next.focus({preventScroll:true});next.scrollIntoView({block:'nearest'});
     };
     go.onclick=check; inp.onkeydown=e=>{if(e.key==='Enter')check()};
     const r=el('div','row');r.append(go);card.append(inp,r);box.replaceChildren(card);score();inp.focus({preventScroll:true});
   }
+  function endMini(){
+    const hoy=DIAS.finished(set.k), nx=TEMAS[(TEMAS.findIndex(x=>x.k===set.k)+1)%TEMAS.length], c=el('div','q done');
+    c.append(el('p','hoy-t','Listo'),el('p',null,first+' de '+total+' a la primera.'));
+    if(hoy)c.append(el('p',null,'Gramática de hoy: hecha. Mañana: '+nameOf(nx)+'.'));
+    if(first<total)c.append(el('p','inst','Lo que fallaste vuelve mañana.'));
+    const ok=el('a','btn','Terminar');ok.href='index.html';c.append(ok);
+    const l=el('div','list');[['?t='+set.k,'Otra ronda corta'],['?t='+set.k+'&modo=todas','Todas las preguntas de este tema'],['?t='+set.k+'&modo=libro','Ejercicios para escribir']].forEach(([h,t])=>{const a=el('a',null,t);a.href=h;l.append(a)});
+    c.append(l);box.replaceChildren(c);window.scrollTo(0,0);
+  }
   function end(){
     bar.style.width='100%';
+    if(mini)return endMini();
     const hecho=list.length===set.qs.length&&set.id.startsWith('g-')&&DIAS.finished(set.id.slice(2)); // llegó al final del tema de hoy
 
     const pct=qs.length?Math.round(100*right/qs.length):0, d=el('div','q done');
-    if(hecho)d.append(el('p',null,'✅ Gramática de hoy hecha. Mañana sigue el próximo tema.'));
-    d.append(el('div','big',pct+'%'),el('p',null,right+' de '+qs.length+(pct>=90?' · ¡Excelente! 💪':pct>=70?' · ¡Muy bien! Vas bien.':' · Cada error es práctica. Otra ronda y lo sacas.')));
+    if(hecho)d.append(el('p',null,'Gramática de hoy hecha. Mañana sigue el próximo tema.'));
+    d.append(el('div','big',pct+'%'),el('p',null,right+' de '+qs.length+(pct>=90?' · ¡Excelente!':pct>=70?' · ¡Muy bien! Vas bien.':' · Cada error es práctica. Otra ronda y lo sacas.')));
     const misses=store.get(K), r=el('div','row');
     if(misses.length){const m=el('button','btn','Repasar los que fallé ('+misses.length+')');m.type='button';m.onclick=()=>run(set,set.qs.filter(q=>misses.includes(q.s||q.c)));r.append(m)}
     const again=el('button','btn ghost','Otra ronda');again.type='button';again.onclick=()=>run(set,set.qs);

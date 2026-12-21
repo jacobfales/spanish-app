@@ -29,11 +29,15 @@ for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end 
                ('Esta regla gana sobre todas las demás', 'asking for a correction beats every other rule'),
                ('Si yo no te pido corrección, no me corrijas', 'no corrections during practice unless he asks')]:
     need(s in app, f'app.js FIX: {why} (missing "{s}")')
-# Home page: blue button, car mode, full topic list
-for s in ['id="all-voice"', 'id="car-voice"', 'id="all-topics"']: need(s in idx, f'index.html missing {s}')
-need("b.name.startsWith('Tema')&&b.seconds>=600" in app, 'car mode = only the 2 long temas')
+# One hands-free session (Jacob 12/20/26): prayer, Tema 1 legal, Tema 2 plática. One button, always car mode.
+need('id="all-voice"' in idx and 'id="car-voice"' not in idx, 'index.html: ONE start button (it is always car mode)')
+_b = app[app.index('const blocks = ['):]; _b = _b[:_b.index('];')]
+need(re.findall(r"name:'([^']+)'", _b) == ['Oración', 'Tema 1 · Legal', 'Tema 2 · Plática'], 'app.js: the session is ONLY Oración, Tema 1 Legal, Tema 2 Plática (no warm-up, no closing tema)')
+need('VOY MANEJANDO' in app and '  HANDS,\n' in app, 'app.js: the session must be hands-free (car mode)')
 need('cambia TÚ SOLO al siguiente tema' in app, 'car mode switches topics by itself when time is up')
-need('sessionPrompt(true)' in app, 'car button must use sessionPrompt(true)')
+need('PARTE A · NOS CONOCEMOS' in app and 'PARTE B · EL TEMA' in app and 'const PEOPLE' in app, 'app.js: Tema 2 starts with meeting someone new (small talk), then the tema')
+need(app.count("{t:'") == 5, 'app.js: TALK stays at 5 simple reusable topics')
+need('cuenta MIS respuestas' in app and 'cuánto queda' in app, 'app.js: Claude needs a way to keep time without a clock (count my answers)')
 # Claude keeps the time, no timer in the app (Jacob 12/6/26)
 need('avísame TÚ, sin que yo pregunte' in app and '${TIME}' in app and '  TIME,\n' in app, 'app.js: every prompt must tell Claude to say when time is up (TIME)')
 need('id="clock"' not in idx and 'makeTimer' not in app, 'index.html/app.js: the timer came back (Claude keeps the time now)')
@@ -68,6 +72,12 @@ need('dias.js' in gram, 'gramatica.html: hoy.js needs dias.js for the in-order t
 _t = re.search(r"window\.TEMAS=(\[.*?\]);", txt('preguntas.js')).group(1)
 need(all(f'"k":"{x["k"]}"' in txt('dias.js') for x in json.loads(_t)), 'dias.js: topic list out of sync with preguntas.js')
 need('DIAS.finished(' in txt('practica.html'), 'practica.html: finishing today\'s quiz must check off Gramática')
+# Mini lesson (Jacob 12/20/26: "cycle the grammar lessons and practices... good and look simple")
+_l = sp.run(['node', '-e', '''global.window={};require("./preguntas.js");require("./lecciones.js");
+for(const t of window.TEMAS){const x=window.LECCIONES[t.k];if(!x||!x.r||!x.o||!x.d||x.e.length!==3)console.log(t.k)}'''], cwd=R, capture_output=True, text=True)
+need(_l.returncode == 0 and not _l.stdout.strip(), 'lecciones.js: every topic needs a mini lesson (r, 3 examples, o, d). Missing: ' + (_l.stdout.strip() or _l.stderr.strip()[:200]))
+need("{tipo:'regla'}" in txt('practica.html') and "{tipo:'dilo'}" in txt('practica.html') and 'otra:true' in txt('practica.html'), 'practica.html: mini lesson = try, short rule, practice, missed ones again, say it aloud')
+need("'lecciones.js'" in sw, 'sw.js: lecciones.js must be cached for offline')
 need("DIAS.mark('h')" in app, 'app.js: starting a voice session must check off Hablar')
 need(all(s in txt('dias.js') for s in ["'Hablar'", "'Gramática'", "'Anki'", 'anki_days.json']), 'dias.js: the 3 daily checks (Hablar, Gramática, Anki) missing')
 need('DIAS.topic()' in txt('hoy.js'), 'hoy.js: grammar topic must go in order (from dias.js), not by date')
@@ -80,7 +90,7 @@ for f in ['index.html', 'gramatica.html', 'practica.html']:
     need(0 < txt(f).find('look.css') and txt(f).rfind('<style>') < txt(f).find('look.css'), f'{f}: look.css (the calm look) must load last')
 need("'look.css'" in sw, 'sw.js: look.css must be cached for offline')
 need('class="panel' not in idx and "'panel" not in app, 'home page: boxed panels came back')
-need('GROUPS' not in txt('nav.js') and txt('nav.js').count("svg('<") == 4, 'nav.js: the menu must stay at 4 places')
+need('GROUPS' not in txt('nav.js') and txt('nav.js').count("svg('<") == 3, 'nav.js: the menu must stay at 3 places (Hoy, Reglas, Práctica)')
 # No duplicate buttons (Jacob 12/2): one copy button per step, no menu links that repeat the sidebar/tabs
 need("textContent='Copiar';" not in app, 'app.js: plain "Copiar" button came back (only "Copiar y abrir chat")')
 need('class="app-bar"' not in gram and 'class="toc-more"' not in gram, 'gramatica.html: old back bar / extra links came back (the menu covers them)')

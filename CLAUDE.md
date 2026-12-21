@@ -24,29 +24,32 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - If he does NOT ask, never correct him DURING practice.
 
 ## Home page (index.html)
-- Order: title, the 3 checks, the 2 buttons, the calendar, then folded rows (El plan de hoy, Todos los temas, Cómo usarla, Antes de hablar, Hablar sin vergüenza). Rows start closed.
-- Blue button "Empezar en voz" = the full session in one paste.
-- "Modo carro" button = ONLY the 2 long temas (Tema 1 Plática + Tema 2 Legal). No Oración, no Calentamiento, no Tema final (Jacob 11/30). Claude switches topics BY ITSELF when each tema's time is up (he is driving). 3 errors after each tema. Keep it one simple button.
-- "Todos los temas" = every topic grouped by format. Tapping one sets Tema 1; legal topics set Tema 2.
-- New topics go in the `F` object in app.js. They show up in the list automatically.
+- Order: title, the 3 checks, ONE blue button, the calendar, "El plan de hoy" (3 steps, always visible), then folded rows (Cómo usarla, Antes de hablar, Hablar sin vergüenza).
+- **The session is ONLY 3 parts, in this order (Jacob 12/20/26: "legal first... no warm up, only prayer and 2 temas"):** Oración → Tema 1 Legal (14 min) → Tema 2 Plática (15 min). Never add a warm-up or a closing tema back.
+- **One button, always car mode ("carro mode, all at once with a timer").** One paste, hands-free. Claude switches parts BY ITSELF, 3 errors after each tema, never asks him to look at the phone.
+- **Tema 2 has two parts:** A = meet someone new, small talk (4 min; `PEOPLE`, 11 people, one a day). B = the tema (11 min), same person.
+- **Tema 2 has 5 reusable topics (`TALK`), not a long list ("simple, something I will use all the time"):** Mi día, Una historia, Mi opinión, Algo que vi o aprendí, Mis planes. One a day in order; he can tap another inside the step. The old topics are the hidden `ideas` Claude offers if he gets stuck. Research: `~/Documents/Research/2026-12-20-daily-speaking-prompts.md`.
+- Removed 12/20/26: Todos los temas list, Calentamiento, Tema final, separate car button, Escena con sorpresa, Pónganse de acuerdo, Adivina qué es, Como si hubieras estado ahí, 4-3-2 (he rejected 4-3-2 on 10/21).
+- Tema 1 = 45 legal scenes (`legalTopics`), next one each day; "Otra escena" and "Más opciones" inside the step.
 - Past decisions: no debate topics (11/20), no Rome topics (11/25), no mission-style examples (11/25), no empathy rules in the prompts (11/25).
 
 ## Time (Jacob 12/6/26: "I can't keep track of the timer")
-- NO timer in the app. Claude keeps the time and says «Se acabó el tiempo» by itself. `TIME` in app.js goes in EVERY prompt: full session, car, and each step.
+- NO timer in the app. Claude keeps the time and says «Se acabó el tiempo» by itself. `TIME` in app.js goes in EVERY prompt: the full session and each step. Voice Claude may have no clock, so each part says about how many of HIS answers fit, and Claude counts them. It also says how much is left at the halfway point.
 - The prayer is the one exception: it ends with «amén», not the clock.
 
 ## App menu (Jacob 12/1): "like an Apple app"
-- `nav.js` on every page: the SAME 4 places on both. Wide screen = left sidebar, phone = bottom tab bar (Hoy, Reglas, Práctica, Vocabulario). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
+- `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar (Hoy, Reglas, Práctica). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
 - Reglas shows ONE section at a time from the #hash, with ← Anterior / Siguiente → buttons. No hash = title, menu and "Todas las reglas".
 - New Reglas section = add it to TEMAS or the label list in nav.js, plus the topic menu (`.toc`) and the "Hoja de repaso" in gramatica.html.
 - No duplicate buttons (Jacob 12/2): each speaking step has ONE button ("Copiar y abrir chat"). No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. The topic list lives at the top of the Reglas page on every screen size.
 
 ## Reglas page (gramatica.html)
-- RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the quiz. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Recordatorio: un tema de gramática al día. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
+- RULE (Jacob 11/30, changed 12/1): one grammar topic a day, IN ORDER 1→15→1, moving on only after he finishes the mini lesson. `hoy.js` gets today's topic from `DIAS.topic()` and shows ONE short plain line at the top of the Reglas page only ("Recordatorio: un tema de gramática al día. Hoy: X."). It's just his own reminder. NOT on the speaking page, and not a big card. The topic list comes from TEMAS in preguntas.js.
 - The top menu is plain numbered rows in groups, no box, no dots. "Hoja de repaso" (all rules on one page) is folded under it. Never go back to rows of colorful bubbles.
 - Each rule has "🎯 Tus errores reales" with 1-3 REAL mistakes from his Anki deck `Spanish::Claude Corrections`. Never invent examples.
 
 ## Vocabulary and corrections sync (HARD RULE, 11/30)
+- No Vocabulario tab (Jacob 12/20/26: "do we really need the vocab on the app if it's all going to Anki anyway"). Anki is where he studies words. The list stays one tap in: Práctica → Más práctica → Palabras y mis correcciones.
 - `vocab.json` is MADE by `tools/sync_vocab.py` from Anki. Don't hand-edit it.
 - New Anki words and corrections must ALWAYS show up in the app. launchd job `com.jacobfales.spanish-sync` runs `~/Code/spanish-app-sync/tools/auto_sync.sh` every 15 min. Log: `~/Library/Logs/spanish-sync.log`.
 - The robot works in `~/Code` because macOS blocks background jobs from reading `~/Documents`.
@@ -58,6 +61,13 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Voice backup (12/8/26): phone voice chat often can't see custom connectors like Anki (Claude bug anthropics/claude-ai-mcp#1368), but it can use Google Drive. So the prompt tells it to make a Drive file "Anki Inbox - <date>" with `ERROR: x = y` / `PALABRA: x = y` lines. `~/.claude/mcp/anki/inbox_watch.py` (launchd `com.jacobfales.anki-inbox`, every 2 min) adds them to Anki, then trashes the file.
 - Never go back to cloudflared quick tunnels. Their URL changed about twice a day and broke the phone connector.
 
+## Mini lesson (`practica.html?t=key`, Jacob 12/20/26: "cycle the grammar lessons and practices... good and look simple")
+- Práctica tab = today's lesson with one blue button. Everything else is folded (Todos los temas, Más práctica).
+- One lesson = about 5 min, one thing per screen: 1 question to try → the short rule (`lecciones.js`: r = rule, e = 3 examples, o = trap, d = say it aloud) → 5 more on the topic (1 typed) → 2 review questions from other topics → missed ones again until right → say it out loud.
+- Order inside a topic: due misses, his real mistakes, never seen, oldest. So each cycle (17 days) shows new questions. Saved on the device (`practica-mem`). A miss comes back the next day, then +3, then +7.
+- Finishing the mini lesson checks off Gramática. The long sets are optional: `&modo=todas` (all questions) and `&modo=libro` (writing).
+- New topic = add it to lecciones.js too (check.py enforces it). Research: `~/Documents/Research/2026-12-20-grammar-mini-lessons.md`.
+
 ## Practice design (research 11/30: `~/Documents/Research/2026-11-30-spanish-grammar-practice.md`)
 - Guess first, show the rule AFTER the answer.
 - Typed answers beat multiple choice. Mix rules in one session. Missed items come back later (spacing).
@@ -66,7 +76,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## Practice calendar (Jacob 12/1)
 - Top of the HOME page, under the title (`index.html` `id="cal"`, `dias.js`, CSS in app.css; Jacob 12/1 moved it from Reglas): a "Hoy" checklist (✅/⬜) + a month calendar. Each day has 3 checks, like the lifting tracker:
   - 🗣️ Hablar = he tapped any "start speaking" copy button (copyText in app.js).
-  - 📘 Gramática = he reached the END of today's topic quiz (full set, not "repasar").
+  - 📘 Gramática = he finished today's mini lesson.
   - 🃏 Anki = he reviewed a `Spanish` deck that day. `tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min (Mac awake + Anki open).
 - Green day = all 3. Small dots = which ones he did.
 - Grammar goes IN ORDER, one topic a day (1 → 15 → 1). It moves to the next topic only after he finishes one. A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
@@ -90,7 +100,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## His real mistakes in the quizzes (Jacob 12/2/26)
 - `qbank/mios.json`: one quiz question per REAL mistake from his Claude corrections (vocab.json, top "Correcciones"), in the topic it fits. `m` = what he said. Never invent one.
-- In the quiz: badge "🎯 Ya cometiste este error con Claude", and after answering "🎯 Antes le dijiste a Claude: «…»". Menu shows "🎯 N errores tuyos" per topic.
+- In the quiz: badge "Ya cometiste este error con Claude", and after answering "Antes le dijiste a Claude: «…»". They come first in the mini lesson.
 - New corrections sync to "Mis errores" by themselves. To put one in a topic quiz too, add it to mios.json and run `node tools/build_bank.js`.
 - 16. Concordancia (#concordancia, key `conc`, Jacob 12/2/26): he struggles with it. Questions qbank/conc.json + porque_conc.json + libro_conc.json; his mistakes in mios.json "conc".
 - 17. Voseo (#voseo, key `voseo`, Jacob 12/2/26): full section. qbank/voseo.json + porque_voseo.json + libro_voseo.json. No 'mine' box yet: he has no real vos mistakes (never invent).

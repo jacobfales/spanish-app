@@ -212,3 +212,37 @@ figure{gap:14px;overflow:visible}
 .quiz .btn.ghost{background:var(--card);color:var(--fg)}
 .quiz .done{text-align:left;align-items:flex-start}
 .quiz .big{font:600 64px/1 var(--serif);color:var(--fg)}
+/* Hoy: 3 pasos (oración, legal, plática). Los 5 temas de plática se tocan aquí mismo (Jacob 12/20/26). */
+#plan>h2{margin:0 0 8px}
+.step .tema-pick{display:grid;grid-template-columns:minmax(0,1fr) 20px;column-gap:12px;align-items:center;padding:12px 0}
+.step .tema-pick>*{grid-column:1}
+.step .tema-pick b{font-weight:600;font-size:17px}
+.step .tema-pick span{color:var(--muted);font-size:15px}
+.step .tema-pick::after{content:"";grid-column:2;grid-row:1/span 2;color:var(--green);font-weight:700}
+.step .tema-pick[aria-pressed=true]::after{content:"✓"}
+.step .copy.go{margin-top:20px}
+.more{margin-top:12px}
+.more>summary,.prompt-view>summary{color:var(--muted);font-size:15px;min-height:44px;display:flex;align-items:center;cursor:pointer}
+.more .lbl{margin:20px 0 4px;color:var(--muted);font-size:15px}
+/* Práctica: la lección de hoy arriba, lo demás doblado. La lección = una cosa por pantalla (Jacob 12/20/26). */
+.quiz .bar[hidden]{display:none}
+.home-p main{padding-top:max(28px,env(safe-area-inset-top));gap:0}
+.hoy-l{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin-bottom:44px}
+.hoy-l h1{margin:0 0 28px;color:var(--fg)}
+.hoy-l .sub{margin:0;color:var(--muted)}
+.hoy-t{margin:2px 0;font:600 40px/1.15 var(--serif);color:var(--fg)}
+.hoy-l .btn{margin-top:22px;text-decoration:none;min-width:220px;text-align:center;display:inline-flex;align-items:center;justify-content:center}
+.home-p .tg{margin:24px 0 0;font:500 15px/1.4 var(--sans);letter-spacing:0;text-transform:none;color:var(--muted)}
+.quiz .list{display:block}
+.quiz .list a small{color:var(--ok);white-space:nowrap}
+.quiz .regla .r{margin:0;font:600 26px/1.35 var(--serif);text-wrap:pretty}
+.quiz .ejs{list-style:none;margin:0;padding:0}
+.quiz .ejs li{display:flex;flex-direction:column;padding:12px 0;border-top:1px solid var(--line)}
+.quiz .ejs b{font-weight:600;font-size:19px}
+.quiz .ejs small{color:var(--muted);font-size:15px}
+.quiz .ojo{margin:0;padding-top:14px;border-top:1px solid var(--line)}
+.quiz .mas{color:var(--muted);font-size:15px;min-height:44px;display:flex;align-items:center;justify-content:center}
+.quiz .regla .btn,.quiz .fb+.btn,.quiz .done>.btn{width:100%;text-align:center;text-decoration:none;display:flex;align-items:center;justify-content:center;box-sizing:border-box}
+.quiz .done .list{width:100%;margin-top:8px}
+.quiz .done p{margin:0}
+.who-t{margin:0 0 8px}

@@ -17,7 +17,7 @@ def message(today):
     left = (END - today).days
     return ("🇪🇸 Español de hoy\n"
             "⬜ 🗣️ Hablar\n"
-            "⬜ 📘 Gramática (el tema de hoy, hasta el final)\n"
+            "⬜ 📘 Gramática (la lección de hoy, 5 minutos)\n"
             "⬜ 🃏 Anki\n"
             f"👉 {URL}"
             + ("\n(Último recordatorio. Dile a Claude si quieres más.)" if left == 0 else ""))

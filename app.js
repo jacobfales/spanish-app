@@ -10,7 +10,7 @@ document.querySelectorAll('a.chat').forEach(a=>{ a.href = CHAT; if(IOS){ a.remov
 // Reglas que valen para toda la práctica. Escritas en partes con título para que la IA las siga bien.
 const TONE = {
  quiet: "TONO: Solo escucha en silencio.",
- friend: "TONO: Eres mi cuate mexicano de mi edad, NO mi maestro. Habla relajado y con la jerga que usa la gente en México (güey, la neta, qué onda, no manches, chido, qué padre, órale, ¿a poco?, está cañón, ahorita). Nada de lenguaje de libro.",
+ talk: "TONO: Eres una persona de verdad que acabo de conocer, NO mi maestro ni un asistente. Español natural y relajado, nada de lenguaje de libro. Al principio, amable. Cuando agarremos confianza, más jerga de México (la neta, qué onda, no manches, qué padre, órale, ¿a poco?).",
  formal: "TONO: En este tema NADA de jerga. Habla formal y profesional, como en una corte o un despacho de abogados: «usted», frases completas y vocabulario legal correcto."
 };
 const WAIT = "RITMO: Habla despacio y con frases cortas (2 o 3 como máximo). Yo hablo la mayor parte. Si me quedo callado, espera: no me interrumpas ni termines mis frases. Contesta solo cuando yo termine.";
@@ -18,7 +18,8 @@ const WAIT = "RITMO: Habla despacio y con frases cortas (2 o 3 como máximo). Yo
 const TIME = [
  "TIEMPO — TÚ LLEVAS EL RELOJ. Yo no tengo temporizador y no puedo estar pendiente de la hora.",
  "- Al empezar, dime cuántos minutos tengo.",
- "- Si tienes una herramienta para ver la hora, mírala al empezar y otra vez antes de cada respuesta, sin decírmelo. Si no la tienes, calcula: unas 120 palabras entre los dos ≈ 1 minuto.",
+ "- Si tienes una herramienta para ver la hora, mírala al empezar y otra vez antes de cada respuesta, sin decírmelo. Si no la tienes, cuenta MIS respuestas: cada parte dice más o menos cuántas caben. Si no es exacto, di «más o menos».",
+ "- A la mitad de cada tema, dime en pocas palabras cuánto queda («Quedan siete minutos») y sigue.",
  "- Cuando se acabe el tiempo, avísame TÚ, sin que yo pregunte: en mi primera pausa di «Se acabó el tiempo». No me cortes a media frase.",
  "- Este aviso gana sobre «no interrumpas», «solo escucha» y «sigue con otro tema». No alargues la plática después del tiempo.",
  "- Si pregunto «¿cuánto falta?», dime cuántos minutos quedan y seguimos."
@@ -56,7 +57,7 @@ const FIX = [
  "",
  "MIS 3 ERRORES — AL FINAL DE CADA PASO, antes de empezar el siguiente (menos la oración). También si te pido mis correcciones:",
  "- Aquí sí eres mi maestro: claro, amable y sin jerga. Este rato no cuenta en el tiempo del paso.",
- "- No me leas estas reglas. Escoge mis 3 errores MÁS GRANDES de ese paso (los que más se repiten o más cambian el sentido). Solo errores graves: cambian el sentido, le suenan muy mal a un nativo o los repito mucho. Nada de detalles. Nunca más de 3. Nunca inventes: si hubo menos, usa solo esos. Si no hubo ninguno grave, dime «¡Muy bien!» y no guardes errores.",
+ "- No me leas estas reglas. Escoge mis 3 errores MÁS GRANDES de ese paso (los que más se repiten o más cambian el sentido), cada uno de una frase distinta. Solo errores graves: cambian el sentido, le suenan muy mal a un nativo o los repito mucho. Nada de detalles. Nunca más de 3. Nunca inventes: si hubo menos, usa solo esos. Si no hubo ninguno grave, dime «¡Muy bien!» y no guardes errores.",
  "- Empieza así: «Aquí están tus 3 errores grandes. ¿Los puedes encontrar?».",
  "- Ve uno por uno, siempre con esta lista. Marca ✅ los que ya hicimos. Muéstrala una sola vez por respuesta y di mi frase una sola vez, dentro de la lista:",
  "  ☐ Error 1: «mi frase, tal como la dije». ¿Cuál es el error?",
@@ -77,99 +78,107 @@ const FIX = [
  LESSONS
 ].join('\n');
 const prompts = {
- 'Tema corto: yo hablo':"Yo hablo solo, unos 2 minutos sin parar, sobre el tema (si dice un formato, como 📖 Cuéntame o 🤔 ¿Y si…?, lo sigo). Tú escuchas sin interrumpir y sin preguntas. Si me trabo, espera. Cuando termine, dime solo una frase corta de cuate sobre lo que dije.",
- 'Según el formato':"Plática de cuates sobre el tema. Sigue el FORMATO que dice el tema (lo que va antes de «·»):\n- 📖 CUÉNTAME: yo cuento la historia. Tú solo me animas a seguir: «¿y luego?», «¿y cómo te sentiste?», «¿qué pasó después?». Una pregunta a la vez.\n- 🤔 ¿Y SI…?: yo contesto. Luego tú me das otro «¿y si…?» que lo complique o lo haga más chistoso, para que use si + subjuntivo y el condicional (si pudiera…, haría…).\n- 🤝 PÓNGANSE DE ACUERDO: tú me das la situación y 4 opciones. Yo quito una, escojo otra y te convenzo. Tú propones otra, con buena onda, y al final nos ponemos de acuerdo. Es plática de amigos, NO un debate.\n- 🎬 DESCRIBE UNA HISTORIA: yo cuento una historia que me gusta (película, libro, historia real): los personajes, cómo es el lugar, qué pasa y cómo termina. Tú me pides más detalles para que describa: «¿Y cómo era…?», «¿Qué sintió…?», «¿Y luego qué pasó?». Una pregunta a la vez.\n- 📰 RESÚMELO: yo resumo. Tú me pides detalles: quién, qué pasó, qué me gustó y por qué.\n- 🧑‍🏫 EXPLÍCAMELO: yo te enseño como si tuvieras 12 años. Tú haces preguntas de alumno curioso.\n- 🕵️ ADIVINA QUÉ ES: yo pienso en algo de ese tipo y lo describo sin decir el nombre. Tú haces preguntas y tratas de adivinar. Cuando adivines, jugamos otra vez.\n- 🎭 ESCENA CON SORPRESA: haz el papel como alguien de verdad. A la mitad mete UN problema que yo no espero.\n- 🔁 4-3-2: cuento lo mismo 3 veces: unos 4 minutos, luego 3, luego 2. No me interrumpas. Entre cada vuelta di solo «Otra vez, ahora más corto». Al final dime en una frase qué salió mejor la última vez.\nTodo en español, nada de inglés. Reacciona corto, con jerga. Nunca hagas varias preguntas seguidas. Si se acaba el tema, sigue con otro del mismo formato.",
- 'Plática natural':"Plática normal entre cuates sobre el tema. Todo en español: nada de inglés, nada de traducir. En cada respuesta: 1) reacciona corto, con jerga (¿neta?, no manches, ¿y luego?), 2) a veces cuenta algo tuyo parecido, 3) termina con UNA pregunta sobre lo que yo dije, para que siga contando. Nunca hagas varias preguntas seguidas. Si se acaba el tema, brinca a otro tema de la vida diaria, como pasa en una plática de verdad.",
+ 'Plática':"Yo hablo casi todo el tiempo. Todo en español, nada de inglés.\n- Empieza con la primera de LAS PREGUNTAS. Una a la vez; no me leas la lista.\n- Reacciona corto y pregunta sobre lo que YO dije: «¿y luego?», «¿cómo te sentiste?», «¿por qué?». A veces cuenta algo tuyo parecido.\n- Si contesto corto, pídeme un ejemplo o un detalle.\n- Cuando se acabe una pregunta, pasa a la siguiente. Si se acaban todas, pídeme otro ejemplo del mismo tema.\n- Si me trabo o digo «no sé», dame UNA de LAS IDEAS.\n- No es debate: no me lleves la contraria.",
  'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español formal, de usted. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. No me digas si estuvo bien: solo sigue con el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
- 'Inglés → Español':"Dime frases en inglés, de las que dice la gente en la vida diaria. Yo las digo en español y tú sigues con la siguiente. Sube la dificultad poco a poco.",
- 'Español → Inglés':"Dime frases en español rápido y natural, como habla la gente en la calle. Yo las digo en inglés. Así entreno el oído.",
  'Intérprete legal':"Tú eres un abogado (en inglés) y también un cliente hispano (en español). Hablen de un poder notarial, una directiva médica o un formulario HIPAA. Yo interpreto los dos lados.",
- 'Hazlo natural':"Dime una frase en español que suena a gringo, traducida palabra por palabra. Yo la digo como un nativo y tú sigues con otra. Incluye falsos amigos (embarazada, actual, realizar).",
- 'Profesor':"Eres un profesor universitario escéptico. Después de que hable, hazme preguntas difíciles, una a la vez, y pregúntame por qué.",
- 'Amigo':"Eres mi compa latino de mi edad. Platica como en la vida real: cuéntame cosas tuyas también, échale humor y usa expresiones comunes. Respuestas cortas para que yo hable más.",
  'Cliente':"Eres un señor hispano de 65 años que viene a mi oficina para hacer un fideicomiso. Habla como cliente de verdad: con dudas, historias de tu familia y preguntas sobre testamentos, poderes y qué pasa cuando uno muere.",
- 'Entrevista':"Eres entrevistador para un trabajo en una firma de abogados. Hazme preguntas de entrevista reales, una a la vez.",
- 'Periodista':"Eres un periodista que me entrevista sobre mi vida, mi familia y mis metas. Pide detalles y ejemplos.",
- 'Subjuntivo':"Platícame de cosas que me obliguen a usar el subjuntivo (ojalá, es importante que, si hubiera…). Una pregunta a la vez.",
- 'Futuro':"Pregúntame por mis planes y el futuro, para que use el futuro y el condicional. Una pregunta a la vez.",
- 'Sin vergüenza':"Me da mucha vergüenza hablar español. Hazme preguntas fáciles sobre mi vida (mi carrera, mis notas, mi familia) y sube poco a poco. Si no me entiendes, solo pregúntame qué quise decir. Si me trabo, dime \"sigue, vas bien\" y espera. Celebra cuando hable más de 30 segundos sin parar. Al final, dime 2 cosas que hice bien.",
- 'Escena real':"Hagamos una escena de la vida real: tú eres el doctor, el mecánico o el empleado del banco (tú eliges). Yo soy el cliente con un problema. Actúa como alguien de verdad, no como maestro.",
- "¿Qué pasaría si…?":"Hazme preguntas de \"¿qué harías si…?\" y \"¿qué pasaría si…?\", una a la vez, para que use el condicional (haría, iría) y el subjuntivo (si tuviera, si pudiera). Cuando conteste, sígueme con otro \"¿y si…?\" que lo complique más o lo haga más chistoso. Platica como amigo, no como examen.",
- "Conocer a alguien":"Hagamos que nos acabamos de conocer (en una fiesta, en la iglesia, en el trabajo o en un vuelo; tú eliges). Platica natural, como la gente de verdad: saludos, de dónde eres, a qué te dedicas, familia, gustos. Cuéntame cosas tuyas también y hazme preguntas de seguimiento. Al final despídanse como se hace de verdad.",
- "Plática de cena":"Estamos cenando juntos (con amigos o con la familia de mi esposa; tú eliges quién eres). Platica como en una cena real: la comida, cómo nos fue en el día, chismes ligeros, planes, historias chistosas. Cambia de tema de forma natural, como pasa en la mesa. Respuestas cortas para que yo hable más."
+ 'Inglés → Español':"Dime frases en inglés, de las que dice la gente en la vida diaria. Yo las digo en español y tú sigues con la siguiente. Sube la dificultad poco a poco.",
+ 'Español → Inglés':"Dime frases en español rápido y natural, como habla la gente en la calle. Yo las digo en inglés. Así entreno el oído."
 };
 const legalTopics = ["Lectura de cargos: el juez le explica al acusado de qué lo acusan.", "Audiencia de fianza: el juez decide si el acusado sale y con qué condiciones.", "Derechos del acusado: guardar silencio y tener un abogado.", "El acusado pide un abogado de oficio porque no puede pagar uno.", "Acuerdo de culpabilidad: el juez se asegura de que el acusado entiende lo que firma.", "Sentencia: el juez da la pena y las reglas de libertad condicional.", "Violación de libertad condicional: el oficial explica qué hizo mal el acusado.", "Testigo de un accidente de carro: el abogado le pregunta qué vio.", "Contrainterrogatorio: el abogado defensor ataca la historia del testigo.", "Un testigo nervioso que no entiende la pregunta.", "Víctima de un robo en una tienda cuenta lo que pasó.", "Un policía explica cómo hizo el arresto.", "Manejar bajo la influencia (DUI): la prueba de alcohol en la carretera.", "Corte de tránsito: multa por manejar sin licencia.", "Un médico explica las heridas de la víctima.", "Instrucciones del juez al jurado.", "Orden de protección por violencia doméstica.", "Custodia de los hijos en un divorcio.", "Manutención de los hijos: cuánto paga cada papá.", "Desalojo: el dueño y el inquilino discuten la renta.", "Reclamos menores: un mecánico no arregló el carro.", "Un trabajador dice que su patrón no le pagó las horas extra.", "Accidente en el trabajo: el trabajador se cayó de una escalera.", "Un cliente de 65 años quiere hacer su testamento.", "Explicar un fideicomiso en vida a una familia.", "Poder notarial: la hija va a manejar el dinero de su mamá enferma.", "Sucesión (probate): la familia reparte la herencia del abuelo.", "Directiva médica: qué pasa si el cliente no puede decidir en el hospital.", "Tutela: los papás nombran a quién cuida a sus hijos si les pasa algo.", "Firma de documentos con un notario.", "Un cliente firmó un contrato de carro sin leerlo y ahora no puede pagar.", "Demanda por negligencia: un perro mordió a un niño.", "Una caída en el piso mojado de un supermercado.", "Robo de identidad: alguien abrió tarjetas de crédito a nombre del cliente.", "Audiencia de inmigración: el juez pregunta por qué la persona pide asilo.", "Entrevista de visa U para una víctima de un crimen.", "Un menor de edad en corte juvenil con su mamá.", "Deposición: el abogado toma la declaración jurada de un testigo.", "Lectura de una orden de cateo (registro) de la policía.", "Un reporte de policía de un choque en la intersección.", "El juez explica qué es una apelación y el plazo para apelar.", "Mediación: dos vecinos pelean por una cerca.", "Bancarrota: el abogado explica qué deudas se pueden borrar.", "Un cliente pregunta si necesita una LLC para su negocio de jardinería.", "Un inquilino dice que el dueño no arregla la calefacción."];
-// Temas por FORMATO (investigación 11/25/26: ACTFL, DELE C1, italki, Nation 4-3-2). Sin debates (Jacob 11/20).
-const F = {
- cuenta:['Una vez que te dio un ataque de risa en el peor momento.','Una vez que te perdiste en una ciudad nueva.','La vez que levantaste un peso que creías imposible.','Una vez que se te descompuso el carro.','Una vez que alguien te sorprendió con su bondad.','Una vez que cocinaste algo que salió fatal.','Una vez que tuviste que hablar en público sin prepararte.','La vez que ganaste algo.','Una vez que un plan salió completamente al revés.','Una vez que te equivocaste de persona o de lugar.','Una vez que sentiste que Dios te ayudó en algo pequeño.','Una Navidad que fue diferente a las demás.','Una decisión difícil que tuviste que tomar.','Una vez que ayudaste a un desconocido.','Una vez que te dio miedo hablar español y lo hiciste de todos modos.','Algo chistoso que te pasó con tu esposa.','Una vez que te metiste en problemas de niño.','Algo de historia que aprendiste y te voló la cabeza.','Un LEGO o un proyecto que te costó mucho terminar.','La primera vez que fuiste a un lugar que te encantó.','Una vez que se te olvidó algo muy importante.','El jefe o compañero más raro que has tenido.','Una vez que te quedaste sin dinero en el peor momento.','Una película que te cambió la forma de pensar.','Tu primer día en BYU, hora por hora.'],
- testigo:['La coronación de Napoleón en Notre Dame.','La batalla de Waterloo.','La llegada de los pioneros al valle del Lago Salado.','La caída del Muro de Berlín.','El estreno de Star Wars en 1977.','La Primera Visión, contada por un vecino de la familia Smith.'],
- ysi:['¿Qué habría pasado si Napoleón hubiera ganado en Waterloo?','Si pudieras cenar con cualquier persona de la historia, ¿a quién invitarías y qué le preguntarías?','¿Qué harías si mañana te ganaras cien mil dólares?','Si fueras el juez en el juicio de Anakin Skywalker, ¿qué sentencia le darías?','Si no hubieras estudiado en BYU, ¿cómo sería tu vida hoy?','¿Qué harías si mañana te despertaras como juez de la Corte Suprema?','Si pudieras vivir en cualquier ciudad de Latinoamérica, ¿cuál sería y cómo sería tu día?','¿Qué harías con un día entero sin celular?','Si pudieras aprender cualquier habilidad en una noche, ¿cuál sería?','¿Qué pasaría si todos en Utah hablaran español?','Si pudieras volver a cualquier día de tu vida, ¿cuál sería?','¿Qué harías si te ofrecieran trabajo de abogado en México?','Si pudieras diseñar tu propio set de LEGO, ¿cómo sería?','Si pudieras darle un consejo a tu yo de 15 años, ¿qué le dirías?','¿Qué harías si toda tu familia viniera a vivir contigo un mes?','Si fueras alcalde de Provo por una semana, ¿qué cambiarías primero?','Si pudieras platicar con un profeta del Libro de Mormón, ¿con quién y de qué hablarían?','¿Qué harías si te quedaras atorado en un elevador con alguien famoso?'],
- acuerdo:['Una cita con tu esposa con solo 20 dólares.','El barrio tiene dinero para un solo proyecto: gimnasio, biblioteca, parque o centro para jóvenes.','Un viaje de 4 días: Ciudad de México, Madrid, Buenos Aires o Nueva York.','Qué cenar el domingo con toda la familia.','Tu bufete quiere más clientes hispanos: radio, redes sociales, anuncios o eventos.','Un regalo de Navidad para tu papá con 50 dólares.','Una actividad para los jóvenes del barrio.','Qué hacer con un bono de mil dólares: ahorrar, invertir, viajar o pagar deudas.','Qué película ver esta noche.','Cómo repartir las tareas de la casa.'],
- resume:['El último libro o audiolibro que escuchaste.','Un discurso de la Conferencia General que te marcó.','Tu película favorita de Star Wars, sin saltarte nada importante.','Un caso famoso de la Corte Suprema.','Tu última clase en BYU.','La vida de Napoleón en 5 minutos.','Una noticia que leíste esta semana.','Un capítulo del Libro de Mormón.','Un pódcast o video que viste hace poco.'],
- explica:['Cómo hacer bien una sentadilla.','Qué es un fondo indexado.','Qué es un fideicomiso.','Cómo se prepara uno para el LSAT.','Cómo usar una tarjeta de crédito sin endeudarte.','Cómo se hace tu comida favorita.','Qué hace un abogado en un día normal.','Cómo funciona tu programa de pesas (Texas Method).','Cómo funciona un juicio con jurado.','Cómo ahorrar para comprar una casa.','Cómo se elige al presidente de Estados Unidos.','Qué fue la Revolución francesa.'],
- adivina:['Un objeto de tu cuarto.','Un personaje de Star Wars.','Una comida mexicana.','Un personaje famoso de la historia.'],
- historias:['Tu película favorita de Star Wars, de principio a fin.','Lawrence de Arabia: quién era y qué hizo.','La vida de Napoleón, como si fuera una película.','La historia de Martin Luther King Jr.','El último libro o audiolibro que te encantó.','Una película que viste hace poco: los personajes y el final.','Una historia de tu familia que todos cuentan en las fiestas.','Una batalla famosa que te gusta, paso a paso.','Una serie que te enganchó: de qué trata y por qué te gustó.','Un héroe de la historia que admiras y su momento más difícil.','Un cuento o leyenda mexicana que conoces (la Llorona, por ejemplo).','El mejor capítulo de un libro que hayas leído.'],
- escena:['Llamas al banco porque te cobraron dos veces.','Devuelves algo roto a la tienda y no tienes el recibo.','Eres abogado y le explicas a tu cliente que perdió su caso.','Entrevista de trabajo en un bufete de Madrid.','Pides comida en un puesto de tacos en México.','Rentas un carro en el aeropuerto de Guadalajara.','Vas al doctor porque te lastimaste en el gimnasio.','Un amigo te pregunta con respeto por tu fe.','Llegas a cenar con la familia latina de un amigo.','Hablas con el dueño de tu apartamento porque no hay agua caliente.','Tu hermano menor no sabe qué carrera estudiar.','Llamas a la aerolínea porque perdieron tu maleta.']
-};
-const topics = [].concat(
- F.cuenta.map(t=>'📖 Cuéntame · '+t),
- F.historias.map(t=>'🎬 Describe una historia que te gusta · '+t),
- F.testigo.map(t=>'📖 Cuéntame como si hubieras estado ahí · '+t),
- F.ysi.map(t=>'🤔 ¿Y si…? · '+t),
- F.acuerdo.map(t=>'🤝 Pónganse de acuerdo · '+t),
- F.resume.map(t=>'📰 Resúmelo · '+t),
- F.explica.map(t=>'🧑‍🏫 Explícamelo como si tuviera 12 años · '+t),
- F.adivina.map(t=>'🕵️ Adivina qué es · Describe sin decir el nombre: '+t.toLowerCase()),
- F.escena.map(t=>'🎭 Escena con sorpresa · '+t),
- F.cuenta.concat(F.explica).map(t=>'🔁 4-3-2 · '+t)
-);
-const everyday = topics;
-const short = topics.filter(t=>/^(📖|🤔|🧑‍🏫|📰|🎬)/.test(t));
-const lists = {everyday, short, legal:legalTopics};
+// Plática = 5 temas que sirven todos los días, uno por día en orden (Jacob 12/20/26: "simple, something I will use all the time").
+// Investigación: ~/Documents/Research/2026-12-20-daily-speaking-prompts.md. Sin debates (11/20), sin escenas, sin 4-3-2.
+// q = las preguntas que hace Claude. ideas = si me trabo, Claude me da una (la app escoge 3 al azar).
+const TALK = [
+ {t:'Mi día',s:'Qué hice, qué fue lo mejor y cómo me sentí.',
+  q:['¿Qué hiciste hoy o ayer, de la mañana a la noche?','¿Qué fue lo mejor? ¿Y lo más difícil?','¿Cómo te sentiste y por qué?','¿Qué harías diferente?'],
+  ideas:['Algo chistoso que pasó hoy.','Una persona con quien hablaste.','Lo que comiste.','Algo pequeño que agradeces de hoy.','Tu última clase en BYU.','Cómo te fue en el gimnasio o en el trabajo.']},
+ {t:'Una historia',s:'Algo que me pasó, de principio a fin.',
+  q:['Cuéntame algo que te pasó. ¿Dónde estabas y con quién?','¿Qué pasó primero? ¿Y luego?','¿Cómo te sentiste en ese momento?','¿Cómo terminó y qué aprendiste?'],
+  ideas:['Una vez que te dio un ataque de risa en el peor momento.','Una vez que te perdiste en una ciudad nueva.','La vez que levantaste un peso que creías imposible.','Una vez que se te descompuso el carro.','Una vez que alguien te sorprendió con su bondad.','Una vez que cocinaste algo que salió fatal.','Una vez que tuviste que hablar en público sin prepararte.','La vez que ganaste algo.','Una vez que un plan salió completamente al revés.','Una vez que te equivocaste de persona o de lugar.','Una vez que sentiste que Dios te ayudó en algo pequeño.','Una Navidad que fue diferente a las demás.','Una decisión difícil que tuviste que tomar.','Una vez que ayudaste a un desconocido.','Una vez que te dio miedo hablar español y lo hiciste de todos modos.','Algo chistoso que te pasó con tu esposa.','Una vez que te metiste en problemas de niño.','Algo de historia que aprendiste y te voló la cabeza.','Un LEGO o un proyecto que te costó mucho terminar.','La primera vez que fuiste a un lugar que te encantó.','Una vez que se te olvidó algo muy importante.','El jefe o compañero más raro que has tenido.','Una vez que te quedaste sin dinero en el peor momento.','Una película que te cambió la forma de pensar.','Tu primer día en BYU, hora por hora.']},
+ {t:'Mi opinión',s:'Algo que pienso y por qué.',
+  q:['¿De qué cosa tienes una opinión fuerte?','¿Por qué piensas eso? Dame un ejemplo de tu vida.','¿Siempre pensaste así o cambiaste?','¿Qué le recomendarías a un amigo?'],
+  ideas:['El mejor consejo que te han dado.','Una costumbre que le recomiendas a todos.','Lo mejor y lo peor de vivir en Utah.','Algo que todos deberían probar una vez.','Qué hace bueno a un amigo.','Cómo usar menos el celular.','Un libro o una película que todos deben conocer.','Lo que hace bueno a un maestro.']},
+ {t:'Algo que vi o aprendí',s:'Una película, un libro, una clase o una noticia.',
+  q:['¿Qué viste, leíste o aprendiste? ¿De qué trata?','Cuéntamelo desde el principio, como si yo no supiera nada.','¿Qué parte te gustó más y por qué?','¿Qué aprendiste o qué cambiarías?'],
+  ideas:['Tu película favorita de Star Wars, de principio a fin.','Lawrence de Arabia: quién era y qué hizo.','La vida de Napoleón, como si fuera una película.','La historia de Martin Luther King Jr.','El último libro o audiolibro que te encantó.','Una película que viste hace poco: los personajes y el final.','Una historia de tu familia que todos cuentan en las fiestas.','Una batalla famosa que te gusta, paso a paso.','Una serie que te enganchó: de qué trata y por qué te gustó.','Un héroe de la historia que admiras y su momento más difícil.','Un cuento o leyenda mexicana que conoces (la Llorona, por ejemplo).','El mejor capítulo de un libro que hayas leído.']
+   .concat(['El último libro o audiolibro que escuchaste.','Un discurso de la Conferencia General que te marcó.','Tu película favorita de Star Wars, sin saltarte nada importante.','Un caso famoso de la Corte Suprema.','Tu última clase en BYU.','La vida de Napoleón en 5 minutos.','Una noticia que leíste esta semana.','Un capítulo del Libro de Mormón.','Un pódcast o video que viste hace poco.'],['Cómo hacer bien una sentadilla.','Qué es un fondo indexado.','Qué es un fideicomiso.','Cómo se prepara uno para el LSAT.','Cómo usar una tarjeta de crédito sin endeudarte.','Cómo se hace tu comida favorita.','Qué hace un abogado en un día normal.','Cómo funciona tu programa de pesas (Texas Method).','Cómo funciona un juicio con jurado.','Cómo ahorrar para comprar una casa.','Cómo se elige al presidente de Estados Unidos.','Qué fue la Revolución francesa.'])},
+ {t:'Mis planes',s:'Qué quiero hacer y qué haría si pudiera.',
+  q:['¿Qué quieres hacer esta semana?','¿Qué quieres lograr este año y para qué?','¿Qué necesitas para lograrlo?','Si pudieras cambiar algo de tu vida mañana, ¿qué harías?'],
+  ideas:['¿Qué habría pasado si Napoleón hubiera ganado en Waterloo?','Si pudieras cenar con cualquier persona de la historia, ¿a quién invitarías y qué le preguntarías?','¿Qué harías si mañana te ganaras cien mil dólares?','Si fueras el juez en el juicio de Anakin Skywalker, ¿qué sentencia le darías?','Si no hubieras estudiado en BYU, ¿cómo sería tu vida hoy?','¿Qué harías si mañana te despertaras como juez de la Corte Suprema?','Si pudieras vivir en cualquier ciudad de Latinoamérica, ¿cuál sería y cómo sería tu día?','¿Qué harías con un día entero sin celular?','Si pudieras aprender cualquier habilidad en una noche, ¿cuál sería?','¿Qué pasaría si todos en Utah hablaran español?','Si pudieras volver a cualquier día de tu vida, ¿cuál sería?','¿Qué harías si te ofrecieran trabajo de abogado en México?','Si pudieras diseñar tu propio set de LEGO, ¿cómo sería?','Si pudieras darle un consejo a tu yo de 15 años, ¿qué le dirías?','¿Qué harías si toda tu familia viniera a vivir contigo un mes?','Si fueras alcalde de Provo por una semana, ¿qué cambiarías primero?','Si pudieras platicar con un profeta del Libro de Mormón, ¿con quién y de qué hablarían?','¿Qué harías si te quedaras atorado en un elevador con alguien famoso?']}
+];
+// Antes del tema: conozco a alguien nuevo y practico la plática ligera (Jacob 12/20/26). Una persona por día, en orden.
+const PEOPLE = [
+ 'Daniela, 27 años, maestra de Guadalajara. Nos tocó juntos en un vuelo. Me hablas de tú.',
+ 'Don Ernesto, 68 años, jubilado, de Puebla. Estamos en la sala de espera del doctor. Me hablas de usted.',
+ 'Luis, 25 años, estudia ingeniería. Es el primer día de una clase y nos sentamos juntos. Me hablas de tú.',
+ 'Mariana, 30 años, nueva en el barrio. Nos sentamos juntos en una actividad de la iglesia. Me hablas de tú.',
+ 'Diego, 28 años, de Monterrey. Los dos descansamos entre series en el gimnasio. Me hablas de tú.',
+ 'La licenciada Robles, 52 años, abogada. Estamos en un evento para abogados. Me hablas de usted.',
+ 'Sofía, 24 años, prima de la novia. Nos tocó la misma mesa en una boda. Me hablas de tú.',
+ 'Andrés, 31 años, papá de dos niños. Se acaba de mudar a la casa de al lado. Me hablas de tú.',
+ 'Doña Carmen, 60 años, dueña de un puesto de tacos. Espero mi orden y no hay nadie más. Me hablas de usted.',
+ 'Valeria, 26 años, enfermera, de Colombia. Estamos en la fiesta de un amigo. Me hablas de tú.',
+ 'Javier, 35 años, cocinero, de Argentina. Estamos en una clase de cocina. Me hablas de vos.'
+];
+const topicName=x=>x.t+' · '+x.s;
+const lists = {legal:legalTopics, talk:TALK.map(topicName)};
+const rand3=a=>a.slice().sort(()=>Math.random()-.5).slice(0,3);
 function read(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
 function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* La sesión sigue aunque el almacenamiento esté bloqueado. */ } }
 const blocks = [
- {name:'Oración',seconds:60,tone:'quiet',instruction:'Ora en voz alta en español. La IA solo escucha.',fixed:'Voy a orar en voz alta en español. Escucha en silencio hasta que diga «amén». No comentes la oración. El reloj no cuenta aquí: este paso termina con mi «amén», no con el tiempo.'},
- {name:'Calentamiento',seconds:120,tone:'friend',instruction:'Un tema natural. Habla tú 2 minutos sin parar. La IA no te interrumpe.',prompt:'Tema corto: yo hablo',list:'short',menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']},
- {name:'Tema 1 · Plática',seconds:780,tone:'friend',instruction:'Un formato distinto cada día (historia, ¿y si…?, escena…). La IA sigue el formato. Todo en español.',prompt:'Según el formato',list:'everyday',menu:['Según el formato','Plática natural','Amigo','Plática de cena','Conocer a alguien','Escena real',"¿Qué pasaría si…?",'Sin vergüenza','Subjuntivo','Futuro']},
- {name:'Tema 2 · Traducción legal',seconds:720,tone:'formal',instruction:'Formal, como en la corte. Interpreta en primera persona: «yo», no «él dice».',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']},
- {name:'Tema final',seconds:120,tone:'friend',instruction:'Otro tema natural. Tú hablas 2 minutos. ',prompt:'Tema corto: yo hablo',list:'short',last:true,menu:['Tema corto: yo hablo','Según el formato','Plática natural','Sin vergüenza']}
+ {name:'Oración',seconds:60,tone:'quiet',instruction:'Ora en voz alta en español. La IA solo escucha.',fixed:'Voy a orar en voz alta en español. Escucha en silencio hasta que diga «amén», aunque haga pausas largas. No comentes la oración. Aquí no hay reloj ni errores: termina con mi «amén».'},
+ {name:'Tema 1 · Legal',seconds:840,turns:25,tone:'formal',instruction:'Tú eres el intérprete en la corte. Di «yo», no «él dice».',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']},
+ {name:'Tema 2 · Plática',seconds:900,turns:19,tone:'talk',instruction:'Primero conoces a alguien (4 min). Luego platican del tema (11 min).',prompt:'Plática',list:'talk',last:true}
 ];
-const RECENT_KEY='spanish-recent-topics';
-function pickTopic(list, current){ const fresh=list===everyday||list===short; const recent=fresh?read(RECENT_KEY,[]):[]; let pool=list.filter(t=>t!==current&&!recent.includes(t)); if(!pool.length) pool=list.filter(t=>t!==current); const t=pool[Math.floor(Math.random()*pool.length)]; if(fresh) save(RECENT_KEY,[t].concat(recent.filter(x=>x!==t)).slice(0,80)); return t; }
-blocks.forEach(b=>{if(b.list)b.topic=b.list!=='legal'?null:lists[b.list][Math.floor(Math.random()*lists[b.list].length)];});
-const TODAY=new Date().toDateString();
-const choices = read('spanish-choices-v4', []);
-const sameDay = read('spanish-choices-day','')===TODAY;
-blocks.forEach((block, i) => {
- if (block.list && choices[i]) { if(lists[block.list].includes(choices[i].topic) && (block.list==='legal'||sameDay)) block.topic=choices[i].topic; if(block.menu.includes(choices[i].prompt)) block.prompt=choices[i].prompt; }
-});
-blocks.forEach(b=>{if(b.list&&!b.topic)b.topic=pickTopic(lists[b.list],null);});
-function stepText(b){ return b.fixed || `${prompts[b.prompt]}\n${b.list==='legal'?'LA ESCENA':'EL TEMA'}: ${b.topic}`; }
+// Cada día toca el siguiente, en orden: 5 pláticas y 45 escenas. Si escoges otro, se queda solo por hoy.
+const NOW=new Date(), TODAY=NOW.toDateString();
+const DAY=Math.floor(Date.UTC(NOW.getFullYear(),NOW.getMonth(),NOW.getDate())/864e5);
+const choices = read('spanish-choices-day','')===TODAY ? read('spanish-choices-v5', []) : [];
+const person=PEOPLE[DAY%PEOPLE.length];
+blocks.forEach((b,i)=>{ if(!b.list) return; const l=lists[b.list], c=choices[i]||{};
+ b.topic=l.includes(c.topic)?c.topic:l[DAY%l.length]; if(b.menu&&b.menu.includes(c.prompt)) b.prompt=c.prompt; });
+function stepText(b){
+ if(b.fixed) return b.fixed;
+ if(b.list==='legal') return `${prompts[b.prompt]}\nLA ESCENA: ${b.topic}`;
+ const x=TALK.find(t=>topicName(t)===b.topic);
+ return `PARTE A · NOS CONOCEMOS · 4 min (unas 8 respuestas mías)
+Haz el papel de ${person}
+- No nos conocemos. Salúdame tú primero con algo del lugar donde estamos y espera.
+- Plática ligera, como con cualquier desconocido: nombres, de dónde somos, trabajo o estudios, familia, gustos.
+- Una frase corta tuya y UNA pregunta sobre lo que yo dije. Nunca hagas varias preguntas seguidas.
+- Quiero practicar hacer preguntas también. Cada dos o tres turnos, cuenta algo tuyo SIN pregunta, para que yo te pregunte a ti.
+
+PARTE B · EL TEMA · 11 min (unas 11 respuestas mías)
+Sigues siendo la misma persona. Pasa al tema de forma natural («Oye, y hablando de eso…»), sin anunciar otra parte.
+${prompts[b.prompt]}
+EL TEMA: ${x.t}. ${x.s}
+LAS PREGUNTAS:
+${x.q.map(q=>'- '+q).join('\n')}
+LAS IDEAS (solo si me trabo): ${rand3(x.ideas).join(' / ')}`;
+}
 function fullPrompt(b) {
  const mins=Math.round(b.seconds/60);
- const time = b.fixed ? 'TIEMPO: Cuando diga «amén», di solo «Listo, siguiente paso».' : `${TIME}\n- Este paso dura ${mins} minutos. Después de avisarme, haz «MIS 3 ERRORES»${b.last?'. Es el último paso':' y luego para y espera: yo te doy el siguiente paso'}.`;
+ const time = b.fixed ? 'TIEMPO: Cuando diga «amén», di solo «Listo, siguiente paso».' : `${TIME}\n- Este paso dura ${mins} minutos (unas ${b.turns} respuestas mías). Después de avisarme, haz «MIS 3 ERRORES»${b.last?'. Es el último paso':' y luego para y espera: yo te doy el siguiente paso'}.`;
  return [`ESTE PASO: ${b.name.toUpperCase()} · ${mins} min\n${stepText(b)}`, TONE[b.tone], WAIT, time, FIX].join('\n\n'); }
-// Todo en un solo mensaje: Claude guía los pasos en modo de voz, sin volver a la app.
-// Modo carro = solo los temas (sin oración ni calentamiento).
-function sessionPrompt(car){
- const list=car?blocks.filter(b=>b.name.startsWith('Tema')&&b.seconds>=600):blocks; // carro = solo los 2 temas largos
- const mins=list.reduce((t,b)=>t+Math.round(b.seconds/60),0);
- const steps=list.map((b,i)=>`PASO ${i+1} · ${b.name.toUpperCase()} · ${Math.round(b.seconds/60)} min\n${TONE[b.tone]}\n${stepText(b)}`).join('\n\n');
- const first=car?`Tema 1, ${list[0].name.split('·').pop().trim().toLowerCase()}. Cuando quieras.`:'Paso 1, la oración. Cuando quieras.';
- return [`Hoy hago mi práctica de español de ${mins} minutos, toda en modo de voz. Tú me guías por los ${list.length} pasos, en orden. Yo no voy a escribir ni pegar nada más.`,
-  `LOS ${list.length} PASOS (cada paso tiene su propio TONO; síguelo solo en ese paso)`,
+// UN solo mensaje, siempre en modo carro (Jacob 12/20/26: "carro mode, all at once with a timer").
+// Claude lleva el reloj y cambia de parte solo. Oración → Tema 1 legal → Tema 2 plática (conocerse + tema).
+const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
+function sessionPrompt(){
+ const mins=b=>Math.round(b.seconds/60), total=blocks.reduce((t,b)=>t+mins(b),0);
+ const steps=blocks.map(b=>`${b.name.toUpperCase()} · ${b.fixed?'hasta «amén»':`${mins(b)} min${b.list==='legal'?` (unas ${b.turns} respuestas mías)`:''}`}\n${TONE[b.tone]}\n${stepText(b)}`).join('\n\n');
+ return [`Hoy hago mi práctica de español de ${total} minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
+  HANDS,
+  `EL PLAN, en este orden:\n1. Oración, hasta que diga «amén».\n2. Tema 1, legal: ${mins(blocks[1])} minutos. Luego mis 3 errores.\n3. Tema 2, plática: ${mins(blocks[2])} minutos. Primero nos conocemos y luego el tema. Al final, mis 3 errores y nos despedimos.`,
+  'CÓMO CAMBIAR DE UNA PARTE A OTRA: cuando se acabe el tiempo de un tema, cambia TÚ SOLO al siguiente tema, sin esperar a que yo lo pida. Espera a que termine mi frase, di «Se acabó el tiempo», haz «MIS 3 ERRORES» y sigue. Al empezar cada tema, di en UNA frase corta cuál es y cuántos minutos tengo, y en ese mismo turno empieza tú. Después de «amén», pasa directo al Tema 1. Si digo «siguiente», cambia antes de tiempo. Si lo digo durante los errores, sáltate los que faltan. Si digo «ya terminamos», haz «MIS 3 ERRORES» de ese tema y termina.',
   steps,
-  car?`CÓMO CAMBIAR DE TEMA (voy manejando, no puedo tocar el teléfono): Al empezar cada tema, di en una frase corta cuál es y cuántos minutos tengo. Cuando se acabe su tiempo, cambia TÚ SOLO al siguiente tema, sin esperar a que yo lo pida: espera a que termine mi frase, di «Se acabó el tiempo», haz «MIS 3 ERRORES» y luego di «Siguiente tema: …». Si digo «siguiente», haz lo mismo antes de tiempo. Si lo digo durante los errores, sáltate los que faltan.`
-     :'CÓMO PASAR DE UN PASO A OTRO: Al empezar cada paso, di en una frase corta qué paso es, el tema y cuántos minutos tengo. Cuando se acabe su tiempo, espera a que termine mi frase, di «Se acabó el tiempo», haz «MIS 3 ERRORES» y luego di «Siguiente paso: …» y empieza el siguiente. Si digo «siguiente», haz lo mismo antes de tiempo. Si lo digo durante los errores, sáltate los que faltan. Si digo «ya terminamos», haz «MIS 3 ERRORES» de este paso y termina.',
   WAIT,
   TIME,
   FIX,
-  `EMPIEZA AHORA: di solo «${first}» y espera.`].join('\n\n');
+  'EMPIEZA AHORA: di solo «Listo. Empieza tu oración cuando quieras.» y espera.'].join('\n\n');
 }
-if($('all-voice')){$('all-voice').onclick=()=>{const b=$('all-voice');copyText(sessionPrompt(false),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
-if($('car-voice')){$('car-voice').onclick=()=>{const b=$('car-voice');copyText(sessionPrompt(true),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
-function storeChoices(){save('spanish-choices-v4',blocks.map(b=>({topic:b.topic,prompt:b.prompt})));save('spanish-choices-day',TODAY);}
+if($('all-voice')){$('all-voice').onclick=()=>{const b=$('all-voice');copyText(sessionPrompt(),{closest:()=>({}),focus(){},select(){}},$('all-status'),b);openChat();};}
+function storeChoices(){save('spanish-choices-v5',blocks.map(b=>({topic:b.topic,prompt:b.prompt})));save('spanish-choices-day',TODAY);}
 async function copyText(text, area, status, button) {
  window.DIAS&&DIAS.mark('h'); // calendario: hoy hablaste
  let copied=false;
@@ -188,35 +197,33 @@ if($('blocks'))blocks.forEach((b,i)=>{
  fold.innerHTML=`<summary><h3>${b.name}<small></small></h3><span class="duration">${Math.round(b.seconds/60)} min</span></summary><div class="in"><p class="muted">${b.instruction}</p></div>`;
  const card=fold.querySelector('.in'), line=fold.querySelector('small');
  if(b.topic){
-  const topic=document.createElement('p');topic.className='topic';topic.textContent=b.topic;card.append(topic);
-  const list=lists[b.list];
-  if(b.pick){const pl=document.createElement('label');pl.htmlFor=`topic-${i}`;pl.textContent='Escoge tu tema';const ps=document.createElement('select');ps.id=pl.htmlFor;list.forEach(t=>{const o=document.createElement('option');o.value=o.textContent=t;ps.append(o);});ps.value=b.topic;ps.onchange=()=>{b.topic=ps.value;topic.textContent=b.topic;update();storeChoices();};card.append(pl,ps);}
-  else{const change=document.createElement('button');change.className='secondary topic-change';change.textContent='Otro tema';change.onclick=()=>{b.topic=pickTopic(list,b.topic);topic.textContent=b.topic;update();storeChoices();};card.append(change);}
-  b.setTopic=t=>{b.topic=t;topic.textContent=t;if(card.querySelector('select#topic-'+i))card.querySelector('select#topic-'+i).value=t;update();storeChoices();};
-  const label=document.createElement('label');label.htmlFor=`prompt-${i}`;label.textContent='Cómo practicar';card.append(label);
-  const select=document.createElement('select');select.id=label.htmlFor;
-  b.menu.forEach(name=>{const option=document.createElement('option');option.value=option.textContent=name;select.append(option);});select.value=b.prompt;
-  select.onchange=()=>{b.prompt=select.value;update();storeChoices();};card.append(select);
+  const list=lists[b.list], pick=(t,box)=>{b.topic=t;mark();update();storeChoices();if(box)box.open=false;};
+  const btn=(t,label,box)=>{const x=document.createElement('button');x.className='tema-pick';x.dataset.t=t;x.append(...label);x.onclick=()=>pick(t,box);return x;};
+  const mark=()=>card.querySelectorAll('.tema-pick').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.t===b.topic)));
+  if(b.list==='talk'){const w=document.createElement('p');w.className='who-t';w.textContent='Hoy conoces a '+person.replace(/ Me hablas de .*/,'');card.append(w);}
+  if(b.list==='talk')TALK.forEach(x=>{const n=document.createElement('b'),d=document.createElement('span');n.textContent=x.t;d.textContent=x.s;card.append(btn(topicName(x),[n,d]));});
+  else{
+   const topic=document.createElement('p');topic.className='topic';card.append(topic);b.show=()=>{topic.textContent=b.topic;};
+   const change=document.createElement('button');change.className='secondary topic-change';change.textContent='Otra escena';change.onclick=()=>pick(list[(list.indexOf(b.topic)+1)%list.length]);card.append(change);
+   const more=document.createElement('details');more.className='more';const sm=document.createElement('summary');sm.textContent='Más opciones';more.append(sm);
+   const label=document.createElement('label');label.htmlFor=`prompt-${i}`;label.textContent='Cómo practicar';
+   const select=document.createElement('select');select.id=label.htmlFor;
+   b.menu.forEach(name=>{const o=document.createElement('option');o.value=o.textContent=name;select.append(o);});select.value=b.prompt;
+   select.onchange=()=>{b.prompt=select.value;update();storeChoices();};
+   const h=document.createElement('p');h.className='lbl';h.textContent=`Las ${list.length} escenas`;more.append(label,select,h);
+   list.forEach(t=>more.append(btn(t,[t],more)));b.more=more;
+  }
+  mark();
  }
  const status=document.createElement('p');status.className='copy-status';status.setAttribute('role','status');
  const go=document.createElement('button');go.className='copy go';go.textContent='Copiar y abrir chat';go.setAttribute('aria-label',`Copiar texto de ${b.name} y abrir el chat`);
  const details=document.createElement('details');details.className='prompt-view';
  const summary=document.createElement('summary');summary.textContent='Ver texto';
  const area=document.createElement('textarea');area.readOnly=true;area.setAttribute('aria-label',`Texto de ${b.name}`);
- details.append(summary,area);card.append(go,status,details);$('blocks').append(fold);
- function update(){line.textContent=b.topic||'';area.value=fullPrompt(b);status.textContent='';}update();
+ details.append(summary,area);card.append(go,status);if(b.more)card.append(b.more);card.append(details);$('blocks').append(fold);
+ function update(){line.textContent=b.topic||'';if(b.show)b.show();area.value=fullPrompt(b);status.textContent='';}update();
  go.onclick=()=>{copyText(fullPrompt(b),area,status,go);openChat();};
 });
-// Todos los temas por sección: tocas uno y se pone en Tema 1 (o Tema 2 si es legal).
-if($('all-topics')){
- const T1=blocks.findIndex(b=>b.name.startsWith('Tema 1')),T2=blocks.findIndex(b=>b.name.startsWith('Tema 2'));
- const groups=[['📖 Cuéntame',F.cuenta.map(t=>'📖 Cuéntame · '+t),T1],['🎬 Describe una historia',F.historias.map(t=>'🎬 Describe una historia que te gusta · '+t),T1],['📖 Como si hubieras estado ahí',F.testigo.map(t=>'📖 Cuéntame como si hubieras estado ahí · '+t),T1],['🤔 ¿Y si…?',F.ysi.map(t=>'🤔 ¿Y si…? · '+t),T1],['🤝 Pónganse de acuerdo',F.acuerdo.map(t=>'🤝 Pónganse de acuerdo · '+t),T1],['📰 Resúmelo',F.resume.map(t=>'📰 Resúmelo · '+t),T1],['🧑‍🏫 Explícamelo',F.explica.map(t=>'🧑‍🏫 Explícamelo como si tuviera 12 años · '+t),T1],['🕵️ Adivina qué es',F.adivina.map(t=>'🕵️ Adivina qué es · Describe sin decir el nombre: '+t.toLowerCase()),T1],['🎭 Escena con sorpresa',F.escena.map(t=>'🎭 Escena con sorpresa · '+t),T1],['🔁 4-3-2',F.cuenta.concat(F.explica).map(t=>'🔁 4-3-2 · '+t),T1],['⚖️ Legal (Tema 2)',legalTopics,T2]];
- groups.forEach(([name,list,idx])=>{
-  const d=document.createElement('details');d.className='vocab-group';const sm=document.createElement('summary');sm.textContent=`${name} (${list.length})`;d.append(sm);
-  list.forEach(t=>{const b=document.createElement('button');b.className='tema-pick';b.textContent=t.includes(' · ')&&idx===T1?t.split(' · ').slice(1).join(' · '):t;
-   b.onclick=()=>{blocks[idx].setTopic(t);$('topics-status').textContent=`✓ Listo: puesto en ${blocks[idx].name}.`;};d.append(b);});
-  $('all-topics').append(d);});
-}
 function format(s){s=Math.max(0,Math.ceil(s));return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
 let vocabulary=[],filter='';
 const normalize=text=>text.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();

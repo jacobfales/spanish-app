@@ -1,8 +1,8 @@
 'use strict';
 // Calendario de práctica (Jacob 12/1/26). Cada día tiene 3 checks: 🗣️ Hablar, 📘 Gramática, 🃏 Anki.
-// Hablar = tocaste un botón para empezar en voz. Gramática = llegaste al FINAL del quiz del tema de hoy.
+// Hablar = tocaste un botón para empezar en voz. Gramática = terminaste la mini lección de hoy (practica.html).
 // Anki = estudiaste un mazo Spanish (anki_days.json, lo sube la Mac cada 15 min).
-// Gramática va EN ORDEN: 1 → 15 → 1. Un tema por día. Si un día no lo terminas, mañana sigue el mismo.
+// Gramática va EN ORDEN: 1 → 17 → 1. Un tema por día. Si un día no lo terminas, mañana sigue el mismo.
 // Se guarda en este teléfono (localStorage 'dias-log').
 (function(){
  const K='dias-log';
@@ -20,6 +20,8 @@
  }
  function mark(what,val){const l=load(),d=key(new Date());l[d]=Object.assign(l[d]||{},{[what]:val||1});save(l)}
  function finished(k){const tp=topic(); if(tp&&!tp.done&&tp.t.k===k){mark('g',k);return true}return false}
+ // Temas ya hechos en esta vuelta (1 → 17). Al empezar otra vuelta, empieza de cero.
+ function cycle(){const l=load(),ks=Object.keys(l).filter(d=>l[d].g).sort().map(d=>l[d].g),s=new Set();ks.forEach(k=>{if(k===TEMAS[0].k)s.clear();s.add(k)});return s}
  const MES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
  async function render(box){
   if(!box)return; let anki=[];
@@ -33,7 +35,7 @@
     h+='<span class="d'+(all?' on':'')+(k===hoy?' td':'')+'"><b>'+d+'</b><i class="dots">'+['h','g','a'].map(x=>'<u class="'+(g[x]?'si':'')+'"></u>').join('')+'</i></span>'}
    const t=got(hoy), row=(ok,txt)=>'<li class="'+(ok?'si':'')+'"><span class="ck" role="img" aria-label="'+(ok?'Hecho':'Falta')+'">✓</span><span>'+txt+'</span></li>';
    const checks=document.getElementById('hoy-checks'); if(checks)checks.innerHTML=row(t.h,'Hablar')
-    +row(t.g,'Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>(hasta el final)</small>':''))
+    +row(t.g,'Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>5 min</small>':''))
     +row(t.a,'Anki');
    box.innerHTML='<div class="cal-top"><button type="button" class="cal-nav" data-m="-1" aria-label="Mes anterior">‹</button><b>'+MES[m]+' '+y+'</b><button type="button" class="cal-nav" data-m="1" aria-label="Mes siguiente">›</button></div>'
     +'<div class="cal-grid"><i>L</i><i>M</i><i>M</i><i>J</i><i>V</i><i>S</i><i>D</i>'+h+'</div>'
@@ -42,6 +44,6 @@
   };
   draw();
  }
- window.DIAS={mark,finished,topic,render};
+ window.DIAS={mark,finished,topic,cycle,render};
  render(document.getElementById('cal'));
 })();
