@@ -21,3 +21,5 @@ Edita `vocab.json`, una lista JSON de entradas:
 Cada entrada requiere `es`, `en` y `grupo`. Los grupos son `Vocabulario`, `Legal` y `Correcciones`. En Correcciones, `es` es lo que dijiste y `en` es la forma mejorada y su explicación. Conserva comillas dobles y separa las entradas con comas. Valida con `python3 -m json.tool vocab.json`. Recarga con conexión para ver los cambios; se consulta la red primero y se conserva una copia sin conexión.
 
 Al cambiar el código o los iconos, aumenta `CACHE` en `sw.js`. Cierra y vuelve a abrir la app después de cargar la nueva versión. Las palabras y correcciones de Anki se solicitan en el texto del chat; esta app no se conecta a Anki. El chat solo puede guardarlas si dispone de esa función.
+
+Icon photo: "Sagrada Familia 03" by Bernard Gagnon, Wikimedia Commons, CC BY-SA 3.0 (cropped, brighter colors).
