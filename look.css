@@ -339,31 +339,3 @@ figure{gap:14px;overflow:visible}
 .traps .si{color:var(--ok);font-weight:600}
 .traps small{color:var(--muted);font-size:15px}
 @media(max-width:560px){.det .lego{flex-wrap:nowrap;gap:12px}.det .brick span.p{font-size:19px;white-space:nowrap}.det .eq{font-size:18px}.arrows .mid{display:none}.arrows .lado b{font-size:22px}}
-
-/* ---------- Palacio de la memoria (palacio.js, Jacob 12/20/26): un viaje, 17 paradas. Filas, no cajas. ---------- */
-.toc{margin-top:28px}
-.pc-go{margin-top:20px;border-bottom:1px solid var(--line)}
-.pc-go b{display:block;font:600 21px/1.25 var(--serif)}
-.pc-go small{font-size:16px;color:var(--muted)}
-#palacio-viaje{display:flex;flex-direction:column}
-.pc-b{align-self:flex-start;background:var(--act);color:#fff;border:0;border-radius:14px;min-height:52px;padding:12px 22px;font:650 17px/1.3 var(--sans);cursor:pointer}
-.pc-n{margin:12px 0 0;color:var(--muted)}
-.pc-g{margin-top:44px}
-.pc-g>h3{margin:0;padding-bottom:10px;font-size:24px;border-bottom:2px solid var(--k);display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 12px}
-.pc-g>h3 small{font:400 15px/1.4 var(--sans);color:var(--muted)}
-.pc-p{padding:18px 0 20px;scroll-margin-top:12px}
-.pc-p+.pc-p{border-top:1px solid var(--line)}
-.pc-r{margin:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 16px}
-.pc-x{color:var(--k);font-size:17px;font-weight:650;text-decoration:none;min-height:44px;display:flex;align-items:center}
-.pc-i{font:600 19px/1.3 var(--serif);color:var(--fg)}
-.pc-e ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.pc-e li{margin:0;font-size:18px;line-height:1.5}
-.pc-e li b{font-weight:700;color:var(--k)}
-.pc-t{margin:12px 0 0;font-size:16px;line-height:1.45;color:var(--muted)}
-.pc-v{display:none;background:none;border:0;padding:0;min-height:44px;color:var(--muted);font:400 16px/1.4 var(--sans);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.sin .pc-p:not(.ver) :is(.pc-i,.pc-e){display:none}
-.sin .pc-p:not(.ver) .pc-v{display:block}
-.pc-1{--k:var(--c1,var(--c))}
-.pc-1 h3{margin:0}
-.pc-l{margin:2px 0 12px;color:var(--muted);font-size:16px}
-.pc-a{display:inline-flex;align-items:center;min-height:44px;margin-top:4px;color:var(--muted);text-underline-offset:3px;font-size:16px}

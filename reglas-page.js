@@ -39,5 +39,5 @@ if(window.LECCIONES&&window.TEMAS)TEMAS.forEach(m=>{
   const more=document.createElement('details'), sm=document.createElement('summary'), h=document.createElement('h2'), inn=document.createElement('div');
   more.className='fold det';inn.className='in';h.textContent='Más detalles';sm.append(h);more.append(sm,inn);
   [...s.children].forEach(x=>{if(x!==bar&&x!==pl&&!mine.includes(x))inn.append(x)});
-  bar.after(dibujaRegla(m.k),...(window.dibujaParada?[dibujaParada(m.k)]:[]),...mine,...(pl?[pl]:[]),more);
+  bar.after(dibujaRegla(m.k),...mine,...(pl?[pl]:[]),more);
 });

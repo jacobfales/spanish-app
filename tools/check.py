@@ -81,14 +81,6 @@ need(_l.returncode == 0 and not _l.stdout.strip(), 'lecciones.js: every topic ne
 need("{tipo:'regla'}" in txt('practica.html') and "{tipo:'dilo'}" in txt('practica.html') and 'otra:true' in txt('practica.html'), 'practica.html: mini lesson = try, short rule, practice, missed ones again, say it aloud')
 need('dibujaRegla(' in txt('practica.html') and 'dibujaRegla(' in txt('reglas-page.js') and 'lecciones.js' in gram, 'lesson and Reglas page must draw the rule the same way (dibujaRegla)')
 need("'lecciones.js'" in sw, 'sw.js: lecciones.js must be cached for offline')
-# Memory palace (Jacob 12/20/26: "have a memory palace, and you can leave the tricks there too")
-_p = sp.run(['node', '-e', '''global.window=global;global.document={getElementById:()=>null};require("./preguntas.js");require("./lecciones.js");require("./palacio.js");
-const s=PALACIO.flatMap(L=>L.p),bad=[];if(s.map(p=>p.k).join()!==TEMAS.map(t=>t.k).join())bad.push("order");if(new Set(s.map(p=>p.i)).size!==s.length)bad.push("same picture twice");
-for(const L of PALACIO){if(!GRUPOS[L.g])bad.push(L.g);for(const p of L.p)if(TEMAS.find(t=>t.k===p.k).g!==L.g)bad.push(p.k+" group")}
-for(const p of s){const w=p.i.split(" ").slice(1).join(" "),t=p.e.join(" ").replace(/\\*/g,"");if(!t.includes(w)||!p.t||p.e.length!==3||p.e.some(x=>x.length>125||(x.split("*").length%2)===0)||!/\\*/.test(p.e.join("")))bad.push(p.k)}console.log(bad.join(" "))'''], cwd=R, capture_output=True, text=True)
-need(_p.returncode == 0 and not _p.stdout.strip(), 'palacio.js: one trip, 17 stops in daily order; each stop needs its own picture (named in the scene), 3 short lines, the rule in *bold*, and the trick. Broken: ' + (_p.stdout.strip() or _p.stderr.strip()[:200]))
-need('id="palacio"' in gram and 'palacio.js' in gram and 'dibujaParada(' in txt('reglas-page.js') and "'palacio.js'" in sw, 'Reglas: the memory palace page and each topic\'s stop are missing')
-need(gram.count('class="trick"') >= 12, 'gramatica.html: the memory tricks must stay (Jacob 12/20/26)')
 need("DIAS.mark('h')" in app, 'app.js: starting a voice session must check off Hablar')
 need(all(s in txt('dias.js') for s in ["'Hablar'", "'Gramática'", "'Anki'", 'anki_days.json']), 'dias.js: the 3 daily checks (Hablar, Gramática, Anki) missing')
 need('DIAS.topic()' in txt('hoy.js'), 'hoy.js: grammar topic must go in order (from dias.js), not by date')
