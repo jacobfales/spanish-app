@@ -30,7 +30,7 @@ for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end 
                ('Si yo no te pido corrección, no me corrijas', 'no corrections during practice unless he asks')]:
     need(s in app, f'app.js FIX: {why} (missing "{s}")')
 # Two 30-minute sessions (Jacob 12/21/26: "mi plan es 2 sesiones de práctica de 30 minutos", goal June 1, 2027).
-need(idx.count('big-voice') == 1 and 'id="go"' in idx and 'onDias' in app and 'onDias' in txt('dias.js'), 'index.html: ONE blue button, always the next thing to do today')
+need(idx.count('big-voice') == 2 and 'id="go"' in idx and 'id="go2"' in idx and 'onDias' in app and 'onDias' in txt('dias.js'), 'index.html: TWO big buttons on top (Jacob 12/22/26): Sesión 1 (full text) and Sesión 2 (modo carro)')
 _b = app[app.index('const blocks = ['):]; _b = _b[:_b.index('];')]
 need(re.findall(r"name:'([^']+)'", _b) == ['Sesión 1 · Hablar', 'Sesión 2 · Legal'] and _b.count('seconds:1800') == 2, 'app.js: exactly 2 sessions of 30 min, Hablar then Legal')
 need('ORACIÓN\\n${ORACION}' in app, 'app.js: Sesión 1 starts with the prayer')

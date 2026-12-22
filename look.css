@@ -426,3 +426,7 @@ a.copy.go{display:flex;align-items:center;justify-content:center;text-decoration
 #plan .step h3{font-size:18px}
 #plan .step h3 small{font-size:15px;margin-top:4px}
 #plan .step[open] .num{color:var(--fg)}
+/* Dos botones grandes arriba (Jacob 12/22/26). La sesión hecha: ✓, sin color. */
+.dos-go{display:grid;gap:10px}
+.dos-go .go.hecha{background:none;border:1px solid var(--line);color:var(--muted)}
+.go-nota a{color:inherit;text-underline-offset:3px}

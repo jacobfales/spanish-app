@@ -212,15 +212,17 @@ function sessionPrompt(b){
   uno?'EMPIEZA AHORA: di solo «Listo, treinta minutos. Empieza tu oración cuando quieras.» y espera.':'EMPIEZA AHORA: di «Listo, treinta minutos» y la primera palabra en inglés.'].join('\n\n');
 }
 const NADA={closest:()=>({}),focus(){},select(){}};
-// El botón azul siempre es lo que sigue hoy. dias.js lo llama cada vez que cambia algo.
+// Dos botones grandes arriba (Jacob 12/22/26): Sesión 1 = el texto completo; Sesión 2 = modo carro (palabras + escena, todo con Claude).
+// Una sesión hecha sale con ✓ y sin color. dias.js llama esto cada vez que cambia algo.
 let toque=0;
 window.onDias=t=>{
- const go=$('go'), nota=$('go-nota'); if(!go||go.textContent==='¡Copiado!'){if(go)setTimeout(()=>DIAS.refresh(),2300);return;}
- const S=[[!t.h,'Empezar sesión 1 · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()},'Abre Claude: pega el texto y prende la voz.'],
-  [!t.l,'Empezar sesión 2 · Legal',()=>{location.href='examen.html'},'Palabras, examen y una escena.'],
-  [!t.g,'Gramática de hoy',()=>{location.href='practica.html'+(t.tema?'?t='+t.tema:'')},'La lección corta, 5 minutos.']].find(x=>x[0]);
- go.hidden=!S; nota.textContent=S?S[3]:t.a?'Día completo. Descansa.':'Solo falta Anki. Empieza con el mazo Legal.';
- if(S){go.textContent=go.dataset.label=S[1];go.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();S[2]()}} // el segundo toque seguido no cuenta
+ const go=$('go'), go2=$('go2'), nota=$('go-nota'); if(!go||!go2)return;
+ if([go,go2].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
+ const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
+  b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
+ pon(go,t.h,'Sesión 1 · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()});
+ pon(go2,t.l,'Sesión 2 · Legal · modo carro',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');openChat()});
+ nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega y prende la voz.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki. Empieza con el mazo Legal.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;
