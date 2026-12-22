@@ -416,3 +416,13 @@ a.copy.go{display:flex;align-items:center;justify-content:center;text-decoration
 #mas .fold>summary,#mas a.fold{min-height:56px}
 #mas a.fold{border-bottom:0}
 #mas .grupo>.fold:last-child{border-bottom:1px solid var(--line)}
+/* La meta arriba, grande (Jacob 12/22/26: "mi meta... X días hasta mi meta de tomar la prueba"). */
+.home header .meta-top{display:flex;align-items:center;gap:14px;margin:14px 0 10px;color:var(--fg)}
+.meta-top b{font:600 52px/1 var(--serif);font-variant-numeric:lining-nums;color:var(--fg)}
+.meta-top span{font-size:16px;line-height:1.35;color:var(--muted)}
+/* El plan de hoy: número a la izquierda, nombre corto, el tema debajo. */
+#plan .step>summary{grid-template-columns:32px minmax(0,1fr) auto 14px;min-height:72px}
+#plan .step .num{font:600 26px/1 var(--serif);color:var(--muted);font-variant-numeric:lining-nums}
+#plan .step h3{font-size:18px}
+#plan .step h3 small{font-size:15px;margin-top:4px}
+#plan .step[open] .num{color:var(--fg)}

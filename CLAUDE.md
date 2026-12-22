@@ -30,7 +30,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Research: `~/Documents/Research/2026-12-21-legal-words-and-superior-spanish.md` and `2026-12-21-legal-interpreter-test.md`.
 
 ## Home page (index.html)
-- Order: title, the goal line (days left) and the next date, the checks, ONE blue button, the calendar, "El plan de hoy" (2 steps), then **"Más"** (Jacob 12/22/26: "organize the bottom") with folded rows in 3 small groups: *Tu meta* (Mi meta y las fechas, Actitud mental) · *Para subir de nivel* (Cómo subir 3 niveles, Hablar con un nativo, Sonar más mexicano) · *La app* (Cómo usarla, Mover mis días). All rows there are the same size as the session rows (17px, not big serif). A new row goes in one of those groups, never loose.
+- Order: title, the goal line (Jacob 12/22/26: BIG number "161 días hasta mi meta: la prueba de español, 1 de junio", `#meta-l` in app.js) and the next date, the checks, ONE blue button, the calendar, "El plan de hoy" (2 steps: number 1/2 on the left, short name Hablar/Legal, today's topic under it), then **"Más"** (Jacob 12/22/26: "organize the bottom") with folded rows in 3 small groups: *Tu meta* (Mi meta y las fechas, Actitud mental) · *Para subir de nivel* (Cómo subir 3 niveles, Hablar con un nativo, Sonar más mexicano) · *La app* (Cómo usarla, Mover mis días). All rows there are the same size as the session rows (17px, not big serif). A new row goes in one of those groups, never loose.
 - **The blue button (`#go`, `onDias` in app.js) is always the NEXT thing: Sesión 1 → Sesión 2 → Gramática → "Solo falta Anki".**
 - **Sesión 1 · Hablar (30 min, one paste, hands-free):** Oración → meet someone new, small talk (4 min; `PEOPLE`, one a day) → the tema in 3 steps (21 min) → 3 errors.
   - `temas.js` = 30 topics. Each climbs like the real interview: c = tell me (story), o = your opinion, z = the other side (said calmly, never a fight), y = what if. No debates as a game (11/20), no Rome topics, no mission-style examples (11/25).
@@ -131,6 +131,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## His real mistakes in the quizzes (Jacob 12/2/26)
 - `qbank/mios.json`: one quiz question per REAL mistake from his Claude corrections (vocab.json, top "Correcciones"), in the topic it fits. `m` = what he said. Never invent one.
 - In the quiz: badge "Ya cometiste este error con Claude", and after answering "Antes le dijiste a Claude: «…»". They come first in the mini lesson.
+- Jacob 12/22/26: "incorporate my errors in the grammar practices". All 76 corrections now have a question in mios.json. Keep it that way: when new corrections show up in vocab.json, add one question each (in its topic, `m` = what he said, his wrong option first in `x` with «Así lo dijiste.»), then `node tools/build_bank.js`.
 - New corrections sync to "Mis errores" by themselves. To put one in a topic quiz too, add it to mios.json and run `node tools/build_bank.js`.
 - 16. Concordancia (#concordancia, key `conc`, Jacob 12/2/26): he struggles with it. Questions qbank/conc.json + porque_conc.json + libro_conc.json; his mistakes in mios.json "conc".
 - 17. Voseo (#voseo, key `voseo`, Jacob 12/2/26): full section. qbank/voseo.json + porque_voseo.json + libro_voseo.json. No 'mine' box yet: he has no real vos mistakes (never invent).

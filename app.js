@@ -225,7 +225,8 @@ window.onDias=t=>{
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;
  const hoy=[NOW.getFullYear(),MES,NOW.getDate()].map(n=>String(n).padStart(2,'0')).join('-'), dias=d=>Math.round((Date.UTC(...d.split('-').map((n,i)=>i===1?n-1:+n))-Date.UTC(NOW.getFullYear(),NOW.getMonth(),NOW.getDate()))/864e5);
- const f=dias('2027-06-01'); m.textContent=f>0?`Meta: entrevista de español, 1 de junio. ${f===1?'Falta 1 día':`Faltan ${f} días`}.`:f===0?'Hoy es la entrevista de español.':'Meta: examen oral, 15 al 19 de noviembre.';
+ const f=dias('2027-06-01'), g=dias('2027-11-15'); // Jacob 12/22/26: la meta arriba, grande: «X días hasta mi meta»
+ m.innerHTML=f>0?`<b>${f}</b><span>${f===1?'día':'días'} hasta mi meta:<br>la prueba de español, 1 de junio</span>`:f===0?'<span>Hoy es tu prueba de español.</span>':g>0?`<b>${g}</b><span>días hasta el examen oral:<br>15 al 19 de noviembre</span>`:'<span>Meta: el examen oral.</span>';
  let s=false; document.querySelectorAll('#fechas li').forEach(li=>{if(li.dataset.d<hoy)li.classList.add('ya');else if(!s){s=true;li.classList.add('sigue');const n=$('sigue-l');if(n){n.textContent='Sigue: '+li.dataset.s}}});
  const p=$('foco-l');if(p)p.textContent=foco.d;})();
 function storeChoices(){save('spanish-choices-v6',blocks.map(b=>({topic:b.topic,prompt:b.prompt})));save('spanish-choices-day',TODAY);}
@@ -244,7 +245,7 @@ async function copyText(text, area, status, button, what) {
 }
 if($('blocks'))blocks.forEach((b,i)=>{
  const fold=document.createElement('details');fold.className='step';fold.id=`block-${i}`;
- fold.innerHTML=`<summary><h3>${b.name}<small></small></h3><span class="duration">30 min</span></summary><div class="in"><p class="muted">${b.instruction}</p></div>`;
+ fold.innerHTML=`<summary><span class="num">${i+1}</span><h3>${b.name.replace(/^Sesión \d · /,'')}<small></small></h3><span class="duration">30 min</span></summary><div class="in"><p class="muted">${b.instruction}</p></div>`;
  const card=fold.querySelector('.in'), line=fold.querySelector('small'), list=lists[b.list], talk=b.list==='talk';
  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;};
  const topic=el('p','topic'), who=el('p','who-t',talk?'Hoy conoces a '+person.replace(/ Me hablas de .*/,''):'');

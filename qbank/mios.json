@@ -1,5 +1,5 @@
 {
- "_nota": "Jacob 12/2/26: his REAL mistakes from talks with Claude (Anki deck Spanish::Claude Corrections, in vocab.json). One question per mistake, in the topic it belongs to. m = what he actually said. In x, the option he said starts with «Así lo dijiste.». Never invent a mistake: only add ones from his corrections.",
+ "_nota": "Jacob 12/2/26: his REAL mistakes from talks with Claude (Anki deck Spanish::Claude Corrections, in vocab.json). One question per mistake, in the topic it belongs to. m = what he actually said. In x, the option he said starts with «Así lo dijiste.». Never invent a mistake: only add ones from his corrections. Jacob 12/22/26: \"incorporate my errors in the grammar practices\": every correction gets a question here.",
  "se": [
   {
    "m": "Y se me olvidé",
@@ -44,6 +44,51 @@
    "x": {
     "levantar": "Así lo dijiste. «Levantar» sin «me» = lift something (levantar pesas).",
     "levantarse": "«Se» es para él o ella. Para ti (yo) va «levantarme»."
+   }
+  },
+  {
+   "m": "Ella se le olvidó",
+   "s": "___ se le olvidó la cita.",
+   "o": [
+    "A ella",
+    "Ella",
+    "Le ella"
+   ],
+   "a": "A ella",
+   "w": "A + persona + se le + verbo.",
+   "x": {
+    "Ella": "Así lo dijiste. Falta la «a»: a ella se le olvidó.",
+    "Le ella": "No existe. Es «a ella se le»."
+   }
+  },
+  {
+   "m": "Lo dejé en mi cuello (la barra, sin querer)",
+   "s": "La barra ___ en el cuello. (sin querer)",
+   "o": [
+    "se me cayó",
+    "la dejé",
+    "me cayó"
+   ],
+   "a": "se me cayó",
+   "w": "Algo que pasa sin querer: se me + verbo.",
+   "x": {
+    "la dejé": "Así lo dijiste. «Dejar» suena a propósito. Sin querer: se me cayó.",
+    "me cayó": "Falta «se»: se me cayó."
+   }
+  },
+  {
+   "m": "Es algo que posibilitas socialmente",
+   "s": "Es algo que ___. (it's shared)",
+   "o": [
+    "se comparte",
+    "posibilitas",
+    "comparte"
+   ],
+   "a": "se comparte",
+   "w": "It's shared = se comparte (se impersonal).",
+   "x": {
+    "posibilitas": "Así lo dijiste. «Posibilitar» = to make possible; aquí no tiene sentido. It's shared = se comparte.",
+    "comparte": "Sin «se» falta quién lo hace. It's shared = se comparte."
    }
   }
  ],
@@ -156,6 +201,51 @@
     "he usado": "Así lo dijiste. Es inglés palabra por palabra. En español: hace mucho que no uso eso.",
     "usaba": "«Usaba» = I used to use. No dice «hace tiempo que no»."
    }
+  },
+  {
+   "m": "225 libras en el bench press fue un peso imposible de levantar",
+   "s": "225 libras ___ un peso imposible de levantar. (descripción)",
+   "o": [
+    "era",
+    "fue",
+    "sería"
+   ],
+   "a": "era",
+   "w": "Descripción de fondo = imperfecto: era.",
+   "x": {
+    "fue": "Así lo dijiste. Describes cómo era el peso: imperfecto, era.",
+    "sería": "«Sería» = would be. Aquí describes algo del pasado: era."
+   }
+  },
+  {
+   "m": "¿Algo que creer imposible?",
+   "s": "¿Algo que (yo) ___ imposible? (creer, antes)",
+   "o": [
+    "creía",
+    "creer",
+    "creí"
+   ],
+   "a": "creía",
+   "w": "Conjuga el verbo. Lo que pensabas antes = imperfecto.",
+   "x": {
+    "creer": "Así lo dijiste. Falta conjugar el verbo. Lo que pensabas antes: creía.",
+    "creí": "«Creí» es un momento. Una idea que tenías antes: creía."
+   }
+  },
+  {
+   "m": "¿Qué noto?",
+   "s": "¿Qué ___? (What did you notice?)",
+   "o": [
+    "notaste",
+    "noto",
+    "notabas"
+   ],
+   "a": "notaste",
+   "w": "Tú, una vez, en pasado: notaste.",
+   "x": {
+    "noto": "Así lo dijiste. «Noto» = I notice, ahora. What did you notice = ¿Qué notaste?",
+    "notabas": "«Notabas» es algo que pasaba seguido. Una vez: notaste."
+   }
   }
  ],
  "sub": [
@@ -187,6 +277,21 @@
    "x": {
     "coman": "Así lo dijiste. El subjuntivo necesita «que» + otra persona. Aquí no hay «que»: comer.",
     "comen": "Indicativo. Aquí va el infinitivo: comer."
+   }
+  },
+  {
+   "m": "Es como si quieran otro idioma para separarse unos de otros",
+   "s": "Es como si ___ otro idioma para separarse unos de otros. (crear)",
+   "o": [
+    "crearan",
+    "quieran",
+    "crean"
+   ],
+   "a": "crearan",
+   "w": "Como si + imperfecto de subjuntivo (crearan). Nunca presente.",
+   "x": {
+    "quieran": "Así lo dijiste. Después de «como si» nunca va presente: crearan. Y «querer» no es «crear».",
+    "crean": "Después de «como si» nunca va presente: crearan."
    }
   }
  ],
@@ -663,6 +768,156 @@
     "sobre, en": "Así lo dijiste. Solo una preposición: sobre.",
     "de en": "Solo una preposición: sobre."
    }
+  },
+  {
+   "m": "¿Dónde eres de?",
+   "s": "Where are you from? ___",
+   "o": [
+    "¿De dónde eres?",
+    "¿Dónde eres de?",
+    "¿Dónde de eres?"
+   ],
+   "a": "¿De dónde eres?",
+   "w": "La preposición va primero: ¿De dónde…?",
+   "x": {
+    "¿Dónde eres de?": "Así lo dijiste. En español nunca termina en preposición. Va primero: ¿De dónde eres?",
+    "¿Dónde de eres?": "La preposición va al principio, antes de «dónde»."
+   }
+  },
+  {
+   "m": "¿Quién se lo diste a?",
+   "s": "Who did you give it to? ___",
+   "o": [
+    "¿A quién se lo diste?",
+    "¿Quién se lo diste a?",
+    "¿Quién a se lo diste?"
+   ],
+   "a": "¿A quién se lo diste?",
+   "w": "La preposición va primero: ¿A quién…?",
+   "x": {
+    "¿Quién se lo diste a?": "Así lo dijiste. La «a» no va al final. Va primero: ¿A quién…?",
+    "¿Quién a se lo diste?": "La «a» va antes de «quién»."
+   }
+  },
+  {
+   "m": "¿Quién vas con?",
+   "s": "Who are you going with? ___",
+   "o": [
+    "¿Con quién vas?",
+    "¿Quién vas con?",
+    "¿Quién con vas?"
+   ],
+   "a": "¿Con quién vas?",
+   "w": "La preposición va primero: ¿Con quién…?",
+   "x": {
+    "¿Quién vas con?": "Así lo dijiste. En español nunca termina en «con». Va primero: ¿Con quién vas?",
+    "¿Quién con vas?": "«Con» va antes de «quién»."
+   }
+  },
+  {
+   "m": "¿Qué es para?",
+   "s": "What is it for? ___",
+   "o": [
+    "¿Para qué es?",
+    "¿Qué es para?",
+    "¿Por qué es?"
+   ],
+   "a": "¿Para qué es?",
+   "w": "What for = ¿Para qué…?",
+   "x": {
+    "¿Qué es para?": "Así lo dijiste. «Para» no va al final. Va primero: ¿Para qué es?",
+    "¿Por qué es?": "«¿Por qué?» = why. What for = «¿Para qué?»."
+   }
+  },
+  {
+   "m": "¿Qué hablas de?",
+   "s": "What are you talking about? ___",
+   "o": [
+    "¿De qué hablas?",
+    "¿Qué hablas de?",
+    "¿Qué de hablas?"
+   ],
+   "a": "¿De qué hablas?",
+   "w": "La preposición va primero: ¿De qué…?",
+   "x": {
+    "¿Qué hablas de?": "Así lo dijiste. «De» no va al final. Va primero: ¿De qué hablas?",
+    "¿Qué de hablas?": "«De» va antes de «qué»."
+   }
+  },
+  {
+   "m": "La persona que trabajo con.",
+   "s": "The person I work with: ___",
+   "o": [
+    "La persona con la que trabajo.",
+    "La persona que trabajo con.",
+    "La persona que con trabajo."
+   ],
+   "a": "La persona con la que trabajo.",
+   "w": "La preposición va antes de «la que»: con la que.",
+   "x": {
+    "La persona que trabajo con.": "Así lo dijiste. Nunca termina en «con». Va antes: con la que trabajo.",
+    "La persona que con trabajo.": "«Con» va antes de «la que»: con la que."
+   }
+  },
+  {
+   "m": "No tengo algo con que pueda tomar",
+   "s": "I don't have anyone to drink it with: No tengo ___ tomarlo.",
+   "o": [
+    "con quién",
+    "algo con que",
+    "con algo"
+   ],
+   "a": "con quién",
+   "w": "Para una persona: con quién. Corto y natural.",
+   "x": {
+    "algo con que": "Así lo dijiste. «Algo» es una cosa. Para una persona: con quién.",
+    "con algo": "«Con algo» = with something, no con una persona."
+   }
+  },
+  {
+   "m": "Otro ejemplo que hablamos de en clase",
+   "s": "Otro ejemplo ___ hablamos en clase. (that we talked about)",
+   "o": [
+    "del que",
+    "que",
+    "de qué"
+   ],
+   "a": "del que",
+   "w": "La «de» va ANTES de «que»: del que.",
+   "x": {
+    "que": "Así lo dijiste. Pusiste la «de» al final. Va antes: del que hablamos.",
+    "de qué": "«Qué» con acento es pregunta. Aquí no preguntas: del que."
+   }
+  },
+  {
+   "m": "El trabajo consiste de tres partes.",
+   "s": "El trabajo consiste ___ tres partes.",
+   "o": [
+    "en",
+    "de",
+    "con"
+   ],
+   "a": "en",
+   "w": "Consistir EN (no «de»).",
+   "x": {
+    "de": "Así lo dijiste. «Consist of» es copia del inglés. En español: consistir en.",
+    "con": "Consistir va con «en», no con «con»."
+   }
+  },
+  {
+   "m": "Pedí un hispanohablante de Colombia.",
+   "s": "Le pedí ayuda ___ un hispanohablante de Colombia.",
+   "o": [
+    "a",
+    "(nada)",
+    "de"
+   ],
+   "a": "a",
+   "w": "Antes de una persona va la «a» personal.",
+   "x": {
+    "(nada)": "Así lo dijiste. Falta la «a». Antes de una persona: a un hispanohablante.",
+    "de": "Se pide algo A alguien, no «de» alguien."
+   }
   }
  ],
  "verbos": [
@@ -694,6 +949,21 @@
    "x": {
     "hereda": "Así lo dijiste. Después de «va» va «a» + infinitivo.",
     "heredar": "Falta la «a»: va A heredar."
+   }
+  },
+  {
+   "m": "Me siento hormigueo en mi cuello",
+   "s": "___ hormigueo en el cuello.",
+   "o": [
+    "Siento",
+    "Me siento",
+    "Me sienta"
+   ],
+   "a": "Siento",
+   "w": "Sentir algo en el cuerpo = sin «me». Sentirse = cómo estás.",
+   "x": {
+    "Me siento": "Así lo dijiste. «Sentir algo» va sin «me». «Me siento» es cómo estás: me siento cansado.",
+    "Me sienta": "«Me sienta» = it suits me. Aquí: siento."
    }
   }
  ],
@@ -772,6 +1042,66 @@
     "el colegio": "Así lo dijiste. «Colegio» = escuela de niños, no college.",
     "el college": "Es inglés. Se dice la universidad."
    }
+  },
+  {
+   "m": "Quería, atraparon en un scam",
+   "s": "Me ___. (I got scammed)",
+   "o": [
+    "estafaron",
+    "atraparon",
+    "escamaron"
+   ],
+   "a": "estafaron",
+   "w": "Scam = estafa. Me estafaron.",
+   "x": {
+    "atraparon": "Así lo dijiste. «Atrapar» = to trap, agarrar. Scam = estafa: me estafaron.",
+    "escamaron": "«Escamar» es quitarle las escamas a un pez. Scam = estafa."
+   }
+  },
+  {
+   "m": "¿Qué tal mi papel?",
+   "s": "¿Qué tal mi ___? (my school paper)",
+   "o": [
+    "trabajo",
+    "papel",
+    "papeleo"
+   ],
+   "a": "trabajo",
+   "w": "Un paper de la escuela = trabajo (o ensayo).",
+   "x": {
+    "papel": "Así lo dijiste. «Papel» = una hoja. Un paper de la escuela = trabajo.",
+    "papeleo": "«Papeleo» = paperwork, trámites."
+   }
+  },
+  {
+   "m": "el recibo (the check)",
+   "s": "Mesero, ¿nos trae ___, por favor? (the check)",
+   "o": [
+    "la cuenta",
+    "el recibo",
+    "el cheque"
+   ],
+   "a": "la cuenta",
+   "w": "The check (restaurante) = la cuenta.",
+   "x": {
+    "el recibo": "Así lo dijiste. «Recibo» = receipt. En un restaurante: la cuenta.",
+    "el cheque": "«Cheque» es el del banco. En un restaurante: la cuenta."
+   }
+  },
+  {
+   "m": "el cuento (the check)",
+   "s": "¿Pedimos ___? Ya me quiero ir. (the check)",
+   "o": [
+    "la cuenta",
+    "el cuento",
+    "el recibo"
+   ],
+   "a": "la cuenta",
+   "w": "Cuenta = the check. Cuento = story.",
+   "x": {
+    "el cuento": "Así lo dijiste. «Cuento» = story. The check = la cuenta.",
+    "el recibo": "«Recibo» = receipt. The check = la cuenta."
+   }
   }
  ],
  "errores": [
@@ -803,6 +1133,66 @@
    "x": {
     "Ellos van a la iglesia mucho.": "Así lo dijiste. Es el orden del inglés. «Mucho» va después del verbo.",
     "Ellos mucho van a la iglesia.": "«Mucho» no va antes del verbo. Va después."
+   }
+  },
+  {
+   "m": "El costo de el caso.",
+   "s": "El costo ___ caso.",
+   "o": [
+    "del",
+    "de el",
+    "de él"
+   ],
+   "a": "del",
+   "w": "De + el = del, siempre.",
+   "x": {
+    "de el": "Así lo dijiste. «De» + «el» siempre se juntan: del.",
+    "de él": "«Él» con acento = he/him. Aquí es «el caso»: del caso."
+   }
+  },
+  {
+   "m": "la versión mejor",
+   "s": "Esta es ___. (the best version)",
+   "o": [
+    "la mejor versión",
+    "la versión mejor",
+    "la más mejor versión"
+   ],
+   "a": "la mejor versión",
+   "w": "«Mejor» va antes del sustantivo.",
+   "x": {
+    "la versión mejor": "Así lo dijiste. «Mejor» va antes: la mejor versión.",
+    "la más mejor versión": "«Más mejor» no existe. «Mejor» ya es «más bueno»."
+   }
+  },
+  {
+   "m": "Sí, pero estabas aquí en México (hablando de ahora, los dos)",
+   "s": "Pero ___ aquí en México. (ahora, tú y yo)",
+   "o": [
+    "estamos",
+    "estabas",
+    "estábamos"
+   ],
+   "a": "estamos",
+   "w": "Ahora + los dos = estamos.",
+   "x": {
+    "estabas": "Así lo dijiste. Es ahora y son los dos: estamos.",
+    "estábamos": "Eso es pasado. Hablas de ahora: estamos."
+   }
+  },
+  {
+   "m": "¿Que qualification me didi?",
+   "s": "¿Qué calificación me ___? (would give)",
+   "o": [
+    "darías",
+    "didi",
+    "diste"
+   ],
+   "a": "darías",
+   "w": "Would give = darías (condicional de dar).",
+   "x": {
+    "didi": "Así lo dijiste. «Didi» no existe. Would give = darías. Y grade = calificación.",
+    "diste": "«Diste» = you gave. Would give = darías."
    }
   }
  ],
