@@ -430,3 +430,5 @@ a.copy.go{display:flex;align-items:center;justify-content:center;text-decoration
 .dos-go{display:grid;gap:10px}
 .dos-go .go.hecha{background:none;border:1px solid var(--line);color:var(--muted)}
 .go-nota a{color:inherit;text-underline-offset:3px}
+/* Modo carro: grande, pero sin relleno, para que Mañana y Noche sean las principales (Jacob 12/22/26). */
+.dos-go .go.carro:not(.hecha){background:none;border:1px solid var(--act);color:var(--fg)}

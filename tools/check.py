@@ -30,11 +30,11 @@ for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end 
                ('Si yo no te pido corrección, no me corrijas', 'no corrections during practice unless he asks')]:
     need(s in app, f'app.js FIX: {why} (missing "{s}")')
 # Two 30-minute sessions (Jacob 12/21/26: "mi plan es 2 sesiones de práctica de 30 minutos", goal June 1, 2027).
-need(idx.count('big-voice') == 2 and 'id="go"' in idx and 'id="go2"' in idx and 'onDias' in app and 'onDias' in txt('dias.js'), 'index.html: TWO big buttons on top (Jacob 12/22/26): Sesión 1 (full text) and Sesión 2 (modo carro)')
+need(idx.count('big-voice') == 3 and 'id="go"' in idx and 'id="go2"' in idx and 'id="go3"' in idx and 'onDias' in app and 'onDias' in txt('dias.js'), 'index.html: THREE big buttons on top (Jacob 12/22/26): Mañana (Hablar), Noche (Legal page), Modo carro (Legal by voice)')
 _b = app[app.index('const blocks = ['):]; _b = _b[:_b.index('];')]
 need(re.findall(r"name:'([^']+)'", _b) == ['Sesión 1 · Hablar', 'Sesión 2 · Legal'] and _b.count('seconds:1800') == 2, 'app.js: exactly 2 sessions of 30 min, Hablar then Legal')
 need('ORACIÓN\\n${ORACION}' in app, 'app.js: Sesión 1 starts with the prayer')
-need('VOY MANEJANDO' in app and '  HANDS,\n' in app, 'app.js: both sessions must be hands-free (car mode)')
+need('VOY MANEJANDO' in app and 'manos libres' in app and '  uno?MANOS:HANDS,\n' in app, 'app.js: both sessions must be hands-free (Hablar = manos libres, Legal por voz = car mode)')
 need('cambia TÚ SOLO al siguiente tema' in app, 'car mode switches parts by itself when time is up')
 need('PARTE A · NOS CONOCEMOS' in app and 'PARTE B · EL TEMA' in app and 'const PEOPLE' in app, 'app.js: Sesión 1 starts with meeting someone new (small talk), then the tema')
 need(all(x in app for x in ['1) CUÉNTAME', '2) OPINO', '3) ¿Y SI…?']) and "'Entrevista de práctica'" in app, 'app.js: every tema climbs 3 steps (story, opinion, what if) and there is a practice interview')
