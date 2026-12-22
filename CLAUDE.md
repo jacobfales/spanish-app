@@ -30,7 +30,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - Research: `~/Documents/Research/2026-12-21-legal-words-and-superior-spanish.md` and `2026-12-21-legal-interpreter-test.md`.
 
 ## Home page (index.html)
-- Order: title, the goal line (days left) and the next date, the checks, ONE blue button, the calendar, "El plan de hoy" (2 steps), then folded rows: Mi meta y las fechas, Actitud mental, Cómo subir 3 niveles, Hablar con un nativo, Sonar más mexicano, Cómo usarla, Mover mis días.
+- Order: title, the goal line (days left) and the next date, the checks, ONE blue button, the calendar, "El plan de hoy" (2 steps), then **"Más"** (Jacob 12/22/26: "organize the bottom") with folded rows in 3 small groups: *Tu meta* (Mi meta y las fechas, Actitud mental) · *Para subir de nivel* (Cómo subir 3 niveles, Hablar con un nativo, Sonar más mexicano) · *La app* (Cómo usarla, Mover mis días). All rows there are the same size as the session rows (17px, not big serif). A new row goes in one of those groups, never loose.
 - **The blue button (`#go`, `onDias` in app.js) is always the NEXT thing: Sesión 1 → Sesión 2 → Gramática → "Solo falta Anki".**
 - **Sesión 1 · Hablar (30 min, one paste, hands-free):** Oración → meet someone new, small talk (4 min; `PEOPLE`, one a day) → the tema in 3 steps (21 min) → 3 errors.
   - `temas.js` = 30 topics. Each climbs like the real interview: c = tell me (story), o = your opinion, z = the other side (said calmly, never a fight), y = what if. No debates as a game (11/20), no Rome topics, no mission-style examples (11/25).
@@ -46,7 +46,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - The prayer is the one exception: it ends with «amén», not the clock.
 
 ## App menu (Jacob 12/1): "like an Apple app"
-- `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar (Hoy, Reglas, Práctica). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
+- `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar, in this order: **Hoy, Práctica, Reglas** (Jacob 12/22/26: Práctica = today's lesson, rules then practice; Reglas goes last). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
 - Reglas shows ONE section at a time from the #hash, with ← Anterior / Siguiente → buttons. No hash = title, menu and "Todas las reglas".
 - New Reglas section = add it to TEMAS or the label list in nav.js, plus the topic menu (`.toc`, with its example) and the "Hoja de repaso" in gramatica.html.
 - No duplicate buttons (Jacob 12/2): one blue button per screen; each step has one "Copiar y abrir chat". No back bar or extra links on Reglas, and no Reglas button on the home page. The menu covers them. The topic list lives at the top of the Reglas page on every screen size.

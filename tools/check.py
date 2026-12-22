@@ -105,7 +105,7 @@ for f in ['index.html', 'gramatica.html', 'practica.html']:
     need(0 < txt(f).find('look.css') and txt(f).rfind('<style>') < txt(f).find('look.css'), f'{f}: look.css (the calm look) must load last')
 need("'look.css'" in sw, 'sw.js: look.css must be cached for offline')
 need('class="panel' not in idx and "'panel" not in app, 'home page: boxed panels came back')
-need('GROUPS' not in txt('nav.js') and txt('nav.js').count("svg('<") == 3, 'nav.js: the menu must stay at 3 places (Hoy, Reglas, Práctica)')
+need('GROUPS' not in txt('nav.js') and txt('nav.js').count("svg('<") == 3, 'nav.js: the menu must stay at 3 places (Hoy, Práctica, Reglas)')
 # No duplicate buttons (Jacob 12/2): one copy button per step, no menu links that repeat the sidebar/tabs
 need("textContent='Copiar';" not in app, 'app.js: plain "Copiar" button came back (only "Copiar y abrir chat")')
 need('class="app-bar"' not in gram and 'class="toc-more"' not in gram, 'gramatica.html: old back bar / extra links came back (the menu covers them)')

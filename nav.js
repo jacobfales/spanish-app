@@ -7,8 +7,8 @@
  const svg=d=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
  const TABS=[
   ['index.html',svg('<rect x="4" y="5.5" width="16" height="14.5" rx="3"/><path d="M4 10.5h16M8.5 3.5v4M15.5 3.5v4"/>'),'Hoy'],
-  ['gramatica.html',svg('<path d="M12 6.5C10 5 7 4.500 4 5v13.500c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500V20"/>'),'Reglas'],
-  ['practica.html',svg('<path d="M5 19l1-4L16.500 4.500l3 3L9 18z"/><path d="M13 20h7"/>'),'Práctica']];
+  ['practica.html',svg('<path d="M5 19l1-4L16.500 4.500l3 3L9 18z"/><path d="M13 20h7"/>'),'Práctica'],
+  ['gramatica.html',svg('<path d="M12 6.5C10 5 7 4.500 4 5v13.500c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V5c-3-.5-6 0-8 1.500zM12 6.500V20"/>'),'Reglas']]; // Jacob 12/22/26: Hoy, Práctica, then Reglas last
  const page=()=>location.pathname.split('/').pop()||'index.html';
  function tabOn(href){
   const p=page(), h=location.hash;

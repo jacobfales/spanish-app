@@ -406,3 +406,13 @@ a.copy.go{display:flex;align-items:center;justify-content:center;text-decoration
 .fold .in a:not(.btn):not(.copy){color:inherit;text-underline-offset:3px}
 .quiz .hoy-l .btn{width:100%;box-sizing:border-box}
 @media(min-width:900px){.quiz .hoy-l .btn{width:auto}}
+/* Hoy, abajo (Jacob 12/22/26: "organiza El plan de hoy"): el plan con sus 2 sesiones, luego "Más" en 3 grupos.
+   Todas las filas del mismo tamaño, sin cajas: solo espacio y líneas finas. */
+#plan .step:last-child{border-bottom:1px solid var(--line)}
+#mas{margin-top:48px}
+#mas>h2{font:600 28px/1.2 var(--serif);letter-spacing:-.01em;margin:0}
+#mas .grupo-l{margin:28px 0 4px;color:var(--muted);font:600 15px/1.4 var(--sans)}
+#mas .fold h2{font:600 17px/1.3 var(--sans);letter-spacing:0}
+#mas .fold>summary,#mas a.fold{min-height:56px}
+#mas a.fold{border-bottom:0}
+#mas .grupo>.fold:last-child{border-bottom:1px solid var(--line)}
