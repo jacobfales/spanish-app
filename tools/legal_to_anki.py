@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Put the exam words (qbank/legal.txt) in Anki: Spanish::Legal::NN tema, groups of 5, English first (card 1 suspended),
+"""Put the exam words (qbank/legal.txt) in Anki: Legal::NN tema (own top deck since 12/22/26), groups of 5, English first (card 1 suspended),
 audio = the Spanish only. Safe to run again: words already in Anki are skipped. Anki must be open."""
 import json, re, sys, urllib.request
 sys.path.insert(0, __file__.rsplit('/', 1)[0])
@@ -8,15 +8,15 @@ def ac(a, **p):
     r = json.loads(urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:8765', json.dumps({'action': a, 'version': 6, 'params': p}).encode()), timeout=60).read())
     if r['error']: raise SystemExit(f"{a}: {r['error']}")
     return r['result']
-TOP, PRESET, PER_DAY = 'Spanish::Legal', 'Examen legal · 10 nuevas', 10
+TOP, PRESET, PER_DAY = 'Legal', 'Examen legal · 10 nuevas', 10
 short = lambda s: s if len(s) <= 22 else s[:21].rstrip() + '…'
-have = {n['fields']['Front']['value'].split('<br>')[0].strip().lower() for n in ac('notesInfo', notes=ac('findNotes', query='deck:"Spanish"'))}
-themes = [d for d in ac('deckNames') if d.startswith(TOP + '::') and d.count('::') == 2]
+have = {n['fields']['Front']['value'].split('<br>')[0].strip().lower() for n in ac('notesInfo', notes=ac('findNotes', query='deck:Spanish OR deck:Legal'))}
+themes = [d for d in ac('deckNames') if d.startswith(TOP + '::') and d.count('::') == 1]
 added = 0
 for tema in load():
-    hit = next((d for d in themes if re.sub(r'^\d\d ', '', d.split('::')[2]) == tema['t']), None)
+    hit = next((d for d in themes if re.sub(r'^\d\d ', '', d.split('::')[1]) == tema['t']), None)
     if not hit:
-        n = max([int(d.split('::')[2][:2]) for d in themes if d.split('::')[2][:2].isdigit() and d.split('::')[2][:2] != '99'] or [0]) + 1
+        n = max([int(d.split('::')[1][:2]) for d in themes if d.split('::')[1][:2].isdigit() and d.split('::')[1][:2] != '99'] or [0]) + 1
         hit = f'{TOP}::{n:02d} {tema["t"]}'; themes.append(hit)
     for g in range(0, len(tema['w']), 5):
         five = tema['w'][g:g + 5]; new = [w for w in five if w[0].lower() not in have]

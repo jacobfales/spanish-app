@@ -7,15 +7,15 @@ def ac(action, **p):
     if r['error']: raise SystemExit(r['error'])
     return r['result']
 def clean(s): return html.unescape(re.sub(r'<[^>]+>', ' ', s or '')).replace('\xa0', ' ').strip()
-TOPS = {'Spanish::Vocabulario': 'Natural', 'Spanish::Legal': 'Legal', 'Spanish::Claude Corrections': 'Correcciones'}
+TOPS = {'Spanish::Vocabulario': 'Natural', 'Legal': 'Legal', 'Spanish::Claude Corrections': 'Correcciones'}  # Legal = own top deck since 12/22/26
 out = []
 for deck, top in TOPS.items():
     notes = ac('notesInfo', notes=ac('findNotes', query=f'deck:"{deck}"'))
     cards = {c['cardId']: c['deckName'] for c in ac('cardsInfo', cards=[c for n in notes for c in n['cards']])}
     for n in notes:
         d = cards[n['cards'][0]]
-        parts = d.split('::')
-        tema = re.sub(r'^\d\d\s+', '', parts[2]) if top != 'Correcciones' and len(parts) > 2 else ('Mis correcciones' if top == 'Correcciones' else 'Nuevas')
+        parts = d.split('::'); k = deck.count('::') + 1   # the tema is the level right under the top deck
+        tema = re.sub(r'^\d\d\s+', '', parts[k]) if top != 'Correcciones' and len(parts) > k else ('Mis correcciones' if top == 'Correcciones' else 'Nuevas')
         front = n['fields']['Front']['value']
         es, _, note = front.partition('<br>')
         item = {'es': clean(es), 'en': clean(n['fields']['Back']['value']), 'top': top, 'tema': tema, 'orden': d}

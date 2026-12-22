@@ -101,6 +101,13 @@
 "ej": "Te mandé el documento, échale un vistazo."
 },
 {
+"es": "Ah, la neta, perdí la cuenta.",
+"en": "Oh crap, honestly, I lost count.",
+"top": "Natural",
+"tema": "Jerga mexicana",
+"ej": "¿Cuántos tacos llevas? Ah, la neta, perdí la cuenta."
+},
+{
 "es": "wachín (Argentina)",
 "en": "street kid / kid (slang, a bit rude)",
 "top": "Natural",
@@ -357,6 +364,13 @@
 "ej": "Claude me hizo un artefacto: una prueba de práctica."
 },
 {
+"es": "el bono",
+"en": "bonus (extra pay)",
+"top": "Natural",
+"tema": "Escuela y trabajo",
+"ej": "Me dieron un bono de quinientos dólares en el trabajo."
+},
+{
 "es": "la prueba de práctica",
 "en": "practice test",
 "top": "Natural",
@@ -376,6 +390,13 @@
 "top": "Natural",
 "tema": "Escuela y trabajo",
 "ej": "Quiero saber si las oraciones son más claras; si lo son, voy a usarlas."
+},
+{
+"es": "la guardería",
+"en": "daycare",
+"top": "Natural",
+"tema": "Escuela y trabajo",
+"ej": "Dejo a mi hijo en la guardería a las ocho."
 },
 {
 "es": "atónito",
@@ -970,11 +991,11 @@
 "tema": "La corte y el juicio"
 },
 {
-"es": "el jurado dicta sentencia",
+"es": "el jurado dicta el veredicto",
 "en": "the jury hands down a verdict",
 "top": "Legal",
 "tema": "La corte y el juicio",
-"ej": "Mañana el jurado dicta sentencia.    🔑 jurado = JURY, dicta = DICTATES the SENTENCE"
+"ej": "Mañana el jurado dicta el veredicto.    🔑 the JURY gives the VERDICT; the judge gives the sentencia"
 },
 {
 "es": "la apelación",
@@ -994,6 +1015,13 @@
 "top": "Legal",
 "tema": "La corte y el juicio",
 "ej": "literally: so it's written in the official minutes; also used jokingly"
+},
+{
+"es": "el número de caso",
+"en": "case number",
+"top": "Legal",
+"tema": "La corte y el juicio",
+"ej": "¿Me puede dar su número de caso, por favor?"
 },
 {
 "es": "calabozo",
@@ -1220,6 +1248,1966 @@
 "top": "Legal",
 "tema": "Contratos y dinero",
 "ej": "Subieron el arancel a los autos importados.    🔑 a RANCH-el selling cows abroad pays a tariff"
+},
+{
+"es": "el gran jurado",
+"en": "grand jury",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "El gran jurado escuchó a dos testigos.    🔑 it charges; it does not say guilty"
+},
+{
+"es": "el motivo fundado",
+"en": "probable cause",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "No había motivo fundado para el arresto.    🔑 a motive with a FOUNDation"
+},
+{
+"es": "la acusación formal",
+"en": "indictment",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "El gran jurado emitió una acusación formal.    🔑 formal ACCUSATION, from the grand jury"
+},
+{
+"es": "la denuncia penal",
+"en": "criminal complaint",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La denuncia penal tiene tres cargos.    🔑 you deNOUNCE a crime"
+},
+{
+"es": "la lectura de cargos",
+"en": "arraignment",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La lectura de cargos es el lunes a las nueve.    🔑 lectura = READING: they read you the charges"
+},
+{
+"es": "la citación",
+"en": "summons",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La citación dice la fecha de la audiencia.    🔑 you are CITED to come"
+},
+{
+"es": "la comparecencia",
+"en": "court appearance",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "Es su primera comparecencia ante la corte.    🔑 comparecer = to appear"
+},
+{
+"es": "la orden de comparecencia",
+"en": "subpoena",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "Recibió una orden de comparecencia para testificar.    🔑 an ORDER to appear; also citatorio"
+},
+{
+"es": "la petición",
+"en": "motion",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La defensa presentó una petición.    🔑 you PETITION the judge. Also moción"
+},
+{
+"es": "no comparecer",
+"en": "failure to appear",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "Lo arrestaron por no comparecer.    🔑 also: la falta de comparecencia"
+},
+{
+"es": "bajo palabra",
+"en": "on one's own recognizance",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La jueza lo soltó bajo palabra.    🔑 free on your WORD, no money"
+},
+{
+"es": "el aplazamiento",
+"en": "continuance",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La abogada pidió un aplazamiento de dos semanas.    🔑 plazo = deadline. Not 'continuación'"
+},
+{
+"es": "el defensor público",
+"en": "public defender",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "Le asignaron un defensor público.    🔑 same word"
+},
+{
+"es": "la audiencia preliminar",
+"en": "preliminary hearing",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "En la audiencia preliminar declaró un agente.    🔑 same word"
+},
+{
+"es": "nombrar a un abogado",
+"en": "to appoint an attorney",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La corte le va a nombrar a un abogado.    🔑 you NAME one. Not 'apuntar'"
+},
+{
+"es": "depositar la fianza",
+"en": "to post bail",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "Su hermano depositó la fianza.    🔑 you DEPOSIT the money"
+},
+{
+"es": "desestimar el caso",
+"en": "to dismiss the case",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "El juez desestimó el caso por falta de pruebas.    🔑 des + estimar: no longer valued. Not 'despedir'"
+},
+{
+"es": "el expediente",
+"en": "court file, case file",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "El número del expediente está arriba.    🔑 the folder, not the hearing"
+},
+{
+"es": "la lista de casos",
+"en": "docket",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "Su nombre no está en la lista de casos de hoy.    🔑 the day's LIST"
+},
+{
+"es": "retirar los cargos",
+"en": "to drop the charges",
+"top": "Legal",
+"tema": "Empieza el caso",
+"ej": "La fiscal retiró los cargos.    🔑 to pull them back, reTIRE them"
+},
+{
+"es": "el delito grave",
+"en": "felony",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Es un delito grave de tercer grado.    🔑 a GRAVE crime. Also delito mayor"
+},
+{
+"es": "el delito menor",
+"en": "misdemeanor",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Robar algo de poco valor es un delito menor.    🔑 a MINOR crime"
+},
+{
+"es": "el robo a mano armada",
+"en": "armed robbery",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Hubo un robo a mano armada en la gasolinera.    🔑 with an ARMED hand"
+},
+{
+"es": "la agresión",
+"en": "assault",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Lo acusan de agresión contra su vecino.    🔑 think AGGRESSION. Not 'asalto' (robbery)"
+},
+{
+"es": "la agresión con lesiones",
+"en": "assault and battery",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "La agresión con lesiones lleva una pena más alta.    🔑 lesiones = injuries"
+},
+{
+"es": "el hurto en tiendas",
+"en": "shoplifting",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "La detuvieron por hurto en tiendas.    🔑 hurto = theft with no force"
+},
+{
+"es": "el robo con allanamiento",
+"en": "burglary",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Lo acusan de robo con allanamiento de una casa.    🔑 allanar = to break into a place"
+},
+{
+"es": "el robo de identidad",
+"en": "identity theft",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Fue víctima de robo de identidad.    🔑 same idea"
+},
+{
+"es": "el soborno",
+"en": "bribe, bribery",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Le ofreció un soborno al agente.    🔑 also slang: mordida"
+},
+{
+"es": "la falsificación",
+"en": "forgery",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "La falsificación de un cheque es un delito.    🔑 making something FALSE"
+},
+{
+"es": "el asesinato",
+"en": "murder",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Lo acusan de asesinato en primer grado.    🔑 think ASSASSINATE"
+},
+{
+"es": "el homicidio culposo",
+"en": "manslaughter",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Fue homicidio culposo, no asesinato.    🔑 culpa = fault, no plan to kill"
+},
+{
+"es": "el secuestro",
+"en": "kidnapping",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Lo acusan de secuestro y extorsión.    🔑 think SEQUESTER: held away by force"
+},
+{
+"es": "la tentativa de homicidio",
+"en": "attempted murder",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Enfrenta un cargo de tentativa de homicidio.    🔑 tentativa = ATTEMPT"
+},
+{
+"es": "las amenazas",
+"en": "threats",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Recibió amenazas por teléfono.    🔑 a MENACE"
+},
+{
+"es": "el acecho",
+"en": "stalking",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "El acecho incluye seguir a alguien todos los días.    🔑 acechar = to lie in wait"
+},
+{
+"es": "el acoso",
+"en": "harassment",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Presentó una queja por acoso.    🔑 acosar = to harass"
+},
+{
+"es": "el cómplice",
+"en": "accomplice",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "El conductor era su cómplice.    🔑 same word"
+},
+{
+"es": "la conspiración",
+"en": "conspiracy",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Los tres enfrentan un cargo de conspiración.    🔑 same word"
+},
+{
+"es": "la entrada sin autorización",
+"en": "trespassing",
+"top": "Legal",
+"tema": "Cargos y delitos",
+"ej": "Lo citaron por entrada sin autorización.    🔑 you go in with no AUTHORIZATION"
+},
+{
+"es": "declararse culpable",
+"en": "to plead guilty",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Mi cliente quiere declararse culpable.    🔑 you DECLARE yourself guilty"
+},
+{
+"es": "declararse no culpable",
+"en": "to plead not guilty",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Se declaró no culpable de todos los cargos.    🔑 not 'inocente': it is not the same"
+},
+{
+"es": "el acuerdo con la fiscalía",
+"en": "plea agreement",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "El acuerdo con la fiscalía quita dos cargos.    🔑 also acuerdo declaratorio"
+},
+{
+"es": "no me opongo a los cargos",
+"en": "I plead no contest",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Señor juez, no me opongo a los cargos.    🔑 I do not OPPOSE them"
+},
+{
+"es": "renunciar a un derecho",
+"en": "to waive a right",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "¿Entiende que renuncia a ese derecho?    🔑 you RENOUNCE it"
+},
+{
+"es": "dictar la sentencia",
+"en": "to pronounce sentence",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "La jueza va a dictar la sentencia el viernes.    🔑 the judge DICTATES it"
+},
+{
+"es": "el agente de libertad a prueba",
+"en": "probation officer",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Llame a su agente de libertad a prueba.    🔑 goes with libertad a prueba"
+},
+{
+"es": "la condena",
+"en": "conviction",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Una condena puede afectar su estatus migratorio.    🔑 CONDEMNED. Not 'convicción' (a belief)"
+},
+{
+"es": "la libertad a prueba",
+"en": "probation",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Le dieron dos años de libertad a prueba.    🔑 free, but on a TEST. Not 'probación'"
+},
+{
+"es": "por su propia voluntad",
+"en": "of your own free will",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "¿Se declara culpable por su propia voluntad?    🔑 voluntad = WILL"
+},
+{
+"es": "cumplir la condena",
+"en": "to serve a sentence",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Cumplió su condena en la cárcel del condado.    🔑 you COMPLY with it. Not 'servir'"
+},
+{
+"es": "el tiempo ya cumplido",
+"en": "time served",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Lo condenaron al tiempo ya cumplido.    🔑 time already COMPLETED"
+},
+{
+"es": "la libertad condicional",
+"en": "parole",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Salió de prisión con libertad condicional.    🔑 free after prison, with CONDITIONS"
+},
+{
+"es": "las penas consecutivas",
+"en": "consecutive sentences",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Son penas consecutivas: una tras otra.    🔑 one after the other"
+},
+{
+"es": "las penas simultáneas",
+"en": "concurrent sentences",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "El juez impuso penas simultáneas.    🔑 at the SAME time"
+},
+{
+"es": "el servicio comunitario",
+"en": "community service",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Tiene que hacer cien horas de servicio comunitario.    🔑 same idea"
+},
+{
+"es": "la multa",
+"en": "fine",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "La multa es de doscientos cincuenta dólares.    🔑 money you owe the court"
+},
+{
+"es": "la pena suspendida",
+"en": "suspended sentence",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Le dieron una pena suspendida de seis meses.    🔑 SUSPENDED: you do not go in yet"
+},
+{
+"es": "la reparación del daño",
+"en": "restitution",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "Debe pagar mil dólares de reparación del daño.    🔑 you REPAIR the harm. Also restitución"
+},
+{
+"es": "los antecedentes penales",
+"en": "criminal record",
+"top": "Legal",
+"tema": "Declararse y la condena",
+"ej": "No tiene antecedentes penales.    🔑 what came BEFORE. Not 'récord criminal'"
+},
+{
+"es": "el contrainterrogatorio",
+"en": "cross-examination",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "En el contrainterrogatorio cambió su versión.    🔑 CONTRA = the other side asks"
+},
+{
+"es": "el interrogatorio directo",
+"en": "direct examination",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "El interrogatorio directo duró una hora.    🔑 your own lawyer asks first"
+},
+{
+"es": "el perito",
+"en": "expert witness",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "El perito explicó las huellas.    🔑 an exPERT = PERito"
+},
+{
+"es": "el testigo ocular",
+"en": "eyewitness",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Hay un testigo ocular del choque.    🔑 OCULAR = with the eyes"
+},
+{
+"es": "la carga de la prueba",
+"en": "burden of proof",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "La fiscalía tiene la carga de la prueba.    🔑 carga = CARGO, a weight you carry"
+},
+{
+"es": "admitir como prueba",
+"en": "to admit into evidence",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "La foto se admitió como prueba.    🔑 same idea"
+},
+{
+"es": "el objeto de prueba",
+"en": "exhibit",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Le muestro el objeto de prueba número cuatro.    🔑 an OBJECT shown. On paper: documento de prueba"
+},
+{
+"es": "el testimonio de oídas",
+"en": "hearsay",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Eso es testimonio de oídas.    🔑 you only HEARD it (oír)"
+},
+{
+"es": "la prueba circunstancial",
+"en": "circumstantial evidence",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Solo hay prueba circunstancial.    🔑 same word. Also prueba indirecta"
+},
+{
+"es": "suprimir una prueba",
+"en": "to suppress evidence",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "La defensa pidió suprimir una prueba.    🔑 also excluir"
+},
+{
+"es": "la cadena de custodia",
+"en": "chain of custody",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "No se respetó la cadena de custodia.    🔑 same words"
+},
+{
+"es": "la coartada",
+"en": "alibi",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Su coartada es que estaba en el trabajo.    🔑 proof you were somewhere else"
+},
+{
+"es": "la huella digital",
+"en": "fingerprint",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Encontraron una huella digital en la puerta.    🔑 digital = of the finger (dígito)"
+},
+{
+"es": "la muestra de ADN",
+"en": "DNA sample",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Le tomaron una muestra de ADN.    🔑 ácido comes first in Spanish: A-D-N"
+},
+{
+"es": "la rueda de identificación",
+"en": "police lineup",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Lo reconoció en una rueda de identificación.    🔑 a WHEEL of people to look at"
+},
+{
+"es": "declarar bajo juramento",
+"en": "to testify under oath",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Va a declarar bajo juramento.    🔑 juramento = what a JURor swears"
+},
+{
+"es": "la credibilidad del testigo",
+"en": "the witness's credibility",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "El jurado decide la credibilidad del testigo.    🔑 same word"
+},
+{
+"es": "la declaración previa",
+"en": "prior statement",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "Su declaración previa dice otra cosa.    🔑 previa = PREVIOUS"
+},
+{
+"es": "la transcripción",
+"en": "transcript",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "La transcripción tiene noventa páginas.    🔑 same word"
+},
+{
+"es": "pasar al estrado",
+"en": "to take the stand",
+"top": "Legal",
+"tema": "Pruebas y testigos",
+"ej": "La testigo puede pasar al estrado.    🔑 you PASS to it. Not 'tomar'"
+},
+{
+"es": "ha lugar",
+"en": "sustained",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Ha lugar. No conteste la pregunta.    🔑 there IS a place for it: yes"
+},
+{
+"es": "objeción, su señoría",
+"en": "objection, Your Honor",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Objeción, su señoría. Es testimonio de oídas.    🔑 same word"
+},
+{
+"es": "se abre la sesión",
+"en": "court is now in session",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "De pie, por favor. Se abre la sesión.    🔑 the session OPENS"
+},
+{
+"es": "se levanta la sesión",
+"en": "court is adjourned",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Se levanta la sesión hasta mañana.    🔑 the session gets up and leaves"
+},
+{
+"es": "su señoría",
+"en": "Your Honor",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Sí, su señoría.    🔑 SEÑORía = your lordship"
+},
+{
+"es": "la pregunta sugestiva",
+"en": "leading question",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Objeción: es una pregunta sugestiva.    🔑 it SUGGESTS the answer"
+},
+{
+"es": "no ha lugar",
+"en": "overruled",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "No ha lugar. Puede contestar.    🔑 there is NO place for it: no"
+},
+{
+"es": "no pertinente",
+"en": "irrelevant",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Eso no es pertinente al caso.    🔑 does not PERTAIN. Also irrelevante"
+},
+{
+"es": "presupone hechos no probados",
+"en": "assumes facts not in evidence",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Objeción: la pregunta presupone hechos no probados.    🔑 it PRESUPPOSES"
+},
+{
+"es": "ya se preguntó y se contestó",
+"en": "asked and answered",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Objeción: ya se preguntó y se contestó.    🔑 same idea, passive with SE"
+},
+{
+"es": "acercarse al estrado",
+"en": "to approach the bench",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "¿Podemos acercarnos al estrado?    🔑 get CLOSER. Not 'el banco'"
+},
+{
+"es": "el receso",
+"en": "recess",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Tomamos un receso de quince minutos.    🔑 same word"
+},
+{
+"es": "la consulta en el estrado",
+"en": "sidebar",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Los abogados pidieron una consulta en el estrado.    🔑 a private talk at the judge's bench"
+},
+{
+"es": "levante la mano derecha",
+"en": "raise your right hand",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Póngase de pie y levante la mano derecha.    🔑 de pie = on your feet"
+},
+{
+"es": "que se elimine del acta",
+"en": "strike that from the record",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Pido que se elimine del acta la respuesta.    🔑 ELIMINATE it. Not 'golpear'"
+},
+{
+"es": "concluir la presentación de pruebas",
+"en": "to rest one's case",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "La fiscalía concluyó su presentación de pruebas.    🔑 CONCLUDE. Not 'descansar'"
+},
+{
+"es": "el desacato",
+"en": "contempt of court",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Lo multaron por desacato.    🔑 acatar = to obey; DESacato = you did not"
+},
+{
+"es": "no tengo más preguntas",
+"en": "nothing further",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "No tengo más preguntas, su señoría.    🔑 full sentence in Spanish"
+},
+{
+"es": "puede retirarse",
+"en": "you may step down, you are excused",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "Gracias. Puede retirarse.    🔑 you may reTIRE from the stand"
+},
+{
+"es": "¿jura decir la verdad?",
+"en": "do you swear to tell the truth?",
+"top": "Legal",
+"tema": "Lo que dice la corte",
+"ej": "¿Jura decir la verdad, toda la verdad y nada más que la verdad?    🔑 jurar = to swear, like a JURy"
+},
+{
+"es": "cachear",
+"en": "to pat down, to frisk",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "El agente lo cacheó en la banqueta.    🔑 to CATCH what is hidden"
+},
+{
+"es": "la orden de arresto",
+"en": "arrest warrant",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Tenían una orden de arresto a su nombre.    🔑 Mexico: orden de aprehensión"
+},
+{
+"es": "la orden de cateo",
+"en": "search warrant",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Llegaron a la casa con una orden de cateo.    🔑 catear = to search a place"
+},
+{
+"es": "las esposas",
+"en": "handcuffs",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Le pusieron las esposas.    🔑 also 'wives': both hold on tight"
+},
+{
+"es": "registrar el vehículo",
+"en": "to search the vehicle",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "¿Dio permiso para registrar el vehículo?    🔑 not 'register': it means look through it"
+},
+{
+"es": "decomisar",
+"en": "to seize, to confiscate",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Decomisaron dos armas y dinero.    🔑 also incautar"
+},
+{
+"es": "detener a alguien",
+"en": "to detain, to stop someone",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Lo detuvieron a dos cuadras de ahí.    🔑 same word"
+},
+{
+"es": "el agente encubierto",
+"en": "undercover officer",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Le vendió a un agente encubierto.    🔑 UNDER a COVER = encubierto"
+},
+{
+"es": "fichar",
+"en": "to book (at the jail)",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Lo ficharon a las tres de la mañana.    🔑 ficha = the card with your data"
+},
+{
+"es": "guardar silencio",
+"en": "to remain silent",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Tiene derecho a guardar silencio.    🔑 you GUARD your silence"
+},
+{
+"es": "el informante",
+"en": "informant",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Un informante dio la dirección.    🔑 slang: soplón (snitch)"
+},
+{
+"es": "la metanfetamina",
+"en": "methamphetamine",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Hallaron cuatro gramos de metanfetamina.    🔑 slang: cristal"
+},
+{
+"es": "la parafernalia de drogas",
+"en": "drug paraphernalia",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "La pipa cuenta como parafernalia de drogas.    🔑 also utensilios para drogas"
+},
+{
+"es": "la sustancia controlada",
+"en": "controlled substance",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Lo acusan de posesión de una sustancia controlada.    🔑 same words"
+},
+{
+"es": "posesión con intención de distribuir",
+"en": "possession with intent to distribute",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "El cargo es posesión con intención de distribuir.    🔑 same words, same order"
+},
+{
+"es": "el arma de fuego",
+"en": "firearm",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "No puede tener un arma de fuego.    🔑 FIRE arm. EL arma, LAS armas"
+},
+{
+"es": "el cargador",
+"en": "magazine (of a gun)",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "El cargador tenía siete balas.    🔑 it LOADS the gun. Not 'revista'"
+},
+{
+"es": "el casquillo",
+"en": "shell casing",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Encontraron tres casquillos en la calle.    🔑 casco = shell, helmet; a small one"
+},
+{
+"es": "la navaja",
+"en": "pocketknife, switchblade",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Traía una navaja en la bolsa.    🔑 a small blade that folds"
+},
+{
+"es": "la pistola cargada",
+"en": "loaded handgun",
+"top": "Legal",
+"tema": "Policía, drogas y armas",
+"ej": "Había una pistola cargada en el asiento.    🔑 carga = CARGO: it has bullets inside"
+},
+{
+"es": "el moretón",
+"en": "bruise",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Tenía un moretón en el brazo.    🔑 morado = purple"
+},
+{
+"es": "el rasguño",
+"en": "scratch",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Solo fue un rasguño.    🔑 rascar = to scratch"
+},
+{
+"es": "la cortada",
+"en": "cut",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "La cortada necesitó cinco puntos.    🔑 cortar = to CUT"
+},
+{
+"es": "la fractura de costilla",
+"en": "broken rib, rib fracture",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "La radiografía muestra una fractura de costilla.    🔑 same word"
+},
+{
+"es": "la hinchazón",
+"en": "swelling",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "La hinchazón del ojo duró una semana.    🔑 hinchado = swollen"
+},
+{
+"es": "estrangular",
+"en": "to strangle",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Dijo que él intentó estrangularla.    🔑 same word"
+},
+{
+"es": "la conmoción cerebral",
+"en": "concussion",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "El golpe le causó una conmoción cerebral.    🔑 the brain got a COMMOTION"
+},
+{
+"es": "la herida de arma blanca",
+"en": "stab wound",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Tiene dos heridas de arma blanca.    🔑 arma blanca = a blade"
+},
+{
+"es": "la herida de bala",
+"en": "gunshot wound",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Llegó al hospital con una herida de bala.    🔑 bala = bullet, a BALL"
+},
+{
+"es": "perder el conocimiento",
+"en": "to lose consciousness",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Perdió el conocimiento unos minutos.    🔑 you stop KNOWING"
+},
+{
+"es": "apuñalar",
+"en": "to stab",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Lo apuñalaron en el estómago.    🔑 puñal = dagger"
+},
+{
+"es": "dar un puñetazo",
+"en": "to punch",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Le dio un puñetazo en la cara.    🔑 puño = fist"
+},
+{
+"es": "la cachetada",
+"en": "slap",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Le dio una cachetada a su primo.    🔑 cachete = cheek"
+},
+{
+"es": "la mandíbula",
+"en": "jaw",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Le rompieron la mandíbula.    🔑 MANDIBLE"
+},
+{
+"es": "la patada",
+"en": "kick",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Tiró la puerta de una patada.    🔑 pata = an animal's leg"
+},
+{
+"es": "el tobillo",
+"en": "ankle",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Se torció el tobillo al correr.    🔑 you twist it: torcerse el tobillo"
+},
+{
+"es": "la agresión sexual",
+"en": "sexual assault",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "El examen fue después de la agresión sexual.    🔑 goes with agresión = assault"
+},
+{
+"es": "la autopsia",
+"en": "autopsy",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "La autopsia indica la hora de la muerte.    🔑 same word"
+},
+{
+"es": "la columna",
+"en": "spine",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Se lastimó la columna en el choque.    🔑 the COLUMN that holds you up. Back = espalda"
+},
+{
+"es": "la muñeca",
+"en": "wrist",
+"top": "Legal",
+"tema": "Cuerpo y heridas",
+"ej": "Se lastimó la muñeca izquierda.    🔑 same word as 'doll'"
+},
+{
+"es": "el régimen de visitas",
+"en": "visitation schedule",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "El régimen de visitas es cada dos fines de semana.    🔑 the set plan for visits"
+},
+{
+"es": "la custodia compartida",
+"en": "joint custody",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Los padres tienen la custodia compartida.    🔑 SHARED custody"
+},
+{
+"es": "la custodia física",
+"en": "physical custody",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "La mamá tiene la custodia física.    🔑 where the child lives"
+},
+{
+"es": "la manutención de los hijos",
+"en": "child support",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Debe seis meses de manutención de los hijos.    🔑 MAINTENANCE money"
+},
+{
+"es": "la pensión conyugal",
+"en": "alimony, spousal support",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Pidió una pensión conyugal.    🔑 cónyuge = spouse"
+},
+{
+"es": "el descuido de menores",
+"en": "child neglect",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "El caso es por descuido de menores.    🔑 des + CUIDAR: no care"
+},
+{
+"es": "el maltrato de menores",
+"en": "child abuse",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "La maestra reportó maltrato de menores.    🔑 MAL trato = bad treatment"
+},
+{
+"es": "la orden de no contacto",
+"en": "no-contact order",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Violó la orden de no contacto con un mensaje.    🔑 same words"
+},
+{
+"es": "la orden de protección",
+"en": "protective order",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "La jueza firmó la orden de protección.    🔑 same words"
+},
+{
+"es": "la violencia doméstica",
+"en": "domestic violence",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Es un caso de violencia doméstica.    🔑 Mexico: violencia familiar"
+},
+{
+"es": "el tutor ad litem",
+"en": "guardian ad litem",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "El tutor ad litem habla por el niño.    🔑 a guardian only for this case"
+},
+{
+"es": "la adopción",
+"en": "adoption",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "La adopción se aprobó en mayo.    🔑 same word"
+},
+{
+"es": "la crianza temporal",
+"en": "foster care",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Los niños están en crianza temporal.    🔑 criar = to raise, for a time"
+},
+{
+"es": "la patria potestad",
+"en": "parental rights",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Perdió la patria potestad de sus hijos.    🔑 legal power of a parent"
+},
+{
+"es": "la tutela",
+"en": "guardianship",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "La abuela pidió la tutela del niño.    🔑 like a TUTOR in charge"
+},
+{
+"es": "el bienestar del menor",
+"en": "the child's welfare",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Lo que importa es el bienestar del menor.    🔑 BIEN + ESTAR = being well"
+},
+{
+"es": "el padrastro",
+"en": "stepfather",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Vive con su mamá y su padrastro.    🔑 madrastra = stepmother"
+},
+{
+"es": "el tribunal de menores",
+"en": "juvenile court",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Su caso está en el tribunal de menores.    🔑 menores = minors"
+},
+{
+"es": "la paternidad",
+"en": "paternity",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Pidieron una prueba de paternidad.    🔑 same word"
+},
+{
+"es": "solicitar el divorcio",
+"en": "to file for divorce",
+"top": "Legal",
+"tema": "Familia y menores",
+"ej": "Ella solicitó el divorcio en marzo.    🔑 you soliCIT it. Not 'aplicar'"
+},
+{
+"es": "el nivel de alcohol en la sangre",
+"en": "blood alcohol level",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Su nivel de alcohol en la sangre era de punto once.    🔑 same words"
+},
+{
+"es": "la licencia suspendida",
+"en": "suspended license",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Manejaba con la licencia suspendida.    🔑 same words"
+},
+{
+"es": "la prueba de aliento",
+"en": "breath test",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Se negó a la prueba de aliento.    🔑 aliento = breath"
+},
+{
+"es": "la prueba de sobriedad",
+"en": "field sobriety test",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "No pasó la prueba de sobriedad.    🔑 SOBER = sobrio"
+},
+{
+"es": "manejar en estado de ebriedad",
+"en": "driving while drunk, DUI",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Lo pararon por manejar en estado de ebriedad.    🔑 ebrio = inebriated"
+},
+{
+"es": "darse a la fuga",
+"en": "to flee the scene",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "El conductor se dio a la fuga.    🔑 FUGitive"
+},
+{
+"es": "el choque",
+"en": "crash, collision",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "El choque fue en el cruce.    🔑 a SHOCK"
+},
+{
+"es": "el exceso de velocidad",
+"en": "speeding",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "La multa es por exceso de velocidad.    🔑 too much speed: EXCESS"
+},
+{
+"es": "el manejo imprudente",
+"en": "reckless driving",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Lo citaron por manejo imprudente.    🔑 not PRUDENT. Also manejo temerario"
+},
+{
+"es": "pasarse el semáforo en rojo",
+"en": "to run a red light",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Se pasó el semáforo en rojo.    🔑 you PASS it. Not 'correr'"
+},
+{
+"es": "ceder el paso",
+"en": "to yield",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "No cedió el paso al peatón.    🔑 to CEDE the way"
+},
+{
+"es": "el acotamiento",
+"en": "shoulder of the road",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Se detuvo en el acotamiento.    🔑 acotar = to mark off: past the line"
+},
+{
+"es": "el carril",
+"en": "lane",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Se cambió de carril sin avisar.    🔑 from carro: the car's track"
+},
+{
+"es": "el señalamiento de alto",
+"en": "stop sign",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "No respetó el señalamiento de alto.    🔑 ALTO = stop, in Mexico"
+},
+{
+"es": "la cuadra",
+"en": "(city) block",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Manejó tres cuadras más.    🔑 a city SQUARE"
+},
+{
+"es": "el cinturón de seguridad",
+"en": "seat belt",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "No traía el cinturón de seguridad.    🔑 a belt for SECURITY"
+},
+{
+"es": "el parabrisas",
+"en": "windshield",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Tenía el parabrisas roto.    🔑 it stops (para) the breeze (brisa)"
+},
+{
+"es": "la cajuela",
+"en": "trunk of the car",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "La bolsa estaba en la cajuela.    🔑 caja = box: the car's box"
+},
+{
+"es": "la entrada de la casa",
+"en": "driveway",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "Estacionó en la entrada de la casa.    🔑 where you ENTER with the car"
+},
+{
+"es": "la grúa",
+"en": "tow truck",
+"top": "Legal",
+"tema": "Tránsito y alcohol",
+"ej": "La grúa se llevó el carro.    🔑 think CRANE = grúa"
+},
+{
+"es": "el jurado suplente",
+"en": "alternate juror",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Un jurado suplente tomó su lugar.    🔑 SUPPLies the empty seat"
+},
+{
+"es": "la preponderancia de la prueba",
+"en": "preponderance of the evidence",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "En lo civil basta la preponderancia de la prueba.    🔑 more POUNDS on one side"
+},
+{
+"es": "la presunción de inocencia",
+"en": "presumption of innocence",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "La presunción de inocencia es un derecho.    🔑 same words"
+},
+{
+"es": "la selección del jurado",
+"en": "jury selection",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "La selección del jurado tomó dos días.    🔑 English also says 'voir dire'"
+},
+{
+"es": "más allá de toda duda razonable",
+"en": "beyond a reasonable doubt",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Debe probarse más allá de toda duda razonable.    🔑 learn it as one piece"
+},
+{
+"es": "deliberar",
+"en": "to deliberate",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "El jurado se retiró a deliberar.    🔑 same word"
+},
+{
+"es": "el alegato final",
+"en": "closing argument",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "En su alegato final habló de la duda.    🔑 what you ALLEGE last"
+},
+{
+"es": "el discurso de apertura",
+"en": "opening statement",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "El discurso de apertura duró diez minutos.    🔑 apertura = opening, APERTURE"
+},
+{
+"es": "el presidente del jurado",
+"en": "jury foreperson",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "El presidente del jurado leyó el veredicto.    🔑 the jury's president"
+},
+{
+"es": "el veredicto unánime",
+"en": "unanimous verdict",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Se necesita un veredicto unánime.    🔑 same words"
+},
+{
+"es": "el juicio nulo",
+"en": "mistrial",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "La jueza declaró un juicio nulo.    🔑 NULL: it does not count"
+},
+{
+"es": "el jurado en desacuerdo",
+"en": "hung jury",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "El jurado en desacuerdo no llegó a un veredicto.    🔑 no ACCORD. Not 'colgado'"
+},
+{
+"es": "hacer caso omiso de",
+"en": "to disregard",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Deben hacer caso omiso de ese comentario.    🔑 you OMIT it"
+},
+{
+"es": "hacer inferencias",
+"en": "to draw inferences",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Pueden hacer inferencias razonables a partir de los hechos.    🔑 you MAKE them. Not 'dibujar'"
+},
+{
+"es": "la duda razonable",
+"en": "reasonable doubt",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Si tienen una duda razonable, deben absolver.    🔑 same words"
+},
+{
+"es": "a sabiendas",
+"en": "knowingly",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Lo hizo a sabiendas.    🔑 saber = to know"
+},
+{
+"es": "absolver",
+"en": "to acquit",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "El jurado lo absolvió de todos los cargos.    🔑 ABSOLVE"
+},
+{
+"es": "el elemento del delito",
+"en": "element of the crime",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "La fiscalía debe probar cada elemento del delito.    🔑 same words"
+},
+{
+"es": "imparcial",
+"en": "impartial, fair",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "¿Puede ser imparcial en este caso?    🔑 same word"
+},
+{
+"es": "los hechos",
+"en": "the facts",
+"top": "Legal",
+"tema": "Instrucciones al jurado",
+"ej": "Ustedes deciden los hechos.    🔑 what was DONE (hacer, hecho)"
+},
+{
+"es": "el casero",
+"en": "landlord",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "El casero no arregló la calefacción.    🔑 casa = house. Formal: arrendador"
+},
+{
+"es": "el contrato de renta",
+"en": "lease",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Firmó el contrato de renta por un año.    🔑 RENT contract"
+},
+{
+"es": "el depósito de garantía",
+"en": "security deposit",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "No le devolvieron el depósito de garantía.    🔑 your GUARANTEE money"
+},
+{
+"es": "el desalojo",
+"en": "eviction",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Recibió un aviso de desalojo.    🔑 des + ALOJAR: they un-house you"
+},
+{
+"es": "el inquilino",
+"en": "tenant",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "El inquilino debe dos meses de renta.    🔑 formal: arrendatario"
+},
+{
+"es": "demandar",
+"en": "to sue",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Va a demandar a la compañía.    🔑 false friend: to demand = exigir"
+},
+{
+"es": "el acuerdo extrajudicial",
+"en": "out-of-court settlement",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Llegaron a un acuerdo extrajudicial.    🔑 EXTRA = outside the court"
+},
+{
+"es": "la demanda",
+"en": "lawsuit",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Presentó una demanda en enero.    🔑 goes with demandar"
+},
+{
+"es": "los daños y perjuicios",
+"en": "damages (money)",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Pide daños y perjuicios por cinco mil dólares.    🔑 learn the pair together"
+},
+{
+"es": "los reclamos menores",
+"en": "small claims",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Es un caso de reclamos menores.    🔑 MINOR claims"
+},
+{
+"es": "el acreedor",
+"en": "creditor",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "El acreedor pidió el pago completo.    🔑 you owe him CREDit"
+},
+{
+"es": "el embargo de sueldo",
+"en": "wage garnishment",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Tiene un embargo de sueldo por la deuda.    🔑 sueldo = pay"
+},
+{
+"es": "la deuda",
+"en": "debt",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "La deuda es de ocho mil dólares.    🔑 DEBT, deber = to owe"
+},
+{
+"es": "la negligencia médica",
+"en": "medical malpractice",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "La demanda es por negligencia médica.    🔑 same idea"
+},
+{
+"es": "los ingresos",
+"en": "income",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Anote aquí sus ingresos del mes.    🔑 money that comes IN"
+},
+{
+"es": "el patrón",
+"en": "employer, boss",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "El patrón no le pagó las horas extras.    🔑 formal: empleador"
+},
+{
+"es": "el plazo de prescripción",
+"en": "statute of limitations",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "El plazo de prescripción es de dos años.    🔑 time limit to file. Also ley de prescripción"
+},
+{
+"es": "el recibo",
+"en": "receipt",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Guardó el recibo de la reparación.    🔑 you RECEIVE it"
+},
+{
+"es": "la compensación laboral",
+"en": "workers' compensation",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Pidió compensación laboral por la caída.    🔑 laboral = of work"
+},
+{
+"es": "las horas extras",
+"en": "overtime",
+"top": "Legal",
+"tema": "Casa, trabajo y dinero",
+"ej": "Le deben veinte horas extras.    🔑 EXTRA hours"
+},
+{
+"es": "de repente",
+"en": "all of a sudden",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "De repente sacó una navaja.    🔑 out of nowhere"
+},
+{
+"es": "estaba bien borracho",
+"en": "he was really drunk",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Estaba bien borracho y no podía caminar.    🔑 bien = very. Keep how he talks"
+},
+{
+"es": "me agarraron con las manos en la masa",
+"en": "they caught me red-handed",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Me agarraron con las manos en la masa.    🔑 with your hands in the dough"
+},
+{
+"es": "me hice de la vista gorda",
+"en": "I looked the other way",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Vi todo, pero me hice de la vista gorda.    🔑 a FAT eye that does not see"
+},
+{
+"es": "se salió con la suya",
+"en": "he got away with it",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Siempre se sale con la suya.    🔑 he left with HIS way"
+},
+{
+"es": "andaba crudo",
+"en": "he was hungover",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Ese día andaba crudo.    🔑 crudo = raw, how you feel"
+},
+{
+"es": "el cristal",
+"en": "meth, crystal",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Dijo que vendían cristal.    🔑 formal: metanfetamina"
+},
+{
+"es": "el soplón",
+"en": "snitch, rat",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Le dijeron soplón.    🔑 soplar = to blow; in slang, to tip off"
+},
+{
+"es": "estar drogado",
+"en": "to be high",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Estaba drogado cuando llegó.    🔑 DRUGGED. Not 'alto'"
+},
+{
+"es": "la mota",
+"en": "weed, pot",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Olía a mota en el carro.    🔑 formal: marihuana. Keep the level"
+},
+{
+"es": "echarle la culpa a alguien",
+"en": "to blame someone",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Me echó la culpa a mí.    🔑 you THROW the fault on him"
+},
+{
+"es": "el fierro",
+"en": "gun, blade (slang)",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Traía un fierro en la cintura.    🔑 fierro = iron. Ask which one"
+},
+{
+"es": "la chota",
+"en": "the cops (slang)",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Ya viene la chota.    🔑 formal: la policía"
+},
+{
+"es": "la feria",
+"en": "money, change (slang)",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Me debía una feria.    🔑 Mexican slang for cash"
+},
+{
+"es": "lo agarraron",
+"en": "he got busted",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Lo agarraron en la esquina.    🔑 agarrar = to grab"
+},
+{
+"es": "me las va a pagar",
+"en": "he is going to pay for this",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Me gritó: me las vas a pagar.    🔑 a threat, not a bill"
+},
+{
+"es": "me sacó de quicio",
+"en": "he drove me crazy",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Me sacó de quicio con sus gritos.    🔑 quicio = door hinge: off the hinge"
+},
+{
+"es": "más o menos a esa hora",
+"en": "around that time",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Fue más o menos a esa hora.    🔑 keep the doubt: it is scored"
+},
+{
+"es": "por si las moscas",
+"en": "just in case",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Cerré con llave, por si las moscas.    🔑 for the flies"
+},
+{
+"es": "se me fue la mano",
+"en": "I went too far",
+"top": "Legal",
+"tema": "Modismos y jerga",
+"ej": "Se me fue la mano, no quería lastimarlo.    🔑 my hand got away from me"
+},
+{
+"es": "actualmente",
+"en": "currently, right now",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Actualmente vive en Provo.    🔑 actually = en realidad"
+},
+{
+"es": "con el tiempo",
+"en": "eventually",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Con el tiempo le pagó todo.    🔑 eventualmente = maybe, sometimes"
+},
+{
+"es": "en realidad",
+"en": "actually",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "En realidad, yo no estaba ahí.    🔑 not 'actualmente'"
+},
+{
+"es": "pretender",
+"en": "to intend, to try to",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "No pretendía hacerle daño.    🔑 to pretend = fingir"
+},
+{
+"es": "tarde o temprano",
+"en": "sooner or later",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Tarde o temprano se va a saber.    🔑 same idea, other order"
+},
+{
+"es": "apoyar",
+"en": "to support someone",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Su familia la apoya.    🔑 soportar = to put up with"
+},
+{
+"es": "asistir a",
+"en": "to attend",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Asistió a la audiencia con su mamá.    🔑 to assist = ayudar"
+},
+{
+"es": "darse cuenta de",
+"en": "to realize",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Me di cuenta de que faltaba dinero.    🔑 realizar = to carry out"
+},
+{
+"es": "fingir",
+"en": "to pretend",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Fingió que no me conocía.    🔑 to FEIGN"
+},
+{
+"es": "la discusión",
+"en": "argument, fight with words",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Tuvieron una discusión por dinero.    🔑 a calm discussion = una conversación"
+},
+{
+"es": "el asalto",
+"en": "robbery, holdup",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Fue un asalto a mano armada.    🔑 assault = agresión"
+},
+{
+"es": "la convicción",
+"en": "firm belief, deep certainty",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Lo dijo con convicción.    🔑 a court conviction = condena"
+},
+{
+"es": "la injuria",
+"en": "serious, offensive insult",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Le gritó injurias en la calle.    🔑 an injury = una lesión"
+},
+{
+"es": "suceder",
+"en": "to happen",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "¿Qué sucedió esa noche?    🔑 to succeed = tener éxito"
+},
+{
+"es": "éxito",
+"en": "success",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Terminó el programa con éxito.    🔑 exit = salida"
+},
+{
+"es": "constipado",
+"en": "having a stuffed-up nose",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Estoy constipado, tengo gripa.    🔑 constipated = estreñido"
+},
+{
+"es": "la carpeta",
+"en": "folder",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "El reporte está en la carpeta azul.    🔑 carpet = alfombra"
+},
+{
+"es": "la dirección",
+"en": "address",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "¿Cuál es su dirección?    🔑 one word, both meanings: address, direction"
+},
+{
+"es": "la lesión",
+"en": "injury",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Sufrió una lesión en la espalda.    🔑 not 'injuria'"
+},
+{
+"es": "largo",
+"en": "long",
+"top": "Legal",
+"tema": "Falsos amigos",
+"ej": "Fue un juicio largo.    🔑 large = grande"
+},
+{
+"es": "no me acuerdo",
+"en": "I don't remember",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "No me acuerdo de la hora.    🔑 not 'no sé' (I don't know)"
+},
+{
+"es": "no que yo sepa",
+"en": "not that I know of",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "¿Había otra persona? No que yo sepa.    🔑 sepa, from saber"
+},
+{
+"es": "presunto",
+"en": "alleged",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "El presunto agresor vive en Orem.    🔑 PRESUMED, not proven"
+},
+{
+"es": "que yo recuerde",
+"en": "as far as I remember",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "No había nadie, que yo recuerde.    🔑 keep the doubt"
+},
+{
+"es": "según",
+"en": "according to",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Según el agente, el carro era rojo.    🔑 you say who said it"
+},
+{
+"es": "apenas",
+"en": "barely, just",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Apenas lo conocía.    🔑 a small word that is scored"
+},
+{
+"es": "aproximadamente",
+"en": "approximately",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Eran aproximadamente las diez.    🔑 keep the 'about': do not make it exact"
+},
+{
+"es": "casi",
+"en": "almost",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Casi me atropella.    🔑 a small word that is scored"
+},
+{
+"es": "este",
+"en": "um, uh",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Este... creo que eran las ocho.    🔑 a filler: interpret it, do not clean it"
+},
+{
+"es": "o sea",
+"en": "I mean",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "O sea, no lo vi bien.    🔑 a filler: keep it"
+},
+{
+"es": "a más tardar",
+"en": "no later than",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Entréguelo a más tardar el viernes.    🔑 the LATEST"
+},
+{
+"es": "con respecto a",
+"en": "regarding",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Tengo una pregunta con respecto a la multa.    🔑 with RESPECT to"
+},
+{
+"es": "de conformidad con",
+"en": "pursuant to",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "De conformidad con la ley, tiene diez días.    🔑 you CONFORM to the law"
+},
+{
+"es": "por la presente",
+"en": "hereby",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Por la presente se le notifica.    🔑 by this PRESENT paper"
+},
+{
+"es": "por lo menos",
+"en": "at least",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Le pegó por lo menos tres veces.    🔑 the LEAST"
+},
+{
+"es": "antes mencionado",
+"en": "aforementioned",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "La persona antes mencionada no vino.    🔑 MENTIONED before"
+},
+{
+"es": "con pérdida del derecho a otro juicio",
+"en": "with prejudice",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "Se desestimó con pérdida del derecho a otro juicio.    🔑 they cannot file it again. Often heard: con perjuicio"
+},
+{
+"es": "el abajo firmante",
+"en": "the undersigned",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "El abajo firmante declara lo siguiente.    🔑 abajo = below, where you sign"
+},
+{
+"es": "sin perjuicio",
+"en": "without prejudice",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "El caso se desestimó sin perjuicio.    🔑 they can file it again"
+},
+{
+"es": "vigente",
+"en": "in effect, currently valid",
+"top": "Legal",
+"tema": "Formas de hablar",
+"ej": "La orden sigue vigente hasta junio.    🔑 still in full VIGOR"
 },
 {
 "es": "¿Dónde eres de?",
