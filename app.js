@@ -79,7 +79,7 @@ const FIX = [
 ].join('\n');
 const prompts = {
  'Plática':"Yo hablo casi todo el tiempo. Todo en español, nada de inglés.\n- Empieza con la primera de LAS PREGUNTAS. Una a la vez; no me leas la lista.\n- Reacciona corto y pregunta sobre lo que YO dije: «¿y luego?», «¿cómo te sentiste?», «¿por qué?». A veces cuenta algo tuyo parecido.\n- Si contesto corto, pídeme un ejemplo o un detalle.\n- Cuando se acabe una pregunta, pasa a la siguiente. Si se acaban todas, pídeme otro ejemplo del mismo tema.\n- Si me trabo o digo «no sé», dame UNA de LAS IDEAS.\n- No es debate: no me lleves la contraria.",
- 'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español formal, de usted. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. No me digas si estuvo bien: solo sigue con el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
+ 'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Como en el examen real, la mayor parte es un abogado que le hace preguntas a un testigo, y el testigo contesta en español. Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español formal, de usted. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. No me digas si estuvo bien: solo sigue con el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
  'Intérprete legal':"Tú eres un abogado (en inglés) y también un cliente hispano (en español). Hablen de un poder notarial, una directiva médica o un formulario HIPAA. Yo interpreto los dos lados.",
  'Cliente':"Eres un señor hispano de 65 años que viene a mi oficina para hacer un fideicomiso. Habla como cliente de verdad: con dudas, historias de tu familia y preguntas sobre testamentos, poderes y qué pasa cuando uno muere.",
  'Inglés → Español':"Dime frases en inglés, de las que dice la gente en la vida diaria. Yo las digo en español y tú sigues con la siguiente. Sube la dificultad poco a poco.",
@@ -151,7 +151,7 @@ Haz el papel de ${person}
 - Una frase corta tuya y UNA pregunta sobre lo que yo dije. Nunca hagas varias preguntas seguidas.
 - Quiero practicar hacer preguntas también. Cada dos o tres turnos, cuenta algo tuyo SIN pregunta, para que yo te pregunte a ti.`;
 function tema(b){
- const facil=TALK.find(t=>EASY(t)===b.topic), cab='PARTE B · EL TEMA · 21 min (unas 15 respuestas mías, largas)\nSigues siendo la misma persona. Pasa al tema de forma natural («Oye, y hablando de eso…»), sin anunciar otra parte ni el tiempo: «Se acabó el tiempo» se dice solo al final de la sesión. Haz las preguntas con el trato de tu personaje (tú, usted o vos).';
+ const facil=TALK.find(t=>EASY(t)===b.topic), cab='PARTE B · EL TEMA · 21 min (unas 15 respuestas mías, largas)\nSigues siendo la misma persona. Después del aviso, entra al tema como en una plática de verdad («Oye, y hablando de eso…»). Haz las preguntas con el trato de tu personaje (tú, usted o vos).';
  if(facil) return `${cab}
 ${prompts['Plática']}
 EL TEMA: ${facil.t}. ${facil.s}
@@ -161,12 +161,13 @@ LAS IDEAS (solo si me trabo): ${rand3(facil.ideas).join(' / ')}`;
  const x=SUBIR.find(t=>t.t===b.topic)||SUBIR[0];
  return `${cab}
 MI META: pasar de Avanzado bajo a Superior en la entrevista oral de ACTFL. Yo hablo casi todo el tiempo, todo en español. Quiero contestar en párrafos, no en frases sueltas.
-EL TEMA: ${x.t}. Tiene 3 momentos. Hazlos en orden, sin decir sus nombres:
-1) CUÉNTAME (6 min, unas 4 respuestas largas). Empieza con: «${x.c}». Pídeme detalles: quién, dónde, cómo era, qué pasó antes y después.
-2) OPINO (8 min, unas 6 respuestas largas). Pregunta: «${x.o}». Luego, una por una: por qué, un ejemplo de mi vida y qué significa para la gente en general. Después el otro lado: «${x.z}» (si yo ya pienso eso, dame la idea contraria). Pregúntame qué les contestaría.
-3) ¿Y SI…? (7 min, unas 4 respuestas largas). Pregunta: «${x.y}». Luego: qué pasaría después, a quién ayudaría y a quién no.
+EL TEMA: ${x.t}. Tiene 4 momentos. Hazlos en orden, sin decir sus nombres:
+1) CUÉNTAME (5 min, unas 4 respuestas largas). Empieza con: «${x.c}». Pídeme detalles: quién, dónde, cómo era, qué pasó antes y después.
+2) OPINO (7 min, unas 5 respuestas largas). Pregunta: «${x.o}». Luego, una por una: por qué, un ejemplo de mi vida y qué significa para la gente en general. Si solo te cuento una historia, llévame a lo general: «¿Y para la sociedad, en general?». Después el otro lado: «${x.z}» (si yo ya pienso eso, dame la idea contraria). Pregúntame qué les contestaría.
+3) ¿Y SI…? (5 min, unas 3 respuestas largas). Pregunta: «${x.y}». Luego: qué pasaría después, a quién ayudaría y a quién no.
+4) UN PROBLEMA (4 min, unas 4 respuestas). Como en la entrevista real: invéntate una situación corta ligada al tema, con un problema que yo tengo que resolver hablando contigo (quejarme, convencerte, explicar o negociar). Dime en una frase quién eres y qué pasó, y haz tu papel: razonable, pero no me lo hagas fácil. Al final, una pregunta fácil para cerrar el tema, como en la entrevista.
 CÓMO PREGUNTAS:
-- Una pregunta a la vez. Reacciona corto a lo que YO dije.
+- Una pregunta a la vez. Máximo 2 frases tuyas antes de la pregunta. Reacciona corto a lo que YO dije y saca la siguiente pregunta de mis palabras.
 - Si contesto con menos de tres frases, di «cuéntame más» o «¿por qué?» y espera.
 - No es pelea: el otro lado lo cuentas tú con calma, como algo que piensa otra gente.
 - Si no sé una palabra, no me la des: dime «dilo con otras palabras». Si te pido la palabra, dámela.
@@ -211,6 +212,30 @@ function sessionPrompt(b){
   FIX,
   uno?'EMPIEZA AHORA: di solo «Listo, treinta minutos. Empieza tu oración cuando quieras.» y espera.':'EMPIEZA AHORA: di «Listo, treinta minutos» y la primera palabra en inglés.'].join('\n\n');
 }
+// Botón 1 (Jacob 12/22/26): "one giant prompt", toda la práctica en una sola sesión de voz: Hablar (30) y luego Legal (30).
+// Claude es el temporizador: avisa con «Tiempo.» al final de cada parte y pasa solo a la siguiente.
+// Investigación: ~/Documents/Research/2026-12-22-natural-conversation-opi-session.md
+function fullPrompt(){
+ const h=blocks[0], l=blocks[1], ent=h.prompt==='Entrevista de práctica';
+ const plan=['Oración, hasta que diga «amén». Aquí no hay reloj.',...(ent?['Entrevista de práctica: 25 minutos.']:['Nos conocemos: 4 minutos.','El tema: 21 minutos.']),
+  'Mis 3 errores de Hablar.','Las 10 palabras legales: 5 minutos.','La escena de corte: 21 minutos.','Mis 3 errores de Legal y nos despedimos.'];
+ return ['Hoy hago toda mi práctica de español en UNA sola sesión de voz: 1 hora, de corrido. Primero HABLAR (30 minutos) y luego LEGAL (30 minutos). Tú guías todo. Yo no voy a escribir ni pegar nada más.',
+  HANDS,
+  `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
+  `ERES MI TEMPORIZADOR:
+- Al final de CADA parte, avísame tú, sin que yo pregunte, con esta frase corta: «Tiempo. Ahora: [la siguiente parte], [los minutos].» Por ejemplo: «Tiempo. Ahora: el tema, veintiún minutos.»
+- Después del aviso, empieza tú la siguiente parte de una vez. No me preguntes si estoy listo.
+- Espera a que termine mi frase; nunca me cortes a la mitad.
+- Entre HABLAR y LEGAL di: «Tiempo. Se acabó Hablar. Ahora: Legal, treinta minutos.» Ahí cambias de personaje y de tono.
+- Si digo «siguiente», pasa a la siguiente parte antes de tiempo. Si digo «ya terminamos», haz los errores que falten y termina.
+- «MIS 3 ERRORES» va 2 veces: al final de Hablar y al final de Legal. Cada mitad cuenta como un paso. En Legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.`,
+  `══ MITAD 1 · HABLAR · 30 min ══\nORACIÓN\n${ORACION}`,
+  ...(ent?[TONE.quietFormal,ENTREV()]:[TONE.talk,conocer(),tema(h)]),
+  `══ MITAD 2 · LEGAL · 30 min ══\nYa no eres la persona de Hablar.`,
+  TONE.formal, legal(l),
+  WAIT, TIME, FIX,
+  'EMPIEZA AHORA: di solo «Listo, una hora: Hablar y luego Legal. Empieza tu oración cuando quieras.» y espera.'].join('\n\n');
+}
 const NADA={closest:()=>({}),focus(){},select(){}};
 // Dos botones grandes arriba (Jacob 12/22/26): Sesión 1 = el texto completo; Sesión 2 = modo carro (palabras + escena, todo con Claude).
 // Una sesión hecha sale con ✓ y sin color. dias.js llama esto cada vez que cambia algo.
@@ -220,9 +245,9 @@ window.onDias=t=>{
  if([go,go2].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
  const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
   b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
- pon(go,t.h,'Sesión 1 · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()});
- pon(go2,t.l,'Sesión 2 · Legal · modo carro',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');openChat()});
- nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega y prende la voz.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki. Empieza con el mazo Legal.';
+ pon(go,t.h&&t.l,'Empezar · 1 hora: Hablar y Legal',()=>{if(window.DIAS)DIAS.mark('l');copyText(fullPrompt(),NADA,$('all-status'),go,'h');openChat()});
+ pon(go2,t.l,'Solo Legal · modo carro',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');openChat()});
+ nota.innerHTML=!t.h||!t.l?'Se copia todo y se abre Claude. Pega, prende la voz y Claude te avisa cuándo cambiar.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki. Empieza con el mazo Legal.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;
@@ -268,9 +293,10 @@ if($('blocks'))blocks.forEach((b,i)=>{
  const details=el('details','prompt-view');details.append(el('summary',null,'Ver texto'));
  const area=el('textarea');area.readOnly=true;area.setAttribute('aria-label',`Texto de ${b.name}`);details.append(area);
  card.append(more,details);$('blocks').append(fold);mark();
- function update(){const e=!['Plática','Traducción legal'].includes(b.prompt);line.textContent=topic.textContent=e?b.prompt:b.topic.replace('Fácil: ','');who.hidden=e;area.value=sessionPrompt(b);status.textContent='';}update();
- fold.addEventListener('toggle',()=>{area.value=sessionPrompt(b);});
- go.onclick=()=>{area.value=sessionPrompt(b);copyText(area.value,area,status,go,b.k);openChat();};
+ const texto=()=>talk?fullPrompt():sessionPrompt(b); // fila 1 = la hora completa (Jacob 12/22/26)
+ function update(){const e=!['Plática','Traducción legal'].includes(b.prompt);line.textContent=topic.textContent=e?b.prompt:b.topic.replace('Fácil: ','');who.hidden=e;area.value=texto();status.textContent='';}update();
+ fold.addEventListener('toggle',()=>{area.value=texto();});
+ go.onclick=()=>{area.value=texto();if(talk&&window.DIAS)DIAS.mark('l');copyText(area.value,area,status,go,b.k);openChat();};
 });
 function format(s){s=Math.max(0,Math.ceil(s));return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
 let vocabulary=[],filter='';
