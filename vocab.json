@@ -985,12 +985,6 @@
 "tema": "La corte y el juicio"
 },
 {
-"es": "el fallo",
-"en": "ruling, verdict",
-"top": "Legal",
-"tema": "La corte y el juicio"
-},
-{
 "es": "el jurado dicta el veredicto",
 "en": "the jury hands down a verdict",
 "top": "Legal",
@@ -1005,16 +999,10 @@
 },
 {
 "es": "la sentencia",
-"en": "sentence, judgment",
-"top": "Legal",
-"tema": "La corte y el juicio"
-},
-{
-"es": "para que conste en actas",
-"en": "for the record",
+"en": "ruling, sentence (from a judge)",
 "top": "Legal",
 "tema": "La corte y el juicio",
-"ej": "literally: so it's written in the official minutes; also used jokingly"
+"ej": "El juez dio la sentencia."
 },
 {
 "es": "el número de caso",

@@ -1,6 +1,6 @@
 'use strict';
 // Cambia esta versión cuando cambies el HTML, CSS, JS o los iconos.
-const CACHE = 'spanish-v116';
+const CACHE = 'spanish-v117';
 const ASSETS = ['./','index.html','gramatica.html','aprende.html','app.css','look.css','app.js','reglas.js','practica.html','examen.html','examen.js','examen-datos.js','temas.js','palabras.js','preguntas.js','lecciones.js','porque.js','reglas-page.js','hoy.js','dias.js','mover.js','nav.js','manifest.webmanifest','vocab.json','anki_days.json','icons/icon-180.png','icons/icon-192.png','icons/icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS.map(u=>new Request(u,{cache:'reload'})))).then(()=>self.skipWaiting()));});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('spanish-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim()));});
