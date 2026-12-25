@@ -108,11 +108,37 @@
 "ej": "¿Cuántos tacos llevas? Ah, la neta, perdí la cuenta."
 },
 {
+"es": "no mames",
+"en": "no way! / you're kidding! (vulgar, Mexican slang)",
+"top": "Natural",
+"tema": "Jerga mexicana",
+"ej": "¡No mames, güey!"
+},
+{
 "es": "wachín (Argentina)",
 "en": "street kid / kid (slang, a bit rude)",
 "top": "Natural",
 "tema": "Jerga mexicana",
 "ej": "\"Che, wachín.\""
+},
+{
+"es": "ya mero",
+"en": "about to / almost (Mexican slang)",
+"top": "Natural",
+"tema": "Jerga mexicana",
+"ej": "Ya mero llego."
+},
+{
+"es": "Ya mero me cago aquí enfrente de ti.",
+"en": "I'm about to crap myself right here in front of you. (vulgar)",
+"top": "Natural",
+"tema": "Jerga mexicana"
+},
+{
+"es": "Mejor le voy a preguntar eso.",
+"en": "I'd better ask him that. / I'll ask him that instead.",
+"top": "Natural",
+"tema": "Jerga mexicana"
 },
 {
 "es": "me duele el cuerpo",
