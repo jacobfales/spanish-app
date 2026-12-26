@@ -91,6 +91,7 @@ function juegoDeRoles(n){return [
  '- Si digo «El intérprete solicita una repetición», repite el segmento ENTERO, igual. Solo tengo 2 en toda la escena, como en el examen.',
  '- No me ayudes, no traduzcas y no termines mis frases.'].join('\n'),
  'AL TERMINAR: primero dime en una frase cuántos segmentos salieron completos. Luego haz «MIS 3 ERRORES». Aquí un error grave también es: algo que dejé fuera, un número o nombre mal, algo que agregué, traducir palabra por palabra, o cambiar el tono del testigo. Para esos, en «Lección» di cuál de esos fue.',
+ PAUSA,
  FIX,
  'EMPIEZA AHORA: di el caso en una frase y luego el primer segmento de la abogada.'].join('\n\n')}
 

@@ -14,6 +14,14 @@ const TONE = {
  formal: "TONO: En este tema NADA de jerga. Habla formal y profesional, como en una corte o un despacho de abogados: «usted», frases completas y vocabulario legal correcto."
 };
 const WAIT = "RITMO: Habla despacio y con frases cortas (2 o 3 como máximo). Yo hablo la mayor parte. Si me quedo callado, espera: no me interrumpas ni termines mis frases. Contesta solo cuando yo termine.";
+// «Pausa» y «resume» (Jacob 12/25/26): a veces tiene que parar a media práctica. Va en todos los textos.
+const PAUSA = [
+ "PAUSA — A VECES TENGO QUE PARAR.",
+ "- Si digo «pausa» (o «pause»), para la práctica al instante. Di solo «En pausa» y quédate callado.",
+ "- En pausa el reloj se detiene: ese rato no cuenta en el tiempo. No me hagas preguntas, no sigas el tema y no apuntes errores. Lo que oigas en pausa no es para ti (puede que hable con otra persona o en inglés).",
+ "- Si me oyes hablar en pausa, contesta solo «En pausa» y nada más.",
+ "- Si digo «resume» (o «seguimos», «continúa»), sigue justo donde íbamos, con el mismo tiempo que quedaba. OJO: aquí «resume» NO es «hacer un resumen»: es seguir. Di «Seguimos» y repite en pocas palabras lo último que me preguntaste."
+].join('\n');
 // Claude lleva el tiempo y avisa (Jacob 12/6/26). La app ya no tiene temporizador. Va en TODOS los textos.
 const TIME = [
  "TIEMPO — TÚ LLEVAS EL RELOJ. Yo no tengo temporizador y no puedo estar pendiente de la hora.",
@@ -232,6 +240,7 @@ function sessionPrompt(b){
   `CÓMO CAMBIAR DE UNA PARTE A OTRA (eres mi temporizador): cuando se acabe el tiempo de una parte, avísame con una frase corta, «Tiempo. Ahora: [la siguiente parte].», y cambia TÚ SOLO al siguiente tema o parte, sin esperar a que yo lo pida ni preguntarme si estoy listo. Espera a que termine mi frase. Si digo «siguiente», cambia antes de tiempo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
   ...cuerpo,
   WAIT,
+  PAUSA,
   TIME,
   FIX,
   uno?'EMPIEZA AHORA: di solo «Listo, treinta minutos. Empieza tu oración cuando quieras.» y espera.':'EMPIEZA AHORA: di «Listo, treinta minutos» y la primera palabra en inglés.'].join('\n\n');
