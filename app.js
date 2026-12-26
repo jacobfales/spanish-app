@@ -234,8 +234,12 @@ function sessionPrompt(b){
    :TALK.some(t=>EASY(t)===b.topic)?['Oración, hasta que diga «amén».','Nos conocemos: 4 minutos.','El tema: 21 minutos.','Mis 3 errores y nos despedimos.']
    :['Oración, hasta que diga «amén».','Nos conocemos: 4 minutos.','Tema 1: 10 minutos.','Tema 2: 10 minutos.','Un problema: 3 minutos.','Mis 3 errores y nos despedimos.'])
   :['Las 10 palabras de hoy: 5 minutos.','Escena 1, en la corte: 12 minutos.',`Escena 2, ${escena2().n.toLowerCase()}: 10 minutos.`,'Mis 3 errores y nos despedimos.'];
+ // Nombre del chat (Jacob 12/25/26): la primera línea le da nombre al chat en Claude, y Claude dice el tema al empezar.
+ const y=uno&&!ent?segundo(b):null, temaHoy=b.topic.replace('Fácil: ','').replace(/\.$/,''), corto=t=>t.split(':')[0], min=t=>t.charAt(0).toLowerCase()+t.slice(1);
+ const titulo=uno?'Conversación: '+(ent?'Entrevista de práctica':temaHoy+(y?' · '+y.t:'')):'Legal: '+corto(temaHoy)+' · '+escena2().n;
+ const nombre=uno?(ent?'una entrevista de práctica':y?`dos temas: ${min(temaHoy)}, y luego ${min(y.t)}`:min(temaHoy)):`${min(corto(temaHoy))}, y luego ${min(escena2().n)}`;
  const cuerpo=uno?[`ORACIÓN\n${ORACION}`,...(ent?[TONE.quietFormal,ENTREV()]:[TONE.talk,conocer(),tema(b)])]:[TONE.formal,legal(b)];
- return [`Hoy hago mi ${b.name.toLowerCase().replace(' · ',' de español, ')}: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
+ return [titulo,`Hoy hago mi ${b.name.toLowerCase().replace(' · ',' de español, ')}: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
   uno?MANOS:HANDS,
   `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
   `CÓMO CAMBIAR DE UNA PARTE A OTRA (eres mi temporizador): cuando se acabe el tiempo de una parte, avísame con una frase corta, «Tiempo. Ahora: [la siguiente parte].», y cambia TÚ SOLO al siguiente tema o parte, sin esperar a que yo lo pida ni preguntarme si estoy listo. Espera a que termine mi frase. Si digo «siguiente», cambia antes de tiempo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
@@ -244,7 +248,7 @@ function sessionPrompt(b){
   PAUSA,
   TIME,
   FIX,
-  uno?'EMPIEZA AHORA: di solo «Listo, treinta minutos. Empieza tu oración cuando quieras.» y espera.':'EMPIEZA AHORA: di «Listo, treinta minutos» y la primera palabra en inglés.'].join('\n\n');
+  uno?`EMPIEZA AHORA: di solo «Listo, treinta minutos. Hoy platicamos de ${nombre}. Empieza tu oración cuando quieras.» y espera.`:`EMPIEZA AHORA: di «Listo, treinta minutos. Hoy: ${nombre}.» y la primera palabra en inglés.`].join('\n\n');
 }
 const NADA={closest:()=>({}),focus(){},select(){}};
 // Tres botones grandes arriba (Jacob 12/22/26): mañana = Hablar (30), noche = Legal en la pantalla (30), carro = Legal por voz.
