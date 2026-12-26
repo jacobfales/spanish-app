@@ -71,6 +71,9 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - The robot works in `~/Code` because macOS blocks background jobs from reading `~/Documents`.
 - "✏️ Mis correcciones" must keep its 📝 Practicar button (shows "Dijiste…", he picks the right way).
 
+## Anki = only the Catch-up deck (Jacob 12/25/26)
+- He studies ONLY "00 Catch-up (do first)": 50 cards a day (all due cards first, then random new cards from every deck). Refilled daily by the Anki add-on `addons21/catchup50`. Never tell him to open another deck (the old "empieza con Legal" line is gone).
+
 ## Anki from the phone
 - Claude's Anki connector uses the permanent address `https://anki-jacob.tail227099.ts.net/<secret>/mcp`. That is Tailscale Funnel on port 443 from a 2nd node (launchd `com.jacobfales.anki-ts`) → `~/.claude/mcp/anki/http.js`.
 - It must stay on port 443. claude.ai can't reach other ports.
