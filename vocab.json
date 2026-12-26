@@ -271,6 +271,13 @@
 "ej": "¿Sabes dónde está la perilla plateada?"
 },
 {
+"es": "la vinícola / la bodega",
+"en": "winery",
+"top": "Natural",
+"tema": "Cosas de la casa",
+"ej": "Fuimos a una vinícola en Valle de Guadalupe."
+},
+{
 "es": "mancuerna",
 "en": "dumbbell (gym weight)",
 "top": "Natural",
@@ -785,6 +792,20 @@
 "top": "Natural",
 "tema": "Palabras engañosas",
 "ej": "presumir = to brag / show off (not \"to presume\") · ahorrar = to save (money)"
+},
+{
+"es": "Nos vamos",
+"en": "we leave / we're heading out",
+"top": "Natural",
+"tema": "Palabras engañosas",
+"ej": "¡Nos vamos! (walking out the door)"
+},
+{
+"es": "Vamos",
+"en": "we go / we're going (where to)",
+"top": "Natural",
+"tema": "Palabras engañosas",
+"ej": "Vamos a Belén."
 },
 {
 "es": "bufar",
@@ -3300,6 +3321,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "¿Qué hablas de?",
+"en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "¿Quién se lo diste a?",
 "en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
 "top": "Correcciones",
@@ -3308,12 +3335,6 @@
 {
 "es": "¿Quién vas con?",
 "en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Qué hablas de?",
-"en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
