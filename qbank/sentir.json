@@ -1,0 +1,152 @@
+[
+ {
+  "s": "Hoy ___ muy cansado; dormí poco.",
+  "o": [
+   "me siento",
+   "siento",
+   "soy"
+  ],
+  "a": "me siento",
+  "w": "Cómo estás = me siento + adjetivo."
+ },
+ {
+  "s": "___ que el juez no fue justo.",
+  "o": [
+   "Siento",
+   "Me siento",
+   "Soy"
+  ],
+  "a": "Siento",
+  "w": "Una opinión = siento que, sin «me»."
+ },
+ {
+  "s": "Cierra la ventana, por favor. ___ mucho frío.",
+  "o": [
+   "Siento",
+   "Me siento",
+   "Soy"
+  ],
+  "a": "Siento",
+  "w": "El frío es una cosa = siento, sin «me». (También: tengo frío.)"
+ },
+ {
+  "s": "Cuando corro mucho, ___ dolor en las rodillas.",
+  "o": [
+   "siento",
+   "me siento",
+   "estoy"
+  ],
+  "a": "siento",
+  "w": "El dolor es una cosa = siento, sin «me»."
+ },
+ {
+  "s": "Tomé la medicina y ya ___ mejor.",
+  "o": [
+   "me siento",
+   "siento",
+   "soy"
+  ],
+  "a": "me siento",
+  "w": "Cómo estás = me siento + mejor, bien, mal."
+ },
+ {
+  "s": "Lo ___ mucho; no quería ofenderte.",
+  "o": [
+   "siento",
+   "me siento",
+   "soy"
+  ],
+  "a": "siento",
+  "w": "Lo siento = I'm sorry."
+ },
+ {
+  "s": "Desde que se mudaron sus hijos, mi mamá ___ muy sola.",
+  "o": [
+   "se siente",
+   "siente",
+   "es"
+  ],
+  "a": "se siente",
+  "w": "Cómo está = se siente + adjetivo."
+ },
+ {
+  "s": "Cuando hablo en público, ___ mucha vergüenza.",
+  "o": [
+   "siento",
+   "me siento",
+   "soy"
+  ],
+  "a": "siento",
+  "w": "Vergüenza es una cosa = siento vergüenza (o me da vergüenza)."
+ },
+ {
+  "s": "Después de lo que dije, ___ muy avergonzado.",
+  "o": [
+   "me siento",
+   "siento",
+   "doy"
+  ],
+  "a": "me siento",
+  "w": "Avergonzado es cómo estás = me siento avergonzado."
+ },
+ {
+  "s": "Cuando estoy solo de noche, ___ miedo.",
+  "o": [
+   "siento",
+   "me siento",
+   "soy"
+  ],
+  "a": "siento",
+  "w": "Miedo es una cosa = siento miedo (o tengo miedo)."
+ },
+ {
+  "s": "¿Cómo ___ hoy?",
+  "o": [
+   "te sientes",
+   "sientes",
+   "eres"
+  ],
+  "a": "te sientes",
+  "w": "Para preguntar cómo está alguien: ¿cómo te sientes?"
+ },
+ {
+  "s": "___ mucha paz cuando oro.",
+  "o": [
+   "Siento",
+   "Me siento",
+   "Estoy"
+  ],
+  "a": "Siento",
+  "w": "Paz es una cosa = siento paz."
+ },
+ {
+  "s": "—¿Cómo estás? —Me siento ___, gracias.",
+  "o": [
+   "bien",
+   "bueno",
+   "buena"
+  ],
+  "a": "bien",
+  "w": "Me siento bien, mal, mejor: cómo estás."
+ },
+ {
+  "s": "Antes de la entrevista ___ muy nervioso.",
+  "o": [
+   "me sentía",
+   "era",
+   "sentía"
+  ],
+  "a": "me sentía",
+  "w": "Cómo estabas en ese momento = me sentía (o estaba)."
+ },
+ {
+  "s": "Mi amiga ___ una persona muy tranquila; casi nunca se enoja.",
+  "o": [
+   "es",
+   "está",
+   "se siente"
+  ],
+  "a": "es",
+  "w": "Cómo es una persona siempre = ser."
+ }
+]

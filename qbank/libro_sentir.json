@@ -1,0 +1,104 @@
+[
+ {
+  "titulo": "A · ¿Siento o me siento?",
+  "instr": "Complete con siento o me siento. Siga el modelo.",
+  "modelo": "___ frío en las manos. → siento",
+  "items": [
+   {
+    "c": "___ solo cuando mi esposa viaja.",
+    "a": [
+     "me siento"
+    ],
+    "w": "Cómo estás por dentro: me siento solo."
+   },
+   {
+    "c": "___ que este plan no va a funcionar.",
+    "a": [
+     "siento"
+    ],
+    "w": "Opinión con «que»: siento que, sin «me»."
+   },
+   {
+    "c": "___ un dolor en la espalda.",
+    "a": [
+     "siento"
+    ],
+    "w": "Una cosa en el cuerpo: siento, sin «me»."
+   },
+   {
+    "c": "Hoy ___ muy feliz.",
+    "a": [
+     "me siento"
+    ],
+    "w": "Cómo estás: me siento feliz."
+   },
+   {
+    "c": "Lo ___ mucho, fue mi culpa.",
+    "a": [
+     "siento"
+    ],
+    "w": "Lo siento = I'm sorry."
+   },
+   {
+    "c": "Después del examen ___ muy cansado.",
+    "a": [
+     "me siento"
+    ],
+    "w": "Cómo estás: me siento cansado."
+   }
+  ]
+ },
+ {
+  "titulo": "B · Expresar en español",
+  "instr": "Exprese en español con sentir o sentirse. Siga el modelo.",
+  "modelo": "I feel tired. → Me siento cansado.",
+  "items": [
+   {
+    "c": "I feel cold.",
+    "a": [
+     "Siento frío.",
+     "Tengo frío."
+    ],
+    "w": "El frío es una cosa: siento frío."
+   },
+   {
+    "c": "I feel sad.",
+    "a": [
+     "Me siento triste."
+    ],
+    "w": "Triste es cómo estás: me siento triste."
+   },
+   {
+    "c": "I feel that it is not enough.",
+    "a": [
+     "Siento que no es suficiente.",
+     "Siento que no basta."
+    ],
+    "w": "Opinión: siento que, sin «me»."
+   },
+   {
+    "c": "I'm sorry.",
+    "a": [
+     "Lo siento."
+    ],
+    "w": "Lo siento = I'm sorry."
+   },
+   {
+    "c": "I feel embarrassed.",
+    "a": [
+     "Me siento avergonzado.",
+     "Siento vergüenza.",
+     "Me da vergüenza."
+    ],
+    "w": "Me siento avergonzado, siento vergüenza o me da vergüenza. Nunca: me siento vergüenza."
+   },
+   {
+    "c": "I feel fine.",
+    "a": [
+     "Me siento bien."
+    ],
+    "w": "Me siento + bien."
+   }
+  ]
+ }
+]

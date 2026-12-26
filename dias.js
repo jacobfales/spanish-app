@@ -3,14 +3,14 @@
 // h = Sesión 1 Hablar (tocó el botón), l = Sesión 2 Legal (hizo los 3 pasos de examen.html, o la del carro),
 // g = Gramática (terminó la mini lección), Anki (anki_days.json, lo sube la Mac cada 15 min). Antes eran 3 (sin l).
 // w, x, c = los 3 pasos de la Sesión 2: palabras, parte del examen, escena. n = habló con un nativo (meta: 2 por semana).
-// Gramática va EN ORDEN: 1 → 17 → 1. Un tema por día. Si un día no lo terminas, mañana sigue el mismo.
+// Gramática va EN ORDEN: 1 → 18 → 1. Un tema por día. Si un día no lo terminas, mañana sigue el mismo.
 // Se guarda en este teléfono (localStorage 'dias-log').
 (function(){
  const K='dias-log';
  const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
  const load=()=>{try{return JSON.parse(localStorage.getItem(K))||{}}catch(e){return {}}};
  const save=l=>{try{localStorage.setItem(K,JSON.stringify(l))}catch(e){}};
- const TEMAS=[{"k":"se","name":"1. SE","anchor":"se"},{"k":"pro","name":"2. Lo / le","anchor":"pron"},{"k":"gus","name":"3. Gustar","anchor":"gustar"},{"k":"ser","name":"4. Ser / estar","anchor":"serestar"},{"k":"pas","name":"5. Pretérito / imperfecto","anchor":"pasado"},{"k":"sub","name":"6. Subjuntivo","anchor":"subj"},{"k":"verbos","name":"7. Verbos que se confunden","anchor":"verbos"},{"k":"vos","name":"8. Tú, usted y vos","anchor":"vos"},{"k":"voseo","name":"9. Voseo","anchor":"voseo"},{"k":"gen","name":"10. Género","anchor":"genero"},{"k":"conc","name":"11. Concordancia","anchor":"concordancia"},{"k":"ace","name":"12. Acentos","anchor":"acentos"},{"k":"falsos","name":"13. Falsos amigos","anchor":"falsos"},{"k":"por","name":"14. Por / para","anchor":"porpara"},{"k":"prep","name":"15. Preposiciones","anchor":"prep"},{"k":"con","name":"16. Conectores","anchor":"conectores"},{"k":"errores","name":"17. Errores comunes","anchor":"errores"}]; // mismo orden que preguntas.js
+ const TEMAS=[{"k":"se","name":"1. SE","anchor":"se"},{"k":"pro","name":"2. Lo / le","anchor":"pron"},{"k":"gus","name":"3. Gustar","anchor":"gustar"},{"k":"ser","name":"4. Ser / estar","anchor":"serestar"},{"k":"sentir","name":"5. Siento / me siento","anchor":"sentir"},{"k":"pas","name":"6. Pretérito / imperfecto","anchor":"pasado"},{"k":"sub","name":"7. Subjuntivo","anchor":"subj"},{"k":"verbos","name":"8. Verbos que se confunden","anchor":"verbos"},{"k":"vos","name":"9. Tú, usted y vos","anchor":"vos"},{"k":"voseo","name":"10. Voseo","anchor":"voseo"},{"k":"gen","name":"11. Género","anchor":"genero"},{"k":"conc","name":"12. Concordancia","anchor":"concordancia"},{"k":"ace","name":"13. Acentos","anchor":"acentos"},{"k":"falsos","name":"14. Falsos amigos","anchor":"falsos"},{"k":"por","name":"15. Por / para","anchor":"porpara"},{"k":"prep","name":"16. Preposiciones","anchor":"prep"},{"k":"con","name":"17. Conectores","anchor":"conectores"},{"k":"errores","name":"18. Errores comunes","anchor":"errores"}]; // mismo orden que preguntas.js
  const T=()=>TEMAS;
  function topic(){ // el tema de gramática de hoy, en orden
   const l=load(), hoy=key(new Date()), t=T(); if(!t.length)return null;
@@ -28,7 +28,7 @@
  let refresh=()=>{}, vuelve=()=>{};
  const HOY=new Date().toDateString();
  function finished(k){const tp=topic(); if(tp&&!tp.done&&tp.t.k===k){mark('g',k);return true}return false}
- // Temas ya hechos en esta vuelta (1 → 17). Al empezar otra vuelta, empieza de cero.
+ // Temas ya hechos en esta vuelta (1 → 18). Al empezar otra vuelta, empieza de cero.
  function cycle(){const l=load(),ks=Object.keys(l).filter(d=>l[d].g).sort().map(d=>l[d].g),s=new Set();ks.forEach(k=>{if(k===TEMAS[0].k)s.clear();s.add(k)});return s}
  const MES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
  async function render(box){

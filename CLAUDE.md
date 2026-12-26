@@ -80,8 +80,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 ## Mini lesson (`practica.html?t=key`, Jacob 12/20/26: "cycle the grammar lessons and practices... good and look simple")
 - Práctica tab = today's lesson with one blue button. Everything else is folded (Todos los temas, Más práctica).
 - One lesson = about 5 min, one thing per screen: 1 question to try → the short rule (`lecciones.js`: f = 3 short rows [key word, what it does, example with the *key part*, English], no / si = the trap, d = say it aloud) → 5 more on the topic (1 typed) → 2 review questions from other topics → missed ones again until right → say it out loud.
-- Order inside a topic: due misses, his real mistakes, never seen, oldest. So each cycle (17 days) shows new questions. Saved on the device (`practica-mem`). A miss comes back the next day, then +3, then +7.
-- **One clean format for all 17 (Jacob 12/20/26: "this is not clean enough").** Never a rule written as a sentence. `dibujaRegla()` in lecciones.js draws the 3 rows and the trap, the same in the lesson and at the top of each Reglas topic.
+- Order inside a topic: due misses, his real mistakes, never seen, oldest. So each cycle (18 days) shows new questions. Saved on the device (`practica-mem`). A miss comes back the next day, then +3, then +7.
+- **One clean format for all 18 (Jacob 12/20/26: "this is not clean enough").** Never a rule written as a sentence. `dibujaRegla()` in lecciones.js draws the 3 rows and the trap, the same in the lesson and at the top of each Reglas topic.
 - While he is in a lesson or quiz there are no tabs: ✕, the progress bar, one thing, one button at the bottom. After he answers, the blank fills in and the reason comes in short labeled rows.
 - Finishing the mini lesson checks off Gramática. The long sets are optional: `&modo=todas` (all questions) and `&modo=libro` (writing).
 - New topic = add it to lecciones.js too (check.py enforces it). Research: `~/Documents/Research/2026-12-20-grammar-mini-lessons.md`.
@@ -95,7 +95,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - `dias.js`. From 12/22/2026 a day has 4 checks; green = all 4. Days before that keep the old 3 (no Legal).
   - h = Sesión 1 (tapped the button). l = Sesión 2 (did the 3 steps w, x, c, or used the car version). g = finished today's mini lesson. Anki = reviewed any `Spanish` deck (`tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min).
   - n = talked with a native speaker ("Hoy sí" button), counted Monday to Sunday, goal 2. It does not change the green days.
-- Grammar goes IN ORDER, one topic a day (1 → 17 → 1). A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
+- Grammar goes IN ORDER, one topic a day (1 → 18 → 1). A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
 - Saved on the phone only (localStorage `dias-log`). The screen is drawn first and Anki after, so the button works on weak signal.
 
 ## Sesión 2 · Legal (`examen.html`, Jacob 12/21/26)
@@ -136,4 +136,5 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - New corrections sync to "Mis errores" by themselves. To put one in a topic quiz too, add it to mios.json and run `node tools/build_bank.js`.
 - 16. Concordancia (#concordancia, key `conc`, Jacob 12/2/26): he struggles with it. Questions qbank/conc.json + porque_conc.json + libro_conc.json; his mistakes in mios.json "conc".
 - 17. Voseo (#voseo, key `voseo`, Jacob 12/2/26): full section. qbank/voseo.json + porque_voseo.json + libro_voseo.json. No 'mine' box yet: he has no real vos mistakes (never invent).
-- Grammar groups (Jacob 12/2/26 "organize the grammar parts better"): 17 topics in 6 groups, numbered in this order (= daily order): Pronombres (SE, Lo/le, Gustar) · Verbos (Ser/estar, Pasado, Subjuntivo, Verbos que se confunden) · Tú, usted y vos (Tú/usted/vos, Voseo) · Palabras (Género, Concordancia, Acentos, Falsos amigos) · Palabras que unen (Por/para, Preposiciones, Conectores) · Repaso (Errores comunes). Group = 5th field in build_bank.js TEMAS; nav.js, gramatica.html (sections, toc, tiles) and practica menu follow it. A new topic goes inside its group, then renumber everywhere.
+- 5. Siento / me siento (#sentir, key `sentir`, Jacob 12/25/26: "siento, en contra de me siento"): sentir + una cosa or «que» vs sentirse + cómo estás; ser/estar only as a side note. Sits right after Ser/estar, so everything after moved down one. qbank/sentir.json + porque_sentir.json + libro_sentir.json. His «Me siento hormigueo» mistake moved from verbos to sentir in mios.json.
+- Grammar groups (Jacob 12/2/26 "organize the grammar parts better"): 18 topics in 6 groups, numbered in this order (= daily order): Pronombres (SE, Lo/le, Gustar) · Verbos (Ser/estar, Siento/me siento, Pasado, Subjuntivo, Verbos que se confunden) · Tú, usted y vos (Tú/usted/vos, Voseo) · Palabras (Género, Concordancia, Acentos, Falsos amigos) · Palabras que unen (Por/para, Preposiciones, Conectores) · Repaso (Errores comunes). Group = 5th field in build_bank.js TEMAS; nav.js, gramatica.html (sections, toc, tiles) and practica menu follow it. A new topic goes inside its group, then renumber everywhere.

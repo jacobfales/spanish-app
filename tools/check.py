@@ -59,7 +59,7 @@ need('id="hoy"' in gram and 'hoy.js' in gram, 'gramatica.html: daily grammar rul
 # Reglas page: calm menu + real mistakes
 need('class="toc"' in gram, 'gramatica.html: calm topic menu (class="toc") missing')
 _toc = gram[gram.index('class="toc"'):]; _toc = _toc[:_toc.index('</nav>')]
-need(_toc.count('<li>') == _toc.count('<small>') == 17 and _toc.count('class="grp"') == 6, 'gramatica.html: every topic in the menu needs its short example, in 6 color groups (Jacob 12/20/26)')
+need(_toc.count('<li>') == _toc.count('<small>') == 18 and _toc.count('class="grp"') == 6, 'gramatica.html: every topic in the menu needs its short example, in 6 color groups (Jacob 12/20/26)')
 need('class="jump"' not in gram, 'gramatica.html: old rainbow bubble menu came back')
 need(gram.count('class="mine"') >= 14, 'gramatica.html: "Tus errores reales" boxes missing')
 # Vocab synced from Anki, corrections included and practiceable

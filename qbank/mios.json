@@ -950,21 +950,6 @@
     "hereda": "Así lo dijiste. Después de «va» va «a» + infinitivo.",
     "heredar": "Falta la «a»: va A heredar."
    }
-  },
-  {
-   "m": "Me siento hormigueo en mi cuello",
-   "s": "___ hormigueo en el cuello.",
-   "o": [
-    "Siento",
-    "Me siento",
-    "Me sienta"
-   ],
-   "a": "Siento",
-   "w": "Sentir algo en el cuerpo = sin «me». Sentirse = cómo estás.",
-   "x": {
-    "Me siento": "Así lo dijiste. «Sentir algo» va sin «me». «Me siento» es cómo estás: me siento cansado.",
-    "Me sienta": "«Me sienta» = it suits me. Aquí: siento."
-   }
   }
  ],
  "falsos": [
@@ -1270,6 +1255,23 @@
    "x": {
     "casera": "Así lo hiciste antes («nuestra helado»). Helado es masculino: casero.",
     "caseros": "Plural. Es un helado: casero."
+   }
+  }
+ ],
+ "sentir": [
+  {
+   "m": "Me siento hormigueo en mi cuello",
+   "s": "___ hormigueo en el cuello.",
+   "o": [
+    "Siento",
+    "Me siento",
+    "Me sienta"
+   ],
+   "a": "Siento",
+   "w": "Sentir algo en el cuerpo = sin «me». Sentirse = cómo estás.",
+   "x": {
+    "Me siento": "Así lo dijiste. «Sentir algo» va sin «me». «Me siento» es cómo estás: me siento cansado.",
+    "Me sienta": "«Me sienta» = it suits me. Aquí: siento."
    }
   }
  ]
