@@ -23,14 +23,14 @@ const PAUSA = [
  "- Si digo «resume» (o «seguimos», «continúa»), sigue justo donde íbamos, con el mismo tiempo que quedaba. OJO: aquí «resume» NO es «hacer un resumen»: es seguir. Di «Seguimos» y repite en pocas palabras lo último que me preguntaste."
 ].join('\n');
 // Claude lleva el tiempo y avisa (Jacob 12/6/26). La app ya no tiene temporizador. Va en TODOS los textos.
+// Jacob 12/25/26: voice Claude has no clock and drifts. A real timer rings now (Mac: Hammerspoon box; iPhone: Shortcut).
+// Claude switches when he says «tiempo» or «siguiente». Va en TODOS los textos.
 const TIME = [
- "TIEMPO — TÚ LLEVAS EL RELOJ. Yo no tengo temporizador y no puedo estar pendiente de la hora.",
- "- Al empezar, dime cuántos minutos tengo.",
- "- Si tienes una herramienta para ver la hora, mírala al empezar y otra vez antes de cada respuesta, sin decírmelo. Si no la tienes, cuenta MIS respuestas: cada parte dice más o menos cuántas caben. Si no es exacto, di «más o menos».",
- "- A la mitad de cada tema, dime en pocas palabras cuánto queda («Quedan siete minutos») y sigue.",
- "- Cuando se acabe el tiempo, avísame TÚ, sin que yo pregunte: en mi primera pausa di «Se acabó el tiempo». No me cortes a media frase.",
- "- Este aviso gana sobre «no interrumpas», «solo escucha» y «sigue con otro tema». No alargues la plática después del tiempo.",
- "- Si pregunto «¿cuánto falta?», dime cuántos minutos quedan y seguimos."
+ "TIEMPO — TENGO UN TEMPORIZADOR DE VERDAD que suena en cada cambio de parte. Tú no tienes reloj: no adivines la hora.",
+ "- Cuando yo diga «tiempo» o «siguiente», di «Tiempo. Ahora: [la siguiente parte].» y cambia TÚ SOLO a esa parte, sin preguntarme si estoy listo. Espera a que termine mi frase.",
+ "- No me digas cuántos minutos quedan y no cambies de parte por tu cuenta.",
+ "- Solo si llevamos unas 15 respuestas mías en la misma parte y no he dicho nada, pregúntame corto: «¿Ya sonó el temporizador?».",
+ "- Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina."
 ].join('\n');
 // Las lecciones de gramatica.html en una línea. Claude explica los errores con estas (Jacob 12/6/26).
 const LESSONS = [
@@ -228,12 +228,25 @@ ${e2.p}
 const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 // UN solo mensaje por sesión, siempre en modo carro. Claude lleva el reloj y cambia de parte solo.
-function sessionPrompt(b){
+// El plan de la sesión: lo usan el texto para Claude y el temporizador (Jacob 12/25/26).
+function planDe(b){
  const uno=b.k==='h', ent=b.prompt==='Entrevista de práctica';
- const plan=uno?(ent?['Oración, hasta que diga «amén».','Entrevista de práctica: 25 minutos.','Mis 3 errores y nos despedimos.']
+ return uno?(ent?['Oración, hasta que diga «amén».','Entrevista de práctica: 25 minutos.','Mis 3 errores y nos despedimos.']
    :TALK.some(t=>EASY(t)===b.topic)?['Oración, hasta que diga «amén».','Nos conocemos: 4 minutos.','El tema: 21 minutos.','Mis 3 errores y nos despedimos.']
    :['Oración, hasta que diga «amén».','Nos conocemos: 4 minutos.','Tema 1: 10 minutos.','Tema 2: 10 minutos.','Un problema: 3 minutos.','Mis 3 errores y nos despedimos.'])
   :['Las 10 palabras de hoy: 5 minutos.','Escena 1, en la corte: 12 minutos.',`Escena 2, ${escena2().n.toLowerCase()}: 10 minutos.`,'Mis 3 errores y nos despedimos.'];
+}
+// Temporizador de verdad (Jacob 12/25/26). Mac: abre la caja de Hammerspoon (hammerspoon://spanishtimer).
+// "Oración: hasta amén" y "Mis 3 errores" no tienen reloj: se tocan para pasar.
+function partes(b){
+ const y=b.k==='h'?segundo(b):null;
+ return planDe(b).map(x=>{const m=x.match(/^(.*?):\s*(\d+)\s*minutos/);let n=(m?m[1]:x.split(/[,.]/)[0]).trim();const min=m?+m[2]:0;
+  if(n==='Tema 1'&&y)n+=' · '+b.topic.replace('Fácil: ','');if(n==='Tema 2'&&y)n+=' · '+y.t;return n.replace(/[|~]/g,' ')+'~'+min}).join('|');
+}
+function timer(b){ if(IOS) return; try{ const f=document.createElement('iframe'); f.style.display='none'; f.src='hammerspoon://spanishtimer?p='+encodeURIComponent(partes(b)); document.body.appendChild(f); setTimeout(()=>f.remove(),3000);}catch(e){} }
+function sessionPrompt(b){
+ const uno=b.k==='h', ent=b.prompt==='Entrevista de práctica';
+ const plan=planDe(b);
  // Nombre del chat (Jacob 12/25/26): la primera línea le da nombre al chat en Claude, y Claude dice el tema al empezar.
  const y=uno&&!ent?segundo(b):null, temaHoy=b.topic.replace('Fácil: ','').replace(/\.$/,''), corto=t=>t.split(':')[0], min=t=>t.charAt(0).toLowerCase()+t.slice(1);
  const titulo=uno?'Conversación: '+(ent?'Entrevista de práctica':temaHoy+(y?' · '+y.t:'')):'Legal: '+corto(temaHoy)+' · '+escena2().n;
@@ -242,7 +255,7 @@ function sessionPrompt(b){
  return [titulo,`Hoy hago mi ${b.name.toLowerCase().replace(' · ',' de español, ')}: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
   uno?MANOS:HANDS,
   `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
-  `CÓMO CAMBIAR DE UNA PARTE A OTRA (eres mi temporizador): cuando se acabe el tiempo de una parte, avísame con una frase corta, «Tiempo. Ahora: [la siguiente parte].», y cambia TÚ SOLO al siguiente tema o parte, sin esperar a que yo lo pida ni preguntarme si estoy listo. Espera a que termine mi frase. Si digo «siguiente», cambia antes de tiempo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
+  `CÓMO CAMBIAR DE UNA PARTE A OTRA: sigue EL PLAN en orden. Mi temporizador suena en cada cambio; cuando yo diga «tiempo» o «siguiente», di «Tiempo. Ahora: [la siguiente parte].» y cambia tú solo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
   ...cuerpo,
   WAIT,
   PAUSA,
@@ -259,10 +272,10 @@ window.onDias=t=>{
  if([go,go3].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
  const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
   b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
- pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()});
+ pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');timer(blocks[0]);openChat()});
  pon(go2,t.l,'Noche · 30 min · Legal',()=>{location.href='examen.html'});
- pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go3,'l');openChat()});
- nota.innerHTML=!t.h||!t.l?'Hablar y el carro: se copia el texto y se abre Claude; pega y prende la voz. Claude te avisa cuándo cambiar.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
+ pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go3,'l');timer(blocks[1]);openChat()});
+ nota.innerHTML=!t.h||!t.l?'Hablar y el carro: se copia el texto y se abre Claude; pega y prende la voz. En la Mac sale un temporizador que suena en cada cambio: di «tiempo» y Claude cambia.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;
@@ -311,7 +324,7 @@ if($('blocks'))blocks.forEach((b,i)=>{
  const texto=()=>sessionPrompt(b);
  function update(){const e=!['Plática','Traducción legal'].includes(b.prompt);const y=talk&&!e?segundo(b):null;line.textContent=topic.textContent=e?b.prompt:b.topic.replace('Fácil: ','')+(y?' · '+y.t:talk?'':' · '+escena2().n);who.hidden=e;area.value=texto();status.textContent='';}update();
  fold.addEventListener('toggle',()=>{area.value=texto();});
- go.onclick=()=>{area.value=texto();copyText(area.value,area,status,go,b.k);openChat();};
+ go.onclick=()=>{area.value=texto();copyText(area.value,area,status,go,b.k);timer(b);openChat();};
 });
 function format(s){s=Math.max(0,Math.ceil(s));return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
 let vocabulary=[],filter='';

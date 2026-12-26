@@ -46,9 +46,11 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - The FIRST line of every session prompt is the chat's name: `Conversación: tema 1 · tema 2` (Hablar) or `Legal: escena 1 · escena 2` (car). Claude names the chat from it. The EMPIEZA line makes Claude say today's topics out loud first.
 - `PAUSA` in app.js goes in every prompt: «pausa» stops the clock, «resume»/«seguimos» picks up where it left off («resume» means continue, not summarize).
 
-## Time (Jacob 12/6/26: "I can't keep track of the timer")
-- NO timer in the app. Claude keeps the time and says «Se acabó el tiempo» by itself. `TIME` in app.js goes in both sessions. Voice Claude may have no clock, so each part says about how many of HIS answers fit, and Claude counts them. It also says how much is left at the halfway point.
-- The prayer is the one exception: it ends with «amén», not the clock.
+## Time (changed by Jacob 12/25/26: "when I'm speaking to Claude it doesn't keep track of the time very well")
+- Voice Claude has no clock, so a REAL timer keeps the time now. Old rule (12/6, "Claude is the timer, it counts my answers") is gone.
+- Mac: the session buttons open `hammerspoon://spanishtimer?p=<parts>` (`timer(b)` / `partes(b)` in app.js, parts come from `planDe(b)`, the same plan Claude gets). `~/.hammerspoon/spanish_timer.lua` shows a small box top-right: click = pause, ⌥-click = next, × = close; a chime + big "Tiempo. Ahora: …" banner at every switch. Parts with ~0 (Oración, Mis 3 errores) have no clock: tap to move on.
+- Claude switches parts when he says «tiempo» or «siguiente» (`TIME` in app.js). It never guesses minutes.
+- iPhone: not built yet (planned: a Shortcut that rings at each switch).
 
 ## App menu (Jacob 12/1): "like an Apple app"
 - `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar, in this order: **Hoy, Práctica, Reglas** (Jacob 12/22/26: Práctica = today's lesson, rules then practice; Reglas goes last). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").
