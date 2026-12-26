@@ -632,6 +632,27 @@
 "ej": "¿Qué notaste en la llamada?"
 },
 {
+"es": "las regañé",
+"en": "I scolded them (girls/women only)",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "Las regañé porque no limpiaron."
+},
+{
+"es": "los regañó",
+"en": "he/she scolded them (boys or a mixed group)",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "La maestra los regañó por llegar tarde."
+},
+{
+"es": "¿A quién le regañó?",
+"en": "Who did he/she scold?",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "¿A quién le regañó la maestra?"
+},
+{
 "es": "Carlomagno",
 "en": "Charlemagne",
 "top": "Natural",
