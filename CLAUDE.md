@@ -42,6 +42,10 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - "Actitud mental" (he is afraid he can't do it): only sourced, honest lines. Never promise he will pass. No empathy rules in the prompts (11/25).
 - Removed for good: warm-up, closing tema, 4-3-2, Escena con sorpresa, Pónganse de acuerdo.
 
+## Chat title + pause (Jacob 12/25/26)
+- The FIRST line of every session prompt is the chat's name: `Conversación: tema 1 · tema 2` (Hablar) or `Legal: escena 1 · escena 2` (car). Claude names the chat from it. The EMPIEZA line makes Claude say today's topics out loud first.
+- `PAUSA` in app.js goes in every prompt: «pausa» stops the clock, «resume»/«seguimos» picks up where it left off («resume» means continue, not summarize).
+
 ## Time (Jacob 12/6/26: "I can't keep track of the timer")
 - NO timer in the app. Claude keeps the time and says «Se acabó el tiempo» by itself. `TIME` in app.js goes in both sessions. Voice Claude may have no clock, so each part says about how many of HIS answers fit, and Claude counts them. It also says how much is left at the halfway point.
 - The prayer is the one exception: it ends with «amén», not the clock.
