@@ -23,10 +23,10 @@ const PAUSA = [
  "- Si digo «resume» (o «seguimos», «continúa»), sigue justo donde íbamos, con el mismo tiempo que quedaba. OJO: aquí «resume» NO es «hacer un resumen»: es seguir. Di «Seguimos» y repite en pocas palabras lo último que me preguntaste."
 ].join('\n');
 // Claude lleva el tiempo y avisa (Jacob 12/6/26). La app ya no tiene temporizador. Va en TODOS los textos.
-// Jacob 12/25/26: voice Claude has no clock and drifts. A real timer rings now (Mac: Hammerspoon box; iPhone: Shortcut).
+// Jacob 12/25/26: voice Claude has no clock and drifts. A real timer rings now: an artifact Claude makes at the top of the chat (TIMER_HTML).
 // Claude switches when he says «tiempo» or «siguiente». Va en TODOS los textos.
 const TIME = [
- "TIEMPO — TENGO UN TEMPORIZADOR DE VERDAD que suena en cada cambio de parte. Tú no tienes reloj: no adivines la hora.",
+ "TIEMPO — TENGO UN TEMPORIZADOR DE VERDAD (el artefacto «Temporizador» de este chat) que suena en cada cambio de parte. Tú no tienes reloj: no adivines la hora.",
  "- Cuando yo diga «tiempo» o «siguiente», di «Tiempo. Ahora: [la siguiente parte].» y cambia TÚ SOLO a esa parte, sin preguntarme si estoy listo. Espera a que termine mi frase.",
  "- No me digas cuántos minutos quedan y no cambies de parte por tu cuenta.",
  "- Solo si llevamos unas 15 respuestas mías en la misma parte y no he dicho nada, pregúntame corto: «¿Ya sonó el temporizador?».",
@@ -236,14 +236,32 @@ function planDe(b){
    :['Oración, hasta que diga «amén».','Nos conocemos: 4 minutos.','Tema 1: 10 minutos.','Tema 2: 10 minutos.','Un problema: 3 minutos.','Mis 3 errores y nos despedimos.'])
   :['Las 10 palabras de hoy: 5 minutos.','Escena 1, en la corte: 12 minutos.',`Escena 2, ${escena2().n.toLowerCase()}: 10 minutos.`,'Mis 3 errores y nos despedimos.'];
 }
-// Temporizador de verdad (Jacob 12/25/26). Mac: abre la caja de Hammerspoon (hammerspoon://spanishtimer).
+// Temporizador de verdad (Jacob 12/25/26): las partes con minutos, para el artefacto del chat.
 // "Oración: hasta amén" y "Mis 3 errores" no tienen reloj: se tocan para pasar.
 function partes(b){
  const y=b.k==='h'?segundo(b):null;
  return planDe(b).map(x=>{const m=x.match(/^(.*?):\s*(\d+)\s*minutos/);let n=(m?m[1]:x.split(/[,.]/)[0]).trim();const min=m?+m[2]:0;
   if(n==='Tema 1'&&y)n+=' · '+b.topic.replace('Fácil: ','');if(n==='Tema 2'&&y)n+=' · '+y.t;return n.replace(/[|~]/g,' ')+'~'+min}).join('|');
 }
-function timer(b){ if(IOS) return; try{ const f=document.createElement('iframe'); f.style.display='none'; f.src='hammerspoon://spanishtimer?p='+encodeURIComponent(partes(b)); document.body.appendChild(f); setTimeout(()=>f.remove(),3000);}catch(e){} }
+// Jacob 12/25/26: the timer lives INSIDE the Claude chat. Claude makes this artifact first, word for word.
+// PARTES = timed parts + the last one (0 min). AMEN = 1 when the plan starts with the prayer.
+const TIMER_HTML = `<!doctype html><meta charset=utf-8><style>body{margin:0;font:16px system-ui;background:#0f172a;color:#f8fafc;text-align:center;padding:18px;transition:background .3s}button{font:600 18px system-ui;padding:12px 22px;border:0;border-radius:12px;background:#22c55e;color:#06210f;margin:8px}#s{background:#334155;color:#f8fafc}.d{font-size:14px;opacity:.75;min-height:20px}</style>
+<div id=b class=d>Temporizador · 30 min</div><div id=n style="font-size:24px;font-weight:700;margin:8px 0"></div><div id=t style="font-size:72px;font-weight:800;font-variant-numeric:tabular-nums">--:--</div><div id=x class=d></div><button id=p></button><button id=s>Siguiente</button><div id=m class=d style="font-size:12px"></div>
+<script>
+const P=PARTES,A=AMEN;let i=0,left=P[0][1]*6e4,run=0,auto=0,ok=0,last=Date.now(),quiet=0,ac,an,buf;
+const $=k=>document.getElementById(k),f=ms=>{ms=Math.ceil(ms/1e3);return Math.floor(ms/60)+':'+String(ms%60).padStart(2,'0')},fin=()=>i==P.length-1;
+function beep(){if(!ac)return;[0,.4,.8].forEach(d=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+d;o.frequency.value=880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.4,t);g.gain.exponentialRampToValueAtTime(.001,t+.35);o.start(t);o.stop(t+.35)})}
+function go(manual){if(fin())return;i++;left=P[i][1]*6e4;if(fin())run=0;if(!manual){beep();$('b').textContent='¡TIEMPO! Dile «tiempo» a Claude';document.body.style.background='#b45309';setTimeout(()=>document.body.style.background='',5e3)}}
+async function mic(){try{const s=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true}});an=ac.createAnalyser();ac.createMediaStreamSource(s).connect(an);buf=new Float32Array(an.fftSize);$('m').textContent='Si no hablas 1 minuto, se pausa solo. Habla y sigue.'}catch(e){$('m').textContent='Aquí no se puede pausar solo: toca Pausa.'}}
+$('p').onclick=()=>{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();mic()}if(fin())return;run=!run;auto=0;quiet=0;$('b').textContent=run?'Corriendo':'En pausa'};
+$('s').onclick=()=>go(1);
+function draw(){$('n').textContent=fin()?P[i][0]:(i+1)+' de '+(P.length-1)+' · '+P[i][0];$('t').textContent=fin()?'Fin':f(left);$('x').textContent=fin()?'Dile «tiempo» a Claude para tus 3 errores.':'Luego: '+P[i+1][0];$('p').textContent=run?'Pausa':ok?'Seguir':A?'Empezar después del amén':'Empezar';$('p').style.display=fin()?'none':''}
+setInterval(()=>{const now=Date.now(),d=now-last;last=now;if(run)ok=1;
+ if(an){an.getFloatTimeDomainData(buf);let r=0;for(const v of buf)r+=v*v;r=Math.sqrt(r/buf.length);if(r>.015){quiet=0;if(auto){auto=0;run=1;$('b').textContent='Seguimos'}}else quiet+=d;if(run&&quiet>6e4){run=0;auto=1;$('b').textContent='En pausa: 1 minuto sin hablar. Habla y sigue.'}}
+ if(run){left-=d;if(left<=0)go()}draw()},250);draw();
+</script>`;
+function timerCode(b){ const pl=partes(b).split('|').map(x=>{const [n,m]=x.split('~');return [n,+m]}); const amen=/^Oración/.test(pl[0][0]); const P=pl.filter((p,i)=>p[1]>0||i===pl.length-1);
+ return TIMER_HTML.replace('PARTES',JSON.stringify(P)).replace('AMEN',amen?'1':'0'); }
 function sessionPrompt(b){
  const uno=b.k==='h', ent=b.prompt==='Entrevista de práctica';
  const plan=planDe(b);
@@ -253,6 +271,7 @@ function sessionPrompt(b){
  const nombre=uno?(ent?'una entrevista de práctica':y?`dos temas: ${min(temaHoy)}, y luego ${min(y.t)}`:min(temaHoy)):`${min(corto(temaHoy))}, y luego ${min(escena2().n)}`;
  const cuerpo=uno?[`ORACIÓN\n${ORACION}`,...(ent?[TONE.quietFormal,ENTREV()]:[TONE.talk,conocer(),tema(b)])]:[TONE.formal,legal(b)];
  return [titulo,`Hoy hago mi ${b.name.toLowerCase().replace(' · ',' de español, ')}: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
+  `PRIMERO, ANTES DE LA VOZ: crea un artefacto HTML con el título «Temporizador», copiando EXACTAMENTE este código, sin cambiar nada y sin explicarlo. Es mi reloj de verdad: suena en cada cambio de parte.\n\`\`\`html\n${timerCode(b)}\n\`\`\``,
   uno?MANOS:HANDS,
   `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
   `CÓMO CAMBIAR DE UNA PARTE A OTRA: sigue EL PLAN en orden. Mi temporizador suena en cada cambio; cuando yo diga «tiempo» o «siguiente», di «Tiempo. Ahora: [la siguiente parte].» y cambia tú solo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
@@ -261,7 +280,7 @@ function sessionPrompt(b){
   PAUSA,
   TIME,
   FIX,
-  uno?`EMPIEZA AHORA: di solo «Listo, treinta minutos. Hoy platicamos de ${nombre}. Empieza tu oración cuando quieras.» y espera.`:`EMPIEZA AHORA: di «Listo, treinta minutos. Hoy: ${nombre}.» y la primera palabra en inglés.`].join('\n\n');
+  uno?`EMPIEZA AHORA: después del temporizador, di solo «Listo, treinta minutos. Hoy platicamos de ${nombre}. Toca Empezar en el temporizador después del amén. Empieza tu oración cuando quieras.» y espera.`:`EMPIEZA AHORA: después del temporizador, di «Listo, treinta minutos. Hoy: ${nombre}. Toca Empezar en el temporizador.» y la primera palabra en inglés.`].join('\n\n');
 }
 const NADA={closest:()=>({}),focus(){},select(){}};
 // Tres botones grandes arriba (Jacob 12/22/26): mañana = Hablar (30), noche = Legal en la pantalla (30), carro = Legal por voz.
@@ -272,10 +291,10 @@ window.onDias=t=>{
  if([go,go3].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
  const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
   b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
- pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');timer(blocks[0]);openChat()});
+ pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()});
  pon(go2,t.l,'Noche · 30 min · Legal',()=>{location.href='examen.html'});
- pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go3,'l');timer(blocks[1]);openChat()});
- nota.innerHTML=!t.h||!t.l?'Hablar y el carro: se copia el texto y se abre Claude; pega y prende la voz. En la Mac sale un temporizador que suena en cada cambio: di «tiempo» y Claude cambia.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
+ pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go3,'l');openChat()});
+ nota.innerHTML=!t.h||!t.l?'Hablar y el carro: se copia el texto y se abre Claude. Pega y envía: Claude pone un temporizador en el chat. Toca Empezar y prende la voz. Cuando suene, di «tiempo».':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;
@@ -324,7 +343,7 @@ if($('blocks'))blocks.forEach((b,i)=>{
  const texto=()=>sessionPrompt(b);
  function update(){const e=!['Plática','Traducción legal'].includes(b.prompt);const y=talk&&!e?segundo(b):null;line.textContent=topic.textContent=e?b.prompt:b.topic.replace('Fácil: ','')+(y?' · '+y.t:talk?'':' · '+escena2().n);who.hidden=e;area.value=texto();status.textContent='';}update();
  fold.addEventListener('toggle',()=>{area.value=texto();});
- go.onclick=()=>{area.value=texto();copyText(area.value,area,status,go,b.k);timer(b);openChat();};
+ go.onclick=()=>{area.value=texto();copyText(area.value,area,status,go,b.k);openChat();};
 });
 function format(s){s=Math.max(0,Math.ceil(s));return `${Math.floor(s/60)}:${String(s%60).padStart(2,'0')}`;}
 let vocabulary=[],filter='';

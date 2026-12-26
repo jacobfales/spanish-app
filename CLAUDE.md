@@ -48,9 +48,11 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Time (changed by Jacob 12/25/26: "when I'm speaking to Claude it doesn't keep track of the time very well")
 - Voice Claude has no clock, so a REAL timer keeps the time now. Old rule (12/6, "Claude is the timer, it counts my answers") is gone.
-- Mac: the session buttons open `hammerspoon://spanishtimer?p=<parts>` (`timer(b)` / `partes(b)` in app.js, parts come from `planDe(b)`, the same plan Claude gets). `~/.hammerspoon/spanish_timer.lua` shows a small box top-right: click = pause, ⌥-click = next, × = close; a chime + big "Tiempo. Ahora: …" banner at every switch. Parts with ~0 (Oración, Mis 3 errores) have no clock: tap to move on.
+- The timer lives INSIDE the Claude chat (Jacob 12/25/26: not top-right on the Mac, not in this app: "in the chat itself"). The prompt tells Claude to first make an HTML artifact «Temporizador» from `TIMER_HTML` in app.js, word for word. `timerCode(b)` fills in the parts from `partes(b)` / `planDe(b)` (the same plan Claude gets). Untimed Oración is dropped; button says "Empezar después del amén".
+- The artifact: big countdown, Pausa / Siguiente, 3 beeps + orange flash "¡TIEMPO! Dile «tiempo» a Claude" at each switch. It tries the mic: 1 minute of silence = auto-pause, talking again = resumes. If the chat blocks the mic it says so and he taps Pausa.
 - Claude switches parts when he says «tiempo» or «siguiente» (`TIME` in app.js). It never guesses minutes.
-- iPhone: not built yet (planned: a Shortcut that rings at each switch).
+- Flow: button copies the prompt and opens Claude → paste + send (text) → Claude makes the timer → tap Empezar → turn on voice. iPhone: the voice screen covers the artifact; best on the Mac.
+- The Hammerspoon box was tried and removed the same day (file kept as `~/.hammerspoon/spanish_timer.lua.unused-20261225`). Don't bring it back.
 
 ## App menu (Jacob 12/1): "like an Apple app"
 - `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar, in this order: **Hoy, Práctica, Reglas** (Jacob 12/22/26: Práctica = today's lesson, rules then practice; Reglas goes last). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").

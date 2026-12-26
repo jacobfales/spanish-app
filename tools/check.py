@@ -47,7 +47,7 @@ need("rol,'c')" in txt('examen.js') and "DIAS.mark('c')" in txt('examen.js') and
 for f in sorted(R.glob('*.js')):
     _n = subprocess.run(['node', '--check', str(f)], capture_output=True, text=True); need(_n.returncode == 0, f'{f.name}: syntax error ' + _n.stderr.strip()[:200])
 _js = txt('palabras.js'); need(json.loads(_js[_js.index('window.PALABRAS=') + 16:].rstrip().rstrip(';')) == build_palabras.load(), 'palabras.js is old: run python3 tools/build_palabras.py')
-need('TEMPORIZADOR DE VERDAD' in app and 'hammerspoon://spanishtimer' in app, 'app.js: a real timer keeps the time (Jacob 12/25/26: voice Claude drifts); Mac = Hammerspoon box')
+need('TEMPORIZADOR DE VERDAD' in app and 'const TIMER_HTML' in app and '${timerCode(b)}' in app and 'hammerspoon' not in app, 'app.js: a real timer keeps the time INSIDE the Claude chat (Jacob 12/25/26: voice Claude drifts; artifact Claude makes first)')
 # The goal and the dates, and the mindset section (Jacob 12/21/26: "temo que no voy a ser capaz")
 need('data-d="2027-06-01"' in idx and 'id="meta-l"' in idx and 'id="calma-t"' in idx and 'Actitud mental' in idx, 'index.html: the June 1 goal, the dates or Actitud mental are missing')
 # Claude keeps the time, no timer in the app (Jacob 12/6/26)
@@ -93,7 +93,7 @@ need(_l.returncode == 0 and not _l.stdout.strip(), 'lecciones.js: every topic ne
 need("{tipo:'regla'}" in txt('practica.html') and "{tipo:'dilo'}" in txt('practica.html') and 'otra:true' in txt('practica.html'), 'practica.html: mini lesson = try, short rule, practice, missed ones again, say it aloud')
 need('dibujaRegla(' in txt('practica.html') and 'dibujaRegla(' in txt('reglas-page.js') and 'lecciones.js' in gram, 'lesson and Reglas page must draw the rule the same way (dibujaRegla)')
 need("'lecciones.js'" in sw, 'sw.js: lecciones.js must be cached for offline')
-need("$('all-status'),go,'h')" in app and "'l');timer(blocks[1]);openChat()" in txt('examen.js') and "DIAS.mark('w')" in txt('examen.js') and "DIAS.mark('x')" in txt('examen.js'), 'starting Sesión 1 checks off Hablar; the 3 steps (or the car version) check off Legal')
+need("$('all-status'),go,'h')" in app and "'l');openChat()" in txt('examen.js') and "DIAS.mark('w')" in txt('examen.js') and "DIAS.mark('x')" in txt('examen.js'), 'starting Sesión 1 checks off Hablar; the 3 steps (or the car version) check off Legal')
 need(all(s in txt('dias.js') for s in ['Sesión 1 · Hablar', 'Sesión 2 · Legal', "'Gramática'", 'Anki', 'anki_days.json', 'Con un nativo']), 'dias.js: the daily checks (Hablar, Legal, Gramática, Anki) or the weekly native speaker count are missing')
 need('DIAS.topic()' in txt('hoy.js'), 'hoy.js: grammar topic must go in order (from dias.js), not by date')
 need('sync_anki_days.py' in txt('tools/auto_sync.sh'), 'auto_sync.sh: must refresh anki_days.json')

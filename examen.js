@@ -45,7 +45,7 @@ function menu(){
  byId('temas-p').replaceChildren();let tot=0;
  PALABRAS.forEach((x,i)=>{tot+=x.w.length;const a=el('a',null,x.t);a.href='?p=palabras&t='+i;a.append(el('small',null,x.w.length));byId('temas-p').append(a)});byId('pal-n').textContent=tot;
  for(const k in VIDEOS){const box=byId('v-'+k);box.replaceChildren();VIDEOS[k].forEach(v=>{const a=el('a',null,v[1]);fuera(a,yt(v[0]));a.append(el('small',null,v[3]+' · '+v[2]+' min'));box.append(a)})}
- byId('carro').onclick=()=>{copyText(sessionPrompt(blocks[1]),NADA,byId('carro-s'),byId('carro'),'l');timer(blocks[1]);openChat()};
+ byId('carro').onclick=()=>{copyText(sessionPrompt(blocks[1]),NADA,byId('carro-s'),byId('carro'),'l');openChat()};
 }
 
 // ---------- Paso 1: las palabras. Las ve en inglés, las dice en español. Las que falla vuelven al final ----------
