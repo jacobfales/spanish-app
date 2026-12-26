@@ -3237,56 +3237,14 @@
 "ej": "La orden sigue vigente hasta junio.    🔑 still in full VIGOR"
 },
 {
-"es": "complementar (to compliment)",
-"en": "hacerle un cumplido (\"complementar\" = to complement)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "El trabajo consiste de tres partes.",
 "en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "llevo mucha vergüenza",
-"en": "me da mucha vergüenza (\"llevar\" no se usa así)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Dónde eres de?",
-"en": "¿De dónde eres? (preposition goes first, never at the end)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Qué es para?",
-"en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Qué noto? (to ask what someone noticed)",
-"en": "¿Qué notaste? (noto = I notice, now)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Quién se lo diste a?",
-"en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Quién vas con?",
-"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Qué hablas de?",
-"en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
+"es": "Estaba hablando a otro chat.",
+"en": "Estaba hablando con otro chat. (hablar con alguien)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3309,6 +3267,36 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "¿Dónde eres de?",
+"en": "¿De dónde eres? (preposition goes first, never at the end)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué es para?",
+"en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Quién se lo diste a?",
+"en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Quién vas con?",
+"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué hablas de?",
+"en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "cuidar estas cosas para sí mismos",
 "en": "encargarse de estas cosas por sí mismos. (por sí mismos = on their own; para sí = for their own benefit)",
 "top": "Correcciones",
@@ -3317,12 +3305,6 @@
 {
 "es": "El costo de el caso.",
 "en": "El costo del caso. (de + el = del, always)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Estaba hablando a otro chat.",
-"en": "Estaba hablando con otro chat. (hablar con alguien)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3537,6 +3519,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "complementar (to compliment)",
+"en": "hacerle un cumplido (\"complementar\" = to complement)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "el recibo (the check)",
 "en": "la cuenta (\"recibo\" = receipt)",
 "top": "Correcciones",
@@ -3573,6 +3561,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "llevo mucha vergüenza",
+"en": "me da mucha vergüenza (\"llevar\" no se usa así)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "El Estado decide quién va hereda sus bienes.",
 "en": "El Estado decide quién va a heredar tus bienes. (ir + a + infinitivo)",
 "top": "Correcciones",
@@ -3593,6 +3587,12 @@
 {
 "es": "¿Que qualification me didi?",
 "en": "¿Qué calificación me darías? (darías = conditional of dar, \"would give\")",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué noto? (to ask what someone noticed)",
+"en": "¿Qué notaste? (noto = I notice, now)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
