@@ -3443,6 +3443,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "¿Quién se lo diste a?",
+"en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "¿Qué es para?",
 "en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
 "top": "Correcciones",
@@ -3451,12 +3457,6 @@
 {
 "es": "¿Qué hablas de?",
 "en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Quién se lo diste a?",
-"en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
