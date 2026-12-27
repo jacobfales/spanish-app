@@ -297,6 +297,13 @@
 "ej": "Esta noche vamos a tallar una calabaza para Halloween."
 },
 {
+"es": "el librero",
+"en": "bookshelf We were moving the bookshelf and hit the wall.",
+"top": "Natural",
+"tema": "Cosas de la casa",
+"ej": "Estábamos moviendo el librero y le pegamos a la pared."
+},
+{
 "es": "editar",
 "en": "to edit",
 "top": "Natural",
@@ -794,11 +801,32 @@
 "ej": "presumir = to brag / show off (not \"to presume\") · ahorrar = to save (money)"
 },
 {
+"es": "chocar con / chocar contra",
+"en": "to bump into / crash into We bumped into the wall.",
+"top": "Natural",
+"tema": "Palabras engañosas",
+"ej": "Chocamos con la pared."
+},
+{
 "es": "Nos vamos",
 "en": "we leave / we're heading out",
 "top": "Natural",
 "tema": "Palabras engañosas",
 "ej": "¡Nos vamos! (walking out the door)"
+},
+{
+"es": "pegar en",
+"en": "to glue / stick on We stuck it on the wall.",
+"top": "Natural",
+"tema": "Palabras engañosas",
+"ej": "Lo pegamos en la pared."
+},
+{
+"es": "pegarle a",
+"en": "to hit We hit the wall.",
+"top": "Natural",
+"tema": "Palabras engañosas",
+"ej": "Le pegamos a la pared."
 },
 {
 "es": "Vamos",
@@ -3527,6 +3555,12 @@
 {
 "es": "Él no fue el primer persona",
 "en": "Él no fue la primera persona (persona es femenino)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "pegamos el pared",
+"en": "le pegamos a la pared pared is feminine (la). Hit something = pegarle a.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
