@@ -22,6 +22,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - **Jacob 12/8: Anki gets ONLY those errors, and only if they were pretty bad** (change the meaning, sound very wrong, or keep repeating). Max 3 per section. None bad = save none.
 - After each section's 3, save them to Anki with `anki_add_cards` (deck `Spanish::Claude Corrections`). New words go to `Spanish::Vocabulario` without being shown. Never claim it saved if it failed.
 - If he does NOT ask, never correct him DURING practice.
+- **Jacob 12/30/26: ONE card per thing.** Never a word card plus a sentence card for the same thing. If he asks for a card with his sentence, only that one (full sentence front, English back).
 
 ## The plan (Jacob 12/21/26: "rehacer toda la app") — read this first
 - **Goal: the Spanish phone interview (ACTFL OPI, "Superior") on June 1, 2027 = Approved court interpreter. Then the oral exam Nov 15-19, 2027 = Certified.** He was Advanced Low in Nov 2025, so 3 levels up.

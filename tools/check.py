@@ -141,6 +141,8 @@ try:
 except Exception: pass
 # Sonar más mexicano (Jacob 12/21/26): 3 habits + side note, no pronunciation
 need('id="mexicano"' in gram and 'gramatica.html#mexicano' in idx, 'Sonar más mexicano section or its home row is missing')
+# One Anki card per thing (Jacob 12/30/26: voice Claude made a word card AND a sentence card)
+need('UNA SOLA TARJETA POR COSA' in app, 'app.js: prompts must say one Anki card per thing, never a word card plus a sentence card')
 if fails:
     print('❌ HARD RULE broken (see CLAUDE.md):'); [print('  -', f) for f in fails]; sys.exit(1)
 print('✅ All hard rules OK')
