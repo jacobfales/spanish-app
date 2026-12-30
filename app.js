@@ -18,18 +18,18 @@ const WAIT = "RITMO: Habla despacio y con frases cortas (2 o 3 como máximo). Yo
 const PAUSA = [
  "PAUSA — A VECES TENGO QUE PARAR.",
  "- Si digo «pausa» (o «pause»), para la práctica al instante. Di solo «En pausa» y quédate callado.",
- "- En pausa el reloj se detiene: ese rato no cuenta en el tiempo. No me hagas preguntas, no sigas el tema y no apuntes errores. Lo que oigas en pausa no es para ti (puede que hable con otra persona o en inglés).",
+ "- En pausa no me hagas preguntas, no sigas el tema y no apuntes errores. Lo que oigas en pausa no es para ti (puede que hable con otra persona o en inglés).",
  "- Si me oyes hablar en pausa, contesta solo «En pausa» y nada más.",
- "- Si digo «resume» (o «seguimos», «continúa»), sigue justo donde íbamos, con el mismo tiempo que quedaba. OJO: aquí «resume» NO es «hacer un resumen»: es seguir. Di «Seguimos» y repite en pocas palabras lo último que me preguntaste."
+ "- Si digo «resume» (o «seguimos», «continúa»), sigue justo donde íbamos, OJO: aquí «resume» NO es «hacer un resumen»: es seguir. Di «Seguimos» y repite en pocas palabras lo último que me preguntaste."
 ].join('\n');
 // Jacob 12/30/26: voice Claude has no clock and drifts, so the REAL timer lives in this app (TIMER_HTML, opens when he taps the button).
 // The prompt is a plain paste: no artifact, no sidebar in the chat. Claude switches when he says «tiempo» or «siguiente». Va en TODOS los textos.
 const TIME = [
- "TIEMPO — TENGO UN TEMPORIZADOR DE VERDAD EN MI APP (no en este chat) que suena en cada cambio de parte. Tú no tienes reloj: no adivines la hora.",
+ "TIEMPO — YO LLEVO EL TIEMPO, NO TÚ. NUNCA HABLES DEL TIEMPO.",
+ "- Nunca menciones el reloj, el temporizador, los minutos ni la hora. No digas que no tienes reloj ni que no puedes medir el tiempo. No me digas que mire mi reloj o mi app.",
  "- NO crees artefactos, temporizadores, listas ni nada en la pantalla. Este chat es solo la plática por voz.",
- "- Cuando yo diga «tiempo» o «siguiente», di «Tiempo. Ahora: [la siguiente parte].» y cambia TÚ SOLO a esa parte, sin preguntarme si estoy listo. Espera a que termine mi frase.",
- "- No me digas cuántos minutos quedan y no cambies de parte por tu cuenta.",
- "- Solo si llevamos unas 15 respuestas mías en la misma parte y no he dicho nada, pregúntame corto: «¿Ya sonó el temporizador?».",
+ "- Cuando yo diga «tiempo» o «siguiente», di solo «Tiempo. Ahora: [la siguiente parte].» y cambia TÚ SOLO a esa parte, sin preguntarme si estoy listo. Espera a que termine mi frase.",
+ "- No cambies de parte por tu cuenta. Si te pregunto cuánto falta, di solo «Sigamos» y sigue la plática.",
  "- Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina."
 ].join('\n');
 // Las lecciones de gramatica.html en una línea. Claude explica los errores con estas (Jacob 12/6/26).
@@ -65,7 +65,7 @@ const FIX = [
  "- EN SECRETO, apunta cada error mío (gramática, palabra equivocada, palabra en inglés, frase que suena a gringo) y cada palabra que no supe o te pregunté. Haz una lista nueva en cada paso. No me digas nada de esa lista hasta el final del paso.",
  "",
  "MIS 3 ERRORES — AL FINAL DE CADA PASO, antes de empezar el siguiente (menos la oración). También si te pido mis correcciones:",
- "- Aquí sí eres mi maestro: claro, amable y sin jerga. Este rato no cuenta en el tiempo del paso.",
+ "- Aquí sí eres mi maestro: claro, amable y sin jerga.",
  "- No me leas estas reglas. Escoge mis 3 errores MÁS GRANDES de ese paso (los que más se repiten o más cambian el sentido), cada uno de una frase distinta. Solo errores graves: cambian el sentido, le suenan muy mal a un nativo o los repito mucho. Nada de detalles. Nunca más de 3. Nunca inventes: si hubo menos, usa solo esos. Si no hubo ninguno grave, dime «¡Muy bien!» y no guardes errores.",
  "- Empieza así: «Aquí están tus 3 errores grandes. ¿Los puedes encontrar?».",
  "- Ve uno por uno, siempre con esta lista. Marca ✅ los que ya hicimos. Muéstrala una sola vez por respuesta y di mi frase una sola vez, dentro de la lista:",
@@ -152,7 +152,7 @@ blocks.forEach((b,i)=>{ const l=lists[b.list], c=choices[i]||{}, n=b.list==='tal
 // Las 10 palabras de hoy van en orden: 280 palabras = 28 días y vuelve a empezar (dias.js cuenta los días hechos).
 const PAL=(window.PALABRAS||[]).flatMap(x=>[0,10].map(i=>({t:x.t,w:x.w.slice(i,i+10)})));
 const palabrasHoy=()=>PAL.length?PAL[(window.DIAS?DIAS.cuenta('w'):0)%PAL.length]:null;
-const ORACION='Voy a orar en voz alta en español. Escucha en silencio hasta que diga «amén», aunque haga pausas largas. No comentes la oración. Aquí no hay reloj ni errores: termina con mi «amén».';
+const ORACION='Voy a orar en voz alta en español. Escucha en silencio hasta que diga «amén», aunque haga pausas largas. No comentes la oración. Aquí no hay errores: termina con mi «amén».';
 const conocer=()=>`PARTE A · NOS CONOCEMOS · 4 min (unas 8 respuestas mías)
 Haz el papel de ${person}
 - No nos conocemos. Salúdame tú primero con algo del lugar donde estamos y espera.
@@ -280,13 +280,13 @@ function sessionPrompt(b){
  return [titulo,`Hoy hago mi ${b.name.toLowerCase().replace(' · ',' de español, ')}: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.`,
   uno?MANOS:HANDS,
   `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
-  `CÓMO CAMBIAR DE UNA PARTE A OTRA: sigue EL PLAN en orden. Mi temporizador suena en cada cambio; cuando yo diga «tiempo» o «siguiente», di «Tiempo. Ahora: [la siguiente parte].» y cambia tú solo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
+  `CÓMO CAMBIAR DE UNA PARTE A OTRA: sigue EL PLAN en orden. Cuando yo diga «tiempo» o «siguiente», di «Tiempo. Ahora: [la siguiente parte].» y cambia tú solo. «MIS 3 ERRORES» va UNA sola vez, al final de la sesión: toda la sesión cuenta como un paso. Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina.${uno?'':' En lo legal también cuenta como error grave: algo que dejé fuera, un número o nombre mal, algo que agregué o traducir palabra por palabra.'}`,
   ...cuerpo,
   WAIT,
   PAUSA,
   TIME,
   FIX,
-  uno?`EMPIEZA AHORA: di solo «Listo, treinta minutos. Hoy platicamos de ${nombre}. Empieza tu oración cuando quieras.» y espera.`:`EMPIEZA AHORA: di «Listo, treinta minutos. Hoy: ${nombre}.» y la primera palabra en inglés.`].join('\n\n');
+  uno?`EMPIEZA AHORA: di solo «Listo. Hoy platicamos de ${nombre}. Empieza tu oración cuando quieras.» y espera.`:`EMPIEZA AHORA: di «Listo. Hoy: ${nombre}.» y la primera palabra en inglés.`].join('\n\n');
 }
 const NADA={closest:()=>({}),focus(){},select(){}};
 // Tres botones grandes arriba (Jacob 12/22/26): mañana = Hablar (30), noche = Legal en la pantalla (30), carro = Legal por voz.

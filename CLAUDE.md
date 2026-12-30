@@ -47,7 +47,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - `PAUSA` in app.js goes in every prompt: «pausa» stops the clock, «resume»/«seguimos» picks up where it left off («resume» means continue, not summarize).
 
 ## Time (changed by Jacob 12/30/26: "I just want it to be like a copy and paste and I don't want a separate thing keeping track")
-- Voice Claude has no clock, so a REAL timer keeps the time. It lives in THIS APP now, not in the Claude chat. The prompt is a plain paste: no artifact, no sidebar. `TIME` tells Claude "NO crees artefactos". check.py blocks the artifact from coming back.
+- Voice Claude has no clock, so a REAL timer keeps the time. It lives in THIS APP now, not in the Claude chat. The prompt is a plain paste: no artifact, no sidebar. `TIME` tells Claude "NO crees artefactos" and (Jacob 12/30/26: it kept saying "I don't have a timer, look at your timer") NEVER to talk about time, the clock, the timer or minutes. Asked how long is left, it says only «Sigamos». check.py blocks the artifact from coming back.
 - Tapping `#go` (Hablar) or `#go3` (carro) copies the prompt, opens Claude, and `showTimer(b)` puts the timer full screen over Hoy (an iframe with `TIMER_HTML`, ✕ closes it). `timerCode(b)` fills in the parts from `partes(b)` / `planDe(b)`.
 - The timer: big countdown, Pausa / Siguiente, 6 beeps + orange flash "¡TIEMPO! Dile «tiempo» a Claude" at each switch. Mic: **30 seconds of silence = auto-pause** (those 30 s are given back, not counted), talking again = goes on. **"Hablaste: m:ss"** = the time it really ran, so he knows how long he spoke.
 - Claude switches parts when he says «tiempo» or «siguiente». It never guesses minutes.
