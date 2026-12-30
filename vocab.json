@@ -145,6 +145,13 @@
 "tema": "Jerga mexicana"
 },
 {
+"es": "pasarse de la raya",
+"en": "to cross the line, to go too far   Dude, you crossed the line with that joke.     You've gone too far now, man.",
+"top": "Natural",
+"tema": "Jerga mexicana",
+"ej": "No manches, te pasaste de la raya con ese chiste.     Ya te pasaste de la raya, güey."
+},
+{
 "es": "me duele el cuerpo",
 "en": "my body aches / I ache all over",
 "top": "Natural",
@@ -685,6 +692,13 @@
 "ej": "¿Qué notaste en la llamada?"
 },
 {
+"es": "Cambié de opinión",
+"en": "I changed my mind   I changed my mind, let's leave tomorrow instead.     I was going to buy the car, but I changed my mind.     If you change your mind, let me know.",
+"top": "Natural",
+"tema": "Hablar y platicar",
+"ej": "Cambié de opinión, mejor nos vamos mañana.     Iba a comprar el carro, pero cambié de opinión.     Si usted cambia de opinión, me avisa."
+},
+{
 "es": "las regañé",
 "en": "I scolded them (girls/women only)",
 "top": "Natural",
@@ -979,6 +993,20 @@
 "ej": "Fuimos a nadar a una cala muy tranquila.     ¿Usted conoce alguna cala bonita por aquí?"
 },
 {
+"es": "pasarse un alto / pasarse el rojo",
+"en": "to run a stop sign / to run a red light   I ran a stop sign and got pulled over.     The suspect ran the red light.",
+"top": "Natural",
+"tema": "Manejar y tráfico",
+"ej": "Me pasé un alto y me pararon.     El sospechoso se pasó el rojo."
+},
+{
+"es": "rebasar (un carro)",
+"en": "to pass, to overtake (a car)   I passed a car on the highway.     Don't pass here, there's a curve coming up.",
+"top": "Natural",
+"tema": "Manejar y tráfico",
+"ej": "Rebasé un carro en la carretera.     No rebase aquí, viene una curva."
+},
+{
 "es": "Por favor, bendice a nuestros amigos y ayúdanos.",
 "en": "Please bless our friends and help us.",
 "top": "Natural",
@@ -1210,11 +1238,23 @@
 "ej": "El juez dio la sentencia."
 },
 {
+"es": "El juez denegó la moción de sobreseimiento.",
+"en": "The judge denied the motion to dismiss.",
+"top": "Legal",
+"tema": "La corte y el juicio"
+},
+{
 "es": "el número de caso",
 "en": "case number",
 "top": "Legal",
 "tema": "La corte y el juicio",
 "ej": "¿Me puede dar su número de caso, por favor?"
+},
+{
+"es": "El testigo prestó juramento antes de declarar.",
+"en": "The witness was sworn in before testifying.",
+"top": "Legal",
+"tema": "La corte y el juicio"
 },
 {
 "es": "calabozo",
@@ -1275,6 +1315,19 @@
 {
 "es": "Permanecerá bajo custodia.",
 "en": "He/She will remain in custody.",
+"top": "Legal",
+"tema": "Crimen y cárcel"
+},
+{
+"es": "una persecución a alta velocidad",
+"en": "a high-speed chase   A man was arrested after a high-speed chase.     The high-speed chase ended on the highway.",
+"top": "Legal",
+"tema": "Crimen y cárcel",
+"ej": "Un hombre fue arrestado después de una persecución a alta velocidad.     La persecución a alta velocidad terminó en la autopista."
+},
+{
+"es": "La policía dice que el sospechoso se pasó tres semáforos en rojo antes de chocar contra un carro estacionado.",
+"en": "Police say the suspect ran three red lights before crashing into a parked car.",
 "top": "Legal",
 "tema": "Crimen y cárcel"
 },
