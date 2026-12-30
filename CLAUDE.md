@@ -46,13 +46,13 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - The FIRST line of every session prompt is the chat's name: `Conversación: tema 1 · tema 2` (Hablar) or `Legal: escena 1 · escena 2` (car). Claude names the chat from it. The EMPIEZA line makes Claude say today's topics out loud first.
 - `PAUSA` in app.js goes in every prompt: «pausa» stops the clock, «resume»/«seguimos» picks up where it left off («resume» means continue, not summarize).
 
-## Time (changed by Jacob 12/25/26: "when I'm speaking to Claude it doesn't keep track of the time very well")
-- Voice Claude has no clock, so a REAL timer keeps the time now. Old rule (12/6, "Claude is the timer, it counts my answers") is gone.
-- The timer lives INSIDE the Claude chat (Jacob 12/25/26: not top-right on the Mac, not in this app: "in the chat itself"). The prompt tells Claude to first make an HTML artifact «Temporizador» from `TIMER_HTML` in app.js, word for word. `timerCode(b)` fills in the parts from `partes(b)` / `planDe(b)` (the same plan Claude gets). Untimed Oración is dropped; button says "Empezar después del amén".
-- The artifact: big countdown, Pausa / Siguiente, 3 beeps + orange flash "¡TIEMPO! Dile «tiempo» a Claude" at each switch. It tries the mic: 1 minute of silence = auto-pause, talking again = resumes. If the chat blocks the mic it says so and he taps Pausa.
-- Claude switches parts when he says «tiempo» or «siguiente» (`TIME` in app.js). It never guesses minutes.
-- Flow: button copies the prompt and opens Claude → paste + send (text) → Claude makes the timer → tap Empezar → turn on voice. iPhone: the voice screen covers the artifact; best on the Mac.
-- The Hammerspoon box was tried and removed the same day (file kept as `~/.hammerspoon/spanish_timer.lua.unused-20261225`). Don't bring it back.
+## Time (changed by Jacob 12/30/26: "I just want it to be like a copy and paste and I don't want a separate thing keeping track")
+- Voice Claude has no clock, so a REAL timer keeps the time. It lives in THIS APP now, not in the Claude chat. The prompt is a plain paste: no artifact, no sidebar. `TIME` tells Claude "NO crees artefactos". check.py blocks the artifact from coming back.
+- Tapping `#go` (Hablar) or `#go3` (carro) copies the prompt, opens Claude, and `showTimer(b)` puts the timer full screen over Hoy (an iframe with `TIMER_HTML`, ✕ closes it). `timerCode(b)` fills in the parts from `partes(b)` / `planDe(b)`.
+- The timer: big countdown, Pausa / Siguiente, 6 beeps + orange flash "¡TIEMPO! Dile «tiempo» a Claude" at each switch. Mic: **30 seconds of silence = auto-pause** (those 30 s are given back, not counted), talking again = goes on. **"Hablaste: m:ss"** = the time it really ran, so he knows how long he spoke.
+- Claude switches parts when he says «tiempo» or «siguiente». It never guesses minutes.
+- Best on the Mac (the iPhone pauses the app while Claude is open).
+- History: 12/6 Claude counted answers (drifted), 12/25 Hammerspoon box (removed, don't bring back), 12/25 artifact in the chat (removed 12/30, he hated the sidebar).
 
 ## App menu (Jacob 12/1): "like an Apple app"
 - `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar, in this order: **Hoy, Práctica, Reglas** (Jacob 12/22/26: Práctica = today's lesson, rules then practice; Reglas goes last). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").

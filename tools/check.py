@@ -47,7 +47,8 @@ need("rol,'c')" in txt('examen.js') and "DIAS.mark('c')" in txt('examen.js') and
 for f in sorted(R.glob('*.js')):
     _n = subprocess.run(['node', '--check', str(f)], capture_output=True, text=True); need(_n.returncode == 0, f'{f.name}: syntax error ' + _n.stderr.strip()[:200])
 _js = txt('palabras.js'); need(json.loads(_js[_js.index('window.PALABRAS=') + 16:].rstrip().rstrip(';')) == build_palabras.load(), 'palabras.js is old: run python3 tools/build_palabras.py')
-need('TEMPORIZADOR DE VERDAD' in app and 'const TIMER_HTML' in app and '${timerCode(b)}' in app and 'hammerspoon' not in app, 'app.js: a real timer keeps the time INSIDE the Claude chat (Jacob 12/25/26: voice Claude drifts; artifact Claude makes first)')
+need('TEMPORIZADOR DE VERDAD EN MI APP' in app and 'const TIMER_HTML' in app and 'showTimer(blocks[0])' in app and 'quiet>3e4' in app and 'hammerspoon' not in app, 'app.js: the real timer lives in the app, pauses after 30 s of silence (Jacob 12/30/26)')
+need('artefacto HTML' not in app and 'Toca Empezar en el temporizador' not in app, 'app.js: the prompt must be a plain paste, no timer artifact in the Claude chat (Jacob 12/30/26)')
 # The goal and the dates, and the mindset section (Jacob 12/21/26: "temo que no voy a ser capaz")
 need('data-d="2027-06-01"' in idx and 'id="meta-l"' in idx and 'id="calma-t"' in idx and 'Actitud mental' in idx, 'index.html: the June 1 goal, the dates or Actitud mental are missing')
 # Claude keeps the time, no timer in the app (Jacob 12/6/26)
