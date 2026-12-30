@@ -1,6 +1,6 @@
 'use strict';
 // Calendario de práctica (Jacob 12/1/26). Desde el 22 de diciembre de 2026 cada día tiene 4 checks (Jacob 12/21/26):
-// h = Sesión 1 Hablar (tocó el botón), l = Sesión 2 Legal (hizo los 3 pasos de examen.html, o la del carro),
+// h = Mañana · Hablar (tocó el botón), l = Noche · Traducción (tocó el botón, o hizo los 3 pasos de examen.html),
 // g = Gramática (terminó la mini lección), Anki (anki_days.json, lo sube la Mac cada 15 min). Antes eran 3 (sin l).
 // w, x, c = los 3 pasos de la Sesión 2: palabras, parte del examen, escena. n = habló con un nativo (meta: 2 por semana).
 // Gramática va EN ORDEN: 1 → 18 → 1. Un tema por día. Si un día no lo terminas, mañana sigue el mismo.
@@ -40,8 +40,8 @@
    for(let d=1;d<=days;d++){const k=key(new Date(y,m,d)), g=got(k), all=g.h&&g.g&&g.a&&(g.l||k<CUATRO); if(all)full++;
     h+='<span class="d'+(all?' on':'')+(k===hoy?' td':'')+'"><b>'+d+'</b><i class="dots">'+(k<CUATRO?['h','g','a']:['h','l','g','a']).map(x=>'<u class="'+(g[x]?'si':'')+'"></u>').join('')+'</i></span>'}
    const t=got(hoy), row=(ok,txt)=>'<li class="'+(ok?'si':'')+'"><span class="ck" role="img" aria-label="'+(ok?'Hecho':'Falta')+'">✓</span><span>'+txt+'</span></li>';
-   const checks=document.getElementById('hoy-checks'); if(checks){checks.innerHTML=row(t.h,'Sesión 1 · Hablar <small>30 min</small>')
-    +row(t.l,'<a href="examen.html">Sesión 2 · Legal</a> <small>30 min</small>')
+   const checks=document.getElementById('hoy-checks'); if(checks){checks.innerHTML=row(t.h,'Mañana · Hablar <small>30 min</small>')
+    +row(t.l,'Noche · Traducción <small>30 min</small>')
     +row(t.g,'Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>5 min</small>':''))
     +row(t.a,'Anki <small>solo el Catch-up, 50 tarjetas</small>');
     const n=semana(), hecho=!!(l[hoy]&&l[hoy].n), li=document.createElement('li');li.className='nat'+(n>=NATIVO?' si':'');
@@ -51,7 +51,7 @@
    window.onDias&&onDias({h:t.h,l:t.l,g:t.g,a:t.a,tema:tp&&tp.t.k});
    box.innerHTML='<div class="cal-top"><button type="button" class="cal-nav" data-m="-1" aria-label="Mes anterior">‹</button><b>'+MES[m]+' '+y+'</b><button type="button" class="cal-nav" data-m="1" aria-label="Mes siguiente">›</button></div>'
     +'<div class="cal-grid"><i>L</i><i>M</i><i>M</i><i>J</i><i>V</i><i>S</i><i>D</i>'+h+'</div>'
-    +'<p class="cal-sum">Puntos: hablar · legal · gramática · anki. Verde = todo. '+full+(full===1?' día completo':' días completos')+' este mes.</p>';
+    +'<p class="cal-sum">Puntos: mañana · noche · gramática · anki. Verde = todo. '+full+(full===1?' día completo':' días completos')+' este mes.</p>';
    box.querySelectorAll('.cal-nav').forEach(b=>b.onclick=()=>{m+=+b.dataset.m;if(m<0){m=11;y--}if(m>11){m=0;y++}draw()});
   };
   const anki=async()=>{try{A=new Set(await (await fetch('anki_days.json',{cache:'no-store'})).json());draw()}catch(e){}};

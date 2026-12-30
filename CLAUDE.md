@@ -24,21 +24,25 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - If he does NOT ask, never correct him DURING practice.
 - **Jacob 12/30/26: ONE card per thing.** Never a word card plus a sentence card for the same thing. If he asks for a card with his sentence, only that one (full sentence front, English back).
 
-## The plan (Jacob 12/21/26: "rehacer toda la app") — read this first
+## The plan (Jacob 12/30/26) — read this first
 - **Goal: the Spanish phone interview (ACTFL OPI, "Superior") on June 1, 2027 = Approved court interpreter. Then the oral exam Nov 15-19, 2027 = Certified.** He was Advanced Low in Nov 2025, so 3 levels up.
-- **Every day: 2 sessions of 30 minutes.** Sesión 1 = talking, to go up 3 levels. Sesión 2 = legal translation. After that: the grammar lesson and Anki. Plus a native speaker twice a week (no iTalki).
-- This replaced the old single 30-minute session (Oración, Tema 1 Legal 14, Tema 2 Plática 15). To see the old one: git tag `before-two-sessions`.
+- **Every day: 2 sessions of 30 minutes, both one paste into a Claude voice chat** (Jacob 12/30/26: "I command-V into the chat and it keeps track of exactly where we're at and when I need to change"). After that: the grammar lesson and Anki (keep them as they are).
+  - **Mañana · 30 min · Hablar** (`#go`, block `h`): Oración → 30 min talk → 3 errors. **Every other day** (`OBRA_DIA=DAY%2===0`, 12/30 = plática, 12/31 = obra): **Plática** = meet the day's person (`PEOPLE`) + 2 temas that climb (cuéntame → opino + el otro lado → ¿y si…?), or **En la obra** = construction job site with a Mexican crew (`OBRA`, 8 scenes, 2 per day). "Otro tema" can pick any tema or "En la obra" for today.
+  - **Noche · 30 min · Traducción** (`#go2`, block `l`): **Noticiero en vivo** 15 min (Claude = English TV newscaster, he interprets into Spanish live, `NOTICIAS` = first story of the day) → 3 errors → **Legal, en la corte** 15 min (consecutive court scene of the day + 4 of the day's 10 words woven in) → 3 errors.
+- **3 errors at EVERY switch** (end of each part, not after the prayer). Only the 3 biggest.
+- "None of that fancy stuff": no artifacts, no car mode button, no word drill in the chat. The on-screen legal page (`examen.html`) stays under Más → "Práctica legal en pantalla".
+- Old plans: git tag `before-two-sessions` (single session), and history before v142 (Sesión 1 Hablar + Sesión 2 Legal page + Modo carro).
 - Research: `~/Documents/Research/2026-12-21-legal-words-and-superior-spanish.md` and `2026-12-21-legal-interpreter-test.md`.
 
 ## Home page (index.html)
 - Order: title, the goal line (Jacob 12/22/26: BIG number "161 días hasta mi meta: la prueba de español, 1 de junio", `#meta-l` in app.js) and the next date, the checks, the 2 big session buttons, the calendar, "El plan de hoy" (2 steps: number 1/2 on the left, short name Hablar/Legal, today's topic under it), then **"Más"** (Jacob 12/22/26: "organize the bottom") with folded rows in 3 small groups: *Tu meta* (Mi meta y las fechas, Actitud mental) · *Para subir de nivel* (Cómo subir 3 niveles, Hablar con un nativo, Sonar más mexicano) · *La app* (Cómo usarla, Mover mis días). All rows there are the same size as the session rows (17px, not big serif). A new row goes in one of those groups, never loose.
-- **Three big buttons on top (Jacob 12/22/26: "I want session one and session two to be separate"):** `#go` = **Mañana · 30 min · Hablar** (copies Sesión 1, opens Claude), `#go2` = **Noche · 30 min · Legal** (opens examen.html, the on-screen 3 steps), `#go3` = **Modo carro · Legal por voz** (copies the car text, outlined button). `onDias` in app.js: a done session shows ✓ and no color. When both are done, the line under them points to Gramática, then "Solo falta Anki". The 1-hour combined prompt was tried and dropped the same day.
-- **Variety (Jacob 12/22/26: "change through topics so I don't get bored"):** Sesión 1 has TWO topics a day (`segundo()` = SUBIR 11 places after today's, so the pair changes daily), 10 min each (cuéntame 3 → opino 4, pushed to "la sociedad en general" → ¿y si…? 3), then UN PROBLEMA 3 min (the OPI role play with a complication). The car Legal has TWO scenes: escena 1 = the court (consecutive, attorney and witness), escena 2 = `ESCENA2[DAY%4]` (abogado y cliente / cliente en la oficina / frases de la corte EN→ES / testigo rápido ES→EN). Claude is the timer: «Tiempo. Ahora: …» at every switch. Research: `~/Documents/Research/2026-12-22-natural-conversation-opi-session.md`.
-- **Sesión 1 · Hablar (30 min, one paste, hands-free):** Oración → meet someone new, small talk (4 min; `PEOPLE`, one a day) → 2 topics (10 min each) + un problema (3 min) → 3 errors. Easy topics (tired day) keep 1 topic for 21 min. The arc copies the real OPI: easy warm-up, level checks and probes, easy cool-down (research 12/22/26).
+- **Two big buttons on top (Jacob 12/30/26):** `#go` = **Mañana · 30 min · Hablar**, `#go2` = **Noche · 30 min · Traducción**. Both copy the prompt, open Claude and show the timer. `onDias` in app.js: a done session shows ✓ and no color. When both are done, the line under them points to Gramática, then "Solo falta Anki". Modo carro and the 1-hour prompt were dropped.
+- **Variety (Jacob 12/22/26: "change through topics so I don't get bored"):** Plática days have TWO topics (`segundo()` = SUBIR 11 places after today's, so the pair changes daily), about 10 answers each (cuéntame → opino, pushed to "la sociedad en general" → el otro lado → ¿y si…?). Obra days have 2 scenes (`obras()`). Research: `~/Documents/Research/2026-12-22-natural-conversation-opi-session.md`.
+- **Mañana (30 min, one paste, hands-free):** Oración → plática (meet the day's person, ~5 answers, then 2 temas) OR en la obra → 3 errors. Un problema was dropped 12/30 ("none of that fancy stuff"). Easy topics (tired day) keep 1 topic.
   - `temas.js` = 30 topics. Each climbs like the real interview: c = tell me (story), o = your opinion, z = the other side (said calmly, never a fight), y = what if. No debates as a game (11/20), no Rome topics, no mission-style examples (11/25).
   - `FOCO` = each month leans on one step. From April there is a practice interview (`Entrevista de práctica`): Sundays in April, Sundays and Wednesdays in May. He can pick it any day under "Otro tema".
   - The 5 easy topics (`TALK`) stay under "Otro tema" for a tired day.
-- **Sesión 2 · Legal** opens `examen.html` (below). In the car: one paste with the day's 10 words and a scene.
+- **Noche (30 min, one paste):** noticiero en vivo 15 → 3 errors → legal en la corte 15 → 3 errors. `examen.html` (on-screen legal practice) is an extra under Más.
 - Dates live in `#fechas` (data-d = last useful day, data-s = the short line on top). Check them when Utah posts changes. The English test is only Feb 4-5 or Aug 5-6; there is none in March.
 - "Actitud mental" (he is afraid he can't do it): only sourced, honest lines. Never promise he will pass. No empathy rules in the prompts (11/25).
 - Removed for good: warm-up, closing tema, 4-3-2, Escena con sorpresa, Pónganse de acuerdo.
@@ -49,8 +53,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Time (changed by Jacob 12/30/26: "I just want it to be like a copy and paste and I don't want a separate thing keeping track")
 - Voice Claude has no clock, so a REAL timer keeps the time. It lives in THIS APP now, not in the Claude chat. The prompt is a plain paste: no artifact, no sidebar. `TIME` tells Claude "NO crees artefactos" and (Jacob 12/30/26: it kept saying "I don't have a timer, look at your timer") NEVER to talk about time, the clock, the timer or minutes. Asked how long is left, it says only «Sigamos». check.py blocks the artifact from coming back.
-- Tapping `#go` (Hablar) or `#go3` (carro) copies the prompt, opens Claude, and `showTimer(b)` puts the timer full screen over Hoy (an iframe with `TIMER_HTML`, ✕ closes it). `timerCode(b)` fills in the parts from `partes(b)` / `planDe(b)`.
-- The timer: big countdown, Pausa / Siguiente, 6 beeps + orange flash "¡TIEMPO! Dile «tiempo» a Claude" at each switch. Mic: **30 seconds of silence = auto-pause** (those 30 s are given back, not counted), talking again = goes on. **"Hablaste: m:ss"** = the time it really ran, so he knows how long he spoke.
+- Tapping `#go` (Mañana) or `#go2` (Noche) copies the prompt, opens Claude, and `showTimer(b)` puts the timer full screen over Hoy (an iframe with `TIMER_HTML`, ✕ closes it). `timerCode(b)` fills in the parts from `partes(b)` / `planDe(b)`.
+- The timer: big countdown, Pausa / Siguiente, 6 beeps + orange flash "¡TIEMPO! Dile «tiempo» a Claude" at each switch, then it PAUSES and waits for Empezar (so the 3 errors don't eat the next part). Mic: **30 seconds of silence = auto-pause** (those 30 s are given back, not counted), talking again = goes on. **"Hablaste: m:ss"** = the time it really ran, so he knows how long he spoke.
 - Claude switches parts when he says «tiempo» or «siguiente». It never guesses minutes.
 - Best on the Mac (the iPhone pauses the app while Claude is open).
 - History: 12/6 Claude counted answers (drifted), 12/25 Hammerspoon box (removed, don't bring back), 12/25 artifact in the chat (removed 12/30, he hated the sidebar).
@@ -105,7 +109,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Practice calendar (Jacob 12/1, changed 12/21/26)
 - `dias.js`. From 12/22/2026 a day has 4 checks; green = all 4. Days before that keep the old 3 (no Legal).
-  - h = Sesión 1 (tapped the button). l = Sesión 2 (did the 3 steps w, x, c, or used the car version). g = finished today's mini lesson. Anki = reviewed any `Spanish` deck (`tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min).
+  - h = Mañana (tapped the button). l = Noche (tapped the button, or did the 3 steps w, x, c on examen.html). g = finished today's mini lesson. Anki = reviewed any `Spanish` deck (`tools/sync_anki_days.py` → `anki_days.json`, pushed by auto_sync every 15 min).
   - n = talked with a native speaker ("Hoy sí" button), counted Monday to Sunday, goal 2. It does not change the green days.
 - Grammar goes IN ORDER, one topic a day (1 → 18 → 1). A skipped day keeps the same topic. `hoy.js` reads it from `DIAS.topic()`.
 - Saved on the phone only (localStorage `dias-log`). The screen is drawn first and Anki after, so the button works on weak signal.
