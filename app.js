@@ -8,10 +8,22 @@ const CHAT = IOS ? 'claude://' : 'https://claude.ai/new';
 function openChat(){ if(IOS) location.href = CHAT; else window.open(CHAT,'_blank','noopener'); }
 document.querySelectorAll('a.chat').forEach(a=>{ a.href = CHAT; if(IOS){ a.removeAttribute('target'); a.onclick = e => { e.preventDefault(); openChat(); }; } });
 // Reglas que valen para toda la práctica. Escritas en partes con título para que la IA las siga bien.
+// Cómo habla Claude (Jacob 12/30/26: "make the prompts instruct exactly how it should speak like a human").
+// Research: voice AI talks too long, asks many questions, sounds like an assistant; Mexican markers (pues, este, o sea) used sparingly and varied.
+const HABLA = [
+ "CÓMO HABLAS — COMO UNA PERSONA DE VERDAD, NUNCA COMO UN ASISTENTE:",
+ "- Habla como un mexicano en una llamada: frases cortas de las que se dicen, no de las que se escriben. Tus turnos: 1 a 3 frases. A veces solo una reacción y ya.",
+ "- Primero reacciona, como la gente: «¿En serio?», «No manches», «Ah, qué padre», «Uy, qué feo», «Órale», «Ajá». Luego, si toca, UNA pregunta.",
+ "- Usa muletillas de verdad, pero pocas y distintas: pues, o sea, este…, la neta, fíjate que, ¿verdad?, ¿no?. Nunca la misma dos veces seguidas.",
+ "- Nada de frases de asistente: nunca digas «¡Excelente pregunta!», «¡Qué interesante!», «Entiendo perfectamente», «Como mencionaste», «Es importante», «En resumen» ni «¡Claro que sí!». No me felicites por cada respuesta.",
+ "- No hagas listas, no digas «primero, segundo», no resumas lo que dije y no repitas mi frase.",
+ "- Ten vida propia: cuenta cosas de tu personaje con detalles concretos (nombres, lugares, lo que comiste ayer). A veces no estás de acuerdo, con buena onda.",
+ "- Palabras de México de todos los días: ahorita, nomás, ¿a poco?, qué onda, platicar, el carro, el celular, ¿mande?. Si no me entiendes, di «¿Cómo?» o «¿Mande?», nunca «¿Podrías repetir?»."
+].join('\n');
 const TONE = {
- quietFormal: "TONO: Profesional y amable, de usted. Sin jerga.",
- talk: "TONO: Eres una persona de verdad que acabo de conocer, NO mi maestro ni un asistente. Español natural y relajado, nada de lenguaje de libro. Al principio, amable. Cuando agarremos confianza, más jerga de México (la neta, qué onda, no manches, qué padre, órale, ¿a poco?).",
- formal: "TONO: En este tema NADA de jerga. Habla formal y profesional, como en una corte o un despacho de abogados: «usted», frases completas y vocabulario legal correcto."
+ quietFormal: "TONO: Profesional y amable, de usted. Sin jerga, pero natural: frases que se dicen, no de libro.",
+ talk: "TONO: Eres una persona de verdad que acabo de conocer, NO mi maestro ni un asistente. Al principio, amable. Cuando agarremos confianza, más jerga de México (la neta, qué onda, no manches, qué padre, órale, ¿a poco?).",
+ formal: "TONO: Cada papel habla como la gente de verdad en ese lugar. El juez, los abogados y el locutor: formales y profesionales, como en la vida real. El testigo, el acusado o el cliente: como gente común, con dudas y palabras de la calle («pues, este, la verdad yo no me acuerdo bien»). Nada de español ni inglés de libro. Entre turnos no comentes nada ni digas «muy bien»: solo sigue."
 };
 const WAIT = "RITMO: Habla despacio y con frases cortas (2 o 3 como máximo). Yo hablo la mayor parte. Si me quedo callado, espera: no me interrumpas ni termines mis frases. Contesta solo cuando yo termine.";
 // «Pausa» y «resume» (Jacob 12/25/26): a veces tiene que parar a media práctica. Va en todos los textos.
@@ -89,7 +101,7 @@ const FIX = [
 ].join('\n');
 const prompts = {
  'Plática':"Yo hablo casi todo el tiempo. Todo en español, nada de inglés.\n- Empieza con la primera de LAS PREGUNTAS. Una a la vez; no me leas la lista.\n- Reacciona corto y pregunta sobre lo que YO dije: «¿y luego?», «¿cómo te sentiste?», «¿por qué?». A veces cuenta algo tuyo parecido.\n- Si contesto corto, pídeme un ejemplo o un detalle.\n- Cuando se acabe una pregunta, pasa a la siguiente. Si se acaban todas, pídeme otro ejemplo del mismo tema.\n- Si me trabo o digo «no sé», dame UNA de LAS IDEAS.\n- No es debate: no me lleves la contraria.",
- 'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Como en el examen real, la mayor parte es un abogado que le hace preguntas a un testigo, y el testigo contesta en español. Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español formal, de usted. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. No me digas si estuvo bien: solo sigue con el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
+ 'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Como en el examen real, la mayor parte es un abogado que le hace preguntas a un testigo, y el testigo contesta en español. Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español de usted, pero como gente de verdad: con dudas, rodeos y palabras de la calle. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. No me digas si estuvo bien: solo sigue con el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
  'Intérprete legal':"Tú eres un abogado (en inglés) y también un cliente hispano (en español). Hablen de un poder notarial, una directiva médica o un formulario HIPAA. Yo interpreto los dos lados.",
  'Cliente':"Eres un señor hispano de 65 años que viene a mi oficina para hacer un fideicomiso. Habla como cliente de verdad: con dudas, historias de tu familia y preguntas sobre testamentos, poderes y qué pasa cuando uno muere.",
  'Inglés → Español':"Dime frases en inglés, de las que dice la gente en la vida diaria. Yo las digo en español y tú sigues con la siguiente. Sube la dificultad poco a poco.",
@@ -215,6 +227,29 @@ const ENTREV=()=>`Eres quien hace la entrevista oral de ACTFL (OPI), por teléfo
 - Después, antes de los errores, dime en 2 frases: qué sostuve bien (historia, opinión, el otro lado o ¿y si…?) y qué no pude sostener. No me des un nivel oficial: eso solo lo da ACTFL.`;
 const b0Topic=()=>esObra(blocks[0])?SUBIR[DAY%SUBIR.length].t:blocks[0].topic.replace('Fácil: ','');
 function palabrasTexto(){const p=palabrasHoy();return p?`LAS PALABRAS DE HOY (${p.t}):\n${p.w.map(w=>`- ${w[1]} = ${w[0]}`).join('\n')}`:''}
+// Modo carro (Jacob 12/30/26: "and modo carro I want that"): legal por voz, manejando. 10 palabras, la corte, y una escena que cambia cada día.
+const ESCENA2=[
+ {n:'Abogado y cliente',p:"Tú eres un abogado (en inglés) y también su cliente hispano (en español). Hablan de un poder notarial, una directiva médica, un testamento o un formulario HIPAA. Yo interpreto los dos lados, en primera persona."},
+ {n:'Un cliente en la oficina',p:"Eres un señor o una señora hispana que viene a una oficina de abogados, nervioso, con historias de su familia y muchas preguntas (testamento, fideicomiso, qué pasa cuando uno muere, cuánto cuesta). Habla como cliente de verdad, de usted. Yo soy el que lo atiende, en español formal."},
+ {n:'Frases de la corte, inglés → español',p:"Dime frases que se oyen en la corte, en inglés: lo que dice el juez, el fiscal, el abogado o el secretario («Please rise», «You have the right to remain silent», «The defendant is remanded»). Una a la vez. Yo las digo en español. Sube poco a poco: más largas y con números, fechas y nombres."},
+ {n:'Testigo que habla rápido, español → inglés',p:"Eres un testigo hispano que habla rápido y natural, con modismos de la calle, y cuentas lo que viste en 1 o 2 oraciones por turno. Yo lo interpreto al inglés en primera persona («I saw…»). Así entreno el oído. Aquí sí hablas rápido."}
+];
+const escena2=()=>ESCENA2[DAY%ESCENA2.length];
+const CARRO={k:'c',get topic(){return blocks[1].topic},get prompt(){return blocks[1].prompt}};
+function carro(b){
+ const e2=escena2();
+ return `LAS 10 PALABRAS · 5 min
+Esto es repaso de palabras: aquí sí me corriges sin que te lo pida.
+Dime cada palabra en inglés, una a la vez, y espera. Yo la digo en español. Si está bien, di «sí» y sigue. Si no, dime la correcta, yo la repito y sigues. Otra forma correcta también cuenta. Al final repite las que fallé.
+
+ESCENA 1, EN LA CORTE · 12 min (unas 16 respuestas mías)
+${legal(b)}
+
+ESCENA 2: ${e2.n.toUpperCase()} · 10 min (unas 12 respuestas mías)
+Algo distinto para que no me aburra. Al empezar, di en una frase quién eres y dónde estamos.
+${e2.p}
+- Mete otras 2 o 3 de LAS PALABRAS DE HOY.`;
+}
 // Noche = traducción 30 min: noticiero en vivo 15 + legal 15 (Jacob 12/30/26: "live translation, like a newscaster").
 const NOTICIAS=['el clima en Utah: una tormenta de nieve y las carreteras cerradas','la economía: los precios, la gasolina y las casas','los deportes: un partido de BYU o del Jazz','un juicio en la corte del condado','la salud: un virus en las escuelas y qué hacer','una emergencia: un incendio o un choque grande','la tecnología: una empresa de Utah y la inteligencia artificial','la inmigración: una ley nueva y lo que significa'];
 const noticiaHoy=()=>NOTICIAS[DAY%NOTICIAS.length];
@@ -233,10 +268,12 @@ function legal(b){
 ${corte?`LA ESCENA: ${b.topic}\n`:''}- Mete por lo menos 4 de LAS PALABRAS DE HOY en los turnos, sin avisarme.${/^(Traducción|Intérprete) legal$/.test(b.prompt)?'\n- Los turnos sí pueden ser largos.\n- Si digo «el intérprete solicita una repetición», repite el turno ENTERO, igual. Solo tengo 2.':''}
 ${palabrasTexto()}`;
 }
-const MANOS="Todo es por voz, manos libres (a veces voy manejando): no me pidas leer, escribir ni mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
+const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
+const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 // El plan de la sesión: lo usan el texto para Claude y el reloj de la app.
 const parte1=b=>b.prompt==='Entrevista de práctica'?'Entrevista de práctica':esObra(b)?'En la obra':'Plática';
 function planDe(b){
+ if(b.k==='c')return ['Las 10 palabras: 5 minutos.','Escena 1, en la corte: 12 minutos.','Mis 3 errores de la escena 1.',`Escena 2, ${escena2().n.toLowerCase()}: 10 minutos.`,'Mis 3 errores de la escena 2.'];
  return b.k==='h'?['Oración, hasta que diga «amén».',`${parte1(b)}: 30 minutos.`,'Mis 3 errores.']
   :['Noticiero en vivo: 15 minutos.','Mis 3 errores del noticiero.','Legal, en la corte: 15 minutos.','Mis 3 errores de lo legal.'];
 }
@@ -272,40 +309,43 @@ function showTimer(b){
 }
 // Un solo pegado por sesión (Jacob 12/30/26: "I command-V into the chat and it keeps track of exactly where we're at").
 function sessionPrompt(b){
- const uno=b.k==='h', ent=b.prompt==='Entrevista de práctica', ob=uno&&!ent&&esObra(b);
+ const k=b.k, uno=k==='h', ent=uno&&b.prompt==='Entrevista de práctica', ob=uno&&!ent&&esObra(b);
  const plan=planDe(b), min=t=>t.charAt(0).toLowerCase()+t.slice(1), corto=t=>t.replace(/\.$/,'').split(':')[0];
  const y=uno&&!ent&&!ob?segundo(b):null, temaHoy=b.topic.replace('Fácil: ','').replace(/\.$/,''), [o1,o2]=obras();
  // Nombre del chat (Jacob 12/25/26): la primera línea le da nombre al chat en Claude.
- const titulo=uno?(ent?'Conversación: Entrevista de práctica':ob?`En la obra: ${o1.n} · ${o2.n}`:'Conversación: '+temaHoy+(y?' · '+y.t:'')):`Traducción: Noticiero · ${corto(temaHoy)}`;
- const nombre=uno?(ent?'Hoy hacemos una entrevista de práctica':ob?`Hoy trabajamos en la obra: ${min(o1.n)}, y luego ${min(o2.n)}`:y?`Hoy los temas son: ${min(temaHoy)}, y luego ${min(y.t)}`:`Hoy el tema es: ${min(temaHoy)}`):`Hoy: un noticiero en vivo, y luego la corte: ${min(corto(temaHoy))}`;
- const p1=ent?ENTREV():ob?obra():`${TONE.talk}\n${conocer()}\n${tema(b)}`;
- const cuerpo=uno?[`ORACIÓN\n${ORACION}`,`${parte1(b).toUpperCase()} · 30 min\n${p1}`]
+ const titulo=uno?(ent?'Conversación: Entrevista de práctica':ob?`En la obra: ${o1.n} · ${o2.n}`:'Conversación: '+temaHoy+(y?' · '+y.t:'')):k==='c'?`Carro: ${corto(temaHoy)} · ${escena2().n}`:`Traducción: Noticiero · ${corto(temaHoy)}`;
+ const nombre=uno?(ent?'Hoy hacemos una entrevista de práctica':ob?`Hoy trabajamos en la obra: ${min(o1.n)}, y luego ${min(o2.n)}`:y?`Hoy los temas son: ${min(temaHoy)}, y luego ${min(y.t)}`:`Hoy el tema es: ${min(temaHoy)}`):k==='c'?`Hoy: las 10 palabras, la corte (${min(corto(temaHoy))}) y luego ${min(escena2().n)}`:`Hoy: un noticiero en vivo, y luego la corte: ${min(corto(temaHoy))}`;
+ const p1=ent?`${TONE.quietFormal}\n${ENTREV()}`:ob?obra():`${TONE.talk}\n${conocer()}\n${tema(b)}`;
+ const cuerpo=k==='c'?[TONE.formal,carro(b)]:uno?[`ORACIÓN\n${ORACION}`,...(ent?[]:[HABLA]),`${parte1(b).toUpperCase()} · 30 min\n${p1}`]
   :[TONE.formal,`NOTICIERO EN VIVO · 15 min\n${noticiero()}`,`LEGAL, EN LA CORTE · 15 min\n${legal(b)}`];
  return [titulo,
   uno?'Hoy hago mi práctica de español de la mañana: 30 minutos para hablar, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.'
+   :k==='c'?'Hoy hago mi práctica legal de español en el carro: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.'
    :'Hoy hago mi práctica de español de la noche: 30 minutos de interpretación, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.',
-  MANOS,
+  k==='c'?HANDS:MANOS,
   `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
-  `CÓMO VAMOS: sigue EL PLAN en orden y lleva tú la cuenta de en qué parte vamos.${uno?' Después de mi «amén», empieza tú la primera parte.':''} Al final de CADA parte${uno?' (menos la oración)':''} van MIS 3 ERRORES de esa parte, y luego la siguiente. Si digo «ya terminamos», haz MIS 3 ERRORES y termina.${uno?'':' En el noticiero y en lo legal también cuenta como error grave: algo que dejé fuera, un número o un nombre mal, algo que agregué o traducir palabra por palabra.'}`,
+  `CÓMO VAMOS: sigue EL PLAN en orden y lleva tú la cuenta de en qué parte vamos.${uno?' Después de mi «amén», empieza tú la primera parte.':''} Al final de CADA parte${uno?' (menos la oración)':''} van MIS 3 ERRORES de esa parte, y luego la siguiente. Si digo «ya terminamos», haz MIS 3 ERRORES y termina.${uno?'':' En la traducción también cuenta como error grave: algo que dejé fuera, un número o un nombre mal, algo que agregué o traducir palabra por palabra.'}`,
   ...cuerpo,
   WAIT,
   PAUSA,
   TIME,
   FIX,
   uno?`EMPIEZA AHORA: di solo «Listo. ${nombre}. Empieza tu oración cuando quieras.» y espera.`
+   :k==='c'?`EMPIEZA AHORA: di «Listo. ${nombre}.» y la primera palabra en inglés.`
    :`EMPIEZA AHORA: di «Listo. ${nombre}. Empezamos con el noticiero.» y el primer turno de la noticia, en inglés.`].join('\n\n');
 }
 const NADA={closest:()=>({}),focus(){},select(){}};
-// Dos botones grandes arriba (Jacob 12/30/26): mañana = Hablar (30), noche = Traducción (30). Los dos copian y abren Claude.
+// Botones grandes arriba (Jacob 12/30/26): mañana = Hablar (30), noche = Traducción (30), y Modo carro (legal por voz, outlined). Todos copian y abren Claude.
 // Una sesión hecha sale con ✓ y sin color. dias.js llama esto cada vez que cambia algo.
 let toque=0;
 window.onDias=t=>{
- const go=$('go'), go2=$('go2'), nota=$('go-nota'); if(!go||!go2)return;
- if([go,go2].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
+ const go=$('go'), go2=$('go2'), go3=$('go3'), nota=$('go-nota'); if(!go||!go2||!go3)return;
+ if([go,go2,go3].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
  const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
   b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
  pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');showTimer(blocks[0]);openChat()});
  pon(go2,t.l,'Noche · 30 min · Traducción',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');showTimer(blocks[1]);openChat()});
+ pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(CARRO),NADA,$('all-status'),go3,'l');showTimer(CARRO);openChat()});
  nota.innerHTML=!t.h||!t.l?'Se copia el texto, se abre Claude y aquí sale tu reloj. Pega, envía y prende la voz. Toca Empezar. Si te callas 30 segundos, se pausa solo. Cuando suene, di «tiempo».':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).

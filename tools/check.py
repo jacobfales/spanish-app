@@ -30,11 +30,11 @@ for s, why in [('MIS 3 ERRORES — AL FINAL DE CADA PASO', '3 errors at the end 
                ('Si yo no te pido corrección, no me corrijas', 'no corrections during practice unless he asks')]:
     need(s in app, f'app.js FIX: {why} (missing "{s}")')
 # Two 30-minute sessions (Jacob 12/21/26: "mi plan es 2 sesiones de práctica de 30 minutos", goal June 1, 2027).
-need(idx.count('big-voice') == 2 and 'id="go"' in idx and 'id="go2"' in idx and 'id="go3"' not in idx and 'onDias' in app and 'onDias' in txt('dias.js'), 'index.html: TWO big buttons on top (Jacob 12/30/26): Mañana · 30 min · Hablar and Noche · 30 min · Traducción, both copy the prompt and open Claude')
+need(idx.count('big-voice') == 3 and all(f'id="{x}"' in idx for x in ['go','go2','go3']) and 'onDias' in app and 'onDias' in txt('dias.js'), 'index.html: THREE big buttons on top (Jacob 12/30/26): Mañana · Hablar, Noche · Traducción, Modo carro · Legal por voz; all copy the prompt and open Claude')
 _b = app[app.index('const blocks = ['):]; _b = _b[:_b.index('];')]
 need(re.findall(r"name:'([^']+)'", _b) == ['Mañana · Hablar', 'Noche · Traducción'] and _b.count('seconds:1800') == 2, 'app.js: exactly 2 sessions of 30 min, Mañana (Hablar) then Noche (Traducción) (Jacob 12/30/26)')
 need('ORACIÓN\\n${ORACION}' in app, 'app.js: Sesión 1 starts with the prayer')
-need('manos libres' in app and '  MANOS,\n' in app and 'VOY MANEJANDO' not in app, 'app.js: both sessions are hands-free voice (one MANOS line, no separate car mode)')
+need('manos libres' in app and 'VOY MANEJANDO' in app and "k==='c'?HANDS:MANOS," in app and 'sessionPrompt(CARRO)' in app, 'app.js: all sessions are hands-free voice; Modo carro says VOY MANEJANDO (Jacob 12/30/26)')
 need('empiézala TÚ SOLO' in app and 'Ahora: [la siguiente parte]' in app and 'Al final de CADA parte' in app and 'va UNA sola vez' not in app, 'Claude tracks the part, gives 3 errors at EVERY switch, then starts the next part by itself (Jacob 12/30/26)')
 need('1) NOS CONOCEMOS' in app and 'const PEOPLE' in app and 'const OBRA=' in app and 'OBRA_DIA=DAY%2===0' in app and 'function noticiero()' in app and 'Legal, en la corte: 15 minutos.' in app and 'Noticiero en vivo: 15 minutos.' in app, 'app.js: Mañana = plática (meet someone + 2 temas) one day, en la obra the next; Noche = noticiero en vivo 15 + legal 15 (Jacob 12/30/26)')
 need(all(x in app for x in ['- CUÉNTAME:', '- OPINO:', '- ¿Y SI…?:']) and "'Entrevista de práctica'" in app, 'app.js: every tema climbs 3 steps (story, opinion, what if) and there is a practice interview')
@@ -143,6 +143,8 @@ except Exception: pass
 need('id="mexicano"' in gram and 'gramatica.html#mexicano' in idx, 'Sonar más mexicano section or its home row is missing')
 # One Anki card per thing (Jacob 12/30/26: voice Claude made a word card AND a sentence card)
 need('UNA SOLA TARJETA POR COSA' in app, 'app.js: prompts must say one Anki card per thing, never a word card plus a sentence card')
+# Claude talks like a real person, not an assistant (Jacob 12/30/26)
+need('const HABLA' in app and '¡Excelente pregunta!' in app and '...(ent?[]:[HABLA])' in app, 'app.js: Mañana must carry HABLA (talk like a real Mexican, short turns, no assistant phrases)')
 if fails:
     print('❌ HARD RULE broken (see CLAUDE.md):'); [print('  -', f) for f in fails]; sys.exit(1)
 print('✅ All hard rules OK')
