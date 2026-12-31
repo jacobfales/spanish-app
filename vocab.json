@@ -963,6 +963,13 @@
 "ej": "La Bufadora, cerca de Ensenada, sopla agua del mar muy alto."
 },
 {
+"es": "la peluca",
+"en": "wig   She's wearing a blonde wig.     Is that your wig or is it your real hair?     Put on the wig for the costume party.",
+"top": "Natural",
+"tema": "Lugares y cosas",
+"ej": "Ella lleva una peluca rubia.     ¿Esa es su peluca o es su pelo de verdad?     Póngase la peluca para la fiesta de disfraces."
+},
+{
 "es": "los anuncios",
 "en": "ads",
 "top": "Natural",
@@ -1078,6 +1085,13 @@
 "top": "Natural",
 "tema": "Construcción",
 "ej": "Vamos a colar la losa el lunes.     La losa del techo ya está seca."
+},
+{
+"es": "el gajo",
+"en": "slice / wedge / segment (of an orange, lime, etc.)   Does anyone have orange slices?     Can you give me a piece of your mandarin?     Put a lime wedge in the water.",
+"top": "Natural",
+"tema": "Comida",
+"ej": "¿Alguien tiene gajos de naranja?     ¿Me da un gajo de su mandarina?     Póngale un gajo de limón al agua."
 },
 {
 "es": "Por favor, bendice a nuestros amigos y ayúdanos.",
