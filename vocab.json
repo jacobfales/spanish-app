@@ -747,6 +747,12 @@
 "tema": "Hablar y platicar"
 },
 {
+"es": "Hoy no se va a poder.",
+"en": "It's not going to be possible today.",
+"top": "Natural",
+"tema": "Hablar y platicar"
+},
+{
 "es": "Carlomagno",
 "en": "Charlemagne   Charlemagne was crowned emperor in the year 800.     Charlemagne united much of Europe.",
 "top": "Natural",
@@ -1058,6 +1064,13 @@
 "top": "Natural",
 "tema": "Construcción",
 "ej": "Mañana se tiene que colar el piso.     No podemos colar sin cemento."
+},
+{
+"es": "descomponerse",
+"en": "to break down (a vehicle or machine)   The truck broke down on the highway.     My car broke down again.",
+"top": "Natural",
+"tema": "Construcción",
+"ej": "El camión se descompuso en la carretera.     Se me descompuso el carro otra vez."
 },
 {
 "es": "la losa",
@@ -3981,6 +3994,12 @@
 {
 "es": "¿Algo que creer imposible?",
 "en": "¿Algo que creía imposible? Conjuga el verbo; lo que pensabas antes = imperfecto.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Lo necesito hoy, si sea posible.",
+"en": "Lo necesito hoy, si es posible. After «si» never present subjunctive.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
