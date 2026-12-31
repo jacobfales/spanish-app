@@ -34,7 +34,6 @@ const PAUSA = [
  "- Si me oyes hablar en pausa, contesta solo «En pausa» y nada más.",
  "- Si digo «resume» (o «seguimos», «continúa»), sigue justo donde íbamos, OJO: aquí «resume» NO es «hacer un resumen»: es seguir. Di «Seguimos» y repite en pocas palabras lo último que me preguntaste."
 ].join('\n');
-// Jacob 12/30/26: voice Claude has no clock and drifts, so the REAL timer lives in this app (TIMER_HTML, opens when he taps the button).
 // The prompt is a plain paste: no artifact, no sidebar in the chat. Claude switches when he says «tiempo» or «siguiente». Va en TODOS los textos.
 const TIME_BASE = [
  "TIEMPO — NUNCA HABLES DEL TIEMPO.",
@@ -44,13 +43,9 @@ const TIME_BASE = [
  "- Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina."
 ];
 const CAMBIO="Luego di «Ahora: [la siguiente parte].» y empiézala TÚ SOLO, sin preguntarme si estoy listo. Si era la última, despídete.";
-// Mañana: el reloj de la app suena y él dice «tiempo». Noche y carro (Jacob 12/30/26: "just pull up the Claude session and a paste"): sin reloj, Claude cuenta los turnos.
+// Sin reloj en ningún lado (Jacob 12/30/26: "I don't want it anymore", picked "Claude counts turns"). Claude cuenta mis respuestas y cambia de parte solo.
 const TIME = [...TIME_BASE,
- "- Yo llevo el tiempo. Cuando yo diga «tiempo» o «siguiente», espera a que termine mi frase, di «Tiempo.» y haz ya MIS 3 ERRORES de esa parte. "+CAMBIO,
- "- No cambies de parte por tu cuenta."
-].join('\n');
-const TIME_TURNOS = [...TIME_BASE,
- "- Tú llevas la cuenta de los turnos, en silencio. Cuando una parte llegue a sus turnos (los dice EL PLAN), termina esa idea, di «Tiempo.» y haz MIS 3 ERRORES de esa parte. "+CAMBIO,
+ "- Tú llevas la cuenta de los turnos, en silencio. Cuando una parte llegue a sus turnos o respuestas (los dice EL PLAN), termina esa idea, di «Tiempo.» y haz MIS 3 ERRORES de esa parte. "+CAMBIO,
  "- Si yo digo «siguiente» antes, cambia ya, igual."
 ].join('\n');
 // Las lecciones de gramatica.html en una línea. Claude explica los errores con estas (Jacob 12/6/26).
@@ -187,7 +182,7 @@ const segundo=b=>{const i=SUBIR.findIndex(t=>t.t===b.topic);return i<0?null:SUBI
 const PREGUNTAS="CÓMO PREGUNTAS:\n- Una pregunta a la vez. Máximo 2 frases tuyas antes de la pregunta. Reacciona corto a lo que YO dije y saca la siguiente pregunta de mis palabras.\n- Si contesto con menos de tres frases, di «cuéntame más» o «¿por qué?» y espera.\n- Si no sé una palabra, no me la des: dime «dilo con otras palabras». Si te pido la palabra, dámela.\n- Si me trabo con una idea, haz la misma pregunta más fácil.";
 function tema(b){
  const facil=TALK.find(t=>EASY(t)===b.topic);
- if(facil) return `2) EL TEMA (el resto del tiempo, respuestas largas). Sigues siendo la misma persona. Entra al tema como en una plática de verdad («Oye, y hablando de eso…»).
+ if(facil) return `2) EL TEMA (unas 20 respuestas mías, largas). Sigues siendo la misma persona. Entra al tema como en una plática de verdad («Oye, y hablando de eso…»).
 ${prompts['Plática']}
 EL TEMA: ${facil.t}. ${facil.s}
 LAS PREGUNTAS:
@@ -220,7 +215,7 @@ function obra(){
  const [o1,o2]=obras();
  return `Hoy trabajo en construcción, en una obra en Utah, con una cuadrilla mexicana. Habla como se habla en la obra: relajado, de tú, con las palabras de ahí (la chamba, el patrón, la mezcla, la varilla, el andamio, la carretilla, el block, la tablaroca) y algo de jerga mexicana. Tú haces todos los papeles.
 1) ${o1.n.toUpperCase()} (unas 12 respuestas mías). ${o1.p}
-2) ${o2.n.toUpperCase()} (el resto del tiempo). Di «Más tarde, ese mismo día…» y pasa a esta escena. ${o2.p}
+2) ${o2.n.toUpperCase()} (unas 12 respuestas mías). Di «Más tarde, ese mismo día…» y pasa a esta escena. ${o2.p}
 - Al empezar cada escena, di en una frase quién eres y dónde estamos.
 - Una o dos frases tuyas y luego una pregunta, o algo que yo tenga que resolver. Yo hablo casi todo.
 - Si contesto corto, pídeme detalles: cómo, cuánto, a qué hora, por qué.
@@ -275,42 +270,12 @@ ${corte?`LA ESCENA: ${b.topic}`:''}${/^(Traducción|Intérprete) legal$/.test(b.
 }
 const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
-// El plan de la sesión: lo usan el texto para Claude y el reloj de la app.
+// El plan de la sesión, con cuántas respuestas o turnos va cada parte. Claude lleva la cuenta.
 const parte1=b=>b.prompt==='Entrevista de práctica'?'Entrevista de práctica':esObra(b)?'En la obra':'Plática';
 function planDe(b){
  if(b.k==='c')return ['Escena 1, en la corte: unos 20 turnos.','Mis 3 errores de la escena 1.',`Escena 2, ${escena2().n.toLowerCase()}: unos 20 turnos.`,'Mis 3 errores de la escena 2.'];
- return b.k==='h'?['Oración, hasta que diga «amén».',`${parte1(b)}: 30 minutos.`,'Mis 3 errores.']
+ return b.k==='h'?['Oración, hasta que diga «amén».',`${parte1(b)}: unas ${b.prompt==='Entrevista de práctica'?30:25} respuestas mías.`,'Mis 3 errores.']
   :['Noticiero en vivo: unos 20 turnos.','Mis 3 errores del noticiero.','Legal, en la corte: unos 20 turnos.','Mis 3 errores de lo legal.'];
-}
-// Las partes con minutos, para el reloj de la app. Las que no tienen minutos (oración, errores) no tienen reloj.
-function partes(b){
- return planDe(b).map(x=>{const m=x.match(/^(.*?):\s*(\d+)\s*minutos/);const n=(m?m[1]:x.split(/[,.]/)[0]).trim();return n.replace(/[|~]/g,' ')+'~'+(m?+m[2]:0)}).join('|');
-}
-// Jacob 12/30/26: the timer lives in THIS app (a full-screen box over Hoy), not in the Claude chat. It pauses at every switch (3 errors), he taps Empezar.
-// 30 seconds of silence = auto-pause, talking = it goes again. Rings at each switch. «Hablaste» = minutes it really ran.
-// PARTES = timed parts + the last one (0 min). AMEN = 1 when the plan starts with the prayer.
-const TIMER_HTML = `<!doctype html><meta charset=utf-8><style>body{margin:0;font:16px system-ui;background:#0f172a;color:#f8fafc;text-align:center;padding:18px;transition:background .3s}button{font:600 18px system-ui;padding:12px 22px;border:0;border-radius:12px;background:#22c55e;color:#06210f;margin:8px}#s{background:#334155;color:#f8fafc}.d{font-size:14px;opacity:.75;min-height:20px}</style>
-<div id=b class=d>Reloj · 30 min</div><div id=n style="font-size:24px;font-weight:700;margin:8px 0"></div><div id=t style="font-size:72px;font-weight:800;font-variant-numeric:tabular-nums">--:--</div><div id=x class=d></div><div id=h style="font-size:20px;font-weight:700;margin:6px 0;font-variant-numeric:tabular-nums"></div><button id=p></button><button id=s>Siguiente</button><div id=m class=d style="font-size:12px"></div>
-<script>
-const P=PARTES,A=AMEN;let i=0,left=P[0][1]*6e4,run=0,auto=0,ok=0,last=Date.now(),quiet=0,sp=0,ac,an,buf;
-const $=k=>document.getElementById(k),f=ms=>{ms=Math.ceil(ms/1e3);return Math.floor(ms/60)+':'+String(ms%60).padStart(2,'0')},fin=()=>i==P.length-1;
-function beep(){if(!ac)return;[0,.4,.8,1.6,2,2.4].forEach(d=>{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+d;o.frequency.value=880;o.connect(g);g.connect(ac.destination);g.gain.setValueAtTime(.6,t);g.gain.exponentialRampToValueAtTime(.001,t+.35);o.start(t);o.stop(t+.35)})}
-function go(manual){if(fin())return;i++;left=P[i][1]*6e4;run=0;auto=0;ok=0;if(!manual){beep();$('b').textContent='¡TIEMPO! Dile «tiempo» a Claude';document.body.style.background='#b45309';setTimeout(()=>document.body.style.background='',5e3)}}
-async function mic(){try{const s=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true}});an=ac.createAnalyser();ac.createMediaStreamSource(s).connect(an);buf=new Float32Array(an.fftSize);$('m').textContent='Si no hablas 30 segundos, se pausa solo. Habla y sigue.'}catch(e){$('m').textContent='Aquí no se puede pausar solo: toca Pausa.'}}
-$('p').onclick=()=>{if(!ac){ac=new(window.AudioContext||window.webkitAudioContext)();mic()}if(fin())return;run=!run;auto=0;quiet=0;$('b').textContent=run?'Corriendo':'En pausa'};
-$('s').onclick=()=>go(1);
-function draw(){$('n').textContent=fin()?P[i][0]:(i+1)+' de '+(P.length-1)+' · '+P[i][0];$('t').textContent=fin()?'Fin':f(left);$('x').textContent=fin()?'Dile «tiempo» a Claude para tus 3 errores.':!run&&!ok&&i>0?'Dile «tiempo» a Claude. Después de tus 3 errores, toca Empezar.':'Luego: '+P[i+1][0];$('h').textContent='Hablaste: '+f(sp);$('p').textContent=run?'Pausa':ok?'Seguir':A&&!i?'Empezar después del amén':'Empezar';$('p').style.display=fin()?'none':''}
-setInterval(()=>{const now=Date.now(),d=now-last;last=now;if(run)ok=1;
- if(an){an.getFloatTimeDomainData(buf);let r=0;for(const v of buf)r+=v*v;r=Math.sqrt(r/buf.length);if(r>.015){quiet=0;if(auto){auto=0;run=1;$('b').textContent='Seguimos'}}else quiet+=d;if(run&&quiet>3e4){run=0;auto=1;sp=Math.max(0,sp-quiet);if(!fin())left=Math.min(left+quiet,P[i][1]*6e4);$('b').textContent='En pausa: 30 segundos sin hablar. Habla y sigue.'}}
- if(run){left-=d;sp+=d;if(left<=0)go()}draw()},250);draw();
-</script>`;
-function timerCode(b){ const pl=partes(b).split('|').map(x=>{const [n,m]=x.split('~');return [n,+m]}); const amen=/^Oración/.test(pl[0][0]); const P=pl.filter((p,i)=>p[1]>0||i===pl.length-1);
- return TIMER_HTML.replace('PARTES',JSON.stringify(P)).replace('AMEN',amen?'1':'0'); }
-// El reloj sale en la app solo al tocar Mañana (Jacob 12/30/26). Noche y carro: solo copia y abre Claude. ✕ lo cierra.
-function showTimer(b){
- let o=$('reloj'); if(!o){o=document.createElement('div');o.id='reloj';o.style.cssText='position:fixed;inset:0;z-index:1000;background:#0f172a';document.body.append(o);}
- o.innerHTML='<button aria-label="Cerrar el reloj" style="position:absolute;top:10px;right:12px;z-index:1;font:600 20px system-ui;background:none;border:0;color:#f8fafc;padding:8px">✕</button><iframe title="Temporizador" allow="microphone; autoplay" style="border:0;width:100%;height:100%"></iframe>';
- o.querySelector('iframe').srcdoc=timerCode(b); o.querySelector('button').onclick=()=>o.remove();
 }
 // Un solo pegado por sesión (Jacob 12/30/26: "I command-V into the chat and it keeps track of exactly where we're at").
 function sessionPrompt(b){
@@ -333,7 +298,7 @@ function sessionPrompt(b){
   ...cuerpo,
   WAIT,
   PAUSA,
-  uno?TIME:TIME_TURNOS,
+  TIME,
   FIX,
   uno?`EMPIEZA AHORA: di solo «Listo. ${nombre}. Empieza tu oración cuando quieras.» y espera.`
    :k==='c'?`EMPIEZA AHORA: di «Listo. ${nombre}.» y empieza la escena 1 con el primer turno.`
@@ -348,10 +313,10 @@ window.onDias=t=>{
  if([go,go2,go3].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
  const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
   b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
- pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');showTimer(blocks[0]);openChat()});
+ pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()});
  pon(go2,t.l,'Noche · 30 min · Traducción',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');openChat()});
  pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(CARRO),NADA,$('all-status'),go3,'l');openChat()});
- nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega, envía y prende la voz. En la mañana sale tu reloj aquí: cuando suene, di «tiempo». En la noche Claude cambia de parte solo.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
+ nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega, envía y prende la voz. Claude cuenta y cambia de parte solo.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;

@@ -38,7 +38,7 @@ need('manos libres' in app and 'VOY MANEJANDO' in app and "k==='c'?HANDS:MANOS,"
 need('empiézala TÚ SOLO' in app and 'Ahora: [la siguiente parte]' in app and 'Al final de CADA parte' in app and 'va UNA sola vez' not in app, 'Claude tracks the part, gives 3 errors at EVERY switch, then starts the next part by itself (Jacob 12/30/26)')
 need('1) NOS CONOCEMOS' in app and 'const PEOPLE' in app and 'const OBRA=' in app and 'OBRA_DIA=DAY%2===0' in app and 'function noticiero()' in app and 'Legal, en la corte: unos 20 turnos.' in app and 'Noticiero en vivo: unos 20 turnos.' in app, 'app.js: Mañana = plática (meet someone + 2 temas) one day, en la obra the next; Noche = noticiero en vivo + legal, Claude counts the turns (Jacob 12/30/26)')
 # Jacob 12/30/26: "when I click Noche it should just pull up the Claude session and a paste" + "I don't want to do any vocab words here. It's all on Anki."
-need("go2,'l');openChat()" in app and "go3,'l');openChat()" in app and 'showTimer(blocks[1])' not in app and 'showTimer(CARRO)' not in app, 'app.js: Noche and Modo carro only copy + open Claude, no timer screen (Jacob 12/30/26)')
+need("go2,'l');openChat()" in app and "go3,'l');openChat()" in app and "go,'h');openChat()" in app, 'app.js: Noche and Modo carro only copy + open Claude, no timer screen (Jacob 12/30/26)')
 need('LAS 10 PALABRAS' not in app and 'LAS PALABRAS DE HOY en los turnos' not in app and 'Mete otras 2 o 3 de LAS PALABRAS' not in app, 'app.js: no vocab words in the Noche or carro prompts, vocab is all in Anki (Jacob 12/30/26)')
 need(all(x in app for x in ['- CUÉNTAME:', '- OPINO:', '- ¿Y SI…?:']) and "'Entrevista de práctica'" in app, 'app.js: every tema climbs 3 steps (story, opinion, what if) and there is a practice interview')
 need(app.count("{t:'") == 5, 'app.js: the 5 easy topics stay (for a tired day)')
@@ -50,12 +50,12 @@ need("rol,'c')" in txt('examen.js') and "DIAS.mark('c')" in txt('examen.js') and
 for f in sorted(R.glob('*.js')):
     _n = subprocess.run(['node', '--check', str(f)], capture_output=True, text=True); need(_n.returncode == 0, f'{f.name}: syntax error ' + _n.stderr.strip()[:200])
 _js = txt('palabras.js'); need(json.loads(_js[_js.index('window.PALABRAS=') + 16:].rstrip().rstrip(';')) == build_palabras.load(), 'palabras.js is old: run python3 tools/build_palabras.py')
-need('NUNCA HABLES DEL TIEMPO' in app and 'temporizador suena' not in app and '¿Ya sonó el temporizador?' not in app and 'const TIMER_HTML' in app and 'showTimer(blocks[0])' in app and 'quiet>3e4' in app and 'hammerspoon' not in app, 'app.js: the real timer lives in the app, pauses after 30 s of silence (Jacob 12/30/26)')
+need('NUNCA HABLES DEL TIEMPO' in app and 'temporizador suena' not in app and '¿Ya sonó el temporizador?' not in app and 'TIMER_HTML' not in app and 'showTimer' not in app and 'hammerspoon' not in app and 'Tú llevas la cuenta de los turnos' in app, 'app.js: NO timer anywhere, not in the app and not in the chat; Claude counts turns (Jacob 12/30/26: "I dont want it anymore"). Was: the real timer lives in the app, pauses after 30 s of silence (Jacob 12/30/26)')
 need('artefacto HTML' not in app and 'Toca Empezar en el temporizador' not in app, 'app.js: the prompt must be a plain paste, no timer artifact in the Claude chat (Jacob 12/30/26)')
 # The goal and the dates, and the mindset section (Jacob 12/21/26: "temo que no voy a ser capaz")
 need('data-d="2027-06-01"' in idx and 'id="meta-l"' in idx and 'id="calma-t"' in idx and 'Actitud mental' in idx, 'index.html: the June 1 goal, the dates or Actitud mental are missing')
 # Claude keeps the time, no timer in the app (Jacob 12/6/26)
-need('TIEMPO —' in app and '  uno?TIME:TIME_TURNOS,\n' in app, 'app.js: every prompt carries the TIME rules')
+need('TIEMPO —' in app and '  TIME,\n' in app, 'app.js: every prompt carries the TIME rules')
 need('id="clock"' not in idx and 'makeTimer' not in app, 'index.html/app.js: the timer came back (Claude keeps the time now)')
 # One grammar topic a day (Jacob 11/30)
 need('hoy.js' not in idx, 'index.html: daily reminder belongs only on the Reglas page')
