@@ -3520,12 +3520,6 @@
 "ej": "La orden sigue vigente hasta junio.    🔑 still in full VIGOR"
 },
 {
-"es": "con viñetas simple",
-"en": "con viñetas simples (el adjetivo concuerda en número)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "El trabajo consiste de tres partes.",
 "en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
 "top": "Correcciones",
@@ -3534,12 +3528,6 @@
 {
 "es": "Estaba hablando a otro chat.",
 "en": "Estaba hablando con otro chat. (hablar con alguien)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "la mejor manera para explicar",
-"en": "la mejor manera de explicar (manera de + infinitivo)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3574,12 +3562,6 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "¿Quién vas con?",
-"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "¿Qué es para?",
 "en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
 "top": "Correcciones",
@@ -3588,6 +3570,12 @@
 {
 "es": "¿Qué hablas de?",
 "en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Quién vas con?",
+"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3618,6 +3606,12 @@
 {
 "es": "en esa manera",
 "en": "de esa manera (con 'manera' va 'de')",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "la mejor manera para explicar",
+"en": "la mejor manera de explicar (manera de + infinitivo)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3750,6 +3744,12 @@
 {
 "es": "un orden de caballeros",
 "en": "una orden de caballeros (grupo religioso/militar = femenino; el orden = sequence)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "con viñetas simple",
+"en": "con viñetas simples (el adjetivo concuerda en número)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
