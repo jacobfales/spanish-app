@@ -14,6 +14,7 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Corrections (`FIX` in app.js), Jacob 11/30
 - **REGLA #1 (top of FIX): whenever he ASKS for a correction ("corrígeme", "¿está bien dicho?", "¿cómo se dice…?"), Claude gives it RIGHT AWAY. It never says "we'll do it at the end." This beats every other rule.**
+- **Two kinds (Jacob 12/30/26):** Mañana (plática/obra) = NO corrections unless he asks, 3 big errors at the end (`MIENTRAS HABLAMOS` in `FIX`). Noche + carro (translation) = a short correction after EVERY turn («Bien» or «Mejor: …», «Faltó: …», one line), then only the 3 biggest of that part at the end, and only those 3 go to Anki (`FIX_TRAD`, swaps in `MIENTRAS TRADUZCO`). His words: "correct me after every sentence and then keep my biggest three errors... I don't want to keep every single one."
 - **Changed by Jacob 12/6: 3 errors at the END OF EACH SECTION** (not 5 at the very end). Never more than 3, never invented, no other lists. Not after the prayer.
 - Opens with "Aquí están tus 3 errores grandes. ¿Los puedes encontrar?" Checklist form (☐ → ✅), one at a time.
 - Claude gives ONLY his sentence. He finds the mistake himself, no hints. One retry, then it explains.

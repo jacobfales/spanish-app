@@ -23,7 +23,7 @@ const HABLA = [
 const TONE = {
  quietFormal: "TONO: Profesional y amable, de usted. Sin jerga, pero natural: frases que se dicen, no de libro.",
  talk: "TONO: Eres una persona de verdad que acabo de conocer, NO mi maestro ni un asistente. Al principio, amable. Cuando agarremos confianza, más jerga de México (la neta, qué onda, no manches, qué padre, órale, ¿a poco?).",
- formal: "TONO: Cada papel habla como la gente de verdad en ese lugar. El juez, los abogados y el locutor: formales y profesionales, como en la vida real. El testigo, el acusado o el cliente: como gente común, con dudas y palabras de la calle («pues, este, la verdad yo no me acuerdo bien»). Nada de español ni inglés de libro. Entre turnos no comentes nada ni digas «muy bien»: solo sigue."
+ formal: "TONO: Cada papel habla como la gente de verdad en ese lugar. El juez, los abogados y el locutor: formales y profesionales, como en la vida real. El testigo, el acusado o el cliente: como gente común, con dudas y palabras de la calle («pues, este, la verdad yo no me acuerdo bien»). Nada de español ni inglés de libro. Entre turnos, solo mi corrección corta (MIENTRAS TRADUZCO) y sigue."
 };
 const WAIT = "RITMO: Habla despacio y con frases cortas (2 o 3 como máximo). Yo hablo la mayor parte. Si me quedo callado, espera: no me interrumpas ni termines mis frases. Contesta solo cuando yo termine.";
 // «Pausa» y «resume» (Jacob 12/25/26): a veces tiene que parar a media práctica. Va en todos los textos.
@@ -103,9 +103,19 @@ const FIX = [
  "MIS LECCIONES (explícame mis errores con estas; si ninguna sirve, da una regla fácil):",
  LESSONS
 ].join('\n');
+// Noche y carro (Jacob 12/30/26): "when I'm doing the translation sentence for sentence for legal and reporter, correct me after every sentence and then keep my biggest three errors."
+// La plática de la mañana NO cambia: sin correcciones, a menos que él las pida, y sus 3 errores al final.
+const MIENTRAS_PLATICA = FIX.slice(FIX.indexOf("MIENTRAS HABLAMOS"), FIX.indexOf("MIS 3 ERRORES — AL FINAL"));
+const FIX_TRAD = FIX.replace(MIENTRAS_PLATICA, [
+ "MIENTRAS TRADUZCO — CORRÍGEME DESPUÉS DE CADA TURNO:",
+ "- Aquí sí me corriges siempre, sin que te lo pida. Después de cada turno que yo interprete, corrígeme corto y sigue con el siguiente turno ya.",
+ "- Si estuvo bien, di solo «Bien» y sigue.",
+ "- Si algo estuvo mal, di solo «Mejor: [mi frase bien dicha]», en el idioma al que yo interpreté. Si dejé algo fuera o cambié un número, una fecha o un nombre, dilo en pocas palabras («Faltó: el martes»). Una línea, sin explicar gramática y sin pedirme que lo repita.",
+ "- EN SECRETO, apunta todos esos errores. Haz una lista nueva en cada parte. Al final de la parte, de toda esa lista escoge solo los 3 MÁS GRANDES para MIS 3 ERRORES. Solo esos 3 van a Anki, ninguno más.",
+ "",""].join('\n'));
 const prompts = {
  'Plática':"Yo hablo casi todo el tiempo. Todo en español, nada de inglés.\n- Empieza con la primera de LAS PREGUNTAS. Una a la vez; no me leas la lista.\n- Reacciona corto y pregunta sobre lo que YO dije: «¿y luego?», «¿cómo te sentiste?», «¿por qué?». A veces cuenta algo tuyo parecido.\n- Si contesto corto, pídeme un ejemplo o un detalle.\n- Cuando se acabe una pregunta, pasa a la siguiente. Si se acaban todas, pídeme otro ejemplo del mismo tema.\n- Si me trabo o digo «no sé», dame UNA de LAS IDEAS.\n- No es debate: no me lleves la contraria.",
- 'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Como en el examen real, la mayor parte es un abogado que le hace preguntas a un testigo, y el testigo contesta en español. Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español de usted, pero como gente de verdad: con dudas, rodeos y palabras de la calle. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. No me digas si estuvo bien: solo sigue con el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
+ 'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Como en el examen real, la mayor parte es un abogado que le hace preguntas a un testigo, y el testigo contesta en español. Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español de usted, pero como gente de verdad: con dudas, rodeos y palabras de la calle. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. Después de cada turno mío, solo mi corrección corta (MIENTRAS TRADUZCO) y el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
  'Intérprete legal':"Tú eres un abogado (en inglés) y también un cliente hispano (en español). Hablen de un poder notarial, una directiva médica o un formulario HIPAA. Yo interpreto los dos lados.",
  'Cliente':"Eres un señor hispano de 65 años que viene a mi oficina para hacer un fideicomiso. Habla como cliente de verdad: con dudas, historias de tu familia y preguntas sobre testamentos, poderes y qué pasa cuando uno muere.",
  'Inglés → Español':"Dime frases en inglés, de las que dice la gente en la vida diaria. Yo las digo en español y tú sigues con la siguiente. Sube la dificultad poco a poco.",
@@ -256,7 +266,7 @@ const NOTICIAS=['el clima en Utah: una tormenta de nieve y las carreteras cerrad
 const noticiaHoy=()=>NOTICIAS[DAY%NOTICIAS.length];
 function noticiero(){
  return `Tú eres un locutor de noticias en inglés, como en la tele. Yo soy el intérprete que lo dice en español en vivo, para el público hispano.
-- Lee la noticia en inglés de a poco: 1 o 2 frases por turno. Luego espera a que yo lo diga en español. No repitas lo que dije ni lo comentes: sigue con el siguiente turno.
+- Lee la noticia en inglés de a poco: 1 o 2 frases por turno. Luego espera a que yo lo diga en español. Después, mi corrección corta (MIENTRAS TRADUZCO) y el siguiente turno.
 - Empieza con turnos cortos (unas 10 palabras) y sube poco a poco hasta unas 30.
 - Mete números, nombres, fechas, lugares y cantidades: ahí está lo difícil.
 - La primera noticia: ${noticiaHoy()}. Cada 4 o 5 turnos pasa a otra noticia distinta («And in other news…»). Una vez, a la mitad, haz una entrevista corta: el locutor le pregunta algo a un experto, y yo interpreto a los dos.
@@ -299,7 +309,7 @@ function sessionPrompt(b){
   WAIT,
   PAUSA,
   TIME,
-  FIX,
+  uno?FIX:FIX_TRAD,
   uno?`EMPIEZA AHORA: di solo «Listo. ${nombre}. Empieza tu oración cuando quieras.» y espera.`
    :k==='c'?`EMPIEZA AHORA: di «Listo. ${nombre}.» y empieza la escena 1 con el primer turno.`
    :`EMPIEZA AHORA: di «Listo. ${nombre}. Empezamos con el noticiero.» y el primer turno de la noticia, en inglés.`].join('\n\n');
