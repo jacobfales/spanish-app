@@ -3520,6 +3520,12 @@
 "ej": "La orden sigue vigente hasta junio.    🔑 still in full VIGOR"
 },
 {
+"es": "con viñetas simple",
+"en": "con viñetas simples (el adjetivo concuerda en número)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "El trabajo consiste de tres partes.",
 "en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
 "top": "Correcciones",
@@ -3528,6 +3534,12 @@
 {
 "es": "Estaba hablando a otro chat.",
 "en": "Estaba hablando con otro chat. (hablar con alguien)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "la mejor manera para explicar",
+"en": "la mejor manera de explicar (manera de + infinitivo)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3562,6 +3574,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "¿Quién vas con?",
+"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "¿Qué es para?",
 "en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
 "top": "Correcciones",
@@ -3570,12 +3588,6 @@
 {
 "es": "¿Qué hablas de?",
 "en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Quién vas con?",
-"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3610,12 +3622,6 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "la mejor manera para explicar",
-"en": "la mejor manera de explicar (manera de + infinitivo)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "me di cuenta que dormir poco afecta la memoria",
 "en": "me di cuenta de que... (darse cuenta siempre lleva \"de\")",
 "top": "Correcciones",
@@ -3624,6 +3630,12 @@
 {
 "es": "Él no fue la primera persona de cruzar el Rubicón.",
 "en": "Él no fue la primera persona en cruzar el Rubicón. (el primero/último + en + infinitivo)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "El precio promedio por el galón de regular ahora es 4.85.",
+"en": "El precio promedio del galón de regular ahora es de $4.85. Precio DEL galón, no POR el galón.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3742,12 +3754,6 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "con viñetas simple",
-"en": "con viñetas simples (el adjetivo concuerda en número)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "Todas las personas quedan abiertos durante todo el día.",
 "en": "Todas las personas se mantienen activas (o despiertas) todo el día. (personas es femenino; abierto es para cosas)",
 "top": "Correcciones",
@@ -3768,6 +3774,12 @@
 {
 "es": "Él no fue el primer persona",
 "en": "Él no fue la primera persona (persona es femenino)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "El precio medio por la gasolina regular ahora son 4.85 el galón en Las Vegas.",
+"en": "El precio promedio del galón de regular ahora es de $4.85 en Las Vegas. El precio (singular) manda: es, no son.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
