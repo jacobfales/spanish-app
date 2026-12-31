@@ -329,7 +329,7 @@ window.onDias=t=>{
  pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()});
  pon(go2,t.l,'Noche · 30 min · Traducción',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');openChat()});
  pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(CARRO),NADA,$('all-status'),go3,'l');openChat()});
- nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega, envía y prende la voz. Claude cuenta y cambia de parte solo.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: el mazo Catch-up (50 tarjetas) y el mazo Legal, aparte.';
+ nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega, envía y prende la voz. Claude cuenta y cambia de parte solo.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;

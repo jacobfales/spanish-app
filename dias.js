@@ -43,7 +43,7 @@
    const checks=document.getElementById('hoy-checks'); if(checks){checks.innerHTML=row(t.h,'Mañana · Hablar <small>30 min</small>')
     +row(t.l,'Noche · Traducción <small>30 min</small>')
     +row(t.g,'Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>5 min</small>':''))
-    +row(t.a,'Anki <small>Catch-up (50) y Legal</small>');
+    +row(t.a,'Anki <small>solo el Catch-up, 50 tarjetas</small>');
     const n=semana(), hecho=!!(l[hoy]&&l[hoy].n), li=document.createElement('li');li.className='nat'+(n>=NATIVO?' si':'');
     li.innerHTML='<span class="ck" role="img" aria-label="'+(n>=NATIVO?'Hecho':'Falta')+'">✓</span><span>Con un nativo <small>'+n+' de '+NATIVO+' esta semana</small></span>';
     const b=document.createElement('button');b.type='button';b.textContent=hecho?'Quitar':'Hoy sí';b.setAttribute('aria-label',hecho?'Quitar: hoy no hablé con un nativo':'Hoy hablé con un nativo');
