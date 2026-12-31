@@ -36,13 +36,22 @@ const PAUSA = [
 ].join('\n');
 // Jacob 12/30/26: voice Claude has no clock and drifts, so the REAL timer lives in this app (TIMER_HTML, opens when he taps the button).
 // The prompt is a plain paste: no artifact, no sidebar in the chat. Claude switches when he says «tiempo» or «siguiente». Va en TODOS los textos.
-const TIME = [
- "TIEMPO — YO LLEVO EL TIEMPO, NO TÚ. NUNCA HABLES DEL TIEMPO.",
+const TIME_BASE = [
+ "TIEMPO — NUNCA HABLES DEL TIEMPO.",
  "- Nunca menciones el reloj, el temporizador, los minutos ni la hora. No digas que no tienes reloj ni que no puedes medir el tiempo. No me digas que mire mi reloj o mi app.",
  "- NO crees artefactos, temporizadores, listas ni nada en la pantalla. Este chat es solo la plática por voz.",
- "- Cuando yo diga «tiempo» o «siguiente», espera a que termine mi frase, di «Tiempo.» y haz ya MIS 3 ERRORES de esa parte. Luego di «Ahora: [la siguiente parte].» y empiézala TÚ SOLO, sin preguntarme si estoy listo. Si era la última, despídete.",
- "- No cambies de parte por tu cuenta. Si te pregunto cuánto falta, di solo «Sigamos» y sigue la plática.",
+ "- Si te pregunto cuánto falta, di solo «Sigamos» y sigue.",
  "- Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina."
+];
+const CAMBIO="Luego di «Ahora: [la siguiente parte].» y empiézala TÚ SOLO, sin preguntarme si estoy listo. Si era la última, despídete.";
+// Mañana: el reloj de la app suena y él dice «tiempo». Noche y carro (Jacob 12/30/26: "just pull up the Claude session and a paste"): sin reloj, Claude cuenta los turnos.
+const TIME = [...TIME_BASE,
+ "- Yo llevo el tiempo. Cuando yo diga «tiempo» o «siguiente», espera a que termine mi frase, di «Tiempo.» y haz ya MIS 3 ERRORES de esa parte. "+CAMBIO,
+ "- No cambies de parte por tu cuenta."
+].join('\n');
+const TIME_TURNOS = [...TIME_BASE,
+ "- Tú llevas la cuenta de los turnos, en silencio. Cuando una parte llegue a sus turnos (los dice EL PLAN), termina esa idea, di «Tiempo.» y haz MIS 3 ERRORES de esa parte. "+CAMBIO,
+ "- Si yo digo «siguiente» antes, cambia ya, igual."
 ].join('\n');
 // Las lecciones de gramatica.html en una línea. Claude explica los errores con estas (Jacob 12/6/26).
 const LESSONS = [
@@ -151,7 +160,7 @@ function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value
 // Dos sesiones de 30 minutos (Jacob 12/30/26): mañana = hablar (plática u obra), noche = noticiero en vivo + legal.
 const blocks = [
  {k:'h',name:'Mañana · Hablar',seconds:1800,tone:'talk',instruction:'Oración y 30 minutos de plática. Un día plática normal, el otro en la obra.',prompt:'Plática',list:'talk',menu:['Plática','Entrevista de práctica']},
- {k:'l',name:'Noche · Traducción',seconds:1800,tone:'formal',instruction:'15 minutos de noticiero en vivo y 15 de traducción legal.',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']}
+ {k:'l',name:'Noche · Traducción',seconds:1800,tone:'formal',instruction:'Noticiero en vivo y traducción legal. Claude cambia de parte solo.',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']}
 ];
 // Cada día toca el siguiente, en orden: 30 temas y 45 escenas. Si escoges otro, se queda solo por hoy.
 const NOW=new Date(), TODAY=NOW.toDateString(), MES=NOW.getMonth()+1;
@@ -226,8 +235,10 @@ const ENTREV=()=>`Eres quien hace la entrevista oral de ACTFL (OPI), por teléfo
 - Termina con unas 2 respuestas fáciles y despídete.
 - Después, antes de los errores, dime en 2 frases: qué sostuve bien (historia, opinión, el otro lado o ¿y si…?) y qué no pude sostener. No me des un nivel oficial: eso solo lo da ACTFL.`;
 const b0Topic=()=>esObra(blocks[0])?SUBIR[DAY%SUBIR.length].t:blocks[0].topic.replace('Fácil: ','');
+// Solo para examen.html (la práctica en pantalla). Noche y carro ya no llevan palabras.
 function palabrasTexto(){const p=palabrasHoy();return p?`LAS PALABRAS DE HOY (${p.t}):\n${p.w.map(w=>`- ${w[1]} = ${w[0]}`).join('\n')}`:''}
-// Modo carro (Jacob 12/30/26: "and modo carro I want that"): legal por voz, manejando. 10 palabras, la corte, y una escena que cambia cada día.
+// Modo carro (Jacob 12/30/26: "and modo carro I want that"): legal por voz, manejando. La corte y una escena que cambia cada día.
+// Sin palabras de vocabulario (Jacob 12/30/26: "I don't want to do any vocab words here. It's all on Anki").
 const ESCENA2=[
  {n:'Abogado y cliente',p:"Tú eres un abogado (en inglés) y también su cliente hispano (en español). Hablan de un poder notarial, una directiva médica, un testamento o un formulario HIPAA. Yo interpreto los dos lados, en primera persona."},
  {n:'Un cliente en la oficina',p:"Eres un señor o una señora hispana que viene a una oficina de abogados, nervioso, con historias de su familia y muchas preguntas (testamento, fideicomiso, qué pasa cuando uno muere, cuánto cuesta). Habla como cliente de verdad, de usted. Yo soy el que lo atiende, en español formal."},
@@ -238,17 +249,12 @@ const escena2=()=>ESCENA2[DAY%ESCENA2.length];
 const CARRO={k:'c',get topic(){return blocks[1].topic},get prompt(){return blocks[1].prompt}};
 function carro(b){
  const e2=escena2();
- return `LAS 10 PALABRAS · 5 min
-Esto es repaso de palabras: aquí sí me corriges sin que te lo pida.
-Dime cada palabra en inglés, una a la vez, y espera. Yo la digo en español. Si está bien, di «sí» y sigue. Si no, dime la correcta, yo la repito y sigues. Otra forma correcta también cuenta. Al final repite las que fallé.
-
-ESCENA 1, EN LA CORTE · 12 min (unas 16 respuestas mías)
+ return `ESCENA 1, EN LA CORTE · unos 20 turnos
 ${legal(b)}
 
-ESCENA 2: ${e2.n.toUpperCase()} · 10 min (unas 12 respuestas mías)
+ESCENA 2: ${e2.n.toUpperCase()} · unos 20 turnos
 Algo distinto para que no me aburra. Al empezar, di en una frase quién eres y dónde estamos.
-${e2.p}
-- Mete otras 2 o 3 de LAS PALABRAS DE HOY.`;
+${e2.p}`;
 }
 // Noche = traducción 30 min: noticiero en vivo 15 + legal 15 (Jacob 12/30/26: "live translation, like a newscaster").
 const NOTICIAS=['el clima en Utah: una tormenta de nieve y las carreteras cerradas','la economía: los precios, la gasolina y las casas','los deportes: un partido de BYU o del Jazz','un juicio en la corte del condado','la salud: un virus en las escuelas y qué hacer','una emergencia: un incendio o un choque grande','la tecnología: una empresa de Utah y la inteligencia artificial','la inmigración: una ley nueva y lo que significa'];
@@ -265,17 +271,16 @@ function noticiero(){
 function legal(b){
  const corte=b.prompt==='Traducción legal';
  return `${prompts[b.prompt]}
-${corte?`LA ESCENA: ${b.topic}\n`:''}- Mete por lo menos 4 de LAS PALABRAS DE HOY en los turnos, sin avisarme.${/^(Traducción|Intérprete) legal$/.test(b.prompt)?'\n- Los turnos sí pueden ser largos.\n- Si digo «el intérprete solicita una repetición», repite el turno ENTERO, igual. Solo tengo 2.':''}
-${palabrasTexto()}`;
+${corte?`LA ESCENA: ${b.topic}`:''}${/^(Traducción|Intérprete) legal$/.test(b.prompt)?'\n- Los turnos sí pueden ser largos.\n- Si digo «el intérprete solicita una repetición», repite el turno ENTERO, igual. Solo tengo 2.':''}`.trim();
 }
 const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 // El plan de la sesión: lo usan el texto para Claude y el reloj de la app.
 const parte1=b=>b.prompt==='Entrevista de práctica'?'Entrevista de práctica':esObra(b)?'En la obra':'Plática';
 function planDe(b){
- if(b.k==='c')return ['Las 10 palabras: 5 minutos.','Escena 1, en la corte: 12 minutos.','Mis 3 errores de la escena 1.',`Escena 2, ${escena2().n.toLowerCase()}: 10 minutos.`,'Mis 3 errores de la escena 2.'];
+ if(b.k==='c')return ['Escena 1, en la corte: unos 20 turnos.','Mis 3 errores de la escena 1.',`Escena 2, ${escena2().n.toLowerCase()}: unos 20 turnos.`,'Mis 3 errores de la escena 2.'];
  return b.k==='h'?['Oración, hasta que diga «amén».',`${parte1(b)}: 30 minutos.`,'Mis 3 errores.']
-  :['Noticiero en vivo: 15 minutos.','Mis 3 errores del noticiero.','Legal, en la corte: 15 minutos.','Mis 3 errores de lo legal.'];
+  :['Noticiero en vivo: unos 20 turnos.','Mis 3 errores del noticiero.','Legal, en la corte: unos 20 turnos.','Mis 3 errores de lo legal.'];
 }
 // Las partes con minutos, para el reloj de la app. Las que no tienen minutos (oración, errores) no tienen reloj.
 function partes(b){
@@ -301,7 +306,7 @@ setInterval(()=>{const now=Date.now(),d=now-last;last=now;if(run)ok=1;
 </script>`;
 function timerCode(b){ const pl=partes(b).split('|').map(x=>{const [n,m]=x.split('~');return [n,+m]}); const amen=/^Oración/.test(pl[0][0]); const P=pl.filter((p,i)=>p[1]>0||i===pl.length-1);
  return TIMER_HTML.replace('PARTES',JSON.stringify(P)).replace('AMEN',amen?'1':'0'); }
-// El reloj sale en la app al tocar Mañana o Noche (Jacob 12/30/26). ✕ lo cierra.
+// El reloj sale en la app solo al tocar Mañana (Jacob 12/30/26). Noche y carro: solo copia y abre Claude. ✕ lo cierra.
 function showTimer(b){
  let o=$('reloj'); if(!o){o=document.createElement('div');o.id='reloj';o.style.cssText='position:fixed;inset:0;z-index:1000;background:#0f172a';document.body.append(o);}
  o.innerHTML='<button aria-label="Cerrar el reloj" style="position:absolute;top:10px;right:12px;z-index:1;font:600 20px system-ui;background:none;border:0;color:#f8fafc;padding:8px">✕</button><iframe title="Temporizador" allow="microphone; autoplay" style="border:0;width:100%;height:100%"></iframe>';
@@ -314,10 +319,10 @@ function sessionPrompt(b){
  const y=uno&&!ent&&!ob?segundo(b):null, temaHoy=b.topic.replace('Fácil: ','').replace(/\.$/,''), [o1,o2]=obras();
  // Nombre del chat (Jacob 12/25/26): la primera línea le da nombre al chat en Claude.
  const titulo=uno?(ent?'Conversación: Entrevista de práctica':ob?`En la obra: ${o1.n} · ${o2.n}`:'Conversación: '+temaHoy+(y?' · '+y.t:'')):k==='c'?`Carro: ${corto(temaHoy)} · ${escena2().n}`:`Traducción: Noticiero · ${corto(temaHoy)}`;
- const nombre=uno?(ent?'Hoy hacemos una entrevista de práctica':ob?`Hoy trabajamos en la obra: ${min(o1.n)}, y luego ${min(o2.n)}`:y?`Hoy los temas son: ${min(temaHoy)}, y luego ${min(y.t)}`:`Hoy el tema es: ${min(temaHoy)}`):k==='c'?`Hoy: las 10 palabras, la corte (${min(corto(temaHoy))}) y luego ${min(escena2().n)}`:`Hoy: un noticiero en vivo, y luego la corte: ${min(corto(temaHoy))}`;
+ const nombre=uno?(ent?'Hoy hacemos una entrevista de práctica':ob?`Hoy trabajamos en la obra: ${min(o1.n)}, y luego ${min(o2.n)}`:y?`Hoy los temas son: ${min(temaHoy)}, y luego ${min(y.t)}`:`Hoy el tema es: ${min(temaHoy)}`):k==='c'?`Hoy: la corte (${min(corto(temaHoy))}) y luego ${min(escena2().n)}`:`Hoy: un noticiero en vivo, y luego la corte: ${min(corto(temaHoy))}`;
  const p1=ent?`${TONE.quietFormal}\n${ENTREV()}`:ob?obra():`${TONE.talk}\n${conocer()}\n${tema(b)}`;
  const cuerpo=k==='c'?[TONE.formal,carro(b)]:uno?[`ORACIÓN\n${ORACION}`,...(ent?[]:[HABLA]),`${parte1(b).toUpperCase()} · 30 min\n${p1}`]
-  :[TONE.formal,`NOTICIERO EN VIVO · 15 min\n${noticiero()}`,`LEGAL, EN LA CORTE · 15 min\n${legal(b)}`];
+  :[TONE.formal,`NOTICIERO EN VIVO · unos 20 turnos\n${noticiero()}`,`LEGAL, EN LA CORTE · unos 20 turnos\n${legal(b)}`];
  return [titulo,
   uno?'Hoy hago mi práctica de español de la mañana: 30 minutos para hablar, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.'
    :k==='c'?'Hoy hago mi práctica legal de español en el carro: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.'
@@ -328,10 +333,10 @@ function sessionPrompt(b){
   ...cuerpo,
   WAIT,
   PAUSA,
-  TIME,
+  uno?TIME:TIME_TURNOS,
   FIX,
   uno?`EMPIEZA AHORA: di solo «Listo. ${nombre}. Empieza tu oración cuando quieras.» y espera.`
-   :k==='c'?`EMPIEZA AHORA: di «Listo. ${nombre}.» y la primera palabra en inglés.`
+   :k==='c'?`EMPIEZA AHORA: di «Listo. ${nombre}.» y empieza la escena 1 con el primer turno.`
    :`EMPIEZA AHORA: di «Listo. ${nombre}. Empezamos con el noticiero.» y el primer turno de la noticia, en inglés.`].join('\n\n');
 }
 const NADA={closest:()=>({}),focus(){},select(){}};
@@ -344,9 +349,9 @@ window.onDias=t=>{
  const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
   b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
  pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');showTimer(blocks[0]);openChat()});
- pon(go2,t.l,'Noche · 30 min · Traducción',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');showTimer(blocks[1]);openChat()});
- pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(CARRO),NADA,$('all-status'),go3,'l');showTimer(CARRO);openChat()});
- nota.innerHTML=!t.h||!t.l?'Se copia el texto, se abre Claude y aquí sale tu reloj. Pega, envía y prende la voz. Toca Empezar. Si te callas 30 segundos, se pausa solo. Cuando suene, di «tiempo».':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
+ pon(go2,t.l,'Noche · 30 min · Traducción',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');openChat()});
+ pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(CARRO),NADA,$('all-status'),go3,'l');openChat()});
+ nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega, envía y prende la voz. En la mañana sale tu reloj aquí: cuando suene, di «tiempo». En la noche Claude cambia de parte solo.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
 (function(){const m=$('meta-l');if(!m)return;
