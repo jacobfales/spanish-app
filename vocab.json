@@ -319,6 +319,13 @@
 "ej": "Esta noche vamos a tallar una calabaza para Halloween."
 },
 {
+"es": "el condado",
+"en": "county   Home prices rose in Utah County.     What county do you live in?",
+"top": "Natural",
+"tema": "Cosas de la casa",
+"ej": "El precio de las casas subió en el condado de Utah.     ¿En qué condado vive usted?"
+},
+{
 "es": "el librero",
 "en": "bookshelf We were moving the bookshelf and hit the wall.",
 "top": "Natural",
@@ -727,6 +734,12 @@
 "ej": "¿Cuánto tiempo lleva usted en Utah?     ¿Cuánto tiempo lleva trabajando aquí?"
 },
 {
+"es": "Ahora tenemos con nosotros a la experta en transporte, la doctora María Delgado. Doctora, ¿cuántos pasajeros espera que lleve la nueva línea cada día?",
+"en": "Now let's bring in transportation expert Dr. Maria Delgado. Doctor, how many riders do you expect the new line to carry each day?",
+"top": "Natural",
+"tema": "Hablar y platicar"
+},
+{
 "es": "Carlomagno",
 "en": "Charlemagne   Charlemagne was crowned emperor in the year 800.     Charlemagne united much of Europe.",
 "top": "Natural",
@@ -1005,6 +1018,32 @@
 "top": "Natural",
 "tema": "Manejar y tráfico",
 "ej": "Rebasé un carro en la carretera.     No rebase aquí, viene una curva."
+},
+{
+"es": "cuatro dólares con ochenta y cinco centavos el galón",
+"en": "$4.85 a gallon   Gas is at $4.85 a gallon.     In Las Vegas, a gallon of regular costs $4.85.",
+"top": "Natural",
+"tema": "Contratos y dinero",
+"ej": "La gasolina está a cuatro dólares con ochenta y cinco centavos el galón.     En Las Vegas, el galón de regular cuesta cuatro ochenta y cinco."
+},
+{
+"es": "El precio medio de las casas en el condado de Utah subió a quinientos doce mil dólares en noviembre.",
+"en": "The median home price in Utah County rose to $512,000 in November.",
+"top": "Natural",
+"tema": "Contratos y dinero"
+},
+{
+"es": "Eso es un 4,2% más que el año pasado, según la Asociación de Agentes Inmobiliarios de Utah.",
+"en": "That's up 4.2% from last year, according to the Utah Association of Realtors.",
+"top": "Natural",
+"tema": "Contratos y dinero"
+},
+{
+"es": "Las Vegas (la vega)",
+"en": "The meadows (vega = a green, grassy lowland by water)   Do you know what Las Vegas means? It means \"the meadows.\"     They named it that in 1829 because there was water and green grass in the middle of the desert.",
+"top": "Natural",
+"tema": "Nombres de lugares",
+"ej": "¿Sabe qué significa Las Vegas? Significa «los prados».     Le pusieron ese nombre en 1829 porque había agua y pasto verde en medio del desierto."
 },
 {
 "es": "Por favor, bendice a nuestros amigos y ayúdanos.",
@@ -3813,6 +3852,12 @@
 {
 "es": "llevo mucha vergüenza",
 "en": "me da mucha vergüenza (\"llevar\" no se usa así)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Los precios de la gas subieron 12 centavos.",
+"en": "Los precios de la gasolina subieron 12 centavos. Para el carro: la gasolina; el gas = gas de estufa (masculino).",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
