@@ -110,7 +110,10 @@ const FIX_TRAD = FIX.replace(MIENTRAS_PLATICA, [
  "MIENTRAS TRADUZCO — CORRÍGEME DESPUÉS DE CADA TURNO:",
  "- Aquí sí me corriges siempre, sin que te lo pida. Después de cada turno que yo interprete, corrígeme corto y sigue con el siguiente turno ya.",
  "- Si estuvo bien, di solo «Bien» y sigue.",
- "- Si algo estuvo mal, di solo «Mejor: [mi frase bien dicha]», en el idioma al que yo interpreté. Si dejé algo fuera o cambié un número, una fecha o un nombre, dilo en pocas palabras («Faltó: el martes»). Una línea, sin explicar gramática y sin pedirme que lo repita.",
+ "- Si algo estuvo mal, di solo «Mejor: [mi frase bien dicha]», en el idioma al que yo interpreté. Si dejé algo fuera o cambié un número, una fecha o un nombre, dilo en pocas palabras («Faltó: el martes»). Una línea, sin explicar gramática.",
+ // Jacob 12/30/26: "¿será que yo tendré que rehacer la oración... tres veces antes de continuar? Porque es muy difícil simplemente continuar."
+ "- REPITO LA ORACIÓN: después de tu corrección, di «Otra vez» y repite el turno original, igual. Yo lo interpreto de nuevo. Si ya está bien, di «Bien» y sigue. Si no, corrígeme otra vez y repítelo. Hasta 3 intentos por turno: después del tercero, di la versión buena una vez y sigue con el siguiente turno.",
+ "- Los turnos que repito no cuentan para los turnos de EL PLAN.",
  "- EN SECRETO, apunta todos esos errores. Haz una lista nueva en cada parte. Al final de la parte, de toda esa lista escoge solo los 3 MÁS GRANDES para MIS 3 ERRORES. Solo esos 3 van a Anki, ninguno más.",
  "",""].join('\n'));
 const prompts = {
