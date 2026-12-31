@@ -139,6 +139,13 @@
 "tema": "Jerga mexicana"
 },
 {
+"es": "marcarle a alguien",
+"en": "to call someone (on the phone)   I already called the boss.     Call me when you get there.",
+"top": "Natural",
+"tema": "Jerga mexicana",
+"ej": "Ya le marqué al patrón.     Márcame cuando llegues."
+},
+{
 "es": "Mejor le voy a preguntar eso.",
 "en": "I'd better ask him that. / I'll ask him that instead.",
 "top": "Natural",
@@ -1044,6 +1051,20 @@
 "top": "Natural",
 "tema": "Nombres de lugares",
 "ej": "¿Sabe qué significa Las Vegas? Significa «los prados».     Le pusieron ese nombre en 1829 porque había agua y pasto verde en medio del desierto."
+},
+{
+"es": "colar (concreto)",
+"en": "to pour (concrete)   Tomorrow the floor has to be poured.     We can't pour without cement.",
+"top": "Natural",
+"tema": "Construcción",
+"ej": "Mañana se tiene que colar el piso.     No podemos colar sin cemento."
+},
+{
+"es": "la losa",
+"en": "concrete slab   We're going to pour the slab on Monday.     The roof slab is already dry.",
+"top": "Natural",
+"tema": "Construcción",
+"ej": "Vamos a colar la losa el lunes.     La losa del techo ya está seca."
 },
 {
 "es": "Por favor, bendice a nuestros amigos y ayúdanos.",
