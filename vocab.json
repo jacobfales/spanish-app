@@ -1,33 +1,5 @@
 [
 {
-"es": "acercar / alejar (el mapa)",
-"en": "zoom in / zoom out   Zoom in on the map to see the streets.     Zoom out to see the whole city.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "Acerca el mapa para ver las calles.     Aleja el mapa para ver toda la ciudad."
-},
-{
-"es": "da miedo / de miedo / aterrador / espantoso",
-"en": "scary / it scares me / terrifying   That movie is scary.     Should we watch a scary movie?",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "Esa película da miedo.     ¿Vemos una película de miedo?"
-},
-{
-"es": "la interestatal / la autopista / el freeway",
-"en": "the interstate / the freeway   Take Interstate 15 south.     There is a lot of traffic on the freeway.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "Agarra la interestatal 15 hacia el sur.     Hay mucho tráfico en la autopista."
-},
-{
-"es": "mezclar el concreto / hacer la mezcla",
-"en": "to mix concrete   First you have to mix the concrete.     He's mixing the concrete in the wheelbarrow.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "Primero hay que hacer la mezcla.     Él está mezclando el concreto en la carretilla."
-},
-{
 "es": "así mero",
 "en": "exactly like that / that's it (Mexico)   Exactly, just like that!     Put it just like that, in the corner.",
 "top": "Natural",
@@ -508,6 +480,13 @@
 "ej": "Quiero saber si las oraciones son más claras; si lo son, voy a usarlas."
 },
 {
+"es": "acercar / alejar (el mapa)",
+"en": "zoom in / zoom out   Zoom in on the map to see the streets.     Zoom out to see the whole city.",
+"top": "Natural",
+"tema": "Escuela y trabajo",
+"ej": "Acerca el mapa para ver las calles.     Aleja el mapa para ver toda la ciudad."
+},
+{
 "es": "la guardería",
 "en": "daycare",
 "top": "Natural",
@@ -588,6 +567,13 @@
 "en": "You look so pretty! / You look beautiful!",
 "top": "Natural",
 "tema": "Sentimientos"
+},
+{
+"es": "da miedo / de miedo / aterrador / espantoso",
+"en": "scary / it scares me / terrifying   That movie is scary.     Should we watch a scary movie?",
+"top": "Natural",
+"tema": "Sentimientos",
+"ej": "Esa película da miedo.     ¿Vemos una película de miedo?"
 },
 {
 "es": "cualquiera / cualquier persona",
@@ -1013,6 +999,13 @@
 "ej": "Fuimos a nadar a una cala muy tranquila.     ¿Usted conoce alguna cala bonita por aquí?"
 },
 {
+"es": "la interestatal / la autopista / el freeway",
+"en": "the interstate / the freeway   Take Interstate 15 south.     There is a lot of traffic on the freeway.",
+"top": "Natural",
+"tema": "Manejar y tráfico",
+"ej": "Agarra la interestatal 15 hacia el sur.     Hay mucho tráfico en la autopista."
+},
+{
 "es": "pasarse el rojo / pasarse el semáforo en rojo / pasarse un alto",
 "en": "to run a red light (un alto = a stop sign)   The suspect ran the red light.     I ran a stop sign and got pulled over.",
 "top": "Natural",
@@ -1072,6 +1065,13 @@
 "top": "Natural",
 "tema": "Construcción",
 "ej": "Vamos a colar la losa el lunes.     La losa del techo ya está seca."
+},
+{
+"es": "mezclar el concreto / hacer la mezcla",
+"en": "to mix concrete   First you have to mix the concrete.     He's mixing the concrete in the wheelbarrow.",
+"top": "Natural",
+"tema": "Construcción",
+"ej": "Primero hay que hacer la mezcla.     Él está mezclando el concreto en la carretilla."
 },
 {
 "es": "el gajo",
@@ -3491,80 +3491,32 @@
 "ej": "La orden sigue vigente hasta junio.    🔑 still in full VIGOR"
 },
 {
-"es": "A ella gusto.",
-"en": "A ella le gusto. (le always has to be there)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "A los peritos no les gusto.",
-"en": "A los perros no les gusto. (peritos = experts, perros = dogs)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "A él no me cae bien. (= he doesn't like me)",
-"en": "A él no le caigo bien. (I don't come across well TO HIM)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Asegúrate que agregues todas las correcciones.",
-"en": "Asegúrate de que agregues todas las correcciones. (asegurarse DE que)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "El trabajo consiste de tres partes.",
 "en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "Hay muchas cosas pasando en este chat.",
-"en": "Están pasando muchas cosas en este chat. ('hay ... pasando' is an English copy)",
+"es": "Estaba hablando a otro chat.",
+"en": "Estaba hablando con otro chat. (hablar con alguien)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "mi app de locaciones y calles",
-"en": "mi app de lugares y calles (locaciones = movie sets)",
+"es": "La persona que trabajo con.",
+"en": "La persona con la que trabajo. (\"the person I work with\": never end with a preposition)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "No pude cumplir mis mandatos.",
-"en": "No se pudo terminar lo que pedí. (mandatos = government orders)",
+"es": "No tengo algo con que pueda tomar",
+"en": "No tengo con quién tomarlo • con quién = with whom • más corto y natural",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
-"es": "No puedo girar la pantalla. Solamente puede hacer zoom.",
-"en": "Solamente puedo hacer zoom. (puedo = I can; puede = he/she can)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Que significant lana",
-"en": "¿Qué significa lana? (significa, not 'significant')",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Quiero que ponga este como «pour concrete».",
-"en": "Quiero que ponga esto como «pour concrete». (esto = this, with no noun after)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Veo videos para mantenerme el español.",
-"en": "Veo videos para mantener mi español. (keep IT = mantener, keep ME = mantenerme)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Y también como «how can I say» de una manera muy mexicana.",
-"en": "Y también cómo se dice de una manera muy mexicana. (cómo se dice = how do you say)",
+"es": "Otro ejemplo que hablamos de en clase / de qué hablamos",
+"en": "Otro ejemplo del que hablamos en clase • the \"de\" goes BEFORE \"que\": del que = that we talked about • no accent on que here (not a question)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3599,24 +3551,6 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "La persona que trabajo con.",
-"en": "La persona con la que trabajo. (\"the person I work with\": never end with a preposition)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "No tengo algo con que pueda tomar",
-"en": "No tengo con quién tomarlo • con quién = with whom • más corto y natural",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Otro ejemplo que hablamos de en clase / de qué hablamos",
-"en": "Otro ejemplo del que hablamos en clase • the \"de\" goes BEFORE \"que\": del que = that we talked about • no accent on que here (not a question)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "cuidar estas cosas para sí mismos",
 "en": "encargarse de estas cosas por sí mismos. (por sí mismos = on their own; para sí = for their own benefit)",
 "top": "Correcciones",
@@ -3625,12 +3559,6 @@
 {
 "es": "El costo de el caso.",
 "en": "El costo del caso. (de + el = del, always)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Estaba hablando a otro chat.",
-"en": "Estaba hablando con otro chat. (hablar con alguien)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3695,6 +3623,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "Asegúrate que agregues todas las correcciones.",
+"en": "Asegúrate de que agregues todas las correcciones. (asegurarse DE que)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "eso es lo que pasó a Dinamarca",
 "en": "eso es lo que LE pasó a Dinamarca (pasar a alguien lleva 'le')",
 "top": "Correcciones",
@@ -3745,6 +3679,18 @@
 {
 "es": "Roma le venció a los cartagineses",
 "en": "Roma venció a los cartagineses • Sin \"le\": vencer es directo • Roma los venció",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "A ella gusto.",
+"en": "A ella le gusto. (le always has to be there)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "A él no me cae bien. (= he doesn't like me)",
+"en": "A él no le caigo bien. (I don't come across well TO HIM)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3899,6 +3845,42 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "Que significant lana",
+"en": "¿Qué significa lana? (significa, not 'significant')",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "A los peritos no les gusto.",
+"en": "A los perros no les gusto. (peritos = experts, perros = dogs)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "mi app de locaciones y calles",
+"en": "mi app de lugares y calles (locaciones = movie sets)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "No pude cumplir mis mandatos.",
+"en": "No se pudo terminar lo que pedí. (mandatos = government orders)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Quiero que ponga este como «pour concrete».",
+"en": "Quiero que ponga esto como «pour concrete». (esto = this, with no noun after)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Y también como «how can I say» de una manera muy mexicana.",
+"en": "Y también cómo se dice de una manera muy mexicana. (cómo se dice = how do you say)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "El Estado decide quién va hereda sus bienes.",
 "en": "El Estado decide quién va a heredar tus bienes. (ir + a + infinitivo)",
 "top": "Correcciones",
@@ -3989,8 +3971,26 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "Hay muchas cosas pasando en este chat.",
+"en": "Están pasando muchas cosas en este chat. ('hay ... pasando' is an English copy)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "Lo necesito hoy, si sea posible.",
 "en": "Lo necesito hoy, si es posible. After «si» never present subjunctive.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "No puedo girar la pantalla. Solamente puede hacer zoom.",
+"en": "Solamente puedo hacer zoom. (puedo = I can; puede = he/she can)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Veo videos para mantenerme el español.",
+"en": "Veo videos para mantener mi español. (keep IT = mantener, keep ME = mantenerme)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
