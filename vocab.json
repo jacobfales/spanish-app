@@ -7,39 +7,11 @@
 "ej": "Acerca el mapa para ver las calles.     Aleja el mapa para ver toda la ciudad."
 },
 {
-"es": "colar la losa / el colado",
-"en": "to pour the slab / the pour (very Mexican)   On Saturday we're going to pour the slab.     The pour came out really even.",
+"es": "da miedo / de miedo / aterrador / espantoso",
+"en": "scary / it scares me / terrifying   That movie is scary.     Should we watch a scary movie?",
 "top": "Natural",
 "tema": "Nuevas",
-"ej": "El sábado vamos a colar la losa.     El colado quedó bien parejo."
-},
-{
-"es": "da miedo",
-"en": "it's scary / it scares (me)   That movie is scary.     That dog scares me.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "Esa película da miedo.     Ese perro me da miedo."
-},
-{
-"es": "echar el concreto / vaciar el concreto",
-"en": "to pour concrete   We're going to pour the concrete early tomorrow.     They already poured the concrete on the sidewalk.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "Vamos a echar el concreto mañana temprano.     Ya vaciaron el concreto en la banqueta."
-},
-{
-"es": "espantoso / aterrador",
-"en": "awful, scary / terrifying   It was an awful accident.     The noise was terrifying.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "Fue un accidente espantoso.     El ruido era aterrador."
-},
-{
-"es": "está bien gacho",
-"en": "it's really bad / awful / creepy (Mexican slang)   What he did to you is so messed up!     That place is really creepy at night.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "¡Qué gacho lo que te hizo!     Ese lugar está bien gacho de noche."
+"ej": "Esa película da miedo.     ¿Vemos una película de miedo?"
 },
 {
 "es": "la interestatal / la autopista / el freeway",
@@ -54,13 +26,6 @@
 "top": "Natural",
 "tema": "Nuevas",
 "ej": "Primero hay que hacer la mezcla.     Él está mezclando el concreto en la carretilla."
-},
-{
-"es": "una película de miedo",
-"en": "a scary movie / horror movie   Should we watch a scary movie?     I don't like horror movies.",
-"top": "Natural",
-"tema": "Nuevas",
-"ej": "¿Vemos una película de miedo?     No me gustan las películas de miedo."
 },
 {
 "es": "así mero",
@@ -126,11 +91,11 @@
 "ej": "la neta = honestly (Mexico) · ni = not even"
 },
 {
-"es": "¡Qué gacho!",
-"en": "that's so lame / that sucks (Mexican slang)   They canceled my trip. That sucks!     That's so messed up that they treated you like that.",
+"es": "¡Qué gacho! / está bien gacho",
+"en": "that sucks / it's really bad or creepy (Mexican slang)   They canceled my trip. That sucks!     That place is really creepy at night.",
 "top": "Natural",
 "tema": "Jerga mexicana",
-"ej": "Me cancelaron el viaje. ¡Qué gacho!     Qué gacho que te trataron así."
+"ej": "Me cancelaron el viaje. ¡Qué gacho!     Ese lugar está bien gacho de noche."
 },
 {
 "es": "ahorita",
@@ -425,10 +390,10 @@
 },
 {
 "es": "las notas / las calificaciones",
-"en": "grades   I got good grades this semester.     Grades are out.",
+"en": "grades   I get good grades.     Grades are out.",
 "top": "Natural",
 "tema": "Escuela y trabajo",
-"ej": "Saqué buenas notas este semestre.     Ya salieron las calificaciones."
+"ej": "Saco buenas notas.     Ya salieron las calificaciones."
 },
 {
 "es": "resumir",
@@ -436,12 +401,6 @@
 "top": "Natural",
 "tema": "Escuela y trabajo",
 "ej": "¿Me lo puede resumir en una frase?     Tengo que resumir el capítulo para la clase."
-},
-{
-"es": "Saco buenas notas.",
-"en": "I get good grades.",
-"top": "Natural",
-"tema": "Escuela y trabajo"
 },
 {
 "es": "abreviatura",
@@ -645,18 +604,11 @@
 "ej": "Habla en voz baja, el bebé está dormido."
 },
 {
-"es": "me lo susurró al oído",
-"en": "he/she whispered it in my ear   Sydney whispered it in my ear at church.     I didn't hear it well; he whispered it in my ear really quietly.",
-"top": "Natural",
-"tema": "Hablar y platicar",
-"ej": "Sydney me lo susurró al oído en la iglesia.     No lo escuché bien; me lo susurró al oído muy bajito."
-},
-{
 "es": "susurrar",
-"en": "to whisper",
+"en": "to whisper   He whispered it in my ear.     Sydney whispered it in my ear at church.",
 "top": "Natural",
 "tema": "Hablar y platicar",
-"ej": "Me lo susurró al oído."
+"ej": "Me lo susurró al oído.     Sydney me lo susurró al oído en la iglesia."
 },
 {
 "es": "¿Y cómo le hiciste para seguir echándole ganas?",
@@ -684,13 +636,6 @@
 "top": "Natural",
 "tema": "Hablar y platicar",
 "ej": "estrenarse = to premiere / come out"
-},
-{
-"es": "Te pedimos que nos bendigas con el deseo de orar y estudiar las Escrituras.",
-"en": "We ask that Thou bless us with the desire to pray and study the scriptures.",
-"top": "Natural",
-"tema": "Hablar y platicar",
-"ej": "pedir que + subjuntivo: bendigas"
 },
 {
 "es": "y luego me trae la cuenta",
@@ -721,18 +666,11 @@
 "ej": "Ahora sabe con quién se mete."
 },
 {
-"es": "Que le vaya bien.",
-"en": "Take care / hope it goes well (common goodbye)",
+"es": "Que le vaya bien / ¡Que te vaya chido! (slang)",
+"en": "Take care / Have a good one! (chido = friends only)   Well, I'm off. Take care.     See you, dude, have a good one!",
 "top": "Natural",
 "tema": "Hablar y platicar",
-"ej": "Bueno, me voy. Que le vaya bien."
-},
-{
-"es": "¡Que te vaya chido!",
-"en": "Have a good one! (Mexican slang, friends only)",
-"top": "Natural",
-"tema": "Hablar y platicar",
-"ej": "Nos vemos, güey, ¡que te vaya chido!"
+"ej": "Bueno, me voy. Que le vaya bien.     Nos vemos, güey, ¡que te vaya chido!"
 },
 {
 "es": "de relleno",
@@ -893,11 +831,11 @@
 "ej": "Aprender español es un desafío.     Acepto el desafío."
 },
 {
-"es": "ganarle",
-"en": "to beat him/her (in a game or race)",
+"es": "ganarle / vencer",
+"en": "to beat / to defeat (someone)   I beat my brother at chess.     It's hard to beat him.",
 "top": "Natural",
 "tema": "Historia y competencia",
-"ej": "Le gané a mi hermano en el ajedrez."
+"ej": "Le gané a mi hermano en el ajedrez.     Es difícil vencerlo."
 },
 {
 "es": "le dan tres golpes en la lona",
@@ -912,13 +850,6 @@
 "top": "Natural",
 "tema": "Historia y competencia",
 "ej": "Lo reto a una carrera.     Mi hermano me retó a comer diez tacos."
-},
-{
-"es": "vencerlo",
-"en": "to defeat him/it, to beat him/it",
-"top": "Natural",
-"tema": "Historia y competencia",
-"ej": "vencer = to defeat · Es difícil vencerlo."
 },
 {
 "es": "aniquilar",
@@ -1040,11 +971,11 @@
 "ej": "Vi muchos anuncios en Instagram."
 },
 {
-"es": "Me estafaron",
-"en": "I got scammed",
+"es": "Me estafaron / Caí en una estafa",
+"en": "I got scammed / I fell for a scam   I got scammed on Facebook Marketplace.     I fell for a scam from an ad.",
 "top": "Natural",
 "tema": "Dinero y estafas",
-"ej": "Me estafaron en Facebook Marketplace."
+"ej": "Me estafaron en Facebook Marketplace.     Caí en una estafa por un anuncio."
 },
 {
 "es": "No me engañe",
@@ -1068,13 +999,6 @@
 "ej": "Quedé atrapado en el elevador."
 },
 {
-"es": "Caí en una estafa",
-"en": "I fell for a scam",
-"top": "Natural",
-"tema": "Dinero y estafas",
-"ej": "Caí en una estafa por un anuncio."
-},
-{
 "es": "un pendiente menos",
 "en": "one less thing to do   I turned in the homework. One less thing to do!     The presentation went horribly, but at least it's one less thing to do.     I went to the bank today, so that's one less thing to do.",
 "top": "Natural",
@@ -1089,11 +1013,11 @@
 "ej": "Fuimos a nadar a una cala muy tranquila.     ¿Usted conoce alguna cala bonita por aquí?"
 },
 {
-"es": "pasarse un alto / pasarse el rojo",
-"en": "to run a stop sign / to run a red light   I ran a stop sign and got pulled over.     The suspect ran the red light.",
+"es": "pasarse el rojo / pasarse el semáforo en rojo / pasarse un alto",
+"en": "to run a red light (un alto = a stop sign)   The suspect ran the red light.     I ran a stop sign and got pulled over.",
 "top": "Natural",
 "tema": "Manejar y tráfico",
-"ej": "Me pasé un alto y me pararon.     El sospechoso se pasó el rojo."
+"ej": "El sospechoso se pasó el rojo.     Me pasé un alto y me pararon."
 },
 {
 "es": "rebasar (un carro)",
@@ -1129,11 +1053,11 @@
 "ej": "¿Sabe qué significa Las Vegas? Significa «los prados».     Le pusieron ese nombre en 1829 porque había agua y pasto verde en medio del desierto."
 },
 {
-"es": "colar (concreto)",
-"en": "to pour (concrete)   Tomorrow the floor has to be poured.     We can't pour without cement.",
+"es": "colar / echar el concreto / vaciar el concreto",
+"en": "to pour concrete (el colado = the pour)   On Saturday we're going to pour the slab.     We're going to pour the concrete early tomorrow.",
 "top": "Natural",
 "tema": "Construcción",
-"ej": "Mañana se tiene que colar el piso.     No podemos colar sin cemento."
+"ej": "El sábado vamos a colar la losa.     Vamos a echar el concreto mañana temprano."
 },
 {
 "es": "descomponerse",
@@ -1157,12 +1081,6 @@
 "ej": "¿Alguien tiene gajos de naranja?     ¿Me da un gajo de su mandarina?     Póngale un gajo de limón al agua."
 },
 {
-"es": "Por favor, bendice a nuestros amigos y ayúdanos.",
-"en": "Please bless our friends and help us.",
-"top": "Natural",
-"tema": "Nuevas (sin tema)"
-},
-{
 "es": "Querido Dios",
 "en": "Dear God   Dear God, thank you for my family.     Dear God, help me today.",
 "top": "Natural",
@@ -1177,47 +1095,24 @@
 "ej": "Querido Padre Celestial, te damos gracias por este día.     Querido Padre Celestial, ayúdanos a estar unidos."
 },
 {
-"es": "Te damos gracias por nuestra familia y por este día.",
-"en": "We thank you for our family and for this day.",
-"top": "Natural",
-"tema": "Nuevas (sin tema)"
-},
-{
-"es": "Te pedimos que bendigas a nuestros amigos.",
-"en": "We ask you to bless our friends.",
-"top": "Natural",
-"tema": "Nuevas (sin tema)"
-},
-{
 "es": "Ayúdanos a…",
 "en": "Help us to…",
 "top": "Natural",
 "tema": "Nuevas (sin tema)"
 },
 {
-"es": "En el nombre de Jesucristo, amén.",
-"en": "In the name of Jesus Christ, amen.",
-"top": "Natural",
-"tema": "Nuevas (sin tema)"
-},
-{
-"es": "Por favor, bendice a nuestros amigos",
-"en": "Please bless our friends   Please bless our friends who are sick.     Please bless our friends and our family.",
+"es": "Por favor, bendice a… / Te pedimos que bendigas a…",
+"en": "Please bless… / We ask you to bless…   Please bless our friends who are sick.     We ask you to bless us with the desire to pray.",
 "top": "Natural",
 "tema": "Nuevas (sin tema)",
-"ej": "Por favor, bendice a nuestros amigos que están enfermos.     Por favor, bendice a nuestros amigos y a nuestra familia."
+"ej": "Por favor, bendice a nuestros amigos que están enfermos.     Te pedimos que nos bendigas con el deseo de orar."
 },
 {
 "es": "Te damos gracias por…",
-"en": "We thank you for…",
+"en": "We thank you for…   We thank you for our family and for this day.",
 "top": "Natural",
-"tema": "Nuevas (sin tema)"
-},
-{
-"es": "Te pedimos que bendigas a…",
-"en": "We ask you to bless…",
-"top": "Natural",
-"tema": "Nuevas (sin tema)"
+"tema": "Nuevas (sin tema)",
+"ej": "Te damos gracias por nuestra familia y por este día."
 },
 {
 "es": "En el nombre de Jesucristo, amén",
@@ -1304,20 +1199,6 @@
 "ej": "El juicio va a durar tres días.     Fue a juicio por robo."
 },
 {
-"es": "el tribunal",
-"en": "court (formal: the tribunal)   The case reached the Supreme Court.     The court ruled in favor of the plaintiff.",
-"top": "Legal",
-"tema": "La corte y el juicio",
-"ej": "El caso llegó al Tribunal Supremo.     El tribunal falló a favor del demandante."
-},
-{
-"es": "juzgado",
-"en": "courthouse / the judge's court",
-"top": "Legal",
-"tema": "La corte y el juicio",
-"ej": "Tengo que ir al juzgado el lunes.    🔑 juzgar = to judge, so juzgado = the judging place"
-},
-{
 "es": "juzgado de lo civil",
 "en": "civil court",
 "top": "Legal",
@@ -1332,6 +1213,13 @@
 "ej": "La audiencia es el lunes a las nueve.     Aplazaron la audiencia."
 },
 {
+"es": "la corte / el juzgado / el tribunal",
+"en": "court / courthouse (el tribunal = more formal)   Tomorrow I have to go to court.     I have to go to the courthouse on Monday.",
+"top": "Legal",
+"tema": "La corte y el juicio",
+"ej": "Mañana tengo que ir a la corte.     Tengo que ir al juzgado el lunes."
+},
+{
 "es": "declarar culpable a alguien",
 "en": "to find someone guilty   The jury found him guilty.     They found her guilty of fraud.",
 "top": "Legal",
@@ -1344,13 +1232,6 @@
 "top": "Legal",
 "tema": "La corte y el juicio",
 "ej": "El sistema judicial es muy lento.     Quiero entender el sistema judicial de Utah."
-},
-{
-"es": "la corte / ir a la corte",
-"en": "the court / to go to court (everyday word)   Tomorrow I have to go to court.     The court is downtown.",
-"top": "Legal",
-"tema": "La corte y el juicio",
-"ej": "Mañana tengo que ir a la corte.     La corte está en el centro."
 },
 {
 "es": "la prueba",
@@ -1407,6 +1288,13 @@
 "tema": "La corte y el juicio"
 },
 {
+"es": "la traducción judicial",
+"en": "court translation (written translation of legal documents)   The court translation of the ruling will be ready on Monday.     You need a court translation of your birth certificate for the court.",
+"top": "Legal",
+"tema": "La corte y el juicio",
+"ej": "La traducción judicial de la sentencia estará lista el lunes.     Usted necesita una traducción judicial de su acta de nacimiento para la corte."
+},
+{
 "es": "calabozo",
 "en": "dungeon",
 "top": "Legal",
@@ -1443,17 +1331,10 @@
 },
 {
 "es": "la fianza",
-"en": "bail   The judge set bail at five thousand dollars.     His family paid the bail.",
+"en": "bail   Bail is set at five thousand dollars.     His family paid the bail.",
 "top": "Legal",
 "tema": "Crimen y cárcel",
-"ej": "El juez fijó la fianza en cinco mil dólares.     Su familia pagó la fianza."
-},
-{
-"es": "La fianza se fija en...",
-"en": "Bail is set at...",
-"top": "Legal",
-"tema": "Crimen y cárcel",
-"ej": "La fianza se fija en cinco mil dólares."
+"ej": "La fianza se fija en cinco mil dólares.     Su familia pagó la fianza."
 },
 {
 "es": "matones",
@@ -2441,18 +2322,18 @@
 "ej": "Tiene derecho a guardar silencio.    🔑 you GUARD your silence"
 },
 {
-"es": "el informante",
-"en": "informant",
+"es": "el informante / el soplón (slang)",
+"en": "informant / snitch (slang)   An informant gave the address.     They called him a snitch.",
 "top": "Legal",
 "tema": "Policía, drogas y armas",
-"ej": "Un informante dio la dirección.    🔑 slang: soplón (snitch)"
+"ej": "Un informante dio la dirección.     Le dijeron soplón."
 },
 {
-"es": "la metanfetamina",
-"en": "methamphetamine",
+"es": "la metanfetamina / el cristal (slang)",
+"en": "meth (el cristal = slang)   They found four grams of meth.     He said they were selling meth.",
 "top": "Legal",
 "tema": "Policía, drogas y armas",
-"ej": "Hallaron cuatro gramos de metanfetamina.    🔑 slang: cristal"
+"ej": "Hallaron cuatro gramos de metanfetamina.     Dijo que vendían cristal."
 },
 {
 "es": "la parafernalia de drogas",
@@ -2854,13 +2735,6 @@
 "ej": "Lo citaron por manejo imprudente.    🔑 not PRUDENT. Also manejo temerario"
 },
 {
-"es": "pasarse el semáforo en rojo",
-"en": "to run a red light",
-"top": "Legal",
-"tema": "Tránsito y alcohol",
-"ej": "Se pasó el semáforo en rojo.    🔑 you PASS it. Not 'correr'"
-},
-{
 "es": "ceder el paso",
 "en": "to yield",
 "top": "Legal",
@@ -3251,20 +3125,6 @@
 "top": "Legal",
 "tema": "Modismos y jerga",
 "ej": "Ese día andaba crudo.    🔑 crudo = raw, how you feel"
-},
-{
-"es": "el cristal",
-"en": "meth, crystal",
-"top": "Legal",
-"tema": "Modismos y jerga",
-"ej": "Dijo que vendían cristal.    🔑 formal: metanfetamina"
-},
-{
-"es": "el soplón",
-"en": "snitch, rat",
-"top": "Legal",
-"tema": "Modismos y jerga",
-"ej": "Le dijeron soplón.    🔑 soplar = to blow; in slang, to tip off"
 },
 {
 "es": "estar drogado",
@@ -3811,12 +3671,6 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "El precio promedio por el galón de regular ahora es 4.85.",
-"en": "El precio promedio del galón de regular ahora es de $4.85. Precio DEL galón, no POR el galón.",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "Es fanática para mis sobrinos",
 "en": "Es fanática de mis sobrinos • fanática DE algo • = she's a fan of",
 "top": "Correcciones",
@@ -3853,8 +3707,8 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "Mi madre se le olvidó",
-"en": "A mi madre se le olvidó • Falta la \"a\" antes de la persona • a + persona + se le + verbo",
+"es": "Mi madre se le olvidó / Ella se le olvidó",
+"en": "A mi madre se le olvidó / A ella se le olvidó • Falta la \"a\" antes de la persona • a + persona + se le + verbo",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3873,12 +3727,6 @@
 {
 "es": "Como encontró para mí muchísimas cosas",
 "en": "Porque me encontró muchísimas cosas • Usa \"me\", no \"para mí\" • porque = because (\"como\" va al inicio)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "Ella se le olvidó",
-"en": "A ella se le olvidó • Falta la \"a\": a ella se le • a + persona + se le + verbo",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3962,7 +3810,7 @@
 },
 {
 "es": "El precio medio por la gasolina regular ahora son 4.85 el galón en Las Vegas.",
-"en": "El precio promedio del galón de regular ahora es de $4.85 en Las Vegas. El precio (singular) manda: es, no son.",
+"en": "El precio promedio del galón de regular ahora es de $4.85 en Las Vegas. • Precio DEL galón, no POR • El precio (singular) manda: es, no son",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -4009,8 +3857,8 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "el recibo (the check)",
-"en": "la cuenta (\"recibo\" = receipt)",
+"es": "el recibo / el cuento (the check)",
+"en": "la cuenta • recibo = receipt • cuento = story",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -4029,12 +3877,6 @@
 {
 "es": "te recomiendo que tratas nuestra helado",
 "en": "te recomiendo que pruebes nuestro helado (\"probar\" = to try food; después de \"recomiendo que\" va subjuntivo; \"helado\" es masculino)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "el cuento (the check)",
-"en": "la cuenta (\"cuento\" = story)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
