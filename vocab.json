@@ -1080,11 +1080,25 @@
 "ej": "El camión se descompuso en la carretera.     Se me descompuso el carro otra vez."
 },
 {
+"es": "echar el concreto / vaciar el concreto",
+"en": "to pour concrete   We're going to pour the concrete early tomorrow.     They already poured the concrete on the sidewalk.",
+"top": "Natural",
+"tema": "Construcción",
+"ej": "Vamos a echar el concreto mañana temprano.     Ya vaciaron el concreto en la banqueta."
+},
+{
 "es": "la losa",
 "en": "concrete slab   We're going to pour the slab on Monday.     The roof slab is already dry.",
 "top": "Natural",
 "tema": "Construcción",
 "ej": "Vamos a colar la losa el lunes.     La losa del techo ya está seca."
+},
+{
+"es": "mezclar el concreto / hacer la mezcla",
+"en": "to mix concrete   First you have to mix the concrete.     He's mixing the concrete in the wheelbarrow.",
+"top": "Natural",
+"tema": "Construcción",
+"ej": "Primero hay que hacer la mezcla.     Él está mezclando el concreto en la carretilla."
 },
 {
 "es": "el gajo",
@@ -3574,8 +3588,32 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "Estaba hablando a otro chat.",
-"en": "Estaba hablando con otro chat. (hablar con alguien)",
+"es": "¿Quién se lo diste a?",
+"en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué hablas de?",
+"en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Dónde eres de?",
+"en": "¿De dónde eres? (preposition goes first, never at the end)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Quién vas con?",
+"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Qué es para?",
+"en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3598,36 +3636,6 @@
 "tema": "Mis correcciones"
 },
 {
-"es": "¿Dónde eres de?",
-"en": "¿De dónde eres? (preposition goes first, never at the end)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Quién se lo diste a?",
-"en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Qué es para?",
-"en": "¿Para qué es? (\"What is it for?\": preposition goes first)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Qué hablas de?",
-"en": "¿De qué hablas? (\"What are you talking about?\": preposition goes first)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Quién vas con?",
-"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
 "es": "cuidar estas cosas para sí mismos",
 "en": "encargarse de estas cosas por sí mismos. (por sí mismos = on their own; para sí = for their own benefit)",
 "top": "Correcciones",
@@ -3636,6 +3644,12 @@
 {
 "es": "El costo de el caso.",
 "en": "El costo del caso. (de + el = del, always)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Estaba hablando a otro chat.",
+"en": "Estaba hablando con otro chat. (hablar con alguien)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
