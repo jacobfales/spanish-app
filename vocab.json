@@ -1,5 +1,68 @@
 [
 {
+"es": "acercar / alejar (el mapa)",
+"en": "zoom in / zoom out   Zoom in on the map to see the streets.     Zoom out to see the whole city.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "Acerca el mapa para ver las calles.     Aleja el mapa para ver toda la ciudad."
+},
+{
+"es": "colar la losa / el colado",
+"en": "to pour the slab / the pour (very Mexican)   On Saturday we're going to pour the slab.     The pour came out really even.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "El sábado vamos a colar la losa.     El colado quedó bien parejo."
+},
+{
+"es": "da miedo",
+"en": "it's scary / it scares (me)   That movie is scary.     That dog scares me.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "Esa película da miedo.     Ese perro me da miedo."
+},
+{
+"es": "echar el concreto / vaciar el concreto",
+"en": "to pour concrete   We're going to pour the concrete early tomorrow.     They already poured the concrete on the sidewalk.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "Vamos a echar el concreto mañana temprano.     Ya vaciaron el concreto en la banqueta."
+},
+{
+"es": "espantoso / aterrador",
+"en": "awful, scary / terrifying   It was an awful accident.     The noise was terrifying.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "Fue un accidente espantoso.     El ruido era aterrador."
+},
+{
+"es": "está bien gacho",
+"en": "it's really bad / awful / creepy (Mexican slang)   What he did to you is so messed up!     That place is really creepy at night.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "¡Qué gacho lo que te hizo!     Ese lugar está bien gacho de noche."
+},
+{
+"es": "la interestatal / la autopista / el freeway",
+"en": "the interstate / the freeway   Take Interstate 15 south.     There is a lot of traffic on the freeway.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "Agarra la interestatal 15 hacia el sur.     Hay mucho tráfico en la autopista."
+},
+{
+"es": "mezclar el concreto / hacer la mezcla",
+"en": "to mix concrete   First you have to mix the concrete.     He's mixing the concrete in the wheelbarrow.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "Primero hay que hacer la mezcla.     Él está mezclando el concreto en la carretilla."
+},
+{
+"es": "una película de miedo",
+"en": "a scary movie / horror movie   Should we watch a scary movie?     I don't like horror movies.",
+"top": "Natural",
+"tema": "Nuevas",
+"ej": "¿Vemos una película de miedo?     No me gustan las películas de miedo."
+},
+{
 "es": "así mero",
 "en": "exactly like that / that's it (Mexico)   Exactly, just like that!     Put it just like that, in the corner.",
 "top": "Natural",
@@ -1080,25 +1143,11 @@
 "ej": "El camión se descompuso en la carretera.     Se me descompuso el carro otra vez."
 },
 {
-"es": "echar el concreto / vaciar el concreto",
-"en": "to pour concrete   We're going to pour the concrete early tomorrow.     They already poured the concrete on the sidewalk.",
-"top": "Natural",
-"tema": "Construcción",
-"ej": "Vamos a echar el concreto mañana temprano.     Ya vaciaron el concreto en la banqueta."
-},
-{
 "es": "la losa",
 "en": "concrete slab   We're going to pour the slab on Monday.     The roof slab is already dry.",
 "top": "Natural",
 "tema": "Construcción",
 "ej": "Vamos a colar la losa el lunes.     La losa del techo ya está seca."
-},
-{
-"es": "mezclar el concreto / hacer la mezcla",
-"en": "to mix concrete   First you have to mix the concrete.     He's mixing the concrete in the wheelbarrow.",
-"top": "Natural",
-"tema": "Construcción",
-"ej": "Primero hay que hacer la mezcla.     Él está mezclando el concreto en la carretilla."
 },
 {
 "es": "el gajo",
@@ -3582,14 +3631,92 @@
 "ej": "La orden sigue vigente hasta junio.    🔑 still in full VIGOR"
 },
 {
+"es": "A ella gusto.",
+"en": "A ella le gusto. (le always has to be there)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "A los peritos no les gusto.",
+"en": "A los perros no les gusto. (peritos = experts, perros = dogs)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "A él no me cae bien. (= he doesn't like me)",
+"en": "A él no le caigo bien. (I don't come across well TO HIM)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Asegúrate que agregues todas las correcciones.",
+"en": "Asegúrate de que agregues todas las correcciones. (asegurarse DE que)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "El trabajo consiste de tres partes.",
 "en": "El trabajo consiste en tres partes. (consistir EN, not de: \"consist of\" is an English copy)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
 {
+"es": "Hay muchas cosas pasando en este chat.",
+"en": "Están pasando muchas cosas en este chat. ('hay ... pasando' is an English copy)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "mi app de locaciones y calles",
+"en": "mi app de lugares y calles (locaciones = movie sets)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "No pude cumplir mis mandatos.",
+"en": "No se pudo terminar lo que pedí. (mandatos = government orders)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "No puedo girar la pantalla. Solamente puede hacer zoom.",
+"en": "Solamente puedo hacer zoom. (puedo = I can; puede = he/she can)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Que significant lana",
+"en": "¿Qué significa lana? (significa, not 'significant')",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Quiero que ponga este como «pour concrete».",
+"en": "Quiero que ponga esto como «pour concrete». (esto = this, with no noun after)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Veo videos para mantenerme el español.",
+"en": "Veo videos para mantener mi español. (keep IT = mantener, keep ME = mantenerme)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Y también como «how can I say» de una manera muy mexicana.",
+"en": "Y también cómo se dice de una manera muy mexicana. (cómo se dice = how do you say)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "¿Quién se lo diste a?",
 "en": "¿A quién se lo diste? (\"Who did you give it to?\": preposition goes first)",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "¿Quién vas con?",
+"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
@@ -3602,12 +3729,6 @@
 {
 "es": "¿Dónde eres de?",
 "en": "¿De dónde eres? (preposition goes first, never at the end)",
-"top": "Correcciones",
-"tema": "Mis correcciones"
-},
-{
-"es": "¿Quién vas con?",
-"en": "¿Con quién vas? (Spanish never ends with a preposition: move it to the front)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
