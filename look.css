@@ -471,3 +471,30 @@ a.copy.go{display:flex;align-items:center;justify-content:center;text-decoration
 @media(max-width:520px){.home header.hero{min-height:260px;border-radius:18px}.hero-in{padding:20px 20px 18px}.home .hero #sigue-l{padding-top:90px}.go.scene .lab b{font-size:19px}}
 .hero .meta-top b{flex:none;white-space:nowrap}
 @media(max-width:520px){.hero .meta-top b{font-size:44px}.hero .meta-top span{font-size:15px}}
+/* ---------- El plan de hoy y Más, como una app de Apple (Jacob 1/2/27: "deben verse mejor") ----------
+   Cada grupo = una tarjeta suave con filas. Cada fila de Más tiene su ícono de color. El plan: cuadritos con el color de su tarjeta de arriba. */
+#plan{margin-top:56px}
+#plan>h2,#mas>h2{font:600 26px/1.2 var(--serif);letter-spacing:-.01em;margin:0}
+#plan>#foco-l{margin:4px 0 14px;font-size:15px}
+#plan .stack,#mas .grupo{background:var(--card);border-radius:18px;padding:0 18px}
+#plan .step{border-top:1px solid var(--line)}
+#plan .step:first-child{border-top:0}
+#plan .step>summary{grid-template-columns:48px minmax(0,1fr) auto 14px;gap:16px;min-height:84px}
+#plan .step .num{width:48px;height:48px;border-radius:13px;display:grid;place-items:center;color:#fff!important;font:600 22px/1 var(--serif);box-shadow:inset 0 -14px 18px rgba(0,0,0,.18)}
+#plan #block-0 .num{background:linear-gradient(160deg,#d7a07c,#a8604b 60%,#7a3c33)}
+#plan #block-1 .num{background:linear-gradient(160deg,#34447a,#1d295a 60%,#131b3d)}
+#plan .step h3{font:600 17px/1.3 var(--sans)}
+#plan .step h3 small{display:block;color:var(--muted);font-size:15px;font-weight:400;margin-top:3px;line-height:1.35}
+#plan .step>.in{padding:0 0 20px 64px}
+#mas{margin-top:56px}
+#mas .grupo-l{margin:28px 0 8px 4px;font:600 13px/1.4 var(--sans);letter-spacing:.06em;text-transform:uppercase}
+#mas .grupo>.fold{border-top:1px solid var(--line);border-bottom:0}
+#mas .grupo>.grupo-l+.fold{border-top:0}
+#mas .grupo{padding-top:0}
+#mas .fold>summary{grid-template-columns:32px minmax(0,1fr) auto 14px;gap:14px;min-height:58px}
+#mas a.fold{grid-template-columns:32px minmax(0,1fr) 14px;gap:14px;min-height:58px}
+#mas .ico{width:32px;height:32px;border-radius:9px;background:var(--ic);display:grid;place-items:center}
+#mas .ico svg{width:19px;height:19px}
+#mas .fold>.in{padding:0 0 22px 46px}
+@media(max-width:520px){#plan .stack,#mas .grupo{padding:0 14px}#plan .step>.in,#mas .fold>.in{padding-left:0}}
+#mas .grupo>.fold:first-child{border-top:0}
