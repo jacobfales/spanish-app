@@ -22,5 +22,15 @@
 {"s": "Me ___ que me hayas ayudado con la mudanza.", "o": ["encantó", "encanté", "encantaron"], "a": "encantó", "w": "El sujeto es «que me hayas ayudado» (singular): me encantó."},
 {"s": "¿Cuál está bien? (I am interested in immigration law)", "o": ["Me interesan las leyes de inmigración.", "Me interesa las leyes de inmigración.", "Estoy interesante en las leyes de inmigración."], "a": "Me interesan las leyes de inmigración.", "w": "«Las leyes» es plural: me interesan. «Estoy interesante» es un calco del inglés."},
 {"s": "Nos ___ ganas de ir al templo este sábado, pero tenemos que trabajar.", "o": ["sobran", "sobra", "sobramos"], "a": "sobran", "w": "«Sobrar» = tener de más. «Ganas» es plural: nos sobran."},
-{"s": "A él le ___ tú, pero no se atreve a decírtelo.", "o": ["gustas", "gusta", "gustes"], "a": "gustas", "w": "Tú eres lo que le gusta, entonces el verbo va con tú: gustas."}
+{"s": "A él le ___ tú, pero no se atreve a decírtelo.", "o": ["gustas", "gusta", "gustes"], "a": "gustas", "w": "Tú eres lo que le gusta, entonces el verbo va con tú: gustas."},
+{"s": "Me ___ correr y nadar en el verano.", "o": ["gusta", "gustan", "gusto"], "a": "gusta", "w": "Con verbos (correr, nadar), siempre «gusta» en singular, aunque sean dos."},
+{"s": "—Me encanta la comida mexicana. ¿Cómo dices «Me too»?", "o": ["A mí también.", "Yo también.", "Me también."], "a": "A mí también.", "w": "Con gustar y encantar, la persona va con «a mí»: a mí también."},
+{"s": "—No me gusta el frío. —A mí ___.", "o": ["tampoco", "también", "sí"], "a": "tampoco", "w": "Para estar de acuerdo con algo negativo: «a mí tampoco» (me neither)."},
+{"s": "Me ___ el tiempo para terminar el examen.", "o": ["faltó", "faltaron", "falté"], "a": "faltó", "w": "«Faltar» = no tener suficiente. «El tiempo» es uno → faltó."},
+{"s": "A los testigos les ___ hablar con el abogado.", "o": ["molesta", "molestan", "molestamos"], "a": "molesta", "w": "Lo que molesta es «hablar» (un verbo) → singular, aunque los testigos sean muchos."},
+{"s": "A mis papás les ___ que llegue tarde.", "o": ["preocupa", "preocupan", "preocupo"], "a": "preocupa", "w": "«Que + frase» cuenta como UNA cosa: el verbo va en singular."},
+{"s": "¿Qué te ___ la película? —Me pareció buenísima.", "o": ["pareció", "parecieron", "parecí"], "a": "pareció", "w": "«Parecer» funciona como gustar: ¿qué te pareció? = what did you think of it?"},
+{"s": "A nosotros nos ___ los detalles del caso.", "o": ["interesan", "interesa", "interesamos"], "a": "interesan", "w": "La cosa manda: «los detalles» es plural → interesan."},
+{"s": "¿Cuál está bien? (I care about my family)", "o": ["Me importa mi familia.", "Yo importo mi familia.", "Mi familia me importo."], "a": "Me importa mi familia.", "w": "«Importar» = to matter. La familia es la que importa: me importa mi familia."},
+{"s": "Estos pantalones no me ___. (don't fit me)", "o": ["quedan", "queda", "quedo"], "a": "quedan", "w": "«Quedar» con ropa = to fit. «Los pantalones» es plural → quedan."}
 ]

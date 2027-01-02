@@ -103,5 +103,45 @@
  "A él le ___ tú, pero no se atreve a decírtelo.": {
   "gusta": "«Gusta» es él/ella/eso. Lo que le gusta eres «tú»: gustas.",
   "gustes": "«Gustes» es subjuntivo; aquí es un hecho, no un deseo ni una duda."
+ },
+ "Me ___ correr y nadar en el verano.": {
+  "gustan": "«Gustan» es para varias COSAS (los tacos), no para verbos.",
+  "gusto": "«Gusto» = yo le gusto a alguien (atracción)."
+ },
+ "—Me encanta la comida mexicana. ¿Cómo dices «Me too»?": {
+  "Yo también.": "Con gustar y encantar no se usa «yo». Di «a mí también».",
+  "Me también.": "«Me» solo no va sin verbo. Di «a mí también»."
+ },
+ "—No me gusta el frío. —A mí ___.": {
+  "también": "«También» es para algo positivo. Aquí es negativo: «no me gusta».",
+  "sí": "«A mí sí» = a mí sí me gusta. Es no estar de acuerdo."
+ },
+ "Me ___ el tiempo para terminar el examen.": {
+  "faltaron": "«El tiempo» es singular → faltó.",
+  "falté": "«Falté» = yo falté (no fui). Aquí lo que falta es el tiempo."
+ },
+ "A los testigos les ___ hablar con el abogado.": {
+  "molestan": "«Los testigos» no manda el verbo; lo manda «hablar», que es singular.",
+  "molestamos": "«Molestamos» = nosotros. Aquí lo que molesta es «hablar»."
+ },
+ "A mis papás les ___ que llegue tarde.": {
+  "preocupan": "Plural solo si son varias cosas. «Que llegue tarde» es una sola.",
+  "preocupo": "«Preocupo» = yo preocupo. Aquí lo que preocupa es «que llegue tarde»."
+ },
+ "¿Qué te ___ la película? —Me pareció buenísima.": {
+  "parecieron": "La película es una sola → pareció.",
+  "parecí": "«Parecí» = yo parecí. Aquí la que parece es la película."
+ },
+ "A nosotros nos ___ los detalles del caso.": {
+  "interesa": "«Los detalles» es plural → interesan.",
+  "interesamos": "«Nosotros» no manda el verbo; lo manda «los detalles»."
+ },
+ "¿Cuál está bien? (I care about my family)": {
+  "Yo importo mi familia.": "«Yo importo» = I import (productos). La persona va con «me».",
+  "Mi familia me importo.": "El verbo va con la familia: «me importa», no «importo»."
+ },
+ "Estos pantalones no me ___. (don't fit me)": {
+  "queda": "«Pantalones» es plural → quedan.",
+  "quedo": "«Quedo» = yo me quedo (I stay). Aquí son los pantalones."
  }
 }

@@ -192,5 +192,75 @@
    "gusta": "«Gusta» is for he/she/it. The one they like is «tú»: «gustas».",
    "gustes": "«Gustes» is subjunctive (wishes or doubt); this is a fact."
   }
+ },
+ "Me ___ correr y nadar en el verano.": {
+  "w": "With verbs (correr, nadar), it's always singular «gusta», even if there are two.",
+  "why": {
+   "gustan": "«Gustan» is for several THINGS (los tacos), not for verbs.",
+   "gusto": "«Gusto» means someone likes YOU (attraction)."
+  }
+ },
+ "—Me encanta la comida mexicana. ¿Cómo dices «Me too»?": {
+  "w": "With gustar and encantar, the person goes with «a mí»: «a mí también».",
+  "why": {
+   "Yo también.": "Don't use «yo» with gustar and encantar. Say «a mí también».",
+   "Me también.": "«Me» can't stand alone without a verb. Say «a mí también»."
+  }
+ },
+ "—No me gusta el frío. —A mí ___.": {
+  "w": "To agree with something negative: «a mí tampoco» (me neither).",
+  "why": {
+   "también": "«También» is for something positive. This one is negative: «no me gusta».",
+   "sí": "«A mí sí» means you DO like it, so you disagree."
+  }
+ },
+ "Me ___ el tiempo para terminar el examen.": {
+  "w": "«Faltar» = not to have enough. «El tiempo» is one thing → «faltó».",
+  "why": {
+   "faltaron": "«El tiempo» is singular → «faltó».",
+   "falté": "«Falté» = I was absent. Here the thing missing is the time."
+  }
+ },
+ "A los testigos les ___ hablar con el abogado.": {
+  "w": "What bothers them is «hablar» (a verb) → singular, even though there are many witnesses.",
+  "why": {
+   "molestan": "«Los testigos» doesn't control the verb; «hablar» does, and it's singular.",
+   "molestamos": "«Molestamos» = we bother. Here the thing that bothers is «hablar»."
+  }
+ },
+ "A mis papás les ___ que llegue tarde.": {
+  "w": "«Que + a sentence» counts as ONE thing: the verb is singular.",
+  "why": {
+   "preocupan": "Plural only for several things. «Que llegue tarde» is just one.",
+   "preocupo": "«Preocupo» = I worry someone. Here what worries them is «que llegue tarde»."
+  }
+ },
+ "¿Qué te ___ la película? —Me pareció buenísima.": {
+  "w": "«Parecer» works like gustar: «¿qué te pareció?» = what did you think of it?",
+  "why": {
+   "parecieron": "The movie is one thing → «pareció».",
+   "parecí": "«Parecí» = I seemed. Here the movie is what seems."
+  }
+ },
+ "A nosotros nos ___ los detalles del caso.": {
+  "w": "The thing is the boss: «los detalles» is plural → «interesan».",
+  "why": {
+   "interesa": "«Los detalles» is plural → «interesan».",
+   "interesamos": "«Nosotros» doesn't control the verb; «los detalles» does."
+  }
+ },
+ "¿Cuál está bien? (I care about my family)": {
+  "w": "«Importar» = to matter. Your family is what matters: «me importa mi familia».",
+  "why": {
+   "Yo importo mi familia.": "«Yo importo» = I import (products). The person goes with «me».",
+   "Mi familia me importo.": "The verb goes with the family: «me importa», not «importo»."
+  }
+ },
+ "Estos pantalones no me ___. (don't fit me)": {
+  "w": "«Quedar» with clothes = to fit. «Los pantalones» is plural → «quedan».",
+  "why": {
+   "queda": "«Pantalones» is plural → «quedan».",
+   "quedo": "«Quedo» = I stay. Here it's the pants that fit."
+  }
  }
 }
