@@ -100,7 +100,8 @@ need("{tipo:'regla'}" in txt('practica.html') and "{tipo:'dilo'}" in txt('practi
 need('dibujaRegla(' in txt('practica.html') and 'dibujaRegla(' in txt('reglas-page.js') and 'lecciones.js' in gram, 'lesson and Reglas page must draw the rule the same way (dibujaRegla)')
 need("'lecciones.js'" in sw, 'sw.js: lecciones.js must be cached for offline')
 need("$('all-status'),go,'h')" in app and "$('all-status'),go2,'l')" in app and "'l');openChat()" in txt('examen.js') and "DIAS.mark('w')" in txt('examen.js') and "DIAS.mark('x')" in txt('examen.js'), 'Mañana checks off Hablar, Noche checks off Traducción; the on-screen 3 steps also check off the night')
-need(all(s in txt('dias.js') for s in ['Mañana · Hablar', 'Noche · Traducción', "'Gramática'", 'Anki', 'anki_days.json', 'Con un nativo']), 'dias.js: the daily checks (Mañana, Noche, Gramática, Anki) or the weekly native speaker count are missing')
+need(all(s in txt('dias.js') for s in ["'Gramática'", 'Anki', 'anki_days.json', 'Con un nativo']) and idx.count('go big-voice scene') == 3 and 'class="tick"' in idx and 'id="hoy-prog"' in idx and "classList.toggle('hecha'" in app, 'Hoy: the 3 picture cards (Mañana, Noche, Modo carro) with the green check when done, the "X de 4" line, and the checks for Gramática, Anki and the weekly native speaker must stay (Jacob 1/2/27)')
+need('class="hero"' in idx and 'hero-art' in idx, 'index.html: the picture header (Mexican landscape with the goal) must stay on top (Jacob 1/2/27: "i like photos")')
 need('DIAS.topic()' in txt('hoy.js'), 'hoy.js: grammar topic must go in order (from dias.js), not by date')
 need('sync_anki_days.py' in txt('tools/auto_sync.sh'), 'auto_sync.sh: must refresh anki_days.json')
 # Apple-style menu (Jacob 12/1): sidebar on wide screens, tab bar on the phone, Reglas one topic at a time

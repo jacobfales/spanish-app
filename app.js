@@ -325,12 +325,15 @@ const NADA={closest:()=>({}),focus(){},select(){}};
 let toque=0;
 window.onDias=t=>{
  const go=$('go'), go2=$('go2'), go3=$('go3'), nota=$('go-nota'); if(!go||!go2||!go3)return;
- if([go,go2,go3].some(b=>b.textContent==='¡Copiado!'))setTimeout(()=>DIAS.refresh(),2300);
- const pon=(b,hecha,label,run)=>{if(b.textContent==='¡Copiado!')return;b.textContent=b.dataset.label=(hecha?'✓ ':'')+label;b.classList.toggle('hecha',!!hecha);
+ if([go,go2,go3].some(b=>b.dataset.copiado))setTimeout(()=>DIAS.refresh(),2300);
+ // Tarjetas con dibujo (Jacob 1/2/27): la palomita verde dice que ya está hecha.
+ const pon=(b,hecha,label,run)=>{b.classList.toggle('hecha',!!hecha);b.setAttribute('aria-label',label+(hecha?' (hecha)':''));
   b.onclick=()=>{if(Date.now()-toque<2300)return;toque=Date.now();run()}}; // el segundo toque seguido no cuenta
  pon(go,t.h,'Mañana · 30 min · Hablar',()=>{copyText(sessionPrompt(blocks[0]),NADA,$('all-status'),go,'h');openChat()});
  pon(go2,t.l,'Noche · 30 min · Traducción',()=>{copyText(sessionPrompt(blocks[1]),NADA,$('all-status'),go2,'l');openChat()});
  pon(go3,t.l,'Modo carro · Legal por voz',()=>{copyText(sessionPrompt(CARRO),NADA,$('all-status'),go3,'l');openChat()});
+ const hechas=[t.h,t.l,t.g,t.a].filter(Boolean).length, prog=$('hoy-prog');
+ if(prog)prog.innerHTML=`${hechas} de 4 <span aria-hidden="true">${[0,1,2,3].map(i=>`<i class="${i<hechas?'si':''}"></i>`).join('')}</span>`;
  nota.innerHTML=!t.h||!t.l?'Se copia el texto y se abre Claude. Pega, envía y prende la voz. Claude cuenta y cambia de parte solo.':!t.g?`Sigue: <a href="practica.html${t.tema?'?t='+t.tema:''}">la gramática de hoy</a>, 5 minutos.`:t.a?'Día completo. Descansa.':'Solo falta Anki: solo el mazo Catch-up, 50 tarjetas.';
 };
 // La meta: cuántos días faltan y qué fecha sigue (la lista vive en index.html, data-d = último día útil).
@@ -351,7 +354,7 @@ async function copyText(text, area, status, button, what) {
   try {copied=document.execCommand('copy');} catch {copied=false;}
   input.remove();button.focus({preventScroll:true});
  }
- if(copied){const label=button.dataset.label||(button.dataset.label=button.textContent);status.textContent='¡Copiado!';button.textContent='¡Copiado!';setTimeout(()=>{button.textContent=label;status.textContent='';},2200);}
+ if(copied){const t=button.querySelector('.lab small')||button, label=t.dataset.label||(t.dataset.label=t.textContent);status.textContent='¡Copiado!';t.textContent='¡Copiado!';button.dataset.copiado='1';setTimeout(()=>{t.textContent=label;delete button.dataset.copiado;status.textContent='';},2200);}
  else {area.closest('details').open=true;area.focus();area.select();status.textContent='Mantén pulsado el texto y elige Copiar.';}
 }
 if($('blocks'))blocks.forEach((b,i)=>{

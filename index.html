@@ -24,11 +24,49 @@
 </head>
 <body class="home">
 <main>
-<header><h1>Práctica de Español Diaria</h1><p class="meta-top" id="meta-l">Mi meta: la prueba de español, 1 de junio.</p><p class="muted" id="sigue-l"></p></header>
+<header class="hero">
+<svg class="hero-art" viewBox="0 0 800 320" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+<defs><linearGradient id="hs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1f4a57"/><stop offset=".45" stop-color="#3f6f73"/><stop offset=".7" stop-color="#d9a27e"/><stop offset="1" stop-color="#e8b78f"/></linearGradient>
+<linearGradient id="hv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5d63"/><stop offset="1" stop-color="#5e4452"/></linearGradient></defs>
+<rect width="800" height="320" fill="url(#hs)"/>
+<circle cx="470" cy="228" r="34" fill="#fbecc6"/>
+<path d="M0 250 Q120 222 240 240 T480 236 T800 246 V320 H0Z" fill="#c98a74"/>
+<path d="M420 262 L600 152 Q612 144 624 150 L640 158 Q650 152 660 160 L800 246 V270Z" fill="url(#hv)"/>
+<path d="M600 152 Q612 144 624 150 L640 158 Q650 152 660 160 L672 168 Q656 166 648 174 Q640 164 628 170 Q616 162 604 172 Q596 164 586 166Z" fill="#fdf3e6"/>
+<path d="M0 268 Q200 246 400 262 T800 258 V320 H0Z" fill="#3e6b5f"/>
+<g fill="#2b5149"><path d="M40 290 l-14 -26 l18 20 l2 -30 l6 30 l16 -22 l-10 28Z"/><path d="M150 284 l-12 -22 l16 16 l2 -26 l6 26 l14 -18 l-10 24Z"/><path d="M270 292 l-14 -26 l18 20 l2 -30 l6 30 l16 -22 l-10 28Z"/><path d="M390 286 l-12 -22 l16 16 l2 -26 l6 26 l14 -18 l-10 24Z"/><path d="M520 292 l-14 -26 l18 20 l2 -30 l6 30 l16 -22 l-10 28Z"/><path d="M640 286 l-12 -22 l16 16 l2 -26 l6 26 l14 -18 l-10 24Z"/><path d="M750 292 l-14 -26 l18 20 l2 -30 l6 30 l16 -22 l-10 28Z"/></g>
+<path d="M0 300 Q200 284 400 296 T800 292 V320 H0Z" fill="#1d3a37"/>
+<g fill="#16302d"><path d="M90 320 l-16 -30 l20 22 l3 -34 l7 34 l18 -26 l-12 34Z"/><path d="M330 320 l-16 -30 l20 22 l3 -34 l7 34 l18 -26 l-12 34Z"/><path d="M580 320 l-16 -30 l20 22 l3 -34 l7 34 l18 -26 l-12 34Z"/></g>
+</svg>
+<div class="hero-in"><h1>Práctica de Español Diaria</h1><p class="meta-top" id="meta-l">Mi meta: la prueba de español, 1 de junio.</p><p class="muted" id="sigue-l"></p></div>
+</header>
 <section class="top" aria-label="Hoy">
 <div>
+<div class="hoy-h"><h2>Hoy</h2><p id="hoy-prog" class="prog"></p></div>
+<div class="dos-go">
+<button id="go" class="copy go big-voice scene manana" aria-label="Mañana · 30 min · Hablar"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="ms" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c98f6b"/><stop offset="1" stop-color="#b5745a"/></linearGradient></defs>
+<rect width="300" height="200" fill="url(#ms)"/><circle cx="150" cy="118" r="30" fill="#e3ad8d"/>
+<path d="M0 16 Q150 34 300 16" stroke="#5a3d33" stroke-width="1.5" fill="none"/>
+<g><path d="M8 19 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#c2453f"/><path d="M40 22 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#d9a441"/><path d="M72 25 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#5c6fa8"/><path d="M104 26 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#c2453f"/><path d="M136 27 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#6f9a6a"/><path d="M168 27 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#d9a441"/><path d="M200 26 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#5c6fa8"/><path d="M232 24 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#c2453f"/><path d="M264 21 h22 v24 l-5 -4 l-6 4 l-6 -4 l-5 4Z" fill="#6f9a6a"/></g>
+<g fill="#fff" opacity=".35"><circle cx="19" cy="29" r="3"/><circle cx="51" cy="32" r="3"/><circle cx="83" cy="35" r="3"/><circle cx="115" cy="36" r="3"/><circle cx="147" cy="37" r="3"/><circle cx="179" cy="37" r="3"/><circle cx="211" cy="36" r="3"/><circle cx="243" cy="34" r="3"/><circle cx="275" cy="31" r="3"/></g>
+<path d="M0 132 Q80 112 160 128 T300 122 V200 H0Z" fill="#a8604b"/><path d="M0 152 Q100 134 200 150 T300 146 V200 H0Z" fill="#8f4a3c"/><path d="M0 172 Q150 158 300 170 V200 H0Z" fill="#7a3c33"/></svg><span class="tick" aria-hidden="true">✓</span><span class="lab"><b>Mañana</b><small>Hablar · 30 min</small></span></button>
+<button id="go2" class="copy go big-voice scene noche" aria-label="Noche · 30 min · Traducción"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="ns" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17214a"/><stop offset="1" stop-color="#34447a"/></linearGradient></defs>
+<rect width="300" height="200" fill="url(#ns)"/>
+<g fill="#fff"><circle cx="30" cy="30" r="1.2"/><circle cx="70" cy="58" r="1"/><circle cx="110" cy="22" r="1.3"/><circle cx="160" cy="48" r="1"/><circle cx="250" cy="70" r="1.2"/><circle cx="280" cy="28" r="1"/><circle cx="48" cy="88" r="1"/><circle cx="135" cy="80" r="1.1"/><circle cx="270" cy="100" r="1"/></g>
+<circle cx="212" cy="46" r="18" fill="#fbe7a6"/><circle cx="221" cy="40" r="16" fill="#1d295a"/>
+<path d="M0 150 Q150 136 300 150 V200 H0Z" fill="#26346a"/>
+<g transform="translate(104 52) scale(.85)"><path d="M0 26 L54 6 L108 26Z" fill="#dfe3ef"/><rect x="4" y="26" width="100" height="6" fill="#c9cfe0"/>
+<g fill="#f7dc8e"><rect x="12" y="32" width="9" height="40"/><rect x="30" y="32" width="9" height="40"/><rect x="48" y="32" width="12" height="40"/><rect x="69" y="32" width="9" height="40"/><rect x="87" y="32" width="9" height="40"/></g>
+<g fill="#eef0f7"><rect x="8" y="32" width="5" height="40"/><rect x="25" y="32" width="5" height="40"/><rect x="43" y="32" width="5" height="40"/><rect x="60" y="32" width="5" height="40"/><rect x="78" y="32" width="5" height="40"/><rect x="95" y="32" width="5" height="40"/></g>
+<rect x="0" y="72" width="108" height="6" fill="#dfe3ef"/></g>
+<path d="M0 172 Q150 160 300 172 V200 H0Z" fill="#131b3d"/></svg><span class="tick" aria-hidden="true">✓</span><span class="lab"><b>Noche</b><small>Traducción · 30 min</small></span></button>
+<button id="go3" class="copy go big-voice scene carro" aria-label="Modo carro · Legal por voz"><svg viewBox="0 0 600 160" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="cs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d5f62"/><stop offset="1" stop-color="#5e8c82"/></linearGradient></defs>
+<rect width="600" height="160" fill="url(#cs)"/><path d="M0 100 L90 60 L170 96 L260 52 L360 100 L450 66 L600 104 V160 H0Z" fill="#3d6d68"/>
+<path d="M0 108 Q300 92 600 110 V160 H0Z" fill="#2c514d"/><rect x="0" y="122" width="600" height="38" fill="#24403e"/>
+<g fill="#e8c46a"><rect x="20" y="139" width="34" height="3" rx="1.5"/><rect x="100" y="139" width="34" height="3" rx="1.5"/><rect x="180" y="139" width="34" height="3" rx="1.5"/><rect x="260" y="139" width="34" height="3" rx="1.5"/><rect x="340" y="139" width="34" height="3" rx="1.5"/><rect x="420" y="139" width="34" height="3" rx="1.5"/><rect x="500" y="139" width="34" height="3" rx="1.5"/><rect x="580" y="139" width="34" height="3" rx="1.5"/></g>
+<g transform="translate(440 96)"><path d="M6 24 Q6 14 18 12 L34 2 Q40 0 58 0 Q70 0 78 10 L92 14 Q100 16 100 24 V30 H6Z" fill="#b8413e"/><path d="M38 6 Q42 4 56 4 Q64 4 70 11 H32Z" fill="#cfe3e6"/><circle cx="26" cy="30" r="8" fill="#1b2624"/><circle cx="80" cy="30" r="8" fill="#1b2624"/><circle cx="26" cy="30" r="3" fill="#8a9a97"/><circle cx="80" cy="30" r="3" fill="#8a9a97"/></g></svg><span class="tick" aria-hidden="true">✓</span><span class="lab"><b>Modo carro</b><small>Legal por voz</small></span></button>
+</div>
 <ul id="hoy-checks" class="cal-hoy"></ul>
-<div class="dos-go"><button id="go" class="copy go big-voice">Mañana · 30 min · Hablar</button><button id="go2" class="copy go big-voice">Noche · 30 min · Traducción</button><button id="go3" class="copy go big-voice carro">Modo carro · Legal por voz</button></div>
 <p id="go-nota" class="go-nota"></p>
 <p id="all-status" class="copy-status" role="status"></p>
 <a class="chat only" href="https://claude.ai/new" target="_blank" rel="noopener">Solo abrir Claude</a>

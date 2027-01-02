@@ -40,9 +40,8 @@
    for(let d=1;d<=days;d++){const k=key(new Date(y,m,d)), g=got(k), all=g.h&&g.g&&g.a&&(g.l||k<CUATRO); if(all)full++;
     h+='<span class="d'+(all?' on':'')+(k===hoy?' td':'')+'"><b>'+d+'</b><i class="dots">'+(k<CUATRO?['h','g','a']:['h','l','g','a']).map(x=>'<u class="'+(g[x]?'si':'')+'"></u>').join('')+'</i></span>'}
    const t=got(hoy), row=(ok,txt)=>'<li class="'+(ok?'si':'')+'"><span class="ck" role="img" aria-label="'+(ok?'Hecho':'Falta')+'">✓</span><span>'+txt+'</span></li>';
-   const checks=document.getElementById('hoy-checks'); if(checks){checks.innerHTML=row(t.h,'Mañana · Hablar <small>30 min</small>')
-    +row(t.l,'Noche · Traducción <small>30 min</small>')
-    +row(t.g,'Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>5 min</small>':''))
+   const checks=document.getElementById('hoy-checks'); if(checks){ // Mañana y Noche son las tarjetas con dibujo (Jacob 1/2/27); aquí solo lo demás
+   checks.innerHTML=row(t.g,'Gramática'+(tp?': <a href="practica.html?t='+tp.t.k+'">'+tp.t.name.replace(/^\d+\.\s*/,'')+'</a> <small>5 min</small>':''))
     +row(t.a,'Anki <small>solo el Catch-up, 50 tarjetas</small>');
     const n=semana(), hecho=!!(l[hoy]&&l[hoy].n), li=document.createElement('li');li.className='nat'+(n>=NATIVO?' si':'');
     li.innerHTML='<span class="ck" role="img" aria-label="'+(n>=NATIVO?'Hecho':'Falta')+'">✓</span><span>Con un nativo <small>'+n+' de '+NATIVO+' esta semana</small></span>';
