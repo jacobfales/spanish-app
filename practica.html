@@ -129,14 +129,18 @@ function mini(k){
   const first=pick.shift();
   return {id:'m-'+k,k,mini:true,title:nameOf(meta),color:GRUPOS[meta.g],back:'practica.html',qs:[first,{tipo:'regla'},...pick.slice(0,2),...(wr?[wr]:[]),...pick.slice(2),...rep,{tipo:'dilo'}]};
 }
+const LEC_ART='<svg class="lec-art" viewBox="0 0 600 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><defs><linearGradient id="la" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6b6b"/><stop offset="1" stop-color="#4f8a7f"/></linearGradient></defs><rect width="600" height="300" fill="url(#la)"/><rect x="0" y="236" width="600" height="64" fill="#6b4a3a"/><rect x="0" y="230" width="600" height="8" fill="#8a6350"/><g transform="translate(360 70)"><path d="M40 166 L60 40" stroke="#2b3b3a" stroke-width="6"/><path d="M60 40 L110 20" stroke="#2b3b3a" stroke-width="6"/><path d="M92 6 L140 26 L118 52 Z" fill="#e0b44a"/><rect x="20" y="160" width="44" height="8" rx="3" fill="#2b3b3a"/></g><g transform="translate(300 176)"><path d="M0 60 Q50 46 100 60 L100 4 Q50 -10 0 4Z" fill="#f4eee2"/><path d="M100 60 Q150 46 200 60 L200 4 Q150 -10 100 4Z" fill="#ebe3d3"/><path d="M100 4 V60" stroke="#c9bda5" stroke-width="2"/><g stroke="#c9bda5" stroke-width="2"><path d="M14 20 H84"/><path d="M14 32 H76"/><path d="M114 20 H186"/><path d="M114 32 H176"/></g></g><g transform="translate(520 150) rotate(30)"><rect width="10" height="80" rx="2" fill="#d9a441"/><path d="M0 80 L5 94 L10 80Z" fill="#f4eee2"/></g><circle cx="520" cy="60" r="3" fill="#fff" opacity=".5"/><circle cx="470" cy="40" r="2" fill="#fff" opacity=".5"/></svg>';
 function menu(){
   document.title='Práctica'; $('bar').hidden=true; document.body.classList.add('home-p');
   const tp=DIAS.topic(), n=TEMAS.findIndex(x=>x.k===tp.t.k), nx=TEMAS[(n+1)%TEMAS.length];
   const top=el('section','hoy-l');
   top.append(el('h1',null,'Práctica'));
-  if(tp.done)top.append(el('p','sub','✓ Lección de hoy hecha: '+nameOf(tp.t)),el('p','sub','Mañana: '+nameOf(nx)));
-  else top.append(el('p','sub','Lección de hoy'),el('p','hoy-t',nameOf(tp.t)),el('p','sub','5 minutos · tema '+(n+1)+' de '+TEMAS.length));
-  const go=el('a','btn'+(tp.done?' ghost':''),tp.done?'Hacer otra: '+nameOf(nx):'Empezar');go.href='?t='+(tp.done?nx.k:tp.t.k);top.append(go);app.append(top);
+  // Tarjeta con dibujo para la lección de hoy (Jacob 1/2/27: "quiero que todo se vea bonito")
+  const cardL=el('div','lec-card');cardL.innerHTML=LEC_ART;top.append(cardL);const into=x=>cardL.append(x);
+  const txt=el('div','lec-in');into(txt);
+  if(tp.done)txt.append(el('p','sub','✓ Lección de hoy hecha: '+nameOf(tp.t)),el('p','sub','Mañana: '+nameOf(nx)));
+  else txt.append(el('p','sub','Lección de hoy'),el('p','hoy-t',nameOf(tp.t)),el('p','sub','5 minutos · tema '+(n+1)+' de '+TEMAS.length));
+  const go=el('a','btn'+(tp.done?' ghost':''),tp.done?'Hacer otra: '+nameOf(nx):'Empezar');go.href='?t='+(tp.done?nx.k:tp.t.k);txt.append(go);app.append(top);
   const fold=(name,meta)=>{const d=el('details','fold'),sm=el('summary');sm.append(el('h2',null,name),el('span','meta',meta));const i=el('div','in');d.append(sm,i);app.append(d);return i};
   const row=(box,href,txt,small)=>{const a=el('a');a.href=href;a.append(document.createTextNode(txt));if(small)a.append(el('small',null,small));box.append(a)};
   const all=fold('Todos los temas',TEMAS.length+' lecciones'); let g,last;
