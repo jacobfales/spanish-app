@@ -535,11 +535,24 @@
 "ej": "Dejo a mi hijo en la guardería a las ocho."
 },
 {
+"es": "mejor calificado",
+"en": "highest-rated, top-rated   What are the highest-rated history books?     It's the highest-rated movie of the year.",
+"top": "Natural",
+"tema": "Escuela y trabajo",
+"ej": "¿Cuáles son los libros mejor calificados de historia?     Es la película mejor calificada del año."
+},
+{
 "es": "restar",
 "en": "to subtract",
 "top": "Natural",
 "tema": "Escuela y trabajo",
 "ej": "¿Puede restar eso del total?"
+},
+{
+"es": "Las explicaciones están en inglés.",
+"en": "The explanations are in English.",
+"top": "Natural",
+"tema": "Escuela y trabajo"
 },
 {
 "es": "atónito",
@@ -1361,13 +1374,6 @@
 "top": "Legal",
 "tema": "La corte y el juicio",
 "ej": "La traducción judicial de la sentencia estará lista el lunes.     Usted necesita una traducción judicial de su acta de nacimiento para la corte."
-},
-{
-"es": "para que conste en actas",
-"en": "for the record   Please state your full name for the record.     Let the record reflect that the witness did not answer.",
-"top": "Legal",
-"tema": "La corte y el juicio",
-"ej": "Por favor, diga su nombre completo para que conste en actas.     Que conste en actas que el testigo no contestó."
 },
 {
 "es": "Buenos días. Por favor, diga su nombre completo para que conste en actas.",
@@ -3898,6 +3904,12 @@
 {
 "es": "El precio medio por la gasolina regular ahora son 4.85 el galón en Las Vegas.",
 "en": "El precio promedio del galón de regular ahora es de $4.85 en Las Vegas. • Precio DEL galón, no POR • El precio (singular) manda: es, no son",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Nos faltan las materiales.",
+"en": "Nos faltan los materiales. (el material: masculino)",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
