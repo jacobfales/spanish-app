@@ -258,5 +258,113 @@
 ],
 "a": "Se venden libros usados en la librería de BYU.",
 "w": "Pasiva: el verbo concuerda con «libros» (plural); «se» va antes."
+},
+{
+"s": "Antes ___ fumar en los restaurantes, pero ya no.",
+"o": [
+"se podía",
+"se podían",
+"se pudo",
+"podía se"
+],
+"a": "se podía",
+"w": "«Antes» = una costumbre del pasado → imperfecto. No hay cosa plural → singular."
+},
+{
+"s": "En mi pueblo ___ que el río tenía oro.",
+"o": [
+"se decía",
+"se decían",
+"se dijeron",
+"decía se"
+],
+"a": "se decía",
+"w": "«Se decía que…» = lo que la gente decía. Siempre en singular."
+},
+{
+"s": "La policía dice que ___ a los testigos del accidente.",
+"o": [
+"se busca",
+"se buscan",
+"busca se",
+"se busquen"
+],
+"a": "se busca",
+"w": "Personas con «a» → el verbo va en singular: se busca a los testigos."
+},
+{
+"s": "En Provo ___ muy tranquilo.",
+"o": [
+"se vive",
+"se viven",
+"vive se",
+"se vivimos"
+],
+"a": "se vive",
+"w": "No hay cosa después del verbo → siempre singular: se vive."
+},
+{
+"s": "Ayer ___ todos los boletos para el partido en una hora.",
+"o": [
+"se vendieron",
+"se vendió",
+"se vendían",
+"se venden"
+],
+"a": "se vendieron",
+"w": "«Boletos» es plural y pasó una vez (ayer) → pretérito plural."
+},
+{
+"s": "Cuando era niño, en mi casa ___ tortillas todos los domingos.",
+"o": [
+"se hacían",
+"se hacía",
+"se hicieron",
+"se hace"
+],
+"a": "se hacían",
+"w": "«Tortillas» es plural y es una costumbre (todos los domingos) → imperfecto plural."
+},
+{
+"s": "Después de un tiempo en la misión, ___ a la comida.",
+"o": [
+"uno se acostumbra",
+"se se acostumbra",
+"se acostumbran",
+"acostumbra uno"
+],
+"a": "uno se acostumbra",
+"w": "«Acostumbrarse» ya tiene «se». No se dice «se se»: usa «uno se…»."
+},
+{
+"s": "En la corte ___ a los acusados con respeto.",
+"o": [
+"se trata",
+"se tratan",
+"trata se",
+"se tratamos"
+],
+"a": "se trata",
+"w": "Personas con «a» → singular: se trata a los acusados."
+},
+{
+"s": "¿Cuál está bien? (antes, en la corte)",
+"o": [
+"Antes no se permitían celulares en la corte.",
+"Antes no se permitía celulares en la corte.",
+"Antes no se permitieron celulares en la corte."
+],
+"a": "Antes no se permitían celulares en la corte.",
+"w": "«Celulares» es plural (el verbo lo copia) y es una costumbre de antes → se permitían."
+},
+{
+"s": "¿Cuál está bien? (la gente en general)",
+"o": [
+"Se dice que va a nevar mañana.",
+"Se dicen que va a nevar mañana.",
+"Dice se que va a nevar mañana."
+],
+"a": "Se dice que va a nevar mañana.",
+"w": "«Se dice que…» siempre va en singular."
 }
 ]

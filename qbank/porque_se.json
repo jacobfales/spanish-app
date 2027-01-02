@@ -291,5 +291,53 @@
  "¿Cuál está bien? (un letrero)": {
   "Se vende libros usados en la librería de BYU.": "«Vende» es singular y «libros» es plural. Se ve en letreros, pero es error.",
   "Venden se libros usados en la librería de BYU.": "«Se» va antes del verbo conjugado, nunca después."
+ },
+ "Antes ___ fumar en los restaurantes, pero ya no.": {
+  "se podían": "No hay cosa plural: «fumar» es un verbo, así que va en singular.",
+  "se pudo": "Pretérito = pasó una vez. «Antes… pero ya no» es una costumbre → imperfecto.",
+  "podía se": "«Se» va antes del verbo: se podía."
+ },
+ "En mi pueblo ___ que el río tenía oro.": {
+  "se decían": "«Se dice / se decía que» siempre va en singular. Lo que sigue es una idea, no una cosa plural.",
+  "se dijeron": "Era lo que la gente decía por mucho tiempo (costumbre) → imperfecto, y en singular.",
+  "decía se": "«Se» va antes del verbo: se decía."
+ },
+ "La policía dice que ___ a los testigos del accidente.": {
+  "se buscan": "Con «a» + personas el verbo NO copia: se busca a los testigos (singular).",
+  "busca se": "«Se» va antes del verbo: se busca.",
+  "se busquen": "No hay deseo ni duda: es un hecho → indicativo, se busca."
+ },
+ "En Provo ___ muy tranquilo.": {
+  "se viven": "«Vivir» no tiene cosa que copiar → singular: se vive.",
+  "vive se": "«Se» va antes del verbo: se vive.",
+  "se vivimos": "Con «se» impersonal el verbo va en 3.ª persona singular, nunca «nosotros»."
+ },
+ "Ayer ___ todos los boletos para el partido en una hora.": {
+  "se vendió": "Hay una cosa plural (los boletos) → el verbo la copia: se vendieron.",
+  "se vendían": "Pasó una vez, ayer, en una hora → pretérito, no imperfecto.",
+  "se venden": "«Ayer» pide pasado: se vendieron."
+ },
+ "Cuando era niño, en mi casa ___ tortillas todos los domingos.": {
+  "se hacía": "Hay cosa plural (tortillas) → el verbo la copia: se hacían.",
+  "se hicieron": "«Todos los domingos» = costumbre → imperfecto, no pretérito.",
+  "se hace": "Es cuando eras niño → pasado: se hacían."
+ },
+ "Después de un tiempo en la misión, ___ a la comida.": {
+  "se se acostumbra": "Nunca van dos «se» juntos. Con un verbo que ya tiene «se», usa «uno»: uno se acostumbra.",
+  "se acostumbran": "Eso es «ellos se acostumbran», no «la gente en general». Para hablar en general: uno se acostumbra.",
+  "acostumbra uno": "Falta el «se» del verbo acostumbrarse: uno se acostumbra."
+ },
+ "En la corte ___ a los acusados con respeto.": {
+  "se tratan": "Con «a» + personas el verbo va en singular: se trata a los acusados.",
+  "trata se": "«Se» va antes del verbo: se trata.",
+  "se tratamos": "Con «se» impersonal el verbo va en 3.ª persona singular, nunca «nosotros»."
+ },
+ "¿Cuál está bien? (antes, en la corte)": {
+  "Antes no se permitía celulares en la corte.": "Hay cosa plural (celulares) → el verbo la copia: se permitían.",
+  "Antes no se permitieron celulares en la corte.": "«Antes» = costumbre → imperfecto: se permitían."
+ },
+ "¿Cuál está bien? (la gente en general)": {
+  "Se dicen que va a nevar mañana.": "«Se dice que» siempre va en singular: lo que sigue es una idea, no una cosa plural.",
+  "Dice se que va a nevar mañana.": "«Se» va antes del verbo: se dice."
  }
 }

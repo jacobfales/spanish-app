@@ -170,3 +170,8 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 
 ## Ojo boxes: wrong vs right (1/2/27)
 - look.css end: `.rg-no` = red row, label "✕ ASÍ NO · INCORRECTO", struck through. `.rg-si` = green row, label "✓ ASÍ SÍ · CORRECTO", bold. CSS only, works on every Ojo box (lecciones.js + gramatica.html #mexicano).
+
+## SE impersonal + SE en pasado (1/2/27)
+- Jacob meant SE (se dice, se vende, se podía), not SER. Research: ~/Documents/Research/2027-01-02-se-impersonal-pasado.md.
+- lecciones.js `se.mas`: «SE impersonal: ¿singular o plural?» (sin cosa, persona con «a», uno se…) and «SE en pasado» (se podía, se decía que, se vendieron).
+- +10 quiz questions in qbank/se.json + porque_se.json (rebuild with build_bank.js / build_porque.js).
