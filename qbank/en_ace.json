@@ -1,0 +1,185 @@
+{
+ "¿Cuál está bien escrita?": {
+  "w": "Words stressed on the last syllable that end in «n» need an accent mark: «canción».",
+  "why": {
+   "cancion": "Stress falls on «ción», the last syllable, and it ends in «n», so it needs an accent.",
+   "arbol": "Stress is on «ár», next to last, and it ends in «l», so write «árbol».",
+   "medico": "Stress falls on «mé», third from the end. Those words always take an accent: «médico».",
+   "relój": "Last-syllable stress ending in «j» (not a vowel, «n» or «s») takes no accent: «reloj»."
+  }
+ },
+ "____ eres mi mejor amigo.": {
+  "w": "«Tú» meaning \"you\" has an accent. «Tu» meaning \"your\" does not.",
+  "why": {
+   "Tu": "«Tu» without an accent means \"your\". Here it means \"you\"."
+  }
+ },
+ "¿___ hora es la reunión del barrio?": {
+  "w": "Question word «qué» takes an accent. The word «a» (to, at) never does.",
+  "why": {
+   "A que": "In a question, «qué» takes an accent.",
+   "Á que": "The word «a» (to, at) never takes an accent."
+  }
+ },
+ "Ayer mi esposa ___ con el juez.": {
+  "w": "Past «habló» (she spoke) has an accent. «Hablo» is present, \"I speak\".",
+  "why": {
+   "hablo": "«Hablo» means \"I speak\". «Ayer» and «mi esposa» need the past form with an accent.",
+   "hábló": "A word gets at most one accent mark, here only on «bló»."
+  }
+ },
+ "___ eres mi mejor amigo de BYU.": {
+  "w": "«Tú» meaning \"you\" has an accent. «Tu» meaning \"your\" does not.",
+  "why": {
+   "Tu": "«Tu» without an accent means \"your\". Here it means \"you\", the subject.",
+   "Tù": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "Este regalo es para ___.": {
+  "w": "After words like «para», \"me\" is «mí» with an accent. «Mi» without one means \"my\".",
+  "why": {
+   "mi": "«Mi» without an accent means \"my\". After «para», use «mí» (me).",
+   "mì": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "¿Dónde dejaste ___ carro?": {
+  "w": "«Tu» means \"your\" and takes no accent.",
+  "why": {
+   "tú": "«Tú» with an accent means \"you\". Here you need \"your car\", with no accent.",
+   "tù": "Spanish accent marks slant this way (´), and this word needs none."
+  }
+ },
+ "___ es el abogado del caso.": {
+  "w": "«Él» (he) has an accent. «El» (the) does not.",
+  "why": {
+   "El": "«El» without an accent means \"the\". Here you need \"he\".",
+   "Èl": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "¿Cuál está bien? (examen / miércoles)": {
+  "w": "«Miércoles» is stressed third from the end, so it gets an accent. «Examen» needs none.",
+  "why": {
+   "El examen es el miercoles.": "«Miércoles» is stressed third from the end, so it always takes an accent.",
+   "El exámen es el miércoles.": "«Examen» is stressed next to last and ends in «n», so no accent."
+  }
+ },
+ "—¿Vas al templo hoy? —___, a las seis.": {
+  "w": "«Sí» (yes) has an accent. «Si» (if) does not.",
+  "why": {
+   "Si": "«Si» without an accent means \"if\". Here the answer is \"yes\".",
+   "Sì": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "No ___ dónde dejé las llaves.": {
+  "w": "«Sé» (I know, from «saber») has an accent. The pronoun «se» does not.",
+  "why": {
+   "se": "«Se» without an accent is a pronoun. Here you need \"I know\": «sé».",
+   "sè": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "¿Quieres un ___ de manzanilla?": {
+  "w": "«Té» (tea, the drink) has an accent. The pronoun «te» (you) does not.",
+  "why": {
+   "te": "«Te» without an accent means \"you\". Here it is the drink: «té».",
+   "tè": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "___ lo explico después de la clase.": {
+  "w": "Here «te» means \"to you\", so it takes no accent.",
+  "why": {
+   "Té": "«Té» with an accent is tea. Here it means \"to you\", with no accent.",
+   "Tè": "Here it is a pronoun: no accent, and never the backward mark (`)."
+  }
+ },
+ "Si sabes la respuesta, ___, por favor.": {
+  "w": "«Di» + «me» + «la» puts stress far from the end, which always needs an accent.",
+  "why": {
+   "dimela": "In «dí-me-la» the stress is on «di», third from the end, so it always needs an accent.",
+   "dímelá": "The stress is on «di», not «la», and a word gets only one accent."
+  }
+ },
+ "El cliente no entiende el contrato. ___, por favor.": {
+  "w": "Stress falls on «pli», fourth from the end, and such words always take an accent.",
+  "why": {
+   "Explicaselo": "Stress is on «pli», fourth from the end, so it always needs an accent.",
+   "Explicáselo": "The accent goes on «plí», where the stress falls, not on «cá»."
+  }
+ },
+ "Mañana tengo examen de ___.": {
+  "w": "Stress on «má», third from the end, always needs an accent: «matemáticas».",
+  "why": {
+   "matematicas": "Stress is on «má», third from the end, so it always needs an accent.",
+   "matematícas": "The accent goes on «má», where the stress falls, not on «tí»."
+  }
+ },
+ "Voy a tomar el ___ a Salt Lake.": {
+  "w": "Last-syllable stress plus ending in «n» means an accent: «camión».",
+  "why": {
+   "camion": "The stress is on the last part and it ends in «n», so «mión» needs an accent.",
+   "cámion": "The stress is on «mión», not «cá», so the accent goes there."
+  }
+ },
+ "Mi cliente pasó dos años en la ___.": {
+  "w": "Next-to-last stress ending in a letter besides «n», «s» or a vowel needs an accent.",
+  "why": {
+   "carcel": "Next-to-last stress ending in «l» needs an accent on «cár».",
+   "carcél": "The stress is on «cár», not «cel», so the accent goes there."
+  }
+ },
+ "Esta semana tengo tres ___ finales.": {
+  "w": "The plural moves the stress to third from the end, «e-XÁ-me-nes», so it needs an accent.",
+  "why": {
+   "examenes": "The plural is stressed third from the end, so it always takes an accent.",
+   "examénes": "The stress is on «xá», not «mé», so the accent goes there."
+  }
+ },
+ "___ llueve, no vamos al cañón.": {
+  "w": "«Si» meaning \"if\" takes no accent.",
+  "why": {
+   "Sí": "«Sí» with an accent means \"yes\". Here it means \"if\", with no accent.",
+   "Sì": "Here it means \"if\": no accent, and never the backward mark (`)."
+  }
+ },
+ "Necesito ___ tiempo para terminar el ensayo.": {
+  "w": "«Más» (more) takes an accent.",
+  "why": {
+   "mas": "«Mas» without an accent is a formal \"but\". Here you need \"more\".",
+   "màs": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "¿Cuál está bien? (Why didn't you come?)": {
+  "w": "In questions, \"why\" is «por qué»: two words, with an accent.",
+  "why": {
+   "¿Porqué no viniste?": "«Porqué» as one word is a noun, \"the reason\". In a question, write two words.",
+   "¿Por que no viniste?": "In a question, «qué» takes an accent: «por qué»."
+  }
+ },
+ "¿Cuál está bien? (I don't know what the judge wants)": {
+  "w": "«Sé» (I know) and «qué» (what), even in an indirect question, both need accents.",
+  "why": {
+   "No se que quiere el juez.": "Both «sé» (I know) and «qué» (hidden question word) are missing accents.",
+   "No sé que quiere el juez.": "«Qué» meaning \"what\" in an indirect question also needs an accent."
+  }
+ },
+ "¿___ es tu clase favorita este semestre?": {
+  "w": "Question words take an accent: «cuál», «qué», «dónde».",
+  "why": {
+   "Cual": "As a question word, «cuál» takes an accent.",
+   "Cuàl": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "Espero que el juez me ___ permiso para salir del país.": {
+  "w": "«Dé» (from «dar», to give) has an accent to set it apart from «de».",
+  "why": {
+   "de": "«De» without an accent means \"of\". Here you need the verb «dar»: «dé».",
+   "dè": "Spanish accent marks always slant this way (´), never backward (`)."
+  }
+ },
+ "¿Cuál está bien? (When I arrived, he had already left)": {
+  "w": "«Llegué», «él» and «había» need accents. «Cuando» here is not a question, so none.",
+  "why": {
+   "Cuando llegue, el ya había salido.": "«Llegue» without an accent is a different verb form (subjunctive), and «el» means \"the\", not \"he\".",
+   "Cuándo llegué, él ya habia salido.": "«Cuándo» with an accent is only for questions, and «había» needs an accent."
+  }
+ }
+}

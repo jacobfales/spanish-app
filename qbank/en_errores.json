@@ -1,0 +1,187 @@
+{
+ "Cuando piensas qué decir, ¿qué dices?": {
+  "w": "To fill a pause in Spanish, say «este...», «eh...», «o sea...» or «pues...».",
+  "why": {}
+ },
+ "«They go to church a lot» en español:": {
+  "w": "«Mucho» goes right after the verb: «van mucho».",
+  "why": {}
+ },
+ "El costo ___ caso.": {
+  "w": "«De» + «el» always becomes «del».",
+  "why": {}
+ },
+ "Esta es ___. (the best version)": {
+  "w": "«Mejor» goes before the noun: «la mejor versión». Never add «más».",
+  "why": {}
+ },
+ "Pero ___ aquí en México. (ahora, tú y yo)": {
+  "w": "\"Now, you and I\" means «estamos» (\"we are\").",
+  "why": {}
+ },
+ "¿Qué calificación me ___? (would give)": {
+  "w": "\"Would give\" is «darías», from «dar».",
+  "why": {}
+ },
+ "¿Cuál está bien?": {
+  "w": "How you feel right now takes «estar»: «estoy cansado».",
+  "why": {
+   "Soy cansado después del gimnasio.": "«Ser» is for lasting traits. Tiredness is temporary, not who you are.",
+   "Tengo cansado después del gimnasio.": "«Tener cansado» doesn't exist. «Cansado» goes with «estar».",
+   "Yo gusto los tacos.": "«Yo gusto» means someone likes me. It is not \"I like\".",
+   "Me gusta los tacos.": "«Gusta» is singular, but «los tacos» is plural.",
+   "Soy un abogado.": "A plain job title usually has no «un» unless you describe it.",
+   "Estoy abogado.": "Jobs take «ser», not «estar»."
+  }
+ },
+ "La reunión del barrio ___ en la capilla.": {
+  "w": "An event takes «ser», even when you say where it is.",
+  "why": {
+   "está": "«Estar» locates things or people, not events.",
+   "hay": "«Hay» means \"there is\" and takes no subject, so this doesn't work."
+  }
+ },
+ "Gracias ___ todo lo que hiciste por mí.": {
+  "w": "Use «por» for the reason you're thankful: «gracias por».",
+  "why": {
+   "para": "«Para» is a goal or destination. Here you give the reason for thanks.",
+   "de": "«Gracias de» isn't the normal form. Thank someone with «por»."
+  }
+ },
+ "Estudio mucho ___ ser abogado.": {
+  "w": "Use «para» for your goal.",
+  "why": {
+   "por": "«Por ser abogado» means because you're a lawyer. Here it's your goal.",
+   "a": "«A ser» doesn't show purpose here. A goal takes «para»."
+  }
+ },
+ "Pagué veinte dólares ___ el libro de leyes.": {
+  "w": "Use «por» for a price: money in exchange for something.",
+  "why": {
+   "para": "«Para el libro» means for the book's benefit. This is an exchange.",
+   "en": "«Pagar en» is how you pay («en efectivo», in cash), not the price."
+  }
+ },
+ "Cuando ___ niño, vivía en Utah.": {
+  "w": "Age and background in the past use the imperfect: «era» (I was, ongoing).",
+  "why": {
+   "fui": "«Fui» is for something finished. Childhood is background, so use «era».",
+   "estuve": "«Estar» isn't used for age or a stage of life.",
+   "fuera": "The subjunctive is for things that haven't happened. Your childhood already did.",
+   "sea": "The present subjunctive points ahead. Being a child already happened, so use a plain past."
+  }
+ },
+ "Ayer ___ al templo con mi esposa.": {
+  "w": "Something done and finished yesterday takes the simple past: «fui».",
+  "why": {
+   "iba": "«Iba» means a habit or \"was going\". «Ayer» here is one finished trip.",
+   "voy": "«Voy» is present. «Ayer» needs the past.",
+   "era": "«Era» comes from «ser» (to be). Going needs «ir»: «fui»."
+  }
+ },
+ "Mi mamá quiere que yo ___ a cenar el domingo.": {
+  "w": "Wanting someone else to do something takes the subjunctive: «quiere que yo venga».",
+  "why": {
+   "vengo": "«Vengo» states a fact. «Querer que» plus another person needs the subjunctive.",
+   "venir": "«Venir» only works if the same person wants and does it."
+  }
+ },
+ "Cuando ___ a la oficina mañana, te llamo.": {
+  "w": "«Cuando» about the future takes the subjunctive: «cuando llegue».",
+  "why": {
+   "llego": "«Llego» states a fact. «Cuando» about the future needs the subjunctive.",
+   "llegaré": "The future tense doesn't go after «cuando» here. Use the subjunctive."
+  }
+ },
+ "No creo que el testigo ___ la verdad.": {
+  "w": "Doubt («no creo que») takes the subjunctive, a special verb form: «diga».",
+  "why": {
+   "dice": "«Dice» states a fact. «No creo que» is doubt and needs the subjunctive.",
+   "decir": "A basic verb doesn't follow «que» when the subject changes."
+  }
+ },
+ "¿El contrato? ___ di al cliente ayer.": {
+  "w": "«Le» (to him) + «lo» (it) becomes «se lo».",
+  "why": {
+   "Le lo": "«Le lo» is never said. «Le» changes to «se» before «lo».",
+   "Lo le": "«Lo le» is backward, and «le» didn't change to «se»."
+  }
+ },
+ "Después de la sentadilla me duele ___ espalda.": {
+  "w": "With body parts, use «el» or «la», not \"my\": «me duele la espalda».",
+  "why": {
+   "mi": "You may hear it, but «me» already says whose back, so «mi» is extra.",
+   "su": "«Su espalda» is someone else's back. It hurts you."
+  }
+ },
+ "Antes de comer, ___ las manos.": {
+  "w": "For something done to your own body, say «me lavo las manos».",
+  "why": {
+   "lavo mis": "You may hear it, but it sounds like English. Use «me» with «las».",
+   "lavo": "Without «me», you're washing someone else's hands."
+  }
+ },
+ "En esta calle se ___ casas.": {
+  "w": "In \"houses are sold\", the verb matches the thing: «casas» → «venden».",
+  "why": {
+   "vende": "«Vende» is singular, but «casas» is plural.",
+   "vendemos": "«Se vendemos» doesn't exist. This «se» pattern uses \"it\" or \"they\" forms."
+  }
+ },
+ "Sin querer, ___ el vaso.": {
+  "w": "For accidents, use «se me» plus the verb: \"it broke on me\".",
+  "why": {
+   "rompí yo": "It is correct, but without «se me» it sounds less like an accident.",
+   "me rompí": "«Me rompí» means you broke yourself («me rompí el brazo»), not the glass."
+  }
+ },
+ "Hay ___ problema con el testamento.": {
+  "w": "«Problema» ends in «-ma» but is masculine: «un problema».",
+  "why": {
+   "una": "«Problema» is masculine even though it ends in «-a».",
+   "uno": "«Uno» shortens to «un» before a masculine noun."
+  }
+ },
+ "La gente de mi barrio ___ muy amable.": {
+  "w": "«Gente» (people) is a singular word: «la gente era».",
+  "why": {
+   "eran": "«Gente» is singular, but «eran» is plural.",
+   "fueron": "«Fueron» is plural and a finished past. «Gente» is singular, and this describes."
+  }
+ },
+ "Cada día pienso ___ mi familia.": {
+  "w": "\"Think about\" is «pensar en».",
+  "why": {
+   "de": "«Pensar de» means to have an opinion. Here you mean \"think about\".",
+   "sobre": "«Pensar sobre» means to reflect on a topic. For loved ones it sounds odd."
+  }
+ },
+ "Me casé ___ Sydney en el templo.": {
+  "w": "Say «casarse con» (to marry).",
+  "why": {
+   "a": "«Casarse a» doesn't exist. It copies English.",
+   "de": "«Casarse de» doesn't exist. You marry «con» someone."
+  }
+ },
+ "Estoy buscando ___ las llaves del carro.": {
+  "w": "«Buscar» already means \"look for\", so nothing else is needed.",
+  "why": {
+   "por": "«Buscar por» copies \"look for\". «Buscar» already includes \"for\".",
+   "para": "«Buscar para» changes the meaning (searching on someone's behalf). It's extra."
+  }
+ },
+ "El caso tardó más ___ lo que pensaba.": {
+  "w": "Use «más de» before «lo que» and before numbers.",
+  "why": {
+   "que": "You hear «más que lo que», but the standard is «más de lo que».",
+   "como": "«Como» is for equal comparisons («tan… como»), not \"more\"."
+  }
+ },
+ "¿Cuál suena natural en un restaurante en México?": {
+  "w": "\"Can I have\" copied as «puedo tener» sounds English. Ask with «¿me trae…?».",
+  "why": {
+   "¿Puedo tener un café?": "«Puedo tener» copies the English \"Can I have\".",
+   "¿Puedo haber un café?": "«Haber» isn't used this way. «Puedo haber» makes no sense here."
+  }
+ }
+}

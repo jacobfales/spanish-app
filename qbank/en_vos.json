@@ -1,0 +1,298 @@
+{
+ "A un amigo: «Bueno, ___.» (add it)": {
+  "w": "With friends use «tú»: the command is «agrégalo».",
+  "why": {}
+ },
+ "A un cliente (usted): «Usted va a tener que ver los bienes de ___ padres.»": {
+  "w": "For a client, use «usted» all the way through, so the parents are «sus padres». Do not mix.",
+  "why": {}
+ },
+ "A un amigo: «Puedes evitar la sucesión poniendo ___ bienes en un fideicomiso.»": {
+  "w": "«Puedes» is a «tú» form, so «your» is «tus».",
+  "why": {}
+ },
+ "A un amigo: «La planificación patrimonial protege ___ familia.»": {
+  "w": "Two things: the personal «a» (protects someone) and «tu» for a friend.",
+  "why": {}
+ },
+ "En Argentina: «¿De dónde ____ vos?»": {
+  "w": "With «vos», the verb «ser» is «sos».",
+  "why": {
+   "eres": "«Eres» goes with «tú». With «vos», use «sos».",
+   "es": "«Es» goes with «usted» or he/she, not «vos»."
+  }
+ },
+ "«Vos ____ muy rápido.» (hablar)": {
+  "w": "For «vos», drop the r, then add an accent and s: «hablás».",
+  "why": {
+   "hablas": "«Hablas» goes with «tú». With «vos» the stress is at the end: «hablás».",
+   "habláis": "«Habláis» goes with «vosotros» (Spain), not «vos»."
+  }
+ },
+ "«¿Vos ____ venir mañana?» (poder)": {
+  "w": "«Vos» never changes the vowel in the root: «podés», not «puedes».",
+  "why": {
+   "puedes": "«Puedes» is for «tú». «Vos» does not change the root: «podés».",
+   "pudés": "«Vos» does not change the root: it stays «pod-», not «pud-»."
+  }
+ },
+ "«Vos ____ razón.» (tener)": {
+  "w": "No vowel change with «vos»: «tenés».",
+  "why": {
+   "tienes": "«Tienes» is for «tú». «Vos» does not change the root: «tenés».",
+   "tenís": "«Tenís» is Chilean «voseo». For «vos» in Argentina and elsewhere: «tenés»."
+  }
+ },
+ "«¿Qué ____ comer vos?» (querer)": {
+  "w": "No vowel change with «vos»: «querés».",
+  "why": {
+   "quieres": "«Quieres» is for «tú». «Vos» does not change the root: «querés».",
+   "querís": "«Querís» is Chilean «voseo». For «vos» in Argentina and elsewhere: «querés»."
+  }
+ },
+ "Mandato con vos: «¡____ acá!» (venir)": {
+  "w": "For a «vos» command, drop the r and add an accent: «vení».",
+  "why": {
+   "Ven": "«Ven» is the «tú» command. With «vos», say «vení».",
+   "Venga": "«Venga» is the «usted» command, not «vos»."
+  }
+ },
+ "Mandato con vos: «¡____ a dormir!» (ir)": {
+  "w": "With «vos», the command for go is «andá».",
+  "why": {
+   "Ve": "«Ve» is the «tú» command. With «vos», go is «andá».",
+   "Vaya": "«Vaya» is the «usted» command, not «vos»."
+  }
+ },
+ "Con el juez en la corte usas:": {
+  "w": "A judge is a formal situation: use «usted».",
+  "why": {
+   "tú": "«Tú» is informal. With a judge, use «usted».",
+   "vos": "«Vos» is informal. With a judge, use «usted»."
+  }
+ },
+ "Con un amigo en México usas:": {
+  "w": "Informal speech in Mexico uses «tú».",
+  "why": {
+   "vos": "«Vos» is not used in most of Mexico. The informal word there is «tú».",
+   "usted": "«Usted» is formal. With a friend, use «tú»."
+  }
+ },
+ "En Argentina: «Este regalo es para ____.»": {
+  "w": "After a preposition (like «para»), «voseo» uses «vos»: «para vos».",
+  "why": {
+   "ti": "«Ti» goes with «tú»: «para ti». With «voseo», say «para vos».",
+   "tú": "«Tú» does not follow a preposition. With «voseo», say «para vos»."
+  }
+ },
+ "«Vos ____ llamás Juan.»": {
+  "w": "The object pronoun with «vos» is still «te».",
+  "why": {
+   "se": "«Se» is for «usted» or he/she. With «vos», the reflexive is still «te».",
+   "vos": "«Vos» is not used as an object pronoun. Use «te»."
+  }
+ },
+ "Usted se conjuga como…": {
+  "w": "«Usted» takes the same verb form as «él»: «usted habla».",
+  "why": {
+   "tú": "«Usted» is not conjugated like «tú»: say «usted habla», not «hablas».",
+   "vos": "«Usted» is not conjugated like «vos»: say «usted habla», not «hablás»."
+  }
+ },
+ "¿Dónde se usa vosotros?": {
+  "w": "«Vosotros» is used only in Spain.",
+  "why": {
+   "Argentina": "Argentina uses «ustedes», not «vosotros».",
+   "México": "Mexico uses «ustedes», not «vosotros»."
+  }
+ },
+ "En Latinoamérica, ustedes es…": {
+  "w": "Latin America has no «vosotros», so «ustedes» works for formal and informal.",
+  "why": {
+   "solo formal": "«Ustedes» is not only formal: in Latin America it is for everyone.",
+   "solo informal": "«Ustedes» is not only informal: it also works in formal settings."
+  }
+ },
+ "«Ayer vos ____ tarde.» (llegar, pasado)": {
+  "w": "In the past (preterite), «vos» uses the «tú» form: «llegaste».",
+  "why": {
+   "llegás": "«Llegás» is present tense for «vos». «Ayer» needs the past: «llegaste».",
+   "llegastes": "You hear this a lot, but the correct form has no final s: «llegaste»."
+  }
+ },
+ "En Chile, «¿Cómo estái?» es…": {
+  "w": "Chile says «tú» but uses «-ái» and «-ís» endings in casual talk: that is Chilean «voseo».",
+  "why": {
+   "formal": "«Estái» is very casual, between friends. It is not formal.",
+   "vosotros": "«Vosotros» is from Spain. «Estái» is Chile's «voseo»."
+  }
+ },
+ "Buenos días, señor juez. ¿Cómo ___?": {
+  "w": "Speak to a judge with «usted»: «¿cómo está?».",
+  "why": {
+   "estás": "«Estás» is a «tú» form. A judge gets «usted».",
+   "estáis": "«Estáis» is «vosotros» (Spain). For a judge, use «usted»."
+  }
+ },
+ "Oye, carnal, ¿qué ___ hoy?": {
+  "w": "«Oye» and «carnal» are informal, so use «tú»: «haces».",
+  "why": {
+   "hace": "«Hace» is an «usted» form, but «oye» and «carnal» call for «tú».",
+   "hacen": "«Hacen» is plural, but you are talking to one friend."
+  }
+ },
+ "Hermanos, ¿___ a venir a la actividad el viernes?": {
+  "w": "In Latin America the plural you is «ustedes»: «van». «Vais» is from Spain.",
+  "why": {
+   "vais": "«Vais» is «vosotros» (Spain). Latin America uses «ustedes».",
+   "vas": "«Vas» is singular, but «hermanos» is several people."
+  }
+ },
+ "Licenciado, aquí tiene ___ café.": {
+  "w": "«Tiene» here is an «usted» form, so your is «su».",
+  "why": {
+   "tu": "«Tu» goes with «tú», but «tiene» here is «usted».",
+   "vuestro": "«Vuestro» belongs to «vosotros» (Spain), and this is one person."
+  }
+ },
+ "Mi amor, te ves cansada. ¿Cómo ___?": {
+  "w": "«Te ves» is a «tú» form, so stay with it: «¿cómo estás?».",
+  "why": {
+   "está": "«Está» is an «usted» form, but «te ves» is «tú».",
+   "están": "«Están» is plural, but you are talking to one person."
+  }
+ },
+ "¿Cuál está bien para hablar con el juez en la corte?": {
+  "w": "In court, use «usted» and show respect: «Su Señoría» means Your Honor.",
+  "why": {
+   "Oye, ¿puedo acercarme?": "«Oye» is a very informal «tú» word. With a judge, use «usted».",
+   "¿Me dejas acercarme, juez?": "«Dejas» is a «tú» form. With a judge, use «usted»."
+  }
+ },
+ "Niños, ___ las manos antes de comer.": {
+  "w": "In Mexico, a command to several people uses the «ustedes» form: «lávense».",
+  "why": {
+   "lavaos": "«Lavaos» is «vosotros» (Spain). Mexico uses «ustedes».",
+   "lávate": "«Lávate» is for one child, but there are several."
+  }
+ },
+ "Don Ramón, ¿ya ___ su medicina?": {
+  "w": "«Don» and «su» signal «usted», so say «¿ya tomó?».",
+  "why": {
+   "tomaste": "«Tomaste» is a «tú» form, but «don» and «su» call for «usted».",
+   "tomaron": "«Tomaron» is plural, but Don Ramón is one person."
+  }
+ },
+ "Señor García, ___ espero en mi oficina a las tres.": {
+  "w": "For a man you call «usted», the direct object in Mexico is «lo»: «lo espero».",
+  "why": {
+   "te": "«Te» is for «tú». Señor García gets «usted».",
+   "os": "«Os» is from «vosotros» (Spain) and is plural."
+  }
+ },
+ "Señora, ¿___ puedo hacer una pregunta?": {
+  "w": "The receiver of the question (indirect object) with «usted» is «le».",
+  "why": {
+   "te": "«Te» is for «tú». The señora gets «usted».",
+   "la": "«La» is a direct object. She receives the question, so use «le»."
+  }
+ },
+ "¿Cuál está bien? (hablas con un cliente nuevo en el despacho)": {
+  "w": "With a client, use «usted» for everything. Do not mix «tú» and «usted».",
+  "why": {
+   "Siéntate, por favor. ¿Tiene sus documentos?": "«Siéntate» is «tú», but «tiene sus» is «usted»: a mix.",
+   "Siéntese, por favor. ¿Tienes tus documentos?": "«Tienes tus» is «tú», but «siéntese» is «usted»: a mix."
+  }
+ },
+ "Señor juez, ___ pido disculpas por llegar tarde.": {
+  "w": "You ask something TO someone, so use the indirect object «le»: «le pido».",
+  "why": {
+   "te": "«Te» is for «tú». A judge gets «usted».",
+   "lo": "«Lo» is a direct object. You ask something to the judge: use «le»."
+  }
+ },
+ "Ustedes ___ que firmar aquí y aquí.": {
+  "w": "«Ustedes» takes the same verb form as they: «tienen».",
+  "why": {
+   "tenéis": "«Tenéis» is «vosotros» (Spain). «Ustedes» uses «tienen».",
+   "tienes": "«Tienes» is singular «tú». «Ustedes» is plural."
+  }
+ },
+ "En Argentina un amigo te dice: «Vos ___ razón».": {
+  "w": "With «vos», the present tense is stressed at the end: «tenés».",
+  "why": {
+   "tienes": "«Tienes» is a «tú» form. With «vos» the root does not change: «tenés».",
+   "tenéis": "«Tenéis» is plural «vosotros» (Spain). «Vos» is one person."
+  }
+ },
+ "Un amigo argentino te pregunta: «¿De dónde ___ vos?»": {
+  "w": "With «vos», the verb «ser» is «sos»: «vos sos» means you are.",
+  "why": {
+   "eres": "«Eres» is a «tú» form. With «vos», use «sos».",
+   "sois": "«Sois» is plural «vosotros» (Spain). «Vos» is one person."
+  }
+ },
+ "Una amiga de Guatemala te pregunta: «¿Vos ___ venir mañana?»": {
+  "w": "With «vos», «o» does not change to «ue»: «podés».",
+  "why": {
+   "puedes": "«Puedes» is a «tú» form. With «vos», «o» does not become «ue».",
+   "podéis": "«Podéis» is plural «vosotros» (Spain). «Vos» is one person."
+  }
+ },
+ "Un amigo de Nicaragua te grita: «¡Vos, ___ acá!»": {
+  "w": "For a «vos» command, drop the -r and add an accent: «venir» becomes «vení».",
+  "why": {
+   "ven": "«Ven» is the «tú» command. With «vos», say «vení».",
+   "venid": "«Venid» is the plural «vosotros» command (Spain)."
+  }
+ },
+ "Licenciada, ¿quiere revisar ___ documentos ahora?": {
+  "w": "«Quiere» is «usted» and «documentos» is plural, so use «sus».",
+  "why": {
+   "tus": "«Tus» goes with «tú», but «quiere» here is «usted».",
+   "su": "«Su» is singular, but «documentos» is plural."
+  }
+ },
+ "Hermanas, ¿ya ___ desayunado?": {
+  "w": "The plural you in Latin America is «ustedes»: «han».",
+  "why": {
+   "habéis": "«Habéis» is «vosotros» (Spain). Latin America says «ustedes han».",
+   "has": "«Has» is singular «tú». «Hermanas» is several people."
+  }
+ },
+ "¿Cuál está bien? (le escribes a tu esposa)": {
+  "w": "With your wife, use «tú»: «comiste» and «te».",
+  "why": {
+   "¿Ya comiste? Le extraño.": "«Le» is for «usted» or him/her. With your wife, use «te».",
+   "¿Ya comió? Lo extraño.": "«Comió» and «lo» are for «usted» or him. With your wife, use «tú»."
+  }
+ },
+ "Usted y su esposa ___ invitados a la boda.": {
+  "w": "«Usted» plus another person equals «ustedes»: «están».",
+  "why": {
+   "estáis": "«Estáis» is «vosotros» (Spain). «Usted» plus someone else is «ustedes».",
+   "está": "«Está» is singular, but there are two people."
+  }
+ },
+ "Señores del jurado, ___ con atención las pruebas.": {
+  "w": "A command to several people in Latin America uses «ustedes»: «escuchen».",
+  "why": {
+   "escuchad": "«Escuchad» is the «vosotros» command (Spain). Latin America uses «ustedes».",
+   "escucha": "«Escucha» is a singular «tú» command. The jury is several people."
+  }
+ },
+ "Un amigo uruguayo te pregunta: «Vos, ¿qué ___ ayer?»": {
+  "w": "In the past (preterite), «vos» uses the same form as «tú»: «hiciste». «Hicistes» is wrong.",
+  "why": {
+   "hicistes": "You hear this a lot, but the correct form has no final s: «hiciste».",
+   "hicís": "«Hicís» does not exist. In the preterite, «vos» uses the «tú» form."
+  }
+ },
+ "Señor Martínez, salude a ___ esposa de mi parte.": {
+  "w": "«Salude» is an «usted» command, so say «su esposa».",
+  "why": {
+   "tu": "«Tu» goes with «tú», but «salude» is «usted».",
+   "vuestra": "«Vuestra» is from «vosotros» (Spain). This is «usted»."
+  }
+ }
+}

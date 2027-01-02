@@ -1,0 +1,107 @@
+{
+ "Voy ____ la iglesia.": {
+  "w": "Use «a» to show where you are going.",
+  "why": {
+   "de": "«De» marks where you come from («vengo de»). Here you're going toward the church.",
+   "sin": "«Sin» means without. It makes no sense with a destination."
+  }
+ },
+ "Este regalo es ____ mi madre.": {
+  "w": "Use «para» to show who something is for.",
+  "why": {
+   "por": "«Por mi madre» means because of her or in her place, not who receives it.",
+   "contra": "«Contra» means against. A gift isn't against your mother."
+  }
+ },
+ "Envié el contrato ____ correo.": {
+  "w": "Use «por» for the means you use: by mail.",
+  "why": {
+   "para": "«Para» marks a goal or destination. The mail is the method.",
+   "entre": "«Entre» means between two things. It doesn't show how you sent something."
+  }
+ },
+ "No firmes ____ leer el poder.": {
+  "w": "Use «sin» for something not done: \"without reading\".",
+  "why": {
+   "hacia": "«Hacia» means toward a place. It doesn't go before «leer».",
+   "desde": "«Desde» marks a starting point. Here you mean the reading is missing."
+  }
+ },
+ "Vivo en Utah ____ enero.": {
+  "w": "Use «desde» for the starting point: \"since January\".",
+  "why": {
+   "hasta": "«Hasta» means until, the end point. Here January is when you started.",
+   "sobre": "«Sobre» means on top of or about. It doesn't mark a starting time."
+  }
+ },
+ "La escritura ____ leí habla de la fe.": {
+  "w": "«Que» links to a thing, here «la escritura».",
+  "why": {
+   "quien": "«Quien» is only for people. A scripture is a thing.",
+   "cuyo": "«Cuyo» means whose. Nothing here owns anything."
+  }
+ },
+ "La abogada con ____ hablé me ayudó.": {
+  "w": "After a small linking word like «con», use «quien» for a person.",
+  "why": {
+   "donde": "«Donde» is for places. The lawyer is a person.",
+   "lo que": "«Lo que» is for ideas, not people. The lawyer is a person."
+  }
+ },
+ "Mis primos, ____ llegaron ayer, nos visitan.": {
+  "w": "«Quienes» refers to several people, here in an aside between commas.",
+  "why": {
+   "quien": "«Quien» is singular. «Primos» is plural, so you need «quienes».",
+   "cuya": "«Cuya» means whose and needs a noun right after it."
+  }
+ },
+ "El cliente ____ casa vendimos está contento.": {
+  "w": "«Cuya» (whose) matches the thing owned: «casa», feminine singular.",
+  "why": {
+   "cuyo": "«Cuyo» is masculine. It must match «casa», which is feminine.",
+   "que": "«Que» doesn't show ownership. «El cliente que casa» makes no sense."
+  }
+ },
+ "No entiendo ____ dice el contrato.": {
+  "w": "«Lo que» (\"what\") refers to an unnamed idea.",
+  "why": {
+   "quienes": "«Quienes» is for people. Here you mean an idea in the contract.",
+   "donde": "«Donde» is for places. You're looking for an idea, not a place."
+  }
+ },
+ "Esta es la casa ____ crecí.": {
+  "w": "«Donde» refers to a place: the house where I grew up.",
+  "why": {
+   "quien": "«Quien» is for people. The house is a place.",
+   "cuyos": "«Cuyos» means whose, masculine plural. Nothing here is owned."
+  }
+ },
+ "Estudio español ____ historia.": {
+  "w": "«Y» (and) becomes «e» before an \"ee\" sound, as in «historia».",
+  "why": {
+   "y": "Before «hi-» (an \"ee\" sound), «y» changes to «e».",
+   "u": "«U» replaces «o» (or), not «y». Here you mean \"and\"."
+  }
+ },
+ "¿Quieres venir mañana ____ hoy?": {
+  "w": "«O» (or) becomes «u» before an \"o\" sound, as in «hoy».",
+  "why": {
+   "o": "Before «ho-» (an \"o\" sound), «o» changes to «u».",
+   "e": "«E» replaces «y» (and). Here you mean \"or\"."
+  }
+ },
+ "No es un testamento, ____ un poder.": {
+  "w": "After «no», use «sino» to correct an idea: \"not this, but rather that\".",
+  "why": {
+   "pero": "«Pero» adds an idea. To correct something after «no», use «sino».",
+   "porque": "«Porque» gives a cause. Here you're correcting which document it is."
+  }
+ },
+ "Oro ____ necesito ayuda.": {
+  "w": "«Porque» (because) gives the reason.",
+  "why": {
+   "aunque": "«Aunque» means even though. Needing help doesn't go against praying.",
+   "mientras": "«Mientras» means while, at the same time. Here you give the reason for praying."
+  }
+ }
+}

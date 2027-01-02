@@ -1,0 +1,178 @@
+{
+ "La sucesión puede ___ mucho tiempo. (take a long time)": {
+  "w": "For take a long time, use «tardar» (or «durar»). «Tomar» means take or drink.",
+  "why": {}
+ },
+ "El Estado decide quién va ___ tus bienes.": {
+  "w": "Future with «ir» is «ir» plus «a» plus the base verb: «va a heredar».",
+  "why": {}
+ },
+ "¿___ dónde está el juzgado?": {
+  "w": "Use «saber» for information (where, what, how). Use «conocer» for people and places.",
+  "why": {
+   "Conoces": "«Conocer» is for people or places. Where something is counts as information.",
+   "Conocés": "«Conocés» is the «vos» form of «conocer», so it is the same wrong verb."
+  }
+ },
+ "¿Ya ___ a mi esposa?": {
+  "w": "For knowing people, use «conocer».",
+  "why": {
+   "sabes": "«Saber» is for facts. For knowing a person, use «conocer».",
+   "sabés": "«Sabés» is the «vos» form of «saber», so it is the same wrong verb."
+  }
+ },
+ "Voy a ___ al profesor si el examen es el viernes.": {
+  "w": "«Preguntar» means to ask for information.",
+  "why": {
+   "pedirle": "«Pedir» means to request something. Here you want information: is the exam Friday?",
+   "hacerle": "«Hacerle» needs «una pregunta». Alone it does not mean ask."
+  }
+ },
+ "Vamos a ___ una pizza para la cena.": {
+  "w": "«Pedir» means to order or request something.",
+  "why": {
+   "preguntar": "«Preguntar» means ask for information. You request a pizza, you do not ask it.",
+   "preguntar por": "«Preguntar por» means ask about. Here you want to order the pizza."
+  }
+ },
+ "Mi hermano ___ la guitarra muy bien.": {
+  "w": "Instruments take «tocar». Sports and games take «jugar».",
+  "why": {
+   "juega": "«Jugar» is for sports and games, not instruments.",
+   "pone": "«Poner» means put. Putting the guitar somewhere is not playing it."
+  }
+ },
+ "Los sábados ___ básquetbol con mis amigos.": {
+  "w": "Sports and games take «jugar»: «juego».",
+  "why": {
+   "toco": "«Tocar» is for instruments. Basketball is a sport.",
+   "hago": "«Hacer» goes with «deporte» in general, not with a specific sport."
+  }
+ },
+ "Cuando vivía lejos de casa, ___ mucho a mi familia.": {
+  "w": "To miss someone is «extrañar». «Perder» means to lose.",
+  "why": {
+   "perdía": "«Perder» means to lose. You did not lose your family; you missed them.",
+   "faltaba": "«Faltar» works like «gustar»: «me faltaba mi familia». It does not work here."
+  }
+ },
+ "Mañana voy a ___ el libro a la biblioteca.": {
+  "w": "«Devolver» means to return a thing. «Volver» means you go back somewhere.",
+  "why": {
+   "volver": "«Volver» is you going back to a place. The book is a thing you return.",
+   "revolver": "«Revolver» means to mix or mess up. It does not mean return."
+  }
+ },
+ "¿Me puedes ___ mi chamarra cuando vengas a mi casa?": {
+  "w": "«Traer» means bring toward the speaker.",
+  "why": {
+   "llevar": "«Llevar» means take somewhere else. Here the jacket comes to the speaker.",
+   "tomar": "«Tomar» means grab. It does not show the jacket coming to my house."
+  }
+ },
+ "Voy a ___ estos documentos a la corte.": {
+  "w": "«Llevar» means take to another place.",
+  "why": {
+   "traer": "«Traer» is toward where you are. You are not at the court.",
+   "tomar": "«Tomar» means grab. It does not say you take them elsewhere."
+  }
+ },
+ "Voy a ___ el camión a Salt Lake.": {
+  "w": "For transportation, say «tomar el camión». In Mexico «coger» is vulgar.",
+  "why": {
+   "llevar": "«Llevar el camión» means driving or moving it. Here you are a passenger.",
+   "coger": "Spain says this, but in Mexico «coger» is vulgar."
+  }
+ },
+ "Mi esposa me llama: «¿Ya vienes?». Le contesto: «Sí, ya ___».": {
+  "w": "Going toward the other person uses «ir»: «ya voy» means I'm coming.",
+  "why": {
+   "vengo": "In Mexico «ya vengo» means I'll be right back, not I'm coming.",
+   "ando": "«Andar» means walk or be around. It does not answer «¿ya vienes?»."
+  }
+ },
+ "Salí de la oficina a las seis, pero ___ mi teléfono en el escritorio.": {
+  "w": "«Dejar» means leave something behind. «Salir» means leave a place.",
+  "why": {
+   "salí": "«Salir» is you leaving a place. You cannot «salir» a phone.",
+   "quedé": "«Quedar» does not work without «se me»: it would be «se me quedó»."
+  }
+ },
+ "Mi esposa y yo ___ de la casa a las siete para ir al templo.": {
+  "w": "«Salir de» a place means to leave or go out of it.",
+  "why": {
+   "dejamos": "«Dejar de» means stop doing something. Without «de» it works: «dejamos la casa».",
+   "quitamos": "«Quitar» means remove something. It does not mean leave a place."
+  }
+ },
+ "¿A qué hora ___ a mi casa mañana? Te voy a esperar.": {
+  "w": "Coming toward where the speaker is (my house) uses «venir».",
+  "why": {
+   "vas": "«Ir» is toward another place. Here you come to where I am.",
+   "llevas": "«Llevar» needs an object you carry. It does not mean you arrive."
+  }
+ },
+ "Mi esposa ___ muy feliz cuando le di la noticia.": {
+  "w": "A quick change of emotion uses «ponerse»: happy, sad, nervous.",
+  "why": {
+   "se hizo": "«Hacerse» is for changes through effort, like a career, not a quick emotion.",
+   "se volvió": "«Volverse» is a strong, lasting change. This was a quick emotion."
+  }
+ },
+ "Después de muchos años de estudio, mi tío ___ abogado.": {
+  "w": "A career earned through effort uses «hacerse»: «se hizo abogado».",
+  "why": {
+   "se puso": "«Ponerse» is for quick emotions. Being a lawyer is not an emotion.",
+   "se volvió": "«Volverse» is a personality or uncontrolled change. Here there was effort."
+  }
+ },
+ "Mañana ___ en casa porque tengo que estudiar.": {
+  "w": "«Quedarse» means to stay in a place: «me quedo».",
+  "why": {
+   "quedo": "Without «me», «quedar» means arrange to meet. To stay, you need «me».",
+   "quedé": "«Quedé» is past and lacks «me». This is tomorrow and means stay."
+  }
+ },
+ "Mi amigo y yo ___ a las cinco para ir al gimnasio.": {
+  "w": "«Quedar» means agree to meet. «Quedarse» means to stay.",
+  "why": {
+   "nos quedamos": "«Nos quedamos» means we stayed. Here you arranged a time to meet.",
+   "dejamos": "«Dejar» means leave something behind. It does not mean arrange to meet."
+  }
+ },
+ "___ todo el sábado estudiando para el examen.": {
+  "w": "Spend time is «pasar». Spend money is «gastar».",
+  "why": {
+   "Gasté": "«Gastar» is for money. With time it sounds like wasting it.",
+   "Tomé": "«Tomar» means grab or drink. It is not used for spending time."
+  }
+ },
+ "___ mucho dinero en la boda.": {
+  "w": "Spend money is «gastar»: «gastamos».",
+  "why": {
+   "Pasamos": "«Pasar» is for time, not money.",
+   "Extrañamos": "«Extrañar» means miss someone. It does not fit money spent at a wedding."
+  }
+ },
+ "Corre, que vas a ___ el camión.": {
+  "w": "Miss the bus is «perder el camión». «Extrañar» means miss emotionally.",
+  "why": {
+   "extrañar": "«Extrañar» is missing emotionally. Here you would fail to catch the bus.",
+   "faltar": "«Faltar» means be absent. It does not mean miss the bus."
+  }
+ },
+ "Ayer ___ que mi cuñada estaba embarazada. ¡Qué alegría!": {
+  "w": "«Saber» in the preterite (finished past) means found out: «supe».",
+  "why": {
+   "sabía": "«Sabía» means you already knew. Here you found out yesterday.",
+   "conocí": "«Conocer» is for people or places. For news, use «saber»."
+  }
+ },
+ "Cuando ___ a Provo el próximo año, te llamo.": {
+  "w": "«Volver» means you come back. «Cuando» about the future takes the subjunctive: «vuelva».",
+  "why": {
+   "devuelva": "«Devolver» means return a thing. Here you are the one returning.",
+   "vuelvo": "«Vuelvo» is the regular form. «Cuando» about the future needs the subjunctive."
+  }
+ }
+}

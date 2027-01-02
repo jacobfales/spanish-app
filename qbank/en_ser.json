@@ -1,0 +1,289 @@
+{
+ "Mi papá ___ muy emocionado por el viaje.": {
+  "w": "A feeling right now uses «estar». Also, «excited» is «emocionado», not «excitado».",
+  "why": {}
+ },
+ "En invierno ___ mucho frío.": {
+  "w": "Weather uses «hacer»: «hace frío», «hace calor», «hace viento».",
+  "why": {}
+ },
+ "No me di cuenta de que ___ viento.": {
+  "w": "Weather takes «hacer»: «hace viento», «hacía viento».",
+  "why": {}
+ },
+ "Mi esposa ____ de Utah.": {
+  "w": "Where someone is from uses «ser».",
+  "why": {
+   "está": "«Estar» is for location or a state right now. «De Utah» is origin, so «ser»."
+  }
+ },
+ "Hoy ____ muy cansado.": {
+  "w": "A condition right now uses «estar».",
+  "why": {
+   "soy": "«Ser» is how someone always is. «Hoy… cansado» is how you are now."
+  }
+ },
+ "La reunión ____ en la capilla.": {
+  "w": "An event uses «ser», even when you're saying where it is.",
+  "why": {
+   "está": "«Estar» is for where things or people are. A meeting is an event: «ser»."
+  }
+ },
+ "¿Ya ____ listo para salir? (ready)": {
+  "w": "«Estar listo» = ready. «Ser listo» = smart.",
+  "why": {
+   "eres": "«Ser listo» means smart. Here you mean ready to leave."
+  }
+ },
+ "Mi papá ____ abogado.": {
+  "w": "A job or profession uses «ser».",
+  "why": {
+   "está": "Professions take «ser». «Está de abogado» exists, but not without «de»."
+  }
+ },
+ "Provo ____ en Utah.": {
+  "w": "The location of a thing or place uses «estar».",
+  "why": {
+   "es": "«Ser» for location is only for events. Provo is a city."
+  }
+ },
+ "Mi cuñada ___ enfermera.": {
+  "w": "A profession uses «ser».",
+  "why": {
+   "está": "A profession alone doesn't take «estar». («Está de enfermera» = a temporary job.)",
+   "son": "«Son» is plural. «Mi cuñada» is one person."
+  }
+ },
+ "La oficina de abogados ___ en el centro de Provo.": {
+  "w": "The location of a thing or person uses «estar».",
+  "why": {
+   "es": "«Ser» for location is only for events. An office is a physical place.",
+   "son": "«Son» is plural; «la oficina» is singular. Also, location takes «estar»."
+  }
+ },
+ "La fiesta de Navidad del barrio ___ en el centro de estaca.": {
+  "w": "Where an event happens uses «ser».",
+  "why": {
+   "está": "The party is an event, and where an event happens takes «ser».",
+   "son": "«Son» is plural; «la fiesta» is singular."
+  }
+ },
+ "Mi abuelo ya ___ muerto.": {
+  "w": "«Muerto» always goes with «estar».",
+  "why": {
+   "es": "Even though it's permanent, «muerto» always takes «estar».",
+   "ha": "«Ha muerto» (has died) is also correct. But this practices «estar» + «muerto»."
+  }
+ },
+ "Ahorita ___ estudiando para el LSAT.": {
+  "w": "«Estar» + the «-ando/-iendo» form means an action in progress.",
+  "why": {
+   "soy": "«Ser» doesn't form actions in progress. The «-ando» form goes with «estar».",
+   "es": "«Es» is for he/she, and «ser» doesn't go with the «-ando/-iendo» form."
+  }
+ },
+ "Mi profesor de historia ___ muy aburrido; todos se duermen en su clase.": {
+  "w": "«Ser aburrido» = to be boring (how the person is).",
+  "why": {
+   "está": "«Estar aburrido» = bored. But he bores everyone, so he is boring.",
+   "tiene": "«Tener» doesn't go with «aburrido». Use «ser» or «estar»."
+  }
+ },
+ "La clase fue tan larga que ___ muy aburrido y casi me dormí.": {
+  "w": "«Estar aburrido» = to be bored (how you feel).",
+  "why": {
+   "era": "«Era aburrido» means I was boring. Here I felt bored.",
+   "tenía": "«Tener» doesn't go with «aburrido». Feelings take «estar»."
+  }
+ },
+ "¿Ya ___ listo? El juez nos espera.": {
+  "w": "«Estar listo» = ready. «Ser listo» = smart.",
+  "why": {
+   "eres": "«Ser listo» means smart. The judge is waiting, so you mean ready.",
+   "tienes": "«Tener» doesn't go with «listo». Ready = «estar listo»."
+  }
+ },
+ "Ese abogado ___ muy listo; ganó todos sus casos.": {
+  "w": "«Ser listo» = to be smart.",
+  "why": {
+   "está": "«Estar listo» = ready. Winning every case shows he's smart: «ser».",
+   "tiene": "«Tener» doesn't go with «listo»."
+  }
+ },
+ "Los plátanos todavía ___ verdes; no te los comas.": {
+  "w": "«Estar verde» = not ripe.",
+  "why": {
+   "son": "«Ser verde» = green in color. «Todavía» and «no te los comas» mean unripe.",
+   "tienen": "«Tener» doesn't go with «verdes» like this."
+  }
+ },
+ "El dueño del bufete ___ muy rico; tiene tres casas.": {
+  "w": "«Ser rico» = to be wealthy. «Estar rico» = to be tasty.",
+  "why": {
+   "está": "«Estar rico» = tasty. Here it means having a lot of money.",
+   "tiene": "«Tiene dinero» works, but you can't say «tiene rico»."
+  }
+ },
+ "¡Pruébala! La sopa ___ bien rica hoy.": {
+  "w": "«Estar rico» = tastes really good right now.",
+  "why": {
+   "es": "«Ser rica» = to be wealthy, or tasty in general. «¡Pruébala!… hoy» means it tastes good now.",
+   "tiene": "«Tener» doesn't go with «rica»."
+  }
+ },
+ "Mi primo ___ muy malo; siempre les pega a sus hermanos.": {
+  "w": "«Ser malo» = a bad person. «Estar malo» = sick.",
+  "why": {
+   "está": "«Estar malo» = sick. Always hitting others means a bad person: «ser».",
+   "tiene": "«Tener» doesn't go with «malo»."
+  }
+ },
+ "No fui a la iglesia porque ___ malo del estómago.": {
+  "w": "«Estar malo» = to be sick.",
+  "why": {
+   "era": "«Era malo» = was a bad person. «Del estómago» means sick: «estar».",
+   "tenía": "«Tener» doesn't go with «malo». («Tenía dolor» would work.)"
+  }
+ },
+ "___ las tres de la tarde cuando terminó la audiencia.": {
+  "w": "Clock time uses «ser», and «las tres» is plural.",
+  "why": {
+   "Estaban": "Time never takes «estar», always «ser».",
+   "Era": "«Era» is singular; «las tres» is plural. Only «la una» takes «era»."
+  }
+ },
+ "Mi compañero de cuarto ___ de Guadalajara.": {
+  "w": "Where you're from uses «ser».",
+  "why": {
+   "está": "«Estar» is where you are now. «De Guadalajara» is origin: «ser».",
+   "son": "«Son» is plural; «mi compañero» is one person."
+  }
+ },
+ "La boda de mi hermana ___ en el templo de Provo.": {
+  "w": "An event uses «ser», even when you give the place.",
+  "why": {
+   "estará": "Where an event happens doesn't take «estar». A wedding is an event.",
+   "estarán": "This is plural and «estar». The wedding is one event."
+  }
+ },
+ "La puerta del juzgado ___ cerrada; no podemos entrar.": {
+  "w": "A state or result uses «estar».",
+  "why": {
+   "es": "«Ser» is how something always is. Being closed now is a state: «estar».",
+   "tiene": "«Tener» doesn't go with «cerrada» like this."
+  }
+ },
+ "¿Cuál está bien? (trabajo y lugar)": {
+  "w": "Profession takes «ser»; location takes «estar».",
+  "why": {
+   "Estoy abogado y soy en Provo.": "Backwards: profession takes «ser» and location takes «estar».",
+   "Soy abogado y soy en Provo.": "The first part is right, but a person's location takes «estar».",
+   "Estoy abogado y estoy en Provo.": "The location is right, but profession takes «ser», not «estar»."
+  }
+ },
+ "¿Cuál está bien? (un evento)": {
+  "w": "A meeting is an event: use «ser», even when saying where.",
+  "why": {
+   "La reunión con el cliente está en la sala de juntas.": "A meeting is an event. Where an event happens takes «ser».",
+   "La reunión con el cliente son en la sala de juntas.": "«Son» is plural; «la reunión» is one meeting."
+  }
+ },
+ "¿Cuál está bien? (la familia)": {
+  "w": "«Muerto/a» takes «estar» and matches «abuela» (feminine).",
+  "why": {
+   "Mi abuela es muerta.": "«Muerto» always takes «estar», even though it's permanent.",
+   "Mi abuela está muerto.": "«Muerto» is masculine; «abuela» is feminine: «muerta»."
+  }
+ },
+ "Cuando llegué a casa, mi esposa ___ cocinando.": {
+  "w": "An action in progress in the past = «estaba» + the «-ando/-iendo» form.",
+  "why": {
+   "era": "«Ser» doesn't go with the «-ando» form. Actions in progress take «estar».",
+   "estuvo": "«Estuvo cocinando» is a finished block. Here it's background still going, so «estaba»."
+  }
+ },
+ "Este abogado ___ muy vivo; nadie lo engaña.": {
+  "w": "«Ser vivo» = sharp, clever. «Estar vivo» = alive.",
+  "why": {
+   "está": "«Estar vivo» = alive. «Nadie lo engaña» means he's sharp: «ser».",
+   "tiene": "«Tener» doesn't go with «vivo»."
+  }
+ },
+ "Mi suegro ___ muy orgulloso de mi esposa.": {
+  "w": "«Estar orgulloso de» = proud of. «Ser orgulloso» = arrogant.",
+  "why": {
+   "es": "«Ser orgulloso» = arrogant. «De mi esposa» means proud of: «estar».",
+   "tiene": "«Tener» doesn't go with «orgulloso». («Tiene orgullo» would work.)"
+  }
+ },
+ "Cuando ___ niño, vivía en una granja.": {
+  "w": "A stage of life with no clear end uses «era» (the «used to» past of «ser»).",
+  "why": {
+   "fui": "«Fui» means it happened and ended. «Cuando… niño» is background, a life stage: «era».",
+   "estaba": "Child is what you were, not a temporary state: use «ser», «era»."
+  }
+ },
+ "La boda de mi hermana ___ en junio.": {
+  "w": "An event that happened once uses «fue».",
+  "why": {
+   "era": "«Era» is for background or habits. A wedding already over takes «fue».",
+   "estuvo": "Where or when an event happens uses «ser», not «estar»: «fue»."
+  }
+ },
+ "___ las diez de la noche cuando llegamos.": {
+  "w": "Past clock time always uses «era» or «eran».",
+  "why": {
+   "Fueron": "Time is background to the scene, never «fueron»: «eran».",
+   "Estaban": "Time uses «ser», not «estar»: «eran»."
+  }
+ },
+ "La entrevista ___ muy difícil, pero ya terminó.": {
+  "w": "You see it as complete, start to finish, so «fue».",
+  "why": {
+   "era": "«Era» describes something while it was happening. «Ya terminó» calls for «fue».",
+   "estaba": "Difficulty is what something is like («ser»), not a state: «fue»."
+  }
+ },
+ "Mi abuelo ___ muy alto y siempre usaba sombrero.": {
+  "w": "Describing what a person was like uses «era».",
+  "why": {
+   "fue": "«Fue» is for something that happened and ended. Describing a person takes «era».",
+   "estaba": "Being tall is what someone is like: «ser», «era»."
+  }
+ },
+ "Es importante ___ todos los días.": {
+  "w": "With no specific person: «es» + adjective + infinitive (the «-ar, -er, -ir» form).",
+  "why": {
+   "que practico": "With «que» you'd need «practique». For people in general, just use «practicar».",
+   "practico": "After «es importante» without «que», the verb stays unchanged: «practicar»."
+  }
+ },
+ "Es importante que tú ___ todos los días.": {
+  "w": "«Es importante que» + a person takes the subjunctive (verb form for wishes or needs).",
+  "why": {
+   "practicas": "«Es importante que…» requires the subjunctive: «practiques».",
+   "practicar": "With «que tú», the verb must change: «practiques»."
+  }
+ },
+ "Es cierto que el juez ___ muy estricto.": {
+  "w": "«Es cierto que» or «es verdad que» states a fact, so use the normal verb form.",
+  "why": {
+   "sea": "«Es cierto» isn't doubt or opinion, so use the normal form: «es».",
+   "ser": "After «que» + a person, the verb must be conjugated: «es»."
+  }
+ },
+ "Era necesario que mi papá ___ al doctor.": {
+  "w": "«Era/fue necesario que» is past, so use the past subjunctive (form for needs): «fuera».",
+  "why": {
+   "vaya": "«Vaya» is present («es necesario que vaya»). In the past, use «fuera».",
+   "iba": "After «era necesario que» you need the subjunctive: «fuera»."
+  }
+ },
+ "—¿Por qué no viniste? —___ no tenía carro.": {
+  "w": "«Es que…» = «it's just that…», used to give a reason or excuse.",
+  "why": {
+   "Es porque que": "This doesn't exist. Say «es que…» or «porque…».",
+   "Fue que": "The excuse phrase is always «es que», even about the past."
+  }
+ }
+}

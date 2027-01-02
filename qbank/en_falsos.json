@@ -1,0 +1,202 @@
+{
+ "Mi papá está muy ___. (excited)": {
+  "w": "\"Excited\" is «emocionado». «Excitado» is a false friend with a sexual meaning.",
+  "why": {}
+ },
+ "¿Puedes ___ la vida de Sila? (summarize)": {
+  "w": "«Resumir» means to summarize. «Sumar» means to add numbers.",
+  "why": {}
+ },
+ "Quiero ___ por su vestido. (compliment her)": {
+  "w": "\"To compliment someone\" is «hacerle un cumplido». «Complementar» means to complete or go well with.",
+  "why": {}
+ },
+ "Mesero, ¿nos trae ___, por favor? (the check)": {
+  "w": "At a restaurant, \"the check\" is «la cuenta».",
+  "why": {}
+ },
+ "Estudio en ___, en BYU. (college)": {
+  "w": "\"College\" is «la universidad». «Colegio» usually means a school before college.",
+  "why": {}
+ },
+ "Me ___. (I got scammed)": {
+  "w": "\"A scam\" is «una estafa», so \"I got scammed\" is «me estafaron».",
+  "why": {}
+ },
+ "¿Qué tal mi ___? (my school paper)": {
+  "w": "A school paper is «un trabajo» (or «un ensayo»), not «un papel».",
+  "why": {}
+ },
+ "¿Pedimos ___? Ya me quiero ir. (the check)": {
+  "w": "«Cuenta» is the check or bill. «Cuento» is a story.",
+  "why": {}
+ },
+ "Mi hermana está ___; el bebé nace en junio.": {
+  "w": "«Embarazada» means pregnant. It does not mean embarrassed.",
+  "why": {
+   "avergonzada": "«Avergonzada» means embarrassed. The baby shows you need a different word.",
+   "embarazosa": "«Embarazosa» describes an awkward situation. It does not mean pregnant."
+  }
+ },
+ "Me sentí muy ___ cuando olvidé el nombre del juez.": {
+  "w": "\"Embarrassed\" is «avergonzado» (in Mexico also «me dio pena»).",
+  "why": {
+   "embarazado": "«Embarazado» means pregnant, not embarrassed.",
+   "excitado": "«Excitado» usually has a sexual meaning. It is not \"embarrassed\"."
+  }
+ },
+ "Hace 40 grados en Phoenix. ¡___!": {
+  "w": "For feeling hot from weather, say «tengo calor». «Estoy caliente» sounds sexual.",
+  "why": {
+   "Estoy caliente": "«Estoy caliente» sounds sexual. For weather, use «tener»: «tengo calor».",
+   "Soy caliente": "«Soy caliente» describes personality or sounds sexual. It is not about weather."
+  }
+ },
+ "Voy a la ___ Harold B. Lee a estudiar.": {
+  "w": "\"Library\" is «biblioteca». A «librería» is a store where you buy books.",
+  "why": {
+   "librería": "A «librería» is a bookstore. To study, go to the «biblioteca».",
+   "libraría": "«Libraría» is not a Spanish word."
+  }
+ },
+ "La ___ del edificio está a la izquierda.": {
+  "w": "\"Exit\" is «salida». «Éxito» means success.",
+  "why": {
+   "éxito": "«Éxito» means success, not the door out.",
+   "exit": "«Exit» is English, not Spanish."
+  }
+ },
+ "Mañana vamos a la playa en Mazatlán y vamos a ___.": {
+  "w": "\"Have a good time\" is «pasarla bien». «Tener un buen tiempo» copies English word for word.",
+  "why": {
+   "tener un buen tiempo": "«Tener un buen tiempo» copies English. Spanish speakers don't say it.",
+   "hacer un buen tiempo": "«Hacer buen tiempo» talks about good weather, not having fun."
+  }
+ },
+ "Estoy muy ___ por mi primer día en el despacho.": {
+  "w": "\"Excited\" is «emocionado». «Excitado» usually has a sexual meaning.",
+  "why": {
+   "excitado": "«Excitado» usually sounds sexual. It does not fit a first day at work.",
+   "caliente": "«Caliente» means hot, or sounds sexual. It does not mean excited."
+  }
+ },
+ "Tu argumento no ___.": {
+  "w": "\"Make sense\" is «tener sentido». «Hacer sentido» copies English.",
+  "why": {
+   "hace sentido": "«Hacer sentido» copies English. You will hear it, but it is not standard.",
+   "realiza sentido": "«Realizar sentido» does not exist. «Realizar» means to carry out."
+  }
+ },
+ "Ahorita no puedo hablar; te ___ en una hora.": {
+  "w": "\"Call back\" is «devolver la llamada» (or «te marco»). «Llamar para atrás» copies English.",
+  "why": {
+   "llamo para atrás": "«Llamar para atrás» copies the English \"call back\" word for word.",
+   "llamo atrás": "«Llamar atrás» is not used in Spanish. It is translated English."
+  }
+ },
+ "El trabajo paga bien. ___, el horario es muy pesado.": {
+  "w": "\"On the other hand\" is «por otro lado». «En la otra mano» copies English.",
+  "why": {
+   "En la otra mano": "«En la otra mano» copies English and means a real, physical hand.",
+   "Por la otra mano": "«Por la otra mano» does not exist. It is a word-for-word translation."
+  }
+ },
+ "Ayer me ___ de que había dejado la cartera en el gimnasio.": {
+  "w": "\"To realize\" is «darse cuenta de». «Realizar» means to do or carry out.",
+  "why": {
+   "realicé": "«Realizar» means to do or carry out. It does not mean \"realize\".",
+   "entendí": "«Entender» (understand) doesn't take «me» with «de que». It is not «darse cuenta»."
+  }
+ },
+ "La empresa va a ___ una auditoría el próximo mes.": {
+  "w": "«Realizar» means to carry out or do. It does not mean \"to realize\".",
+  "why": {
+   "darse cuenta de": "«Darse cuenta de» means to notice. A company doesn't notice an audit here, it does one.",
+   "notar": "«Notar» means to notice. Here the company is carrying out the audit."
+  }
+ },
+ "Quiero ___ una beca para la facultad de derecho.": {
+  "w": "\"Apply for\" is «solicitar». «Aplicar» is putting something on something, like cream.",
+  "why": {
+   "aplicar": "«Aplicar» means to put something on something. For a scholarship, it copies English.",
+   "pedir por": "«Pedir por» copies \"ask for\". Say «pedir» without «por»."
+  }
+ },
+ "Mañana voy a ___ a la audiencia del caso.": {
+  "w": "«Asistir a» means to attend, to be there. It does not mean \"to assist\".",
+  "why": {
+   "atender": "«Atender» means to pay attention or serve someone. It does not mean \"attend\".",
+   "ayudar": "«Ayudar» means to help. You are not helping the hearing, just being there."
+  }
+ },
+ "¿Me puedes ___ a cargar el sillón?": {
+  "w": "\"To help\" is «ayudar a». «Asistir» almost always means to attend.",
+  "why": {
+   "asistir": "«Asistir» almost always means to attend. Here you need \"help\".",
+   "atender": "«Atender» means to serve or pay attention, not to help carry something."
+  }
+ },
+ "¿Cuál está bien? (quieres decir «Currently I live in Provo»)": {
+  "w": "«Actualmente» means currently, nowadays. It does not mean \"actually\".",
+  "why": {
+   "Realmente vivo en Provo.": "«Realmente» means really or truly, not \"currently\".",
+   "Actual vivo en Provo.": "«Actual» describes a noun («la casa actual»). It can't be used alone like this."
+  }
+ },
+ "¿Cuál está bien? (quieres decir «Actually, I have never tried coffee»)": {
+  "w": "\"Actually\" is «en realidad». «Actualmente» means currently.",
+  "why": {
+   "Actualmente, nunca he probado el café.": "«Actualmente» means currently, nowadays. It does not mean \"actually\".",
+   "Actual, nunca he probado el café.": "«Actual» describes a noun and means current. It can't start a sentence alone."
+  }
+ },
+ "Voy a la ___ a comprar el libro de texto para mi clase.": {
+  "w": "«Librería» means bookstore, where you buy books.",
+  "why": {
+   "biblioteca": "At a «biblioteca» (library) you borrow books. To buy one, go somewhere else.",
+   "libraría": "«Libraría» is not a Spanish word."
+  }
+ },
+ "Voy a ___ la clase con mi grabadora para estudiar después.": {
+  "w": "\"To record\" sound or video is «grabar». «Recordar» means to remember.",
+  "why": {
+   "recordar": "«Recordar» means to remember, not to record audio.",
+   "registrar": "«Registrar» means to log data or sign up. It is not recording audio."
+  }
+ },
+ "Guardé todos los documentos del caso en una ___ azul.": {
+  "w": "«Carpeta» means folder. \"Carpet\" is «alfombra».",
+  "why": {
+   "alfombra": "«Alfombra» is a carpet on the floor. Documents go in something else.",
+   "carta": "«Carta» means letter, not something that holds documents."
+  }
+ },
+ "El doctor me dio fibra porque estaba ___ (constipated).": {
+  "w": "\"Constipated\" is «estreñido». «Constipado» means having a cold or stuffy nose.",
+  "why": {
+   "constipado": "«Constipado» means a cold or stuffy nose, not constipated.",
+   "congestionado": "«Congestionado» means stuffy nose. Fiber is for a different problem."
+  }
+ },
+ "Te quiero ___ a mi esposa.": {
+  "w": "To introduce a person, use «presentar». «Introducir» means to put something inside.",
+  "why": {
+   "introducir": "«Introducir» means to insert something. You don't insert a person.",
+   "conocer": "«Conocer» doesn't work this way. You'd need «quiero que conozcas a mi esposa»."
+  }
+ },
+ "¿Cuál está bien? (quieres decir «Does the noise bother you?»)": {
+  "w": "«Molestar» means to bother. It does not mean \"to molest\".",
+  "why": {
+   "¿Te abusa el ruido?": "«Abusar» means to harm or take advantage. Noise can't do that.",
+   "¿Te disturba el ruido?": "«Disturbar» is not a normal Spanish word. It copies English."
+  }
+ },
+ "Para sacar dinero, ___ la tarjeta en el cajero.": {
+  "w": "«Introducir» means to insert something. For introducing people, use «presentar».",
+  "why": {
+   "presenta": "«Presentar» is for introducing people, not for a card.",
+   "aplica": "«Aplicar» means to put something on something, like cream. It is not inserting."
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "Che, ¿vos ___ mate? (tomar)": {
+  "w": "With «vos», drop the -r, then add an accent and s: «tomar» becomes «tomás».",
+  "why": {
+   "tomas": "That is the «tú» form, with no accent. With «vos», say «tomás».",
+   "tomáis": "That is «vosotros» (Spain). With «vos», say «tomás»."
+  }
+ },
+ "¿Vos ___ inglés? (hablar)": {
+  "w": "«Hablar» becomes «hablás», with the accent at the end.",
+  "why": {
+   "hablas": "That is the «tú» form. With «vos» it has an accent: «hablás».",
+   "habláis": "That is «vosotros» (Spain), not «vos»."
+  }
+ },
+ "¿Dónde ___ vos? (vivir)": {
+  "w": "With «vos», «-ir» verbs end in «-ís»: «vivir» becomes «vivís».",
+  "why": {
+   "vives": "That is the «tú» form. With «vos», say «vivís».",
+   "vivés": "«-ir» verbs end in «-ís»: «vivís»."
+  }
+ },
+ "¿Vos ___ ir al cine? (querer)": {
+  "w": "With «vos» the root does NOT change: «querés», not «quieres».",
+  "why": {
+   "quieres": "That is the «tú» form. With «vos» the root does not change: «querés».",
+   "quierés": "With «vos» there is no «ie»: «querés»."
+  }
+ },
+ "¿Vos ___ venir mañana? (poder)": {
+  "w": "With «vos» the root does NOT change: «podés».",
+  "why": {
+   "puedes": "That is the «tú» form. With «vos», say «podés».",
+   "puedés": "With «vos» there is no «ue»: «podés»."
+  }
+ },
+ "Vos ___ muy buena onda. (ser)": {
+  "w": "«Ser» is irregular with «vos»: «sos».",
+  "why": {
+   "eres": "That is the «tú» form. With «vos», say «sos».",
+   "sois": "That is «vosotros» (Spain). With «vos», say «sos»."
+  }
+ },
+ "¿Qué ___ vos este fin de semana? (hacer)": {
+  "w": "«Hacer» becomes «hacés» with «vos».",
+  "why": {
+   "haces": "That is the «tú» form. With «vos», say «hacés».",
+   "hacís": "«Hacer» is an «-er» verb, so it ends in «-és»: «hacés»."
+  }
+ },
+ "¿Vos ___ dónde queda el banco? (saber)": {
+  "w": "«Saber» becomes «sabés» with «vos».",
+  "why": {
+   "sabes": "That is the «tú» form. With «vos», say «sabés».",
+   "sabís": "«Saber» is an «-er» verb, so it ends in «-és»: «sabés»."
+  }
+ },
+ "¿Vos ___ hambre? (tener)": {
+  "w": "With «vos» the root does NOT change: «tenés».",
+  "why": {
+   "tienes": "That is the «tú» form. With «vos», say «tenés».",
+   "tienés": "With «vos» there is no «ie»: «tenés»."
+  }
+ },
+ "¿Cómo te ___ vos? (llamarse)": {
+  "w": "«Llamarse» with «vos» is «te llamás». The «te» is the same as with «tú».",
+  "why": {
+   "llamas": "That is the «tú» form. With «vos», say «te llamás».",
+   "llamáis": "That is the «vosotros» form (Spain)."
+  }
+ },
+ "¿Vos ___ a la fiesta mañana? (ir)": {
+  "w": "«Ir» with «vos» is the same as with «tú»: «vas».",
+  "why": {
+   "vais": "That is «vosotros» (Spain). With «vos», say «vas».",
+   "vás": "A one-syllable word takes no accent here: «vas»."
+  }
+ },
+ "Mandato con vos: ¡___ acá! (venir)": {
+  "w": "For a «vos» command, drop the -r and add an accent: «venir» becomes «vení».",
+  "why": {
+   "ven": "That is the «tú» command. With «vos», say «vení».",
+   "vené": "«Venir» is an «-ir» verb, so the command is «vení»."
+  }
+ },
+ "Mandato con vos: ¡___ la verdad! (decir)": {
+  "w": "«Decir» becomes «decí» in the «vos» command.",
+  "why": {
+   "di": "That is the «tú» command. With «vos», say «decí».",
+   "decé": "«Decir» is an «-ir» verb, so the command is «decí»."
+  }
+ },
+ "Mandato con vos: ___ acá, por favor. (sentarse)": {
+  "w": "«Vos» command with an attached pronoun drops the accent: «sentate».",
+  "why": {
+   "siéntate": "That is the «tú» form. With «vos», say «sentate» (no «ie»).",
+   "sentáte": "With one pronoun attached, the accent goes away: «sentate»."
+  }
+ },
+ "Mandato con vos: ¡___ todo! (contar + me)": {
+  "w": "«Contá» plus «me» gives «contame», with no accent.",
+  "why": {
+   "cuéntame": "That is the «tú» form. With «vos», say «contame».",
+   "contáme": "With a pronoun attached, the accent goes away: «contame»."
+  }
+ },
+ "En Argentina: «Este regalo es para ___.»": {
+  "w": "After a preposition, «voseo» uses «vos»: «para vos».",
+  "why": {
+   "ti": "«Ti» is a «tú» word. With «vos», say «para vos».",
+   "tú": "«Tú» never follows «para». With «vos», say «para vos»."
+  }
+ },
+ "En Argentina: «¿Puedo ir con ___?»": {
+  "w": "With «vos», say «con vos», not «contigo».",
+  "why": {
+   "contigo": "«Contigo» is a «tú» word. With «vos», say «con vos».",
+   "ti": "«Con ti» does not exist. Say «con vos»."
+  }
+ },
+ "¿Vos me ___ ayer? (llamar, pasado)": {
+  "w": "The past with «vos» is the same as with «tú»: «llamaste».",
+  "why": {
+   "llamastes": "Many people say this, but the correct form is «llamaste», with no final s.",
+   "llamás": "That is present tense. «Ayer» is past: «llamaste»."
+  }
+ },
+ "¿Vos ya limpiaste ___ cuarto?": {
+  "w": "The «vos» word for your is the same as with «tú»: «tu».",
+  "why": {
+   "vuestro": "That is from «vosotros» (Spain). With «vos», say «tu».",
+   "su": "«Su» goes with «usted». With «vos», say «tu»."
+  }
+ },
+ "Hablas de vos con un amigo: «___ llamo mañana.»": {
+  "w": "The object pronoun with «vos» is «te», same as with «tú».",
+  "why": {
+   "Vos": "«Vos» is the subject or follows a preposition. As an object: «te llamo».",
+   "Os": "«Os» is from «vosotros» (Spain)."
+  }
+ },
+ "Quiero que vos ___ temprano. (venir)": {
+  "w": "After «quiero que», use the subjunctive (wish form): «vengas». Argentina also says «vengás».",
+  "why": {
+   "venís": "That is the regular fact form. After «quiero que», use the subjunctive: «vengas».",
+   "venir": "With «que» and another person, use the subjunctive: «vengas»."
+  }
+ },
+ "¿Dónde se usa más el vos?": {
+  "w": "«Vos» is used in Argentina, Uruguay, Paraguay and almost all of Central America.",
+  "why": {
+   "México y España": "Mexico uses «tú» («vos» only in Chiapas). Spain uses «tú» and «vosotros».",
+   "Puerto Rico y Cuba": "The Caribbean uses «tú»."
+  }
+ },
+ "«Vos» es lo mismo que...": {
+  "w": "«Vos» equals «tú»: informal, for ONE person.",
+  "why": {
+   "vosotros": "It sounds similar, but «vosotros» is plural (Spain). «Vos» is one person.",
+   "usted": "«Usted» is formal. «Vos» is informal, like «tú»."
+  }
+ },
+ "Un amigo argentino te dice: «¿Sos de acá?» Quiere decir...": {
+  "w": "«Sos» means you are, so «¿Sos de acá?» equals «¿Eres de aquí?»: Are you from here?",
+  "why": {
+   "Are you tired?": "Tired is «cansado». «Sos» is from «ser»: are you.",
+   "Do you know this place?": "That would be «¿Conocés este lugar?»."
+  }
+ },
+ "Mandato con vos: ¡___ la tarea! (hacer)": {
+  "w": "For a «vos» command, drop the -r and add an accent: «hacer» becomes «hacé».",
+  "why": {
+   "haz": "That is the irregular «tú» command. «Vos» is regular here: «hacé».",
+   "hací": "«Hacer» is an «-er» verb, so the command is «hacé»."
+  }
+ },
+ "Mandato con vos: ¡___ a la tienda! (ir)": {
+  "w": "«Ir» is the odd one: «vos» borrows from «andar», giving «andá».",
+  "why": {
+   "ve": "That is the «tú» command. With «vos», say «andá».",
+   "í": "That does not exist. The «vos» command for go is «andá»."
+  }
+ },
+ "Mandato con vos: ¡___ de aquí! (irse)": {
+  "w": "«Andá» plus «te» gives «andate». With one pronoun, the accent goes away.",
+  "why": {
+   "vete": "That is the «tú» form. With «vos», say «andate».",
+   "andáte": "With one pronoun attached, the accent goes away: «andate»."
+  }
+ },
+ "Mandato negativo con vos: «No ___ eso.» (decir)": {
+  "w": "A negative command uses «no» plus the subjunctive, same as «tú»: «no digas».",
+  "why": {
+   "decí": "The positive «vos» command does not follow «no». Say «no digas».",
+   "decís": "That is present tense («vos decís»). The negative command is «no digas»."
+  }
+ },
+ "Mandato negativo con vos: «No ___ tarde.» (llegar)": {
+  "w": "A negative command uses «no» plus the subjunctive: «no llegues».",
+  "why": {
+   "llegá": "The positive «vos» command does not follow «no». Say «no llegues».",
+   "llegás": "That is present tense. The negative command is «no llegues»."
+  }
+ },
+ "Mandato con vos, dos pronombres: ¡___! (decir + me + lo)": {
+  "w": "With TWO pronouns attached, the accent returns: «decímelo».",
+  "why": {
+   "decimelo": "With two pronouns the accent returns: «decímelo».",
+   "dímelo": "That is the «tú» form. With «vos», say «decímelo»."
+  }
+ },
+ "Mandato con vos: ¡___ a la mesa! (sentarse) — ¿Qué pasó con la tilde?": {
+  "w": "With one pronoun attached, the accent goes away: «sentate».",
+  "why": {
+   "sentáte: siempre lleva tilde": "The accent goes away when you attach ONE pronoun: «sentate».",
+   "siéntate: igual que tú": "«Siéntate» is the «tú» form. With «vos», say «sentate»."
+  }
+ },
+ "Mandato con vos: ¡___ temprano! (salir)": {
+  "w": "For a «vos» command, «-ir» verbs end in «-í»: «salir» becomes «salí».",
+  "why": {
+   "sal": "That is the irregular «tú» command. «Vos» is regular here: «salí».",
+   "salé": "«Salir» is an «-ir» verb, so the command is «salí»."
+  }
+ }
+}

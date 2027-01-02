@@ -1,0 +1,233 @@
+{
+ "Mi sobrina ___ pegó a mi sobrino.": {
+  "w": "Hitting someone takes «le» (the «to whom» pronoun): «le pegó» = she hit him.",
+  "why": {}
+ },
+ "Roma ___ a los cartagineses.": {
+  "w": "«Vencer» acts directly on its object, without «le»: «Roma los venció».",
+  "why": {}
+ },
+ "Mañana ___. (you're going to see me)": {
+  "w": "The pronoun goes before the verb («me vas a ver») or attached at the end («vas a verme»).",
+  "why": {}
+ },
+ "Él ___ encontró muchísimas cosas. (he found lots of things for me)": {
+  "w": "Use «me», not «para mí»: «me encontró muchísimas cosas».",
+  "why": {}
+ },
+ "Compré el carro → ____ compré.": {
+  "w": "The car is the thing bought (the direct object), so «lo».",
+  "why": {
+   "Le": "«Le» is for the person who receives. The car is the thing bought, so use «lo»."
+  }
+ },
+ "Di el libro a Juan → ____ di el libro.": {
+  "w": "Juan is the person receiving (the indirect object), so «le».",
+  "why": {
+   "Lo": "«Lo» would mean the book, but the book is already there. Juan, the receiver, is needed."
+  }
+ },
+ "Di el libro a Juan → ____ di.": {
+  "w": "«Le» + «lo» becomes «se lo». The person goes first.",
+  "why": {
+   "Le lo": "«Le» can't go before «lo»: it changes to «se lo».",
+   "Lo le": "Wrong order and no change: the person pronoun goes first, and «le» becomes «se»."
+  }
+ },
+ "¿Llamaste a tu mamá? Sí, ____ llamé.": {
+  "w": "«Llamar» takes «lo/la»: she is the direct object, the one called.",
+  "why": {
+   "le": "Spain says «le llamé», but in Mexico your mom is a direct object: «la»."
+  }
+ },
+ "¿Le dijiste la verdad? Sí, ____ dije.": {
+  "w": "«La verdad» = «la»; to her = «le», which changes to «se».",
+  "why": {
+   "le la": "«Le» before «la» changes to «se»: never «le la».",
+   "la le": "Backwards: the person pronoun goes first, and «le» becomes «se»."
+  }
+ },
+ "Quiero ver la película → Quiero ____.": {
+  "w": "Attach the pronoun to the infinitive (the «to» form): «verla».",
+  "why": {
+   "verle": "«Le» is for people who receive. A movie is a thing: use feminine «la».",
+   "laver": "The pronoun attaches to the end of the infinitive, not the start."
+  }
+ },
+ "¿Tienes el libro? Sí, ___ tengo.": {
+  "w": "«Libro» is a masculine direct object, so «lo».",
+  "why": {
+   "le": "«Le» is for people who receive. The book is the thing you have.",
+   "la": "«La» is feminine, but «libro» is masculine."
+  }
+ },
+ "Le compré flores a mi esposa y ___ puse en la mesa.": {
+  "w": "«Flores» is a feminine plural direct object, so «las».",
+  "why": {
+   "les": "«Les» is for people receiving. The flowers are the thing you put.",
+   "los": "«Los» is masculine, but «flores» is feminine.",
+   "le": "«Le» is for a receiver and singular. The flowers are a plural thing."
+  }
+ },
+ "___ escribí una carta a mi mamá.": {
+  "w": "My mom receives the letter, so use «le» (the «to whom» pronoun).",
+  "why": {
+   "La": "«La» is for the thing directly acted on. Your mom receives the letter: «le».",
+   "Lo": "«Lo» is a masculine direct pronoun. Your mom receives the letter: «le».",
+   "Les": "«Les» is plural, but «mi mamá» is one person."
+  }
+ },
+ "A mis papás ___ mandé fotos de la boda.": {
+  "w": "They receive the photos, so use plural «les» (the «to whom» pronoun).",
+  "why": {
+   "los": "«Los» is a direct pronoun. Your parents receive the photos: «les».",
+   "las": "«Las» is a direct pronoun. The photos are already named; your parents receive them."
+  }
+ },
+ "¿Las fotos? Mi esposa ya ___ mandó a sus papás.": {
+  "w": "«Les» + «las» becomes «se las».",
+  "why": {
+   "les las": "«Les» before «las» changes to «se»: never «les las».",
+   "se los": "«Los» is masculine, but «las fotos» is feminine.",
+   "las les": "Backwards and no change: the person pronoun goes first, and «les» becomes «se»."
+  }
+ },
+ "El juez quiere el expediente. Voy a ___ mañana.": {
+  "w": "Both attach to the infinitive (the «to» form): «se» (to him) + «lo» (the file).",
+  "why": {
+   "dárlelo": "«Le» before «lo» changes to «se», so «dárlelo» doesn't exist.",
+   "darlo se": "With an infinitive the pronouns attach together, with the person first.",
+   "dárselos": "«Los» is plural, but «el expediente» is just one."
+  }
+ },
+ "Necesito tu celular. ¡___, por favor!": {
+  "w": "In a positive command, pronouns attach to the end: «me» + «lo».",
+  "why": {
+   "Melo da": "In a positive command, pronouns attach to the end, not before.",
+   "Dalo me": "The person («me») goes first, all attached: «da» + «me» + «lo».",
+   "Dámelos": "«Los» is plural, but «tu celular» is just one."
+  }
+ },
+ "Es un secreto del cliente. No ___ digas a nadie.": {
+  "w": "In a negative command, pronouns go before the verb.",
+  "why": {
+   "díselo": "With «no» (a negative command), pronouns go before the verb, not attached.",
+   "lo se": "Backwards: «se» (the person) goes before «lo»."
+  }
+ },
+ "¿Ya escribiste el ensayo? Estoy ___ ahorita.": {
+  "w": "The pronoun attaches to the «-ing» form, and it then needs a written accent.",
+  "why": {
+   "escribiendolo": "Adding «lo» keeps the stress far from the end, so it needs an accent mark.",
+   "escribiéndole": "«Le» is for people. An essay is a thing: use «lo».",
+   "lo escribiendo": "With the «-ing» form, attach the pronoun to the end or put it before «estoy»."
+  }
+ },
+ "Ayer vi ___ mi suegro en la iglesia.": {
+  "w": "Personal «a»: when a person is the direct object, put «a» before them.",
+  "why": {
+   "en": "«En» doesn't mark the object. Your father-in-law is a person, so use «a».",
+   "(nada)": "Your father-in-law is a person you see, so he needs «a» before him."
+  }
+ },
+ "Busco ___ mis llaves.": {
+  "w": "Keys aren't a person, and «buscar» already includes «for».",
+  "why": {
+   "a": "Keys aren't a person, so they don't take the personal «a».",
+   "por": "«Buscar» already means «look for», so it doesn't need «por»."
+  }
+ },
+ "¿Viste a Jacob? Sí, ___ vi en el gym.": {
+  "w": "In Mexico, a man as direct object takes «lo», not «le».",
+  "why": {
+   "le": "Spain accepts «le vi» for a man, but Mexico uses «lo».",
+   "la": "«La» is feminine, but Jacob is a man."
+  }
+ },
+ "A mi esposa ___ gusta el pozole.": {
+  "w": "With «gustar», the person is the «to whom», so «le».",
+  "why": {
+   "la": "«La» is a direct pronoun. With «gustar» the person takes «le».",
+   "lo": "«Lo» is a masculine direct pronoun. With «gustar» your wife takes «le»."
+  }
+ },
+ "Al cliente ___ expliqué el contrato.": {
+  "w": "You explain something to someone, so the person takes «le».",
+  "why": {
+   "lo": "«Lo» is a direct pronoun. The client receives the explanation: «le».",
+   "la": "«La» is a feminine direct pronoun. The client receives the explanation: «le»."
+  }
+ },
+ "El contrato ya ___ expliqué al cliente.": {
+  "w": "«Le» + «lo» becomes «se lo».",
+  "why": {
+   "le lo": "«Le» before «lo» changes to «se»: never «le lo».",
+   "lo le": "Backwards: the person pronoun goes first, and «le» becomes «se».",
+   "se le": "«Se le» leaves out the contract. You need «lo» (the contract)."
+  }
+ },
+ "Llamé ___ mi esposa en la tarde, pero no contestó.": {
+  "w": "A person as direct object takes the personal «a».",
+  "why": {
+   "(nada)": "Your wife is the person you call, so she needs «a».",
+   "por": "«Por» changes the meaning (on behalf of). The person called takes «a»."
+  }
+ },
+ "¿Y el pastel? Mi esposa ___ está preparando.": {
+  "w": "«Pastel» is the thing acted on, so «lo», placed before the conjugated verb.",
+  "why": {
+   "le": "«Le» is for people who receive. The cake is the thing being made.",
+   "se": "«Se está preparando» would mean she is getting herself ready, not the cake."
+  }
+ },
+ "Mi hermano necesitaba dinero y mis papás ___ prestaron.": {
+  "w": "«Le» (to my brother) + «lo» (the money) becomes «se lo».",
+  "why": {
+   "le lo": "«Le» before «lo» changes to «se»: never «le lo».",
+   "se le": "«Se le» doesn't say what they lent. You need «lo» (the money).",
+   "lo le": "Backwards: the person pronoun goes first, and «le» becomes «se»."
+  }
+ },
+ "Saludé ___ juez al entrar.": {
+  "w": "Personal «a» + «el» combines into «al».",
+  "why": {
+   "el": "The judge is a person receiving the action, so he needs the personal «a».",
+   "a el": "«A» + «el» always combines into «al»."
+  }
+ },
+ "Tengo ___ dos hermanos.": {
+  "w": "With «tener» you normally don't use the personal «a».",
+  "why": {
+   "a": "With «tener» you normally don't put «a» before brothers or sisters.",
+   "por": "«Por» makes no sense here: «tener» doesn't take a preposition."
+  }
+ },
+ "¿Cuál está bien? (verbo + infinitivo)": {
+  "w": "Pronouns go before the conjugated verb, with the person first («te» + «lo»).",
+  "why": {
+   "Te voy a lo decir.": "A pronoun can't go between «a» and the infinitive.",
+   "Lo te voy a decir.": "Backwards: «te» (the person) goes before «lo»."
+  }
+ },
+ "¿Cuál está bien? (decirle algo a ella)": {
+  "w": "«Le» + «lo» becomes «se lo», and it can attach to the infinitive.",
+  "why": {
+   "Voy a decírlelo a mi esposa.": "«Le» before «lo» changes to «se», so «decírlelo» doesn't exist.",
+   "Voy a se lo decir a mi esposa.": "The pronouns can't go between «a» and the infinitive: put them before «voy» or attach them."
+  }
+ },
+ "¿Cuál está bien? (español de México)": {
+  "w": "In Mexico, a man as direct object takes «lo». «Le invité» is how Spain says it.",
+  "why": {
+   "Le invité a la boda.": "Spain accepts this, but in Mexico you use «lo» for a man.",
+   "Invité lo a la boda.": "The pronoun goes before the conjugated verb, not after it."
+  }
+ },
+ "¿Cuál está bien? (mandato negativo)": {
+  "w": "In a negative command, pronouns go before the verb.",
+  "why": {
+   "No dímelo.": "With «no», the pronoun goes before the verb, not attached to the end.",
+   "No me digas lo.": "Both pronouns go together before the verb, not after «digas»."
+  }
+ }
+}

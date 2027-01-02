@@ -1,0 +1,221 @@
+{
+ "Ella me lo ___ al oído. (susurrar, pasado)": {
+  "w": "«-ar» verbs in the past for he or she end in «-ó»: «susurrar» becomes «susurró».",
+  "why": {}
+ },
+ "Hace mucho que ___ eso. (it's been a long time since I used it)": {
+  "w": "«Hace mucho que» plus «no» plus present tense means it has been a long time since.",
+  "why": {}
+ },
+ "225 libras ___ un peso imposible de levantar. (descripción)": {
+  "w": "Background description uses the imperfect (the 'used to / was' past): «era».",
+  "why": {}
+ },
+ "¿Algo que (yo) ___ imposible? (creer, antes)": {
+  "w": "Use a conjugated verb. What you used to think takes the imperfect: «creía».",
+  "why": {}
+ },
+ "¿Qué ___? (What did you notice?)": {
+  "w": "For «tú», one moment in the past, use the preterite (finished past): «notaste».",
+  "why": {}
+ },
+ "Cuando ____ niño, jugaba fútbol.": {
+  "w": "Age and background take the imperfect (the 'used to / was' past): «era».",
+  "why": {
+   "fui": "«Fui» is a finished action. Being a child is your age and background, so use «era»."
+  }
+ },
+ "Ayer ____ a la biblioteca.": {
+  "w": "It happened once and ended, so use the preterite (finished past): «fui».",
+  "why": {
+   "iba": "«Iba» means a habit or being on the way. «Ayer» is one complete time: «fui»."
+  }
+ },
+ "____ cuando llegué a casa.": {
+  "w": "The rain is the background scene (imperfect), and «llegué» happens during it.",
+  "why": {
+   "Llovió": "«Llovió» is a finished action. Here the rain is the ongoing scene: «llovía»."
+  }
+ },
+ "En la prepa siempre ____ a las 6:30.": {
+  "w": "«Siempre» shows a habit, so use the imperfect: «me levantaba».",
+  "why": {
+   "me levanté": "«Me levanté» is one finished time. «Siempre» shows a habit."
+  }
+ },
+ "De repente, el teléfono ____.": {
+  "w": "«De repente» (suddenly) marks one moment, so use the preterite: «sonó».",
+  "why": {
+   "sonaba": "«Sonaba» is background or repeated. «De repente» marks one moment: «sonó»."
+  }
+ },
+ "De niño, ___ fútbol todos los sábados.": {
+  "w": "A past habit takes the imperfect (the 'used to' past): «jugaba».",
+  "why": {
+   "jugué": "«Jugué» is one finished time. «Todos los sábados» shows a habit.",
+   "jugó": "«Jugó» is one finished time (he or she). «Todos los sábados» needs the imperfect."
+  }
+ },
+ "Ayer ___ al templo con mi esposa.": {
+  "w": "A complete action at one time takes the preterite (finished past): «fui».",
+  "why": {
+   "iba": "«Iba» means a habit or being on the way. «Ayer» is one finished time.",
+   "voy": "«Voy» is present. «Ayer» needs the past.",
+   "era": "«Era» comes from «ser». Going to the temple needs «ir»: «fui»."
+  }
+ },
+ "Yo todavía ___ el reporte cuando mi jefe me lo pidió.": {
+  "w": "An action in progress that got interrupted takes the imperfect: «escribía».",
+  "why": {
+   "escribí": "«Escribí» means finished. «Todavía» shows it was still in progress when interrupted.",
+   "escribiré": "This is future, but the sentence is in the past («pidió»)."
+  }
+ },
+ "___ las tres de la mañana cuando nació mi sobrino.": {
+  "w": "Clock time in the past uses the imperfect: «eran».",
+  "why": {
+   "Fueron": "Clock time in the past is background, so it does not take the preterite.",
+   "Son": "This is present, but «nació» is in the past."
+  }
+ },
+ "Mi abuelo ___ 80 años cuando murió.": {
+  "w": "Age in the past uses the imperfect: «tenía».",
+  "why": {
+   "tuvo": "«Tuvo 80» means he turned 80. His age when he died is background: «tenía».",
+   "tiene": "This is present, but he died, so you are talking about the past."
+  }
+ },
+ "Conocí al obispo en 2022. Antes de eso, no lo ___.": {
+  "w": "«Conocía» means I knew who someone was. «Conocí» means I met them.",
+  "why": {
+   "conocí": "«Conocí» means I met, one moment. Here you did not know who they were before.",
+   "conoció": "«Conoció» is for he or she, but the subject here is «yo»."
+  }
+ },
+ "___ a mi compañero de cuarto en una clase de BYU.": {
+  "w": "«Conocer» in the preterite means met for the first time: «conocí».",
+  "why": {
+   "Conocía": "«Conocía» means you already knew the person. Here it is the first meeting.",
+   "Conozco": "This is present, but meeting in that class already happened."
+  }
+ },
+ "Ayer ___ que pasé el examen; ¡qué alivio!": {
+  "w": "«Supe» means I found out.",
+  "why": {
+   "sabía": "«Sabía» means you already knew. «Ayer… ¡qué alivio!» shows you just found out.",
+   "sé": "This is present, but «ayer» needs the past."
+  }
+ },
+ "Yo ya ___ que el juez era muy estricto.": {
+  "w": "«Sabía» means you already had the information (knew).",
+  "why": {
+   "supe": "«Supe» means found out at one moment. «Ya» shows you had the information before.",
+   "sé": "«Sé» means now. It is possible, but this sentence tells about the past («era»)."
+  }
+ },
+ "De niño ___ ser astronauta.": {
+  "w": "A wish that lasted over time in the past takes the imperfect: «quería».",
+  "why": {
+   "quise": "«Quise» means I tried, at one moment. A childhood wish lasted a long time.",
+   "quiero": "This is present, but «de niño» talks about the past."
+  }
+ },
+ "El testigo no ___ firmar la declaración; dijo «no» y se fue.": {
+  "w": "«No quiso» means refused, at one moment.",
+  "why": {
+   "quería": "«No quería» means did not feel like it (background). Saying «no» is refusing at one moment.",
+   "quiere": "This is present, but «dijo» and «se fue» are past."
+  }
+ },
+ "Por fin ___ terminar mi ensayo a las dos de la mañana.": {
+  "w": "«Pude» means I managed to.",
+  "why": {
+   "podía": "«Podía» is general ability. «Por fin» means you finally managed it: «pude».",
+   "puedo": "This is present, but «por fin… a las dos» tells something that already happened."
+  }
+ },
+ "Cuando era niño, no ___ ver películas de miedo.": {
+  "w": "A general rule in the past uses «podía» (here, was not allowed).",
+  "why": {
+   "pude": "«No pude» means you tried once and failed. This is a general rule.",
+   "puedo": "This is present, but «cuando era niño» is past."
+  }
+ },
+ "Mientras yo ___ en el gym, mi esposa cocinaba.": {
+  "w": "«Mientras» with two actions going on at the same time takes the imperfect: «entrenaba».",
+  "why": {
+   "entrené": "«Entrené» means finished. «Mientras» with simultaneous actions needs the imperfect.",
+   "entreno": "This is present, but «cocinaba» shows it is the past."
+  }
+ },
+ "El sábado pasado ___ sentadillas por una hora.": {
+  "w": "A finished action with a set time takes the preterite: «hice».",
+  "why": {
+   "hacía": "«Hacía» is a habit or background. Last Saturday for one hour is finished.",
+   "hago": "This is present, but «el sábado pasado» is past."
+  }
+ },
+ "La casa de mi abuela en Puebla ___ muy grande.": {
+  "w": "Describing something in the past takes the imperfect: «era».",
+  "why": {
+   "fue": "«Fue» sounds closed and finished. Describing what the house was like needs «era».",
+   "estuvo": "«Estar» is not used for size, and this is preterite. Use «ser» in the imperfect."
+  }
+ },
+ "Mi tío ___ en Texas dos años antes de volver a Utah.": {
+  "w": "A closed length of time («dos años») takes the preterite: «vivió».",
+  "why": {
+   "vivía": "«Vivía» is open-ended background. «Dos años» is a closed period: «vivió».",
+   "vive": "This is present, but «antes de volver» talks about the past."
+  }
+ },
+ "En la secundaria, mi hermano ___ a las 6:30 todos los días.": {
+  "w": "A past routine («todos los días») takes the imperfect: «se levantaba».",
+  "why": {
+   "se levantó": "«Se levantó» is one time. «Todos los días» is a routine: use the imperfect.",
+   "se levanta": "This is present: it only works if he is in «secundaria» now."
+  }
+ },
+ "De repente mi esposa me ___ mientras yo leía.": {
+  "w": "An action that interrupts suddenly («de repente») takes the preterite: «llamó».",
+  "why": {
+   "llamaba": "«Llamaba» is background or repeated. «De repente» marks one moment: «llamó».",
+   "llama": "This is present, but «leía» shows it is the past."
+  }
+ },
+ "___ en la oficina toda la tarde y luego me fui a casa.": {
+  "w": "A closed block of time followed by another action takes the preterite: «estuve».",
+  "why": {
+   "Estaba": "«Estaba» is open background. «Toda la tarde… y luego» is a closed block.",
+   "Estoy": "This is present, but «me fui» is past."
+  }
+ },
+ "Mi esposa ___ cansada, así que se acostó temprano.": {
+  "w": "A background state takes the imperfect: «estaba». It explains why she went to bed.",
+  "why": {
+   "estuvo": "«Estuvo» is a closed state. Here it is background explaining why she went to bed.",
+   "está": "This is present, but «se acostó» is past."
+  }
+ },
+ "¿Cuál está bien? (una interrupción)": {
+  "w": "The action in progress is imperfect («dormía»). What interrupts it is preterite («sonó»).",
+  "why": {
+   "Yo dormí cuando sonó la alarma.": "«Dormí» means finished. Sleeping was the interrupted background, so use «dormía».",
+   "Yo duermo cuando sonó la alarma.": "Present tense does not match the past «sonó»."
+  }
+ },
+ "¿Cuál está bien? (edad y accidente)": {
+  "w": "Age takes the imperfect («tenía»). The accident takes the preterite («rompí»).",
+  "why": {
+   "Cuando tuve diez años, me rompí el brazo.": "Age is background, so use the imperfect «tenía», not the preterite.",
+   "Cuando tenía diez años, me rompía el brazo.": "«Me rompía» sounds like a habit. The accident happened once: «me rompí»."
+  }
+ },
+ "¿Cuál está bien? (conocer)": {
+  "w": "Meeting someone for the first time takes the preterite: «conocí».",
+  "why": {
+   "Anoche conocía al nuevo obispo.": "«Conocía» means you already knew him. «Anoche» was the first meeting: «conocí».",
+   "Anoche conozco al nuevo obispo.": "Present tense does not match «anoche» (past)."
+  }
+ }
+}

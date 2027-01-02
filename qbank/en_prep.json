@@ -1,0 +1,306 @@
+{
+ "Estaba hablando ___ otro chat.": {
+  "w": "You talk «con» (with) someone: «hablar con».",
+  "why": {}
+ },
+ "Me di cuenta ___ dormir poco afecta la memoria.": {
+  "w": "«Darse cuenta» always takes «de»: «me di cuenta de que…».",
+  "why": {}
+ },
+ "Él no fue la primera persona ___ cruzar el Rubicón.": {
+  "w": "After «el primero» or «el último», use «en» plus a basic verb.",
+  "why": {}
+ },
+ "Lo hice ___ esa manera.": {
+  "w": "«Manera» takes «de»: «de esa manera».",
+  "why": {}
+ },
+ "Es la mejor manera ___ explicar.": {
+  "w": "Say «manera de» plus a basic verb: \"way of doing\".",
+  "why": {}
+ },
+ "Mi mamá es fanática ___ mis sobrinos. (a fan of)": {
+  "w": "«Fanática de» something means a big fan of it.",
+  "why": {}
+ },
+ "Estaba grabando ___ mi celular. (with my phone)": {
+  "w": "You need «con» (with). Without it, you're recording the phone itself.",
+  "why": {}
+ },
+ "Mi profe me pide ___ explique la regla.": {
+  "w": "«Pedir» takes no «a», «de» or «para»: «me pide que explique» or «me pide explicar».",
+  "why": {}
+ },
+ "«Live full, happy lives» en español:": {
+  "w": "«Vivir» takes «vidas» directly, with no small word in between.",
+  "why": {}
+ },
+ "Aprendí ___ la historia romana.": {
+  "w": "Use just one linking word: «aprendí sobre la historia romana».",
+  "why": {}
+ },
+ "Where are you from? ___": {
+  "w": "Spanish puts the small word first: «¿De dónde…?» (From where…?).",
+  "why": {}
+ },
+ "Who did you give it to? ___": {
+  "w": "Spanish puts the small word first: «¿A quién…?» (To whom…?).",
+  "why": {}
+ },
+ "Who are you going with? ___": {
+  "w": "Spanish puts the small word first: «¿Con quién…?» (With whom…?).",
+  "why": {}
+ },
+ "What is it for? ___": {
+  "w": "\"What for\" is «¿Para qué…?».",
+  "why": {}
+ },
+ "What are you talking about? ___": {
+  "w": "Spanish puts the small word first: «¿De qué…?» (About what…?).",
+  "why": {}
+ },
+ "The person I work with: ___": {
+  "w": "The small word goes before «la que»: «con la que» (with whom).",
+  "why": {}
+ },
+ "I don't have anyone to drink it with: No tengo ___ tomarlo.": {
+  "w": "For a person, «con quién» is short and natural: \"anyone to drink it with\".",
+  "why": {}
+ },
+ "Otro ejemplo ___ hablamos en clase. (that we talked about)": {
+  "w": "The «de» goes BEFORE «que»: «del que» (that we talked about).",
+  "why": {}
+ },
+ "El trabajo consiste ___ tres partes.": {
+  "w": "\"Consists of\" is «consistir en», not «de».",
+  "why": {}
+ },
+ "Le pedí ayuda ___ un hispanohablante de Colombia.": {
+  "w": "A person receiving the action needs «a» in front. This is the «personal a».",
+  "why": {}
+ },
+ "Siempre pienso ___ mi familia cuando estoy lejos.": {
+  "w": "\"Think about\" someone is «pensar en».",
+  "why": {
+   "de": "«Pensar de» means to have an opinion. Here you're thinking about your family.",
+   "a": "«Pensar a» isn't used in Spanish."
+  }
+ },
+ "Mi primo se casó ___ su novia en el templo.": {
+  "w": "\"To marry someone\" is «casarse con».",
+  "why": {
+   "a": "«Casarse a» doesn't exist. This verb never takes «a».",
+   "de": "«Casarse de» doesn't exist. You marry «con» someone."
+  }
+ },
+ "Anoche soñé ___ el examen del LSAT.": {
+  "w": "\"Dream about\" is «soñar con».",
+  "why": {
+   "de": "«Soñar de» copies the English \"dream of\". It isn't normal.",
+   "en": "«Soñar en» isn't used. This verb takes a different small word."
+  }
+ },
+ "Mañana voy a visitar ___ mis abuelos.": {
+  "w": "A person receiving the action needs «a» in front (the «personal a»).",
+  "why": {
+   "con": "«Visitar con» copies \"visit with\". You visit people directly.",
+   "(nada)": "Without it, the «personal a» is missing. Grandparents are people."
+  }
+ },
+ "Mi hermano se enamoró ___ una chica de Orem.": {
+  "w": "\"Fall in love with\" is «enamorarse de».",
+  "why": {
+   "con": "«Enamorarse con» isn't the normal form. This verb takes a different word.",
+   "en": "«Enamorarse en» isn't used. It would point to a place, not the person."
+  }
+ },
+ "Mis planes dependen ___ los resultados del LSAT.": {
+  "w": "\"Depend on\" is «depender de», not «en».",
+  "why": {
+   "en": "«Depender en» copies the English \"depend on\". It isn't correct.",
+   "con": "«Depender con» doesn't exist in Spanish."
+  }
+ },
+ "Acabo ___ salir del gimnasio.": {
+  "w": "«Acabar de» plus a basic verb means to have just done something.",
+  "why": {
+   "a": "«Acabar a» doesn't exist. «Acabo de» means I just.",
+   "en": "«Acabar en» means to end up in something («acabó en tragedia»), not \"just\"."
+  }
+ },
+ "Mañana empiezo ___ trabajar en el despacho.": {
+  "w": "Say «empezar a» before a basic verb: start to do something.",
+  "why": {
+   "de": "«Empezar de» isn't used before a basic verb. This verb takes «a».",
+   "en": "«Empezar en» marks a place or time. It doesn't go before a basic verb."
+  }
+ },
+ "El trabajo consiste ___ revisar contratos.": {
+  "w": "\"Consist of\" is «consistir en».",
+  "why": {
+   "de": "«Consistir de» copies the English \"consist of\". Standard Spanish uses another word.",
+   "a": "«Consistir a» doesn't exist in Spanish."
+  }
+ },
+ "Voy a tratar ___ terminar el ensayo hoy.": {
+  "w": "\"Try to\" is «tratar de» plus a basic verb.",
+  "why": {
+   "a": "«Tratar a» means to treat a person. Here you mean \"try to\".",
+   "en": "«Tratar en» doesn't exist before a basic verb."
+  }
+ },
+ "Mi amigo me ayudó ___ mudarme al nuevo departamento.": {
+  "w": "«Ayudar a» plus a basic verb: help to do something.",
+  "why": {
+   "de": "«Ayudar de» doesn't exist. Use «a» before the basic verb.",
+   "en": "«Ayudar en» goes with a noun («en la mudanza»), not a basic verb."
+  }
+ },
+ "Quedamos ___ vernos en el templo a las siete.": {
+  "w": "«Quedar en» means to agree to do something.",
+  "why": {
+   "de": "This is also correct: «quedar de» plus a basic verb is very common in Mexico.",
+   "a": "«Quedar a» isn't used to mean agreeing on something."
+  }
+ },
+ "¿Te acuerdas ___ mi primo que vive en Texas?": {
+  "w": "«Acordarse de» means to remember. It always takes «de».",
+  "why": {
+   "a": "«Acordarse a» doesn't exist. The verb always takes «de».",
+   "en": "«Acordarse en» doesn't exist. The verb always takes «de»."
+  }
+ },
+ "Estaba tan concentrado que no me di cuenta ___ la hora.": {
+  "w": "«Darse cuenta de» means to realize or notice.",
+  "why": {
+   "en": "«Darse cuenta en» doesn't exist. It's always «darse cuenta de».",
+   "a": "«Darse cuenta a» doesn't exist. It's always «darse cuenta de»."
+  }
+ },
+ "Estoy buscando ___ abogado que hable español.": {
+  "w": "No «personal a» for an unknown person, here any lawyer who speaks Spanish.",
+  "why": {
+   "al": "«Al» means a specific person. Here it's any lawyer, shown by the verb form «hable».",
+   "a el": "«A el» always merges into «al». And no «a» belongs here."
+  }
+ },
+ "Estoy buscando ___ abogado que me recomendaste.": {
+  "w": "A specific person needs the «personal a», and «a» + «el» becomes «al».",
+  "why": {
+   "el": "The «personal a» is missing. This is a specific lawyer, a person.",
+   "a el": "«A» + «el» always shrinks to «al». You never write «a el»."
+  }
+ },
+ "Ese libro es más largo ___ que pensaba.": {
+  "w": "Comparing with a whole idea («que pensaba») takes «más… de lo que».",
+  "why": {
+   "que lo": "You sometimes hear this, but before «lo que» the standard is «de lo que».",
+   "de": "«Lo» is missing. «Que pensaba» is an idea, so you need «de lo que»."
+  }
+ },
+ "En el juicio declararon más ___ veinte testigos.": {
+  "w": "Before a number, \"more than\" is «más de»: «más de veinte».",
+  "why": {
+   "que": "«Más que» with numbers is only for negatives («no más que»). This sentence is positive.",
+   "de lo": "«Lo» doesn't go before a number, only before «que» plus a verb."
+  }
+ },
+ "¿Cuál está bien? (I met your brother at BYU)": {
+  "w": "A specific person receiving the action takes the «personal a».",
+  "why": {
+   "Conocí tu hermano en BYU.": "The «personal a» is missing. Your brother is a specific person.",
+   "Conocí con tu hermano en BYU.": "«Conocer con» doesn't exist. With people, «conocer» takes «a»."
+  }
+ },
+ "¿Cuál está bien? (I want to marry her)": {
+  "w": "Say «casarse con» someone, never «casarse a».",
+  "why": {
+   "Quiero casarme a ella.": "«Casarse a» doesn't exist in Spanish. It copies English.",
+   "Quiero casarme ella.": "A small word is missing. «Casarse» always needs one before the person."
+  }
+ },
+ "Llegaron más personas ___ las que esperábamos.": {
+  "w": "Comparing with a noun («personas») takes «más… de las que».",
+  "why": {
+   "que": "You sometimes hear this, but with «las que» the standard is «de las que».",
+   "de lo": "«Lo» has no gender. «Personas» is feminine plural: «de las que»."
+  }
+ },
+ "No hago más ___ estudiar para el LSAT.": {
+  "w": "«No… más que» means only: \"I do nothing but study\".",
+  "why": {
+   "de": "«Más de» means more than an amount. Here you mean \"only\".",
+   "de lo": "«De lo» compares amounts. Here you mean \"only\"."
+  }
+ },
+ "El juez tardó dos horas ___ dar el veredicto.": {
+  "w": "«Tardar en» plus a basic verb means to take time doing something.",
+  "why": {
+   "de": "«Tardar de» doesn't exist. Use «en» before the basic verb.",
+   "a": "«Tardar a» doesn't exist. Use «en» before the basic verb."
+  }
+ },
+ "Mi suegro insistió ___ pagar la cena.": {
+  "w": "\"Insist on\" is «insistir en».",
+  "why": {
+   "de": "«Insistir de» doesn't exist. This verb takes «en».",
+   "a": "«Insistir a» doesn't exist. This verb takes «en»."
+  }
+ },
+ "El libro está ___ la mesa.": {
+  "w": "The everyday word for \"on\" is «en». Use it if you're unsure.",
+  "why": {
+   "encima": "«Encima» can't go right before the object. Say «encima de».",
+   "sobre de": "Never put «de» after «sobre»."
+  }
+ },
+ "Estoy ___ el tren, llego en diez minutos.": {
+  "w": "For trains, buses, cars and planes, \"on\" or \"in\" is «en».",
+  "why": {
+   "sobre": "«Sobre el tren» means on the roof of the train.",
+   "encima del": "«Encima del tren» means up on the roof, like in a movie."
+  }
+ },
+ "El cuadro está ___ la pared.": {
+  "w": "For walls and floors, use «en».",
+  "why": {
+   "arriba de": "«Arriba de la pared» means higher than the wall, not hanging on it.",
+   "encima de": "«Encima de la pared» means standing on top of the wall, like a cat on a fence."
+  }
+ },
+ "El gato se subió ___ refri.": {
+  "w": "\"On top of\" is «encima de». It always takes «de» («de» + «el» = «del»).",
+  "why": {
+   "encima el": "«De» is missing: «encima de» + «el» = «encima del».",
+   "en el": "«En el refri» sounds like inside the fridge."
+  }
+ },
+ "La lámpara cuelga ___ la mesa, sin tocarla.": {
+  "w": "Higher up and not touching is «arriba de».",
+  "why": {
+   "en": "«En la mesa» means the lamp is sitting on the table.",
+   "sobre de": "Never put «de» after «sobre»."
+  }
+ },
+ "Vimos un documental ___ Napoleón.": {
+  "w": "\"About\" a topic is «sobre» (or «de»).",
+  "why": {
+   "encima de": "«Encima de» is only for location, never \"about\".",
+   "en": "A topic doesn't take «en». Use «sobre» or «de»."
+  }
+ },
+ "Estoy pensando ___ el examen de mañana.": {
+  "w": "\"Think about\" is «pensar en».",
+  "why": {
+   "sobre": "With «pensar», \"think about\" is «en», not «sobre».",
+   "de": "«Pensar de» asks for an opinion: «¿Qué piensa de esto?»."
+  }
+ },
+ "Deje los papeles ___ el escritorio, no en el cajón.": {
+  "w": "«Sobre» means on the surface. It makes clear you mean on, not inside.",
+  "why": {
+   "sobre de": "Never put «de» after «sobre».",
+   "encima": "«Encima» can't go right before the object. Say «encima del escritorio»."
+  }
+ }
+}

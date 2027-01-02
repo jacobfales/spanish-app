@@ -1,0 +1,244 @@
+{
+ "___ salud de sus padres es importante.": {
+  "w": "«Salud» is a feminine word, so it takes «la»: «la salud».",
+  "why": {}
+ },
+ "Busca el país en ___ mapa.": {
+  "w": "«Mapa» is masculine even though it ends in «-a»: «el mapa».",
+  "why": {}
+ },
+ "Hice ___ línea cronológica de Roma.": {
+  "w": "«Línea» is a feminine word, so use «una»: «una línea».",
+  "why": {}
+ },
+ "César no fue ___ persona en cruzar un río.": {
+  "w": "«Persona» is always feminine, even when it means a man: «la primera persona».",
+  "why": {}
+ },
+ "Mi hermana compró ___ para la boda.": {
+  "w": "«Vestido» (dress) is a masculine word: «el vestido», «un vestido».",
+  "why": {}
+ },
+ "¿Me das ___, por favor?": {
+  "w": "«Agüita» is feminine: «una agüita». Only words starting with a stressed «a», like «el agua», borrow «el».",
+  "why": {}
+ },
+ "Los templarios eran ___ de caballeros.": {
+  "w": "«La orden» is a religious or military group. «El orden» means sequence, the way things are arranged.",
+  "why": {}
+ },
+ "Roma controlaba ___ del norte de África.": {
+  "w": "The word is «territorio», masculine and ending in «-o»: «el territorio».",
+  "why": {}
+ },
+ "Todas las personas se mantienen ___ todo el día.": {
+  "w": "«Personas» is feminine, so say «activas». «Abierto» (open) is for things like stores.",
+  "why": {}
+ },
+ "Te lo pongo con viñetas ___.": {
+  "w": "A describing word matches a plural noun by being plural too: «viñetas simples».",
+  "why": {}
+ },
+ "Sila vivió al final de la República ___.": {
+  "w": "«Romano» describes, so it goes after the noun and matches it: «la República romana».",
+  "why": {}
+ },
+ "____ problema es grave.": {
+  "w": "Many Greek-origin words ending in «-ma» are masculine: «el problema».",
+  "why": {
+   "La": "«La» is feminine, but «problema», a Greek «-ma» word, is masculine."
+  }
+ },
+ "____ canción es bonita.": {
+  "w": "Words ending in «-ción» are feminine: «la canción».",
+  "why": {
+   "El": "«El» is masculine, but words ending in «-ción» are feminine."
+  }
+ },
+ "____ agua está fría.": {
+  "w": "«Agua» starts with a stressed «a», so it takes «el». It stays feminine: «el agua fría».",
+  "why": {
+   "La": "«Agua» starts with a stressed «a», so the singular takes «el», not «la»."
+  }
+ },
+ "Levanta ____ mano.": {
+  "w": "Exception: «mano» ends in «-o» but is feminine: «la mano».",
+  "why": {
+   "el": "«El» is masculine, but «mano» is feminine even though it ends in «-o»."
+  }
+ },
+ "____ idioma español.": {
+  "w": "Greek-origin «-ma» words are masculine: «el idioma».",
+  "why": {
+   "La": "«La» is feminine, but «idioma», a Greek «-ma» word, is masculine."
+  }
+ },
+ "Tenemos ___ problema con el contrato.": {
+  "w": "«Problema» is masculine even though it ends in «-a», because it comes from Greek: «un problema».",
+  "why": {
+   "una": "«Una» is feminine, but «problema» is masculine.",
+   "uno": "«Uno» stands alone, with no noun. Before «problema» it shortens to «un»."
+  }
+ },
+ "Siempre me lavo ___ manos antes de comer.": {
+  "w": "«Mano» is feminine even though it ends in «-o»: «la mano», «las manos».",
+  "why": {
+   "los": "«Los» is masculine, but «manos» is feminine.",
+   "les": "«Les» means \"to them\". It is a pronoun, not a word for \"the\"."
+  }
+ },
+ "___ día de mi graduación en BYU fue muy bonito.": {
+  "w": "«Día» is masculine even though it ends in «-a»: «el día».",
+  "why": {
+   "La": "«La» is feminine, but «día» is masculine even though it ends in «-a».",
+   "Lo": "«Lo» has no gender and does not go before nouns like «día»."
+  }
+ },
+ "Mi esposa tomó una foto muy ___ del templo de Provo.": {
+  "w": "«Foto» is short for «fotografía», so it is feminine: «la foto bonita».",
+  "why": {
+   "bonito": "«Bonito» is masculine, but «foto», short for «fotografía», is feminine.",
+   "bonitos": "«Bonitos» is plural and masculine, but «una foto» is singular and feminine."
+  }
+ },
+ "___ agua del bebedero del gimnasio está fría.": {
+  "w": "«Agua» starts with a stressed «a», so singular uses «el», though the word is feminine.",
+  "why": {
+   "La": "With a stressed «a», the singular takes «el», not «la».",
+   "Las": "«Las» is plural, but «agua» and «está» are singular."
+  }
+ },
+ "La gente de México ___ muy amable.": {
+  "w": "«Gente» (people) is one singular noun in Spanish: «la gente es».",
+  "why": {
+   "son": "«Son» is plural, but «gente» is a singular noun.",
+   "están": "«Están» is plural, and a personality trait like «amable» needs «ser»."
+  }
+ },
+ "El español es un idioma muy ___.": {
+  "w": "«Idioma» is masculine, a Greek «-ma» word: «un idioma bonito».",
+  "why": {
+   "bonita": "«Bonita» is feminine, but «idioma» is masculine.",
+   "bonitos": "«Bonitos» is plural, but «un idioma» is singular."
+  }
+ },
+ "___ canción del himnario que más me gusta es «Soy un hijo de Dios».": {
+  "w": "Words ending in «-ción» are feminine: «la canción».",
+  "why": {
+   "El": "«El» is masculine, but «canción», ending in «-ción», is feminine.",
+   "Lo": "«Lo» has no gender and does not go before nouns like «canción»."
+  }
+ },
+ "Necesito ___ mapa de Cancún para no perderme en las vacaciones.": {
+  "w": "«Mapa» is masculine even though it ends in «-a»: «el mapa», «un mapa».",
+  "why": {
+   "una": "«Una» is feminine, but «mapa» is masculine even though it ends in «-a».",
+   "unos": "«Unos» is plural, but you only need one map."
+  }
+ },
+ "El agua del río está muy ___.": {
+  "w": "We say «el agua», but the word is feminine, so describe it that way: «el agua fría».",
+  "why": {
+   "frío": "«Frío» is masculine. «Agua» uses «el», but the word is feminine.",
+   "fríos": "«Fríos» is plural and masculine, but «el agua» is singular and feminine."
+  }
+ },
+ "___ verdad es que no estudié para el examen.": {
+  "w": "Words ending in «-dad» are feminine: «la verdad».",
+  "why": {
+   "El": "«El» is masculine, but words ending in «-dad» are feminine.",
+   "Lo": "«Lo» has no gender and does not go before nouns like «verdad»."
+  }
+ },
+ "Mi hermano se compró ___ moto nueva.": {
+  "w": "«Moto» is short for «motocicleta», so it is feminine: «una moto».",
+  "why": {
+   "un": "«Un» is masculine, but «moto», short for «motocicleta», is feminine.",
+   "uno": "«Uno» stands alone with no noun, and «moto» is feminine."
+  }
+ },
+ "El tema de mi trabajo final de historia es muy ___.": {
+  "w": "«Tema» is masculine, a Greek «-ma» word: «el tema complicado».",
+  "why": {
+   "complicada": "«Complicada» is feminine, but «tema» is masculine.",
+   "complicados": "«Complicados» is plural, but «el tema» is singular."
+  }
+ },
+ "¿Cuál está bien? (la gente)": {
+  "w": "«Gente» is feminine and singular: «la gente está contenta».",
+  "why": {
+   "La gente están contentos.": "«Gente» is singular and feminine, so neither «están» nor «contentos» works.",
+   "La gente está contento.": "«Contento» is masculine, but «gente» is feminine."
+  }
+ },
+ "Las aguas del lago Utah están ___ en marzo.": {
+  "w": "The plural shows that «agua» is feminine: «las aguas frías».",
+  "why": {
+   "fríos": "«Fríos» is masculine, but «aguas» is feminine.",
+   "fría": "«Fría» is singular, but «las aguas» is plural."
+  }
+ },
+ "Mi abuelo compró ___ radio viejo en el mercado.": {
+  "w": "In Mexico, the radio set is «el radio». «Viejo» is masculine too, so use «un».",
+  "why": {
+   "una": "«Una radio» usually means the station. «Viejo» is masculine, so use «un».",
+   "unos": "«Unos» is plural, but «radio viejo» is singular."
+  }
+ },
+ "La actitud del cliente fue muy ___.": {
+  "w": "Words ending in «-tud» are feminine: «la actitud positiva».",
+  "why": {
+   "positivo": "«Positivo» is masculine, but «actitud», ending in «-tud», is feminine.",
+   "positivos": "«Positivos» is plural and masculine, but «la actitud» is singular and feminine."
+  }
+ },
+ "Siempre tengo ___ hambre después de entrenar.": {
+  "w": "«Hambre» is feminine, though it takes «el» because of its stressed «a»: «mucha hambre».",
+  "why": {
+   "mucho": "People say «mucho hambre», but «hambre» is feminine, so «mucha» is correct.",
+   "muchos": "«Muchos» is plural and masculine, but «hambre» is singular and feminine."
+  }
+ },
+ "¿Cuál está bien? (el programa)": {
+  "w": "«Programa» is masculine, a Greek «-ma» word: «un programa bueno».",
+  "why": {
+   "Tuvimos una programa muy buena en la estaca.": "«Programa» is masculine, so neither «una» nor «buena» works.",
+   "Tuvimos un programa muy buena en la estaca.": "«Buena» is feminine, but «programa» is masculine."
+  }
+ },
+ "Me duele la mano ___ después del press de banca.": {
+  "w": "«Mano» is a feminine word: «la mano derecha».",
+  "why": {
+   "derecho": "«Derecho» is masculine, but «mano» is feminine.",
+   "derechos": "«Derechos» is plural and masculine, but «la mano» is singular and feminine."
+  }
+ },
+ "Vimos un águila muy ___ en el cañón de Provo.": {
+  "w": "«Águila» is feminine. It takes «un» only because it starts with a stressed «a».",
+  "why": {
+   "bonito": "«Bonito» is masculine. «Un» is only for the stressed «a». «Águila» is feminine.",
+   "bonitos": "«Bonitos» is plural and masculine, but «un águila» is singular and feminine."
+  }
+ },
+ "El arma del crimen estaba ___ debajo del asiento.": {
+  "w": "«Arma» is feminine («el arma», «las armas»), so it is «el arma oculta».",
+  "why": {
+   "oculto": "«Oculto» is masculine. «El» is only for the stressed «a». «Arma» is feminine.",
+   "ocultos": "«Ocultos» is plural and masculine, but «el arma» is singular and feminine."
+  }
+ },
+ "El abogado y la secretaria están muy ___ hoy.": {
+  "w": "A man and a woman together take the masculine plural: «ocupados».",
+  "why": {
+   "ocupadas": "«Ocupadas» is only for all women. With a man in the group, use masculine.",
+   "ocupado": "«Ocupado» is singular, but there are two people."
+  }
+ },
+ "¿Cuál está bien? (el clima)": {
+  "w": "«Clima» is masculine, a Greek «-ma» word: «el clima seco».",
+  "why": {
+   "La clima de Provo es muy seca.": "«Clima» is masculine, so neither «la» nor «seca» works.",
+   "El clima de Provo es muy seca.": "«Seca» is feminine, but «clima» is masculine."
+  }
+ }
+}

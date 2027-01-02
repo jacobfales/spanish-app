@@ -163,6 +163,16 @@ need('id="mexicano"' in gram and 'gramatica.html#mexicano' in idx, 'Sonar más m
 need('UNA SOLA TARJETA POR COSA' in app, 'app.js: prompts must say one Anki card per thing, never a word card plus a sentence card')
 # Claude talks like a real person, not an assistant (Jacob 12/30/26)
 need('const HABLA' in app and '¡Excelente pregunta!' in app and ':[HABLA,`EN LA OBRA' in app, 'app.js: Mañana must carry HABLA (talk like a real Mexican, short turns, no assistant phrases)')
+# Lecciones en 2 pasos, en inglés (Jacob 1/2/27: «para entender necesito inglés»; lee la lección entera, luego practica)
+_en = sp.run(['node', '-e', '''global.window={};require("./preguntas.js");require("./lecciones.js");require("./en.js");
+for(const t of window.TEMAS){const x=window.LECCIONES[t.k],e=window.LEC_EN[t.k];
+ if(!e||!e.sub||!e.ojo||!e.big||!e.big.h||e.big.a.length!==2||e.big.a.some(r=>r.length!==3)||!e.es||e.es.a.length!==2||e.f.length!==x.f.length||(x.mas||[]).length!==(e.mas||[]).length||(x.mas||[]).some((m,j)=>!e.mas[j].t||e.mas[j].f.length!==m.f.length))console.log("LEC_EN "+t.k);
+ for(const q of window.PREGUNTAS[t.k]||[])if(!window.EN[q.s]||!window.EN[q.s].w)console.log("no English: "+q.s)}'''], cwd=R, capture_output=True, text=True)
+need(_en.returncode == 0 and not _en.stdout.strip(), 'English lessons: every topic needs LEC_EN (sub, big rule, es labels, rows, ojo, mas) and every quiz question needs English in en.js (node tools/build_en.js). Broken: ' + (_en.stdout.strip()[:300] or _en.stderr.strip()[:200]))
+_rp = txt('reglas-page.js')
+need(all(x in _rp for x in ("'READ THE LESSON'", "'PRACTICE'", "'ls-lang'", "'spanish-lang'", 'window.EN', 'dibujaRegla(m.k,lg)')), 'reglas-page.js: each topic must be Step 1 READ THE LESSON, Step 2 PRACTICE (inline questions with English explanations), plus the English/Español switch')
+need("'en.js'" in sw and 'src="en.js"' in gram and 'src="en.js"' in txt('practica.html') and 'src="porque.js"' in gram, 'en.js (and porque.js on Reglas) must be loaded and cached')
+need("langLeccion()==='en'" in txt('practica.html') and "'spanish-lang'" in txt('lecciones.js'), 'practica.html: quiz feedback must use English explanations when the language is English (default)')
 if fails:
     print('❌ HARD RULE broken (see CLAUDE.md):'); [print('  -', f) for f in fails]; sys.exit(1)
 print('✅ All hard rules OK')

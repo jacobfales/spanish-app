@@ -1,0 +1,190 @@
+{
+ "En esa ciudad las personas están ___ toda la noche. (awake)": {
+  "w": "«Personas» is feminine plural, so say «despiertas». «Abierto» (open) is for things.",
+  "why": {}
+ },
+ "Escríbelo en listas ___, por favor. (short)": {
+  "w": "«Listas» is feminine plural, so the describing word matches it: «cortas».",
+  "why": {}
+ },
+ "Mi papá es una persona muy ___. (generous)": {
+  "w": "The word «persona» controls the ending, and it is feminine, even for your dad: «generosa».",
+  "why": {}
+ },
+ "Estudiamos la cultura ___. (Roman)": {
+  "w": "«Romano» describes, so it goes after «cultura» and matches its feminine form: «romana».",
+  "why": {}
+ },
+ "Te recomiendo nuestro helado ___. (homemade)": {
+  "w": "«Helado» is masculine, so the describing word is too: «nuestro helado casero».",
+  "why": {}
+ },
+ "Las casas ___ son bonitas.": {
+  "w": "«Casas» is feminine and plural, so use «blancas».",
+  "why": {
+   "blancos": "This is masculine. «Casas» is feminine: «blancas».",
+   "blanca": "This is singular. There are several houses: «blancas»."
+  }
+ },
+ "El chico es ___.": {
+  "w": "One boy is masculine and singular: «alto».",
+  "why": {
+   "alta": "This is feminine. «Chico» is masculine.",
+   "altos": "This is plural. There is only one boy."
+  }
+ },
+ "Mis hermanas son muy ___.": {
+  "w": "«Hermanas» is feminine plural, so use «simpáticas».",
+  "why": {
+   "simpáticos": "This is masculine. They are sisters: «simpáticas».",
+   "simpática": "This is singular. There are several sisters."
+  }
+ },
+ "Tengo dos clases ___.": {
+  "w": "Describing words ending in a consonant add «-es» for plural: «difícil» → «difíciles».",
+  "why": {
+   "difícil": "This is singular. There are two classes: «difíciles».",
+   "difícils": "After a consonant, the plural adds «-es»: «difíciles»."
+  }
+ },
+ "Juan y María son ___.": {
+  "w": "A mixed group, man plus woman, uses the masculine plural.",
+  "why": {
+   "altas": "Feminine only if ALL are women. With Juan included: «altos».",
+   "alto": "This is singular. There are two people: «altos»."
+  }
+ },
+ "La gente ___ muy amable aquí.": {
+  "w": "«Gente» is a singular word (like \"family\"), so say «la gente es».",
+  "why": {
+   "son": "«Gente» feels plural but is singular: «la gente es».",
+   "somos": "«Somos» means \"we are\"."
+  }
+ },
+ "Mi familia ___ en Provo.": {
+  "w": "«Familia» is a singular word, so use «vive».",
+  "why": {
+   "viven": "«Familia» counts as one thing: «vive».",
+   "vivimos": "«Vivimos» means \"we live\". The subject is «mi familia»: «vive»."
+  }
+ },
+ "Me ___ los libros de historia.": {
+  "w": "With «gustar», the thing liked controls the verb. «Los libros» is plural: «gustan».",
+  "why": {
+   "gusta": "«Los libros» is plural: «me gustan».",
+   "gusto": "«Gusto» is the \"I\" form. With «gustar», the thing liked controls the verb: «me gustan»."
+  }
+ },
+ "Se ___ casas en esta calle.": {
+  "w": "«Casas» is plural, so the verb is too: «se venden casas».",
+  "why": {
+   "vende": "There are several houses, so: «se venden».",
+   "vendo": "«Vendo» means \"I sell\"."
+  }
+ },
+ "El agua del lago está muy ___.": {
+  "w": "«Agua» is feminine. It uses «el» only for the stressed «a», so say «fría».",
+  "why": {
+   "frío": "Don't let «el» trick you. «Agua» is feminine: «fría».",
+   "fríos": "This is plural. It is one body of water: «fría»."
+  }
+ },
+ "Es un problema muy ___.": {
+  "w": "Describing words ending in «-e» don't change for gender, only number: «grave», «graves».",
+  "why": {
+   "graves": "This is plural. It is just one problem: «grave».",
+   "gravo": "Words ending in «-e» don't switch to «-o»: «grave»."
+  }
+ },
+ "Los problemas del cliente son ___.": {
+  "w": "«Problemas» is plural, so use «graves».",
+  "why": {
+   "grave": "This is singular. There are several problems: «graves».",
+   "gravos": "Words ending in «-e» don't switch to «-o». Plural: «graves»."
+  }
+ },
+ "César fue ___ persona muy ambiciosa.": {
+  "w": "«Persona» is always feminine, even for a man: «una persona».",
+  "why": {
+   "un": "«Persona» is feminine, even for Caesar: «una».",
+   "uno": "«Uno» stands alone, with no noun after it."
+  }
+ },
+ "Hay ___ gente en la plaza.": {
+  "w": "«Gente» is feminine singular: «mucha gente».",
+  "why": {
+   "mucho": "«Gente» is feminine: «mucha».",
+   "muchas": "«Gente» is singular: «mucha»."
+  }
+ },
+ "___ las personas llegaron tarde.": {
+  "w": "«Personas» is feminine plural, so use «todas».",
+  "why": {
+   "Todos": "«Personas» is feminine, so «todas», even if men are included.",
+   "Toda": "This is singular. There are several people: «todas»."
+  }
+ },
+ "Tengo la mano ___. (dirty)": {
+  "w": "«Mano» is feminine even though it ends in «-o»: «la mano sucia».",
+  "why": {
+   "sucio": "«Mano» ends in «-o» but is feminine: «sucia».",
+   "sucias": "This is plural. It is one hand: «sucia»."
+  }
+ },
+ "Las personas que conocí eran muy ___. (kind)": {
+  "w": "Words ending in «-e» change only for number. «Personas» is plural: «amables».",
+  "why": {
+   "amable": "This is singular. There are several people: «amables».",
+   "amablas": "Words ending in «-e» don't switch to «-a». Plural: «amables»."
+  }
+ },
+ "Cada uno de los estudiantes ___ su libro.": {
+  "w": "«Cada uno» (each one) is singular, even about many people: «tiene».",
+  "why": {
+   "tienen": "«Cada uno» is singular: «tiene».",
+   "tenemos": "«Tenemos» means \"we have\"."
+  }
+ },
+ "El sistema es muy ___.": {
+  "w": "«Sistema», a Greek «-ma» word, is masculine: «complicado».",
+  "why": {
+   "complicada": "«Sistema» ends in «-a» but is masculine: «complicado».",
+   "complicados": "This is plural. It is just one system."
+  }
+ },
+ "Las fotos salieron ___. (blurry)": {
+  "w": "«Foto» is feminine (short for «fotografía»): «las fotos borrosas».",
+  "why": {
+   "borrosos": "«Foto» ends in «-o» but is feminine: «borrosas».",
+   "borrosa": "This is singular. There are several photos: «borrosas»."
+  }
+ },
+ "Las mujeres de mi familia son muy ___. (happy)": {
+  "w": "«Feliz» becomes «felices»: the «z» changes to «c» before «-es».",
+  "why": {
+   "felizes": "The «z» changes to «c» in the plural: «felices».",
+   "feliz": "This is singular. There are several women: «felices»."
+  }
+ },
+ "Ella está muy ___. (tired)": {
+  "w": "«Ella» is one female, so use the feminine singular: «cansada».",
+  "why": {
+   "cansado": "This is masculine. It is «ella»: «cansada».",
+   "cansadas": "This is plural. It is one person: «cansada»."
+  }
+ },
+ "Mi abuela y mi tía están ___.": {
+  "w": "Everyone here is a woman, so use the feminine plural.",
+  "why": {
+   "contentos": "Masculine only if a man is in the group. These are two women: «contentas».",
+   "contenta": "This is singular. There are two people: «contentas»."
+  }
+ },
+ "Mi tía y mi tío están ___.": {
+  "w": "A mixed group takes the masculine plural: «contentos».",
+  "why": {
+   "contentas": "With a man in the group, use masculine: «contentos».",
+   "contento": "This is singular. There are two people: «contentos»."
+  }
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "Te recomiendo que ___ nuestro helado.": {
+  "w": "«Te recomiendo que» takes the subjunctive (verb form for wishes and doubts). «Probar» also means try food.",
+  "why": {}
+ },
+ "El mandamiento fue no ___ del fruto.": {
+  "w": "Without «que» there is no subjunctive. After «fue», use the base verb: «comer».",
+  "why": {}
+ },
+ "Es como si ___ otro idioma para separarse unos de otros. (crear)": {
+  "w": "«Como si» (as if) takes the past subjunctive, like «crearan». Never the present.",
+  "why": {}
+ },
+ "Quiero que tú ____ conmigo.": {
+  "w": "A wish plus «que» plus another person takes the subjunctive (verb form for wishes and doubts): «vengas».",
+  "why": {
+   "vienes": "«Vienes» is the regular fact form. Wanting someone else to do something needs the subjunctive."
+  }
+ },
+ "Creo que ____ verdad.": {
+  "w": "«Creo que» shows you are sure, so use the regular fact form (indicative): «es».",
+  "why": {
+   "sea": "«Sea» is subjunctive, used for doubt. «Creo que» shows you are sure."
+  }
+ },
+ "Dudo que ____ verdad.": {
+  "w": "Doubt takes the subjunctive (verb form for wishes and doubts): «sea».",
+  "why": {
+   "es": "«Es» is the regular form, for certainty. «Dudo» needs the subjunctive."
+  }
+ },
+ "Ojalá que mañana no ____.": {
+  "w": "«Ojalá» (hopefully) takes the subjunctive: «llueva».",
+  "why": {
+   "llueve": "«Llueve» states a fact. «Ojalá» always needs the subjunctive."
+  }
+ },
+ "Cuando ____ a Provo, llámame.": {
+  "w": "«Cuando» about the future takes the subjunctive: «llegues».",
+  "why": {
+   "llegas": "«Llegas» states a fact or habit. «Llámame» shows this is future, so use «llegues»."
+  }
+ },
+ "Es importante que ____ cada día.": {
+  "w": "A general judgment like «es importante» plus «que» takes the subjunctive: «estudies».",
+  "why": {
+   "estudias": "«Estudias» is the regular form. «Es importante que» needs the subjunctive."
+  }
+ },
+ "Quiero que tú ___ conmigo al templo.": {
+  "w": "A wish plus «que» plus another person takes the subjunctive: «vengas».",
+  "why": {
+   "vienes": "«Vienes» is the regular form. Wanting someone else to do something needs the subjunctive.",
+   "venir": "The base verb works only with the same person. Here there is «que tú»."
+  }
+ },
+ "Quiero ___ al gym hoy.": {
+  "w": "Same person wants and goes, so use the base verb: «quiero ir».",
+  "why": {
+   "vaya": "The subjunctive needs «que» and a second person. Here it is just you.",
+   "voy": "You cannot say «quiero voy». Same person takes the base verb."
+  }
+ },
+ "Creo que el juez ___ justo.": {
+  "w": "«Creo que» shows certainty, so use the regular fact form: «es».",
+  "why": {
+   "sea": "The subjunctive is for doubt. «Creo que» shows certainty.",
+   "ser": "After «que» you need a conjugated verb, not the base form."
+  }
+ },
+ "No creo que el juez ___ justo.": {
+  "w": "«No creo que» shows doubt, so use the subjunctive: «sea».",
+  "why": {
+   "es": "«Es» shows certainty. «No creo» shows doubt: use «sea».",
+   "ser": "After «que» you need a conjugated verb, not the base form."
+  }
+ },
+ "Ojalá que ___ el LSAT.": {
+  "w": "«Ojalá» always takes the subjunctive: «pase».",
+  "why": {
+   "paso": "«Paso» is the regular form. «Ojalá» always needs the subjunctive.",
+   "pasar": "After «ojalá que», use a conjugated subjunctive verb, not the base form."
+  }
+ },
+ "Cuando ___ a la escuela de derecho, voy a estudiar mucho.": {
+  "w": "«Cuando» about something in the future takes the subjunctive: «entre».",
+  "why": {
+   "entro": "«Entro» states a habit or fact. This has not happened yet, so use «entre».",
+   "entraré": "The future tense is not used after «cuando». Use the subjunctive."
+  }
+ },
+ "Cuando ___ niño, vivía en Utah.": {
+  "w": "«Cuando» about something that already happened takes the regular past: «era».",
+  "why": {
+   "fui": "«Fui» is a finished past. Childhood is background, so use «era».",
+   "estuve": "«Estar» is not used for age or a stage of life.",
+   "fuera": "The subjunctive is for things that have not happened. Your childhood already happened.",
+   "sea": "«Sea» is present subjunctive, pointing ahead. Your childhood already happened: use «era»."
+  }
+ },
+ "Te presto mi carro para que ___ a la corte.": {
+  "w": "«Para que» (so that) always takes the subjunctive: «llegues».",
+  "why": {
+   "llegas": "«Llegas» is the regular form. «Para que» always needs the subjunctive.",
+   "llegar": "«Para llegar» works without «que». With «para que», use the subjunctive."
+  }
+ },
+ "Es importante que mi esposa ___ bien.": {
+  "w": "«Es importante que» plus another person takes the subjunctive: «descanse».",
+  "why": {
+   "descansa": "«Descansa» is the regular form. «Es importante que» needs the subjunctive.",
+   "descansar": "The base verb goes without «que»: «es importante descansar». Here there is «que»."
+  }
+ },
+ "Si ___ más dinero, compraría una casa en Provo.": {
+  "w": "For an unreal «si» (if) clause, use the past subjunctive («tuviera»), never the 'would' form.",
+  "why": {
+   "tengo": "«Si tengo» means it is possible and pairs with present or future. «Compraría» signals unreal.",
+   "tendría": "The 'would' form never follows «si». Use the past subjunctive."
+  }
+ },
+ "Si estudiara más, ___ mejores calificaciones.": {
+  "w": "After «si» with past subjunctive, the other half uses the 'would' form: «sacaría».",
+  "why": {
+   "sacara": "«Sacara» belongs in the «si» half. The other half takes the 'would' form.",
+   "saco": "Present tense does not match the unreal «si estudiara»."
+  }
+ },
+ "Si ___ tiempo mañana, voy al gym.": {
+  "w": "For a real possibility, «si» takes the regular present: «tengo». Never present subjunctive after «si».",
+  "why": {
+   "tenga": "Never use present subjunctive after «si». Use the regular present.",
+   "tuviera": "«Tuviera» is unreal and pairs with the 'would' form («iría»). Here it is «voy»."
+  }
+ },
+ "No sé qué va a pasar, pero aunque ___ mañana, vamos a ir al partido.": {
+  "w": "«Aunque» with something uncertain (even if) takes the subjunctive: «llueva».",
+  "why": {
+   "llueve": "«Aunque llueve» means it really is raining. Here you do not know: use «llueva».",
+   "llover": "After «aunque» you need a conjugated verb."
+  }
+ },
+ "Aunque ___ todo el día ayer, fuimos al parque.": {
+  "w": "«Aunque» with a real past fact takes the regular past: «llovió».",
+  "why": {
+   "llueva": "The subjunctive is for uncertain things. It did rain yesterday: it is a fact.",
+   "llover": "After «aunque» you need a conjugated verb."
+  }
+ },
+ "Me alegra que ___ a visitarnos.": {
+  "w": "An emotion plus «que» plus other people takes the subjunctive: «vengan».",
+  "why": {
+   "vienen": "«Vienen» is the regular form. Emotion plus «que» plus someone else needs the subjunctive.",
+   "venir": "«Me alegra venir» would mean you. With «que» and them, use the subjunctive."
+  }
+ },
+ "Es verdad que mi esposa ___ mejor que yo.": {
+  "w": "«Es verdad que» states certainty, so use the regular form: «cocina».",
+  "why": {
+   "cocine": "The subjunctive is for doubt. «Es verdad» shows certainty.",
+   "cocinar": "After «que» you need a conjugated verb."
+  }
+ },
+ "Necesito un abogado que ___ español; ¿conoces a alguno?": {
+  "w": "A person you do not know exists takes the subjunctive: «un abogado que hable».",
+  "why": {
+   "habla": "«Habla» means you know this lawyer exists. «¿Conoces a alguno?» shows you do not.",
+   "hablar": "After «que» you need a conjugated verb."
+  }
+ },
+ "Dudo que el cliente ___ la verdad.": {
+  "w": "Doubt takes the subjunctive: «diga».",
+  "why": {
+   "dice": "«Dice» shows certainty. «Dudo» needs the subjunctive.",
+   "decir": "After «que» you need a conjugated verb."
+  }
+ },
+ "El domingo pasado el obispo me pidió que ___ un discurso, y lo di.": {
+  "w": "A past request («pidió que») takes the past subjunctive: «diera».",
+  "why": {
+   "daba": "«Daba» is the regular form. «Pidió que» needs the subjunctive, in the past.",
+   "dé": "«Dé» is present subjunctive. «Pidió» is past, so use the past subjunctive."
+  }
+ },
+ "Mi esposa quería que yo ___ la cena anoche.": {
+  "w": "A past wish («quería que») for another person takes the past subjunctive: «hiciera».",
+  "why": {
+   "hice": "«Hice» is the regular form. «Quería que» plus another person needs the subjunctive.",
+   "hacía": "«Hacía» is a regular past. A wish plus «que» needs the subjunctive."
+  }
+ },
+ "Te llamo en cuanto ___ del juzgado.": {
+  "w": "«En cuanto» (as soon as) about the future takes the subjunctive, like «cuando»: «salga».",
+  "why": {
+   "salgo": "«Salgo» states a fact or habit. You have not left yet: use «salga».",
+   "saldré": "The future tense does not follow «en cuanto». Use the subjunctive."
+  }
+ },
+ "¿Cuál está bien? (un deseo)": {
+  "w": "«Espero que» about another person takes the subjunctive: «tengas».",
+  "why": {
+   "Espero que tienes un buen día.": "«Tienes» is the regular form. «Espero que» plus another person needs the subjunctive.",
+   "Espero que tendrás un buen día.": "You may hear the future after «espero que», but a wish needs the subjunctive."
+  }
+ },
+ "¿Cuál está bien? (opinión)": {
+  "w": "«Pienso que» takes the regular form. «No pienso que» takes the subjunctive.",
+  "why": {
+   "Pienso que el examen sea mañana.": "«Pienso que» shows certainty: use the regular form, not the subjunctive.",
+   "No pienso que el examen es mañana.": "«No pienso que» shows doubt and needs the subjunctive."
+  }
+ },
+ "¿Cuál está bien? (situación irreal)": {
+  "w": "Unreal «si»: past subjunctive («fuera»), then the 'would' form. Never «si sería».",
+  "why": {
+   "Si sería abogado, ayudaría a mi familia.": "The 'would' form never follows «si». Use the past subjunctive «fuera».",
+   "Si sea abogado, ayudaría a mi familia.": "Never use present subjunctive after «si». Unreal situations take the past subjunctive."
+  }
+ }
+}

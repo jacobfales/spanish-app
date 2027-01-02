@@ -1,0 +1,215 @@
+{
+ "Quieren encargarse de estas cosas ___ sí mismos. (on their own)": {
+  "w": "«Por sí mismos» means on their own. «Para sí» means for their own benefit.",
+  "why": {}
+ },
+ "Fue hacer la investigación ___ mi ensayo.": {
+  "w": "The essay is the goal (\"for my essay\"), so use «para», and don't add «le».",
+  "why": {}
+ },
+ "Gracias ____ la ayuda.": {
+  "w": "«Gracias por» gives the reason for thanking someone.",
+  "why": {
+   "para": "«Para» looks ahead to a goal. Thanks look back at a reason, so use «por»."
+  }
+ },
+ "Estudio ____ ser abogado.": {
+  "w": "Use «para» for a goal: you study to become a lawyer.",
+  "why": {
+   "por": "«Por ser abogado» means because you're already a lawyer. Here it's your goal."
+  }
+ },
+ "La tarea es ____ el viernes.": {
+  "w": "A deadline takes «para».",
+  "why": {
+   "por": "«Por» doesn't mark deadlines. A due date always takes «para»."
+  }
+ },
+ "Te llamo ____ teléfono.": {
+  "w": "The means or method (by phone) takes «por».",
+  "why": {
+   "para": "«Para» is for goals or destinations. The phone is the means."
+  }
+ },
+ "Pagué $20 ____ el libro.": {
+  "w": "An exchange, money for an item, takes «por».",
+  "why": {
+   "para": "«Para el libro» means set aside for the book. Money traded for something takes «por»."
+  }
+ },
+ "____ mí, el subjuntivo es lo más difícil.": {
+  "w": "To give your opinion (\"for me\"), say «para mí».",
+  "why": {
+   "Por": "«Por mí» means because of me or in my place. An opinion is «para mí»."
+  }
+ },
+ "Gracias ___ la ayuda con mi tarea.": {
+  "w": "«Gracias por» introduces the reason for the thanks.",
+  "why": {
+   "para": "«Para» looks ahead to a goal. Thanks go with the reason.",
+   "de": "«Gracias de» isn't used this way. It's always «gracias por»."
+  }
+ },
+ "Este regalo es ___ mi esposa.": {
+  "w": "Use «para» for who receives something.",
+  "why": {
+   "por": "«Por mi esposa» means because of her or in her place. She is receiving it.",
+   "a": "You can't say «es a mi esposa» here. The receiver takes «para»."
+  }
+ },
+ "Salgo ___ México el lunes.": {
+  "w": "Use «para» for your destination, where you're headed.",
+  "why": {
+   "por": "«Salgo por México» means I pass through Mexico. Here it's the destination.",
+   "en": "«En» is where you are. Leaving toward a place takes «para»."
+  }
+ },
+ "El ensayo es ___ el viernes.": {
+  "w": "A deadline takes «para».",
+  "why": {
+   "por": "«Por» doesn't mark deadlines. Use «para».",
+   "a": "You can't say «es a el viernes». A deadline takes «para»."
+  }
+ },
+ "Caminamos ___ todo el campus de BYU buscando a mi esposa.": {
+  "w": "Moving through or around a place takes «por».",
+  "why": {
+   "para": "«Para el campus» means toward the campus. Here you're walking around inside it.",
+   "a": "«A» marks where you arrive. Walking around the campus takes «por»."
+  }
+ },
+ "Estudié ___ tres horas anoche.": {
+  "w": "How long something lasted takes «por».",
+  "why": {
+   "para": "«Para» with time marks a deadline. Length of time takes «por».",
+   "de": "«De tres horas» describes a thing (a three-hour test), not how long you studied."
+  }
+ },
+ "Hablé con el cliente ___ teléfono.": {
+  "w": "A means of communication (by phone, by mail) takes «por».",
+  "why": {
+   "para": "«Para» is for goals or destinations. \"By phone\" takes «por».",
+   "en": "«En teléfono» isn't said. The phrase is «por teléfono»."
+  }
+ },
+ "Pagué cien dólares ___ estos zapatos para el gym.": {
+  "w": "An exchange, money for an item, takes «por».",
+  "why": {
+   "para": "«Para» is for destinations or goals. Money traded for something takes «por».",
+   "de": "You can say «zapatos de cien dólares», but paying an amount for them takes «por»."
+  }
+ },
+ "___ mí, la clase de historia de México es la más interesante.": {
+  "w": "«Para mí» means in my opinion.",
+  "why": {
+   "Por": "«Por mí» means because of me or \"I don't care\". An opinion is «para mí».",
+   "A": "«A mí» goes with verbs like «gustar» or «parecer» («a mí me parece»). There's none here."
+  }
+ },
+ "No fui al gym ___ la lluvia.": {
+  "w": "A cause (\"because of\") takes «por».",
+  "why": {
+   "para": "«Para» is for goals. The rain is the cause.",
+   "de": "«De» doesn't show cause here. \"Because of\" is «por»."
+  }
+ },
+ "Voy a estudiar mucho ___ entrar a la escuela de derecho.": {
+  "w": "«Para» plus a basic verb (like «entrar») shows a goal: \"in order to\".",
+  "why": {
+   "por": "«Por entrar» means as a result of getting in. Getting in is your goal.",
+   "a": "«Estudiar a entrar» isn't said. \"In order to\" is «para»."
+  }
+ },
+ "¡___ fin terminé mi último examen!": {
+  "w": "Set phrase: «por fin» means finally.",
+  "why": {
+   "Para": "«Para fin» doesn't exist. The set phrase is «por fin».",
+   "En": "«En fin» exists but means anyway or in short, not finally."
+  }
+ },
+ "Después del sellamiento, mi esposa y yo estaremos juntos ___.": {
+  "w": "«Para siempre» is a set phrase meaning forever.",
+  "why": {
+   "por eso": "«Por eso» means that's why. It doesn't say how long.",
+   "por supuesto": "«Por supuesto» means of course. It makes no sense at the end here.",
+   "para colmo": "«Para colmo» means to top it off, for something bad. It isn't \"forever\"."
+  }
+ },
+ "Me duele la espalda; ___ no voy a hacer peso muerto hoy.": {
+  "w": "«Por eso» means for that reason, \"that's why\".",
+  "why": {
+   "para eso": "«Para eso» means for that purpose. Here you're giving a reason.",
+   "por fin": "«Por fin» means finally. Here you're explaining a cause."
+  }
+ },
+ "—¿Me ayudas con la mudanza? —¡___!": {
+  "w": "Set phrase: «por supuesto» means of course.",
+  "why": {
+   "Para supuesto": "This doesn't exist. The set phrase is «por supuesto».",
+   "Por seguro": "It isn't said this way. Use «por supuesto» or just «¡seguro!»."
+  }
+ },
+ "El libro fue escrito ___ un profesor de BYU.": {
+  "w": "In \"was done by\" sentences, the person who did it takes «por».",
+  "why": {
+   "para": "«Para un profesor» means the professor receives it. The author takes «por».",
+   "de": "«De un profesor» means it belongs to them. \"Written by\" takes «por»."
+  }
+ },
+ "Trabajo ___ un bufete de abogados en Provo.": {
+  "w": "«Trabajar para» means to work for, as an employee.",
+  "why": {
+   "por": "«Trabajo por el bufete» means in its place or on its behalf. Employees use «para».",
+   "a": "«Trabajo a un bufete» isn't said."
+  }
+ },
+ "Hoy trabajé ___ mi compañero porque estaba enfermo.": {
+  "w": "Doing something in someone's place (\"instead of\") takes «por».",
+  "why": {
+   "para": "«Para mi compañero» means I'm their employee. Here I covered for them.",
+   "a": "«Trabajé a mi compañero» makes no sense."
+  }
+ },
+ "___ ser gringo, hablas español muy bien.": {
+  "w": "«Para» can mean \"considering\", compared with what's normal: \"for a gringo\".",
+  "why": {
+   "Por": "«Por ser gringo» means because you're a gringo. That cause makes no sense here.",
+   "A": "«A ser gringo» isn't said. \"Considering\" is «para»."
+  }
+ },
+ "Lo arrestaron ___ manejar borracho.": {
+  "w": "A reason or cause takes «por»: arrested for drunk driving.",
+  "why": {
+   "para": "«Para manejar» means with the aim of driving. Here it's the cause.",
+   "de": "«De» doesn't give a cause here. You're arrested «por» something."
+  }
+ },
+ "El tren pasa ___ Orem antes de llegar a Provo.": {
+  "w": "Passing through a place takes «por».",
+  "why": {
+   "para": "«Para» marks the final destination. Orem is just on the way.",
+   "a": "«Pasa a Orem» means it stops in at Orem. \"Through\" is «por»."
+  }
+ },
+ "¿Cuál está bien? (ir a traer algo)": {
+  "w": "«Ir por» something means to go get it.",
+  "why": {
+   "Fui a la tienda para leche.": "«Para leche» doesn't mean fetching it. \"To go get\" is «ir por».",
+   "Fui a la tienda a leche.": "Something is missing: say «a comprar leche» or «por leche»."
+  }
+ },
+ "¿Cuál está bien? (una meta)": {
+  "w": "«Para» plus a basic verb shows a goal: \"in order to\".",
+  "why": {
+   "Estudio por ser abogado.": "«Por ser abogado» means because you're already a lawyer. A goal takes «para».",
+   "Estudio a ser abogado.": "«Estudiar a» isn't used this way. A goal takes «para»."
+  }
+ },
+ "¿Cuál está bien? (un cambio)": {
+  "w": "Trading one thing for another takes «por».",
+  "why": {
+   "Te cambio mi sándwich para tus tacos.": "«Para» is for destinations or goals. Swapping one thing for another takes «por».",
+   "Te cambio mi sándwich a tus tacos.": "«Cambiar a» means to turn into something. A trade takes «por»."
+  }
+ }
+}

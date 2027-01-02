@@ -1,0 +1,541 @@
+{
+ "Y se me ___ la tarea. (olvidar, pasado)": {
+  "w": "With «se me», the verb agrees with the forgotten thing («la tarea»), not with «yo». «Se me olvidó» = I forgot.",
+  "why": {}
+ },
+ "Tu mamá olvidó la cita. ¿Cuál está bien?": {
+  "w": "You need «a» before the person: «a» + person + «se le» + verb.",
+  "why": {}
+ },
+ "No me gusta ___ tan tarde. (get up)": {
+  "w": "«Levantarse» = get up. «Levantar» = lift something. Since it's you, use «levantarme».",
+  "why": {}
+ },
+ "___ se le olvidó la cita.": {
+  "w": "The pattern is: «a» + person + «se le» + verb.",
+  "why": {}
+ },
+ "La barra ___ en el cuello. (sin querer)": {
+  "w": "For something that happens by accident, use «se me» + verb.",
+  "why": {}
+ },
+ "Es algo que ___. (it's shared)": {
+  "w": "«It's shared» = «se comparte». This is impersonal «se», meaning people in general do it.",
+  "why": {}
+ },
+ "Se lo expliqué al cliente ayer.": {
+  "w": "«Lo» follows. «Le lo» isn't allowed, so «le» changes to «se»: «se lo».",
+  "why": {
+   "Reflexivo": "Reflexive means doing something to yourself. I explained it to the client, not to myself.",
+   "Recíproco": "Reciprocal («each other») needs a plural subject. «Expliqué» is only I.",
+   "Accidental": "Accidental «se» means it happened by mistake («se me…»). Explaining was on purpose.",
+   "Impersonal": "Impersonal means people in general. «Expliqué» has a specific subject: I.",
+   "Pasiva": "Passive uses a third-person verb with a thing. «Expliqué» means I did it.",
+   "Verbo con se": "«Explicar» doesn't change meaning with «se». Here «se» means «le» (to the client)."
+  }
+ },
+ "Mi hermano se ducha por la noche.": {
+  "w": "He showers himself, so the action falls back on the same person: reflexive.",
+  "why": {
+   "Le disfrazado": "«Se» replacing «le» comes before «lo/la/los/las». None of those follows here.",
+   "Recíproco": "Reciprocal («each other») needs two or more people. My brother showers alone.",
+   "Accidental": "Accidental «se» is for mishaps, with «me/te/le». Showering is on purpose.",
+   "Impersonal": "Impersonal has no specific subject. Here the subject is «mi hermano».",
+   "Pasiva": "Passive means a thing receives the action. Here a person washes himself.",
+   "Verbo con se": "«Ducharse» doesn't change meaning. He showers himself, so it's reflexive."
+  }
+ },
+ "Mis papás se llaman todos los días.": {
+  "w": "They call each other, so it's reciprocal.",
+  "why": {
+   "Le disfrazado": "No «lo/la/los/las» follows «se», so it isn't a disguised «le».",
+   "Reflexivo": "Reflexive would mean each one calls himself or herself. That makes no sense here.",
+   "Accidental": "Accidental «se» is for mishaps, with «me/te/le». Calling is on purpose.",
+   "Impersonal": "Impersonal has no specific subject. Here the subject is «mis papás».",
+   "Pasiva": "Passive means a thing receives the action. Here they are people acting on each other.",
+   "Verbo con se": "«Llamarse» can mean to be named. «Todos los días» shows they phone each other."
+  }
+ },
+ "Se me cayó el celular en la calle.": {
+  "w": "It happened by accident, and «me» is the person affected.",
+  "why": {
+   "Le disfrazado": "Disguised «le» comes before «lo/la». Here «me» follows, not «lo/la».",
+   "Reflexivo": "Reflexive means doing something to yourself. The phone fell by accident.",
+   "Recíproco": "Reciprocal («each other») needs two people. Here there's just a phone.",
+   "Impersonal": "Impersonal has no thing or affected person. Here there are «el celular» and «me».",
+   "Pasiva": "Passive doesn't include an affected person («me/te/le»). «Me» shows who it happened to.",
+   "Verbo con se": "«Caerse» exists, but «se» + «me» + verb marks an accident; «me» is the person affected."
+  }
+ },
+ "En Provo se come temprano.": {
+  "w": "It means people in general eat early. There's no thing, so the verb is singular.",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «se», and nobody is receiving anything.",
+   "Reflexivo": "Nobody is eating himself. Here «se» means people.",
+   "Recíproco": "There aren't two people doing something to each other.",
+   "Accidental": "Nothing happens by accident, and there's no affected «me/te/le».",
+   "Pasiva": "Passive needs a thing, like «se comen tacos». There's no thing here.",
+   "Verbo con se": "«Comerse» exists («comerse todo»), but here «se» means people in general."
+  }
+ },
+ "Se buscan abogados que hablen español.": {
+  "w": "There is a thing («abogados»), and the plural verb agrees with it: passive «se».",
+  "why": {
+   "Le disfrazado": "No «lo/la/los/las» follows «se», so there's no hidden «le».",
+   "Reflexivo": "The lawyers aren't looking for themselves. Others are looking for them.",
+   "Recíproco": "They aren't looking for each other; someone is looking for lawyers.",
+   "Accidental": "Nothing happens by accident, and there's no affected «me/te/le».",
+   "Impersonal": "Impersonal takes a singular verb. «Buscan» is plural to match «abogados».",
+   "Verbo con se": "«Buscar» doesn't change meaning with «se». This is an ad."
+  }
+ },
+ "Ya me voy, se hace tarde.": {
+  "w": "«Irse» means to leave. Adding «se» changes the verb's meaning.",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «me/se», so it isn't a replaced «le».",
+   "Reflexivo": "Nobody is doing something to himself. «Irse» just means to leave.",
+   "Recíproco": "There aren't two people acting on each other. Only I am leaving.",
+   "Accidental": "Accidental is «se me» + verb for mishaps. «Me voy» is on purpose.",
+   "Impersonal": "Impersonal means people in general. Here it's me («me voy»); «hacerse» means to become.",
+   "Pasiva": "No thing is receiving an action. «Irse» and «hacerse tarde» have special meanings."
+  }
+ },
+ "Se la di a mi esposa.": {
+  "w": "«La» follows. «Le la» isn't allowed, so «le» changes to «se».",
+  "why": {
+   "Reflexivo": "I didn't give it to myself. I gave it to my wife.",
+   "Recíproco": "Reciprocal («each other») needs a plural subject. «Di» is only I.",
+   "Accidental": "Giving was on purpose, and there's no affected «me/te/le».",
+   "Impersonal": "«Di» has a specific subject (I), not people in general.",
+   "Pasiva": "Passive uses a third-person verb with a thing. «Di» means I did it.",
+   "Verbo con se": "«Dar» doesn't change meaning here. «Se» means «le» (to my wife)."
+  }
+ },
+ "Se nos acabó la leche.": {
+  "w": "It happened by accident, and «nos» shows who was affected.",
+  "why": {
+   "Le disfrazado": "«Nos» follows «se», not «lo/la», so it isn't a replaced «le».",
+   "Reflexivo": "Reflexive means doing something to yourself. The milk did nothing; it just ran out.",
+   "Recíproco": "No people are acting on each other. The milk simply ran out.",
+   "Impersonal": "Impersonal has no thing or affected person. Here there are «leche» and «nos».",
+   "Pasiva": "Passive doesn't include an affected person. «Nos» shows who it happened to.",
+   "Verbo con se": "«Acabarse» exists, but «nos» in the middle means an accident affecting someone."
+  }
+ },
+ "¿Cómo se escribe \"abogado\"?": {
+  "w": "It means anyone in general: how does one write it?",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «se», and nobody is receiving anything.",
+   "Reflexivo": "Nobody is writing himself. «Se» means anyone.",
+   "Recíproco": "Reciprocal («each other») needs a plural verb. «Escribe» is singular.",
+   "Accidental": "Nothing happens by accident, and there's no affected «me/te/le».",
+   "Pasiva": "Close: «abogado» could look like the thing. But the idea is how anyone writes it.",
+   "Verbo con se": "«Escribir» doesn't change meaning with «se». «Se» means anyone."
+  }
+ },
+ "Se venden libros usados.": {
+  "w": "The thing («libros») is plural, so the verb is plural too: passive «se».",
+  "why": {
+   "Le disfrazado": "No «lo/la/los/las» follows «se», so there's no hidden «le».",
+   "Reflexivo": "Reflexive means doing something to yourself. Books don't sell themselves.",
+   "Recíproco": "Books don't sell each other.",
+   "Accidental": "Nothing happens by accident, and there's no affected «me/te/le».",
+   "Impersonal": "Impersonal has no thing and a singular verb. Here there are «libros» and plural «venden».",
+   "Verbo con se": "«Vender» doesn't change meaning with «se». Someone sells books."
+  }
+ },
+ "Me dormí durante la película.": {
+  "w": "«Dormirse» means to fall asleep.",
+  "why": {
+   "Le disfrazado": "Disguised «le» is «se» before «lo/la». Here there's only «me».",
+   "Reflexivo": "I'm not doing something to myself. «Dormirse» means fall asleep, a different meaning.",
+   "Recíproco": "Reciprocal («each other») needs two or more people. Only I fell asleep.",
+   "Accidental": "Accidental is «se me» + verb. There's no «se» here, just «me dormí».",
+   "Impersonal": "«Dormí» means I did, not people in general.",
+   "Pasiva": "Passive is «se» + a thing receiving the action. There's no thing here."
+  }
+ },
+ "Los dos abogados se saludaron.": {
+  "w": "The two lawyers greeted each other: reciprocal.",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «se».",
+   "Reflexivo": "Reflexive would mean each one greeted himself. That makes no sense.",
+   "Accidental": "Greeting is on purpose, and there's no affected «me/te/le».",
+   "Impersonal": "Impersonal has no specific subject. Here it's «los dos abogados».",
+   "Pasiva": "Passive means a thing receives the action. Here people act on each other.",
+   "Verbo con se": "«Saludar» doesn't change meaning with «se». They greeted each other."
+  }
+ },
+ "Ella se maquilla antes de salir.": {
+  "w": "She puts makeup on herself: reflexive.",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «se».",
+   "Recíproco": "Reciprocal («each other») needs two people. She's by herself.",
+   "Accidental": "Putting on makeup is on purpose; there's no affected «me/te/le».",
+   "Impersonal": "Impersonal has no specific subject. Here the subject is «ella».",
+   "Pasiva": "Passive means a thing receives the action. She does this to herself.",
+   "Verbo con se": "«Maquillar» doesn't change meaning with «se»; she makes herself up."
+  }
+ },
+ "Se le olvidaron las llaves.": {
+  "w": "It happened by accident, and the verb agrees with «llaves» (plural).",
+  "why": {
+   "Le disfrazado": "Disguised «le» is «se» before «lo/la». Here «le» follows, not «lo/la».",
+   "Reflexivo": "Keys don't do anything to themselves. It happened by accident.",
+   "Recíproco": "There aren't people acting on each other. These are keys.",
+   "Impersonal": "Impersonal has no thing. Here there are «llaves» and the affected person, «le».",
+   "Pasiva": "Passive doesn't include an affected person. «Le» shows who it happened to.",
+   "Verbo con se": "«Olvidarse» exists, but «se le» + verb means someone forgot by accident."
+  }
+ },
+ "No me acuerdo de su nombre.": {
+  "w": "«Acordarse» means to remember. Without «se», «acordar» means to agree.",
+  "why": {
+   "Le disfrazado": "There's no «se» before «lo/la». It's just «me acuerdo».",
+   "Reflexivo": "I'm not doing something to myself. «Acordarse» just means remember.",
+   "Recíproco": "Only I am involved. Reciprocal («each other») needs two people.",
+   "Accidental": "Accidental is «se me» + verb. There's no «se» here.",
+   "Impersonal": "«Acuerdo» means I do, not people in general.",
+   "Pasiva": "No thing is receiving an action. It's simply «yo me acuerdo»."
+  }
+ },
+ "Se busca a los culpables.": {
+  "w": "There is «a» + people, so it's impersonal and the verb stays singular.",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «se».",
+   "Reflexivo": "The guilty people aren't looking for themselves. Someone is looking for them.",
+   "Recíproco": "Reciprocal («each other») takes a plural verb. «Busca» is singular.",
+   "Accidental": "Searching is on purpose; there's no affected «me/te/le».",
+   "Pasiva": "Passive would be plural to match «culpables». The «a» blocks that, so it stays singular.",
+   "Verbo con se": "«Buscar» doesn't change meaning with «se»."
+  }
+ },
+ "Se me cayeron las llaves.": {
+  "w": "It happened by accident. «Cayeron» agrees with «llaves» (plural), not with «me».",
+  "why": {
+   "Le disfrazado": "«Me» follows «se», not «lo/la».",
+   "Reflexivo": "I didn't throw anything. The keys fell by accident.",
+   "Recíproco": "No people are acting on each other. These are keys.",
+   "Impersonal": "Impersonal is singular with no thing. Here «cayeron» agrees with «llaves».",
+   "Pasiva": "Passive doesn't include an affected person. «Me» shows it happened to me.",
+   "Verbo con se": "«Caerse» exists, but «me» in the middle means an accident affecting someone."
+  }
+ },
+ "Se habla español aquí.": {
+  "w": "The thing is «español», and the verb agrees with it (singular). Think of a store sign.",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «se».",
+   "Reflexivo": "Spanish doesn't speak itself. People speak it.",
+   "Recíproco": "No people are talking to each other here.",
+   "Accidental": "Nothing happens by accident, and there's no affected «me/te/le».",
+   "Impersonal": "It looks impersonal (singular), but there's a thing: «español». With a thing, it's passive.",
+   "Verbo con se": "«Hablar» doesn't change meaning with «se»."
+  }
+ },
+ "¿Cuál está bien? \"Ya ___ voy, adiós.\"": {
+  "w": "«Irse» changes with the person: «me voy», «te vas», «se va».",
+  "why": {
+   "se": "«Se va» is for he/she. With «voy» (I), use «me»."
+  }
+ },
+ "Se buscan actores para la obra.": {
+  "w": "There's no «a», so «actores» is the subject and the verb is plural to match.",
+  "why": {
+   "Le disfrazado": "No «lo/la/los/las» follows «se».",
+   "Reflexivo": "The actors aren't looking for themselves. The play is looking for them.",
+   "Recíproco": "The actors aren't looking for each other.",
+   "Accidental": "It's on purpose; there's no affected «me/te/le».",
+   "Impersonal": "Impersonal is singular. «Buscan» is plural to match «actores».",
+   "Verbo con se": "«Buscar» doesn't change meaning with «se»."
+  }
+ },
+ "Se habla de política en la cena.": {
+  "w": "«De» stops «política» from being the subject, so no thing controls the verb: impersonal.",
+  "why": {
+   "Le disfrazado": "No «lo/la» follows «se».",
+   "Reflexivo": "Nobody is talking to himself. «Se» means people.",
+   "Recíproco": "Reciprocal («each other») needs a plural verb. «Habla» is singular.",
+   "Accidental": "Talking is on purpose; there's no affected «me/te/le».",
+   "Pasiva": "Passive needs a thing as subject. «De política» starts with «de», so it can't be one.",
+   "Verbo con se": "«Hablar» doesn't change meaning with «se»."
+  }
+ },
+ "¿Cuál está bien? \"Se ____ cuartos.\"": {
+  "w": "Passive «se»: «cuartos» is plural, so the verb is plural too.",
+  "why": {
+   "alquila": "«Alquila» is singular but «cuartos» is plural. You'll see it on signs, but it's wrong."
+  }
+ },
+ "¿Cuál está bien? \"Se ____ a los culpables.\"": {
+  "w": "With «a» + people, it's impersonal, so the verb is always singular.",
+  "why": {
+   "buscan": "With «a» + people the verb stays singular. You may hear the plural, but it's wrong."
+  }
+ },
+ "¿Qué uso de SE? «Mi esposa quería el libro, así que se lo di.»": {
+  "w": "«Le lo» isn't allowed; «le» changes to «se» before «lo/la/los/las».",
+  "why": {
+   "Reflexivo": "I didn't give it to myself. I gave it to her.",
+   "Pasiva": "Passive uses a third-person verb. «Di» means I did it.",
+   "Accidental": "Giving was on purpose, and no one is affected by an accident."
+  }
+ },
+ "¿Qué uso de SE? «Se me cayó la barra en el gym.»": {
+  "w": "It happened by accident (an unplanned event): «se me» + verb.",
+  "why": {
+   "Reflexivo": "I didn't do anything to myself. The barbell fell by accident.",
+   "Impersonal": "Impersonal has no thing or affected person. Here there are «barra» and «me».",
+   "Recíproco": "There aren't two people acting on each other."
+  }
+ },
+ "¿Qué uso de SE? «Se venden casas en Provo.»": {
+  "w": "The houses are sold; the verb agrees with «casas» (plural): passive «se».",
+  "why": {
+   "Impersonal": "Impersonal is singular with no thing. Here «venden» agrees with «casas».",
+   "Reflexivo": "Houses don't sell themselves.",
+   "Verbo con se": "«Vender» doesn't change meaning with «se»."
+  }
+ },
+ "¿Qué uso de SE? «En México se vive bien.»": {
+  "w": "There's no specific subject; «se» means people in general (people/one).",
+  "why": {
+   "Pasiva": "Passive needs a thing. «Vivir» has no thing here.",
+   "Recíproco": "No people are acting on each other; «vive» is singular.",
+   "Reflexivo": "Nobody is living himself. «Se» means people."
+  }
+ },
+ "¿Qué uso de SE? «Los dos abogados se ayudan el uno al otro.»": {
+  "w": "One helps the other (each other): reciprocal.",
+  "why": {
+   "Reflexivo": "«El uno al otro» shows they aren't helping themselves.",
+   "Pasiva": "Passive means a thing receives the action. These are two people.",
+   "Le disfrazado": "No «lo/la» follows «se»."
+  }
+ },
+ "¿Qué uso de SE? «El juez se pone la toga antes de entrar.»": {
+  "w": "The judge does it to himself: reflexive.",
+  "why": {
+   "Recíproco": "Reciprocal («each other») needs two people. The judge is alone.",
+   "Impersonal": "Impersonal has no specific subject. Here it's «el juez».",
+   "Accidental": "Putting on the robe is on purpose; no one is affected by an accident."
+  }
+ },
+ "¿Qué uso de SE? «Mi hermano se fue a México en junio.»": {
+  "w": "«Irse» means to leave a place; it isn't truly reflexive.",
+  "why": {
+   "Reflexivo": "He didn't do anything to himself. «Irse» means to leave.",
+   "Pasiva": "Passive means a thing receives the action. Here my brother does the action.",
+   "Le disfrazado": "No «lo/la» follows «se»."
+  }
+ },
+ "¿Qué uso de SE? «El abogado se durmió en la reunión.»": {
+  "w": "«Dormirse» means to fall asleep; adding «se» changes the meaning of «dormir».",
+  "why": {
+   "Recíproco": "There's only one lawyer. Reciprocal («each other») needs two people.",
+   "Impersonal": "Impersonal has no specific subject. Here it's «el abogado».",
+   "Accidental": "Accidental includes an affected person («se le…»). There's no «me/te/le» here."
+  }
+ },
+ "¿Qué uso de SE? «Se trabaja mucho en la oficina de abogados.»": {
+  "w": "«Trabajar» has no object here; «se» means people in general.",
+  "why": {
+   "Pasiva": "Passive needs a thing as subject. There's no thing here.",
+   "Reflexivo": "Nobody is working himself. «Se» means people.",
+   "Verbo con se": "«Trabajar» doesn't change meaning with «se»."
+  }
+ },
+ "¿Qué uso de SE? «Se rentan departamentos cerca de BYU.»": {
+  "w": "The apartments are rented; the verb is plural to match «departamentos».",
+  "why": {
+   "Impersonal": "Impersonal is singular. «Rentan» is plural to match «departamentos».",
+   "Recíproco": "Apartments don't rent each other.",
+   "Le disfrazado": "No «lo/la/los/las» follows «se»."
+  }
+ },
+ "¿Qué uso de SE? «El cliente necesitaba los documentos y la secretaria se los mandó.»": {
+  "w": "«Le» (to the client) + «los» (the documents) becomes «se los».",
+  "why": {
+   "Reflexivo": "She didn't send them to herself. They went to the client.",
+   "Recíproco": "Only she is sending; reciprocal («each other») needs two people.",
+   "Pasiva": "Passive hides who does it. Here we're told: the secretary."
+  }
+ },
+ "¿Qué uso de SE? «Mis papás se conocieron en una clase de BYU.»": {
+  "w": "He met her and she met him (each other): reciprocal.",
+  "why": {
+   "Reflexivo": "Nobody met himself. They met each other.",
+   "Accidental": "Nothing happens by accident, and there's no affected «me/te/le».",
+   "Pasiva": "Passive means a thing receives the action. These are two people."
+  }
+ },
+ "En el mercado ___ tacos muy buenos.": {
+  "w": "«Tacos» is plural, so the verb is plural: «se venden».",
+  "why": {
+   "se vende": "This is singular. «Tacos» is plural, so the verb must be plural.",
+   "se venda": "«Venda» is subjunctive (for wishes or doubt). This is a fact, so use the normal form.",
+   "venden se": "«Se» goes before the conjugated verb, never after it."
+  }
+ },
+ "En esa tienda ___ ropa de segunda mano.": {
+  "w": "«Ropa» is singular, so the verb is singular.",
+  "why": {
+   "se venden": "This is plural. «Ropa» is singular, so the verb must be singular.",
+   "se vendan": "«Vendan» is subjunctive (wishes or doubt) and plural. This is a fact and «ropa» is singular."
+  }
+ },
+ "¡Ay! ___ las llaves del carro en la oficina.": {
+  "w": "«Llaves» is plural, so «olvidaron». The correct order is «se» + «me» + verb.",
+  "why": {
+   "Se me olvidó": "Singular verb. It must agree with «llaves» (plural), not with «me».",
+   "Me se olvidaron": "Wrong order: «se» always goes first, then «me».",
+   "Se olvidé": "«Olvidé» means I did it. In accidental «se», the verb agrees with the thing («llaves»)."
+  }
+ },
+ "¿El reporte para el juez? Ya ___ di ayer.": {
+  "w": "«Le lo» isn't allowed; «le» changes to «se».",
+  "why": {
+   "le lo": "«Le lo» doesn't exist; «le» changes to «se» before «lo».",
+   "lo le": "Wrong order: the «to whom» pronoun goes first. And «le» changes to «se».",
+   "se le": "«Lo» (the report) is missing. «Le» can't stand for the thing."
+  }
+ },
+ "Mañana ___ a Provo temprano.": {
+  "w": "With «yo», «irse» becomes «me voy».",
+  "why": {
+   "se voy": "«Se» is for he/she/they. With «voy» (I), use «me».",
+   "voy me": "«Me» goes before the conjugated verb, not after it.",
+   "me va": "«Va» means he/she goes. With «me» (I), use «voy»."
+  }
+ },
+ "Cuando estaba en la prepa, ___ a las 6:30 cada día.": {
+  "w": "This is reflexive with «yo», so use «me». Plain «levantar» needs something to lift.",
+  "why": {
+   "se levantaba": "That only works for he/she. For «yo», use «me».",
+   "levantaba": "Without a pronoun it means lifting something else. I get myself up, so «me» is needed."
+  }
+ },
+ "Los dos abogados ___ saludaron el uno al otro antes de la audiencia.": {
+  "w": "With «they» doing it to each other, use «se».",
+  "why": {
+   "les": "«Les» means to other people. «El uno al otro» goes with «se».",
+   "los": "«Los» means them, as other people. Among themselves, use «se».",
+   "nos": "«Nos» means us. The subject is «los dos abogados» (they)."
+  }
+ },
+ "Mi esposa me pidió las fotos del viaje y yo ___ voy a mandar mañana.": {
+  "w": "«Fotos» takes «las» (feminine plural); «le» changes to «se».",
+  "why": {
+   "le las": "«Le las» isn't allowed; «le» changes to «se» before «las».",
+   "se los": "«Los» is masculine. «Fotos» is feminine plural, so use «las».",
+   "las le": "Wrong order («se» goes first), and «le» must change to «se»."
+  }
+ },
+ "En la corte no ___ usar el celular.": {
+  "w": "In «se» + verb + infinitive (the «to» form), the verb is singular.",
+  "why": {
+   "se pueden": "What is allowed is «usar» (an action), and that counts as singular.",
+   "puede se": "«Se» goes before the conjugated verb, never after it."
+  }
+ },
+ "Al juez ___ cayeron los papeles.": {
+  "w": "Accidental: «se» + «le» (to him) + plural verb to match «papeles».",
+  "why": {
+   "le se": "Wrong order: «se» always goes first, then «le».",
+   "se lo": "«Lo» stands for a thing. The affected person («al juez») takes «le».",
+   "se les": "«Les» means to them. «Al juez» is one person, so «le»."
+  }
+ },
+ "¿Cuál está bien? (un accidente)": {
+  "w": "The order is «se» + «le» + verb; the verb agrees with «celular» (singular).",
+  "why": {
+   "A mi esposa le se rompió el celular.": "Wrong order: «se» goes before «le».",
+   "A mi esposa se le rompieron el celular.": "«Rompieron» is plural, but «celular» is singular.",
+   "A mi esposa se la rompió el celular.": "«La» stands for a thing. The affected person («a mi esposa») takes «le»."
+  }
+ },
+ "¿Cuál está bien? (un letrero)": {
+  "w": "Passive «se»: the verb agrees with «libros» (plural), and «se» goes before it.",
+  "why": {
+   "Se vende libros usados en la librería de BYU.": "«Vende» is singular but «libros» is plural. You'll see it on signs, but it's wrong.",
+   "Venden se libros usados en la librería de BYU.": "«Se» goes before the conjugated verb, never after it."
+  }
+ },
+ "Antes ___ fumar en los restaurantes, pero ya no.": {
+  "w": "«Antes» signals a past habit, so use the imperfect (the «used to» past). Singular, since there's no plural thing.",
+  "why": {
+   "se podían": "There's no plural thing: «fumar» is an action, so the verb stays singular.",
+   "se pudo": "Preterite (completed past) means it happened once. «Antes… pero ya no» is a habit, so imperfect.",
+   "podía se": "«Se» goes before the verb: «se podía»."
+  }
+ },
+ "En mi pueblo ___ que el río tenía oro.": {
+  "w": "«Se decía que…» means what people used to say. It's always singular.",
+  "why": {
+   "se decían": "«Se dice / se decía que» is always singular. What follows is an idea, not plural things.",
+   "se dijeron": "People said it over a long time (a habit), so use the imperfect, in singular.",
+   "decía se": "«Se» goes before the verb: «se decía»."
+  }
+ },
+ "La policía dice que ___ a los testigos del accidente.": {
+  "w": "People with «a» means the verb is singular: «se busca a los testigos».",
+  "why": {
+   "se buscan": "With «a» + people the verb does NOT match them: «se busca a los testigos» (singular).",
+   "busca se": "«Se» goes before the verb: «se busca».",
+   "se busquen": "There's no wish or doubt: it's a fact, so use the normal form, «se busca»."
+  }
+ },
+ "En Provo ___ muy tranquilo.": {
+  "w": "No thing comes after the verb, so it's always singular: «se vive».",
+  "why": {
+   "se viven": "«Vivir» has no thing to agree with, so use singular: «se vive».",
+   "vive se": "«Se» goes before the verb: «se vive».",
+   "se vivimos": "With impersonal «se» the verb is third-person singular (he/she form), never the «we» form."
+  }
+ },
+ "Ayer ___ todos los boletos para el partido en una hora.": {
+  "w": "«Boletos» is plural and it happened once («ayer»), so use the plural preterite (completed past).",
+  "why": {
+   "se vendió": "There's a plural thing («los boletos»), so the verb matches it: «se vendieron».",
+   "se vendían": "It happened once, yesterday, within an hour: preterite, not imperfect.",
+   "se venden": "«Ayer» needs the past: «se vendieron»."
+  }
+ },
+ "Cuando era niño, en mi casa ___ tortillas todos los domingos.": {
+  "w": "«Tortillas» is plural and it's a habit («todos los domingos»), so plural imperfect (the «used to» past).",
+  "why": {
+   "se hacía": "There's a plural thing («tortillas»), so the verb matches it: «se hacían».",
+   "se hicieron": "«Todos los domingos» is a habit, so use the imperfect, not the preterite.",
+   "se hace": "This is about your childhood, so use the past: «se hacían»."
+  }
+ },
+ "Después de un tiempo en la misión, ___ a la comida.": {
+  "w": "«Acostumbrarse» already has «se». You can't say «se se», so use «uno se…».",
+  "why": {
+   "se se acostumbra": "Two «se» never go together. With a verb that already has «se», use «uno se acostumbra».",
+   "se acostumbran": "That means they get used to it, not people in general. For that, say «uno se acostumbra».",
+   "acostumbra uno": "The «se» of «acostumbrarse» is missing: «uno se acostumbra»."
+  }
+ },
+ "En la corte ___ a los acusados con respeto.": {
+  "w": "People with «a» means singular: «se trata a los acusados».",
+  "why": {
+   "se tratan": "With «a» + people the verb is singular: «se trata a los acusados».",
+   "trata se": "«Se» goes before the verb: «se trata».",
+   "se tratamos": "With impersonal «se» the verb is third-person singular (he/she form), never the «we» form."
+  }
+ },
+ "¿Cuál está bien? (antes, en la corte)": {
+  "w": "«Celulares» is plural (the verb matches it) and it was a past habit, so «se permitían».",
+  "why": {
+   "Antes no se permitía celulares en la corte.": "There's a plural thing («celulares»), so the verb matches it: «se permitían».",
+   "Antes no se permitieron celulares en la corte.": "«Antes» signals a habit, so use the imperfect (the «used to» past): «se permitían»."
+  }
+ },
+ "¿Cuál está bien? (la gente en general)": {
+  "w": "«Se dice que…» is always singular.",
+  "why": {
+   "Se dicen que va a nevar mañana.": "«Se dice que» stays singular: what follows is an idea, not plural things.",
+   "Dice se que va a nevar mañana.": "«Se» goes before the verb: «se dice»."
+  }
+ }
+}

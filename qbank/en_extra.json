@@ -1,0 +1,330 @@
+{
+ "Y se me ___ la tarea. (olvidar, pasado)": {
+  "olvidé": "That's what you said. «Olvidé» means I forgot, but in «se me olvidó» the thing is what controls the verb.",
+  "olvidaron": "Plural: only if you forgot several things («se me olvidaron las llaves»)."
+ },
+ "Tu mamá olvidó la cita. ¿Cuál está bien?": {
+  "Mi madre se le olvidó la cita.": "That's what you said. The «a» is missing: «A mi madre se le olvidó».",
+  "Mi madre le olvidó la cita.": "The «se» and the «a» are missing: «a mi madre SE le olvidó»."
+ },
+ "No me gusta ___ tan tarde. (get up)": {
+  "levantar": "That's what you said. «Levantar» without «me» = lift something («levantar pesas»).",
+  "levantarse": "«Se» is for him or her. For you (yo) it's «levantarme»."
+ },
+ "___ se le olvidó la cita.": {
+  "Ella": "That's what you said. The «a» is missing: «a ella se le olvidó».",
+  "Le ella": "That doesn't exist. It's «a ella se le»."
+ },
+ "La barra ___ en el cuello. (sin querer)": {
+  "la dejé": "That's what you said. «Dejar» sounds like you did it on purpose. By accident: «se me cayó».",
+  "me cayó": "The «se» is missing: «se me cayó»."
+ },
+ "Es algo que ___. (it's shared)": {
+  "posibilitas": "That's what you said. «Posibilitar» = to make possible; it doesn't make sense here. It's shared = «se comparte».",
+  "comparte": "Without «se», nobody is doing the action. It's shared = «se comparte»."
+ },
+ "Mi sobrina ___ pegó a mi sobrino.": {
+  "lo": "«Pegar a alguien» uses «le»: «le pegó».",
+  "se": "«Se pegó» = she hit herself."
+ },
+ "Roma ___ a los cartagineses.": {
+  "le venció": "That's what you said. «Vencer» doesn't take «le»: «Roma los venció».",
+  "les venció": "Not «les» either. «Vencer» takes a direct object: «los venció»."
+ },
+ "Mañana ___. (you're going to see me)": {
+  "vas a ver a mí": "That's what you said. The «me» is missing: «me vas a ver», or «vas a verme».",
+  "vas a mí ver": "«Mí» goes after a preposition. Here you need «me»."
+ },
+ "Él ___ encontró muchísimas cosas. (he found lots of things for me)": {
+  "para mí": "That's what you said. That's English («for me»). In Spanish: «me encontró».",
+  "a mí": "The «me» is missing. You can say «a mí me encontró», but the «me» can't go away."
+ },
+ "Eso es lo que ___ pasó a Dinamarca.": {
+  "lo": "«Pasar a alguien» works like «gustar»: it uses «le», not «lo».",
+  "se": "«Se pasó» = went too far, or came by."
+ },
+ "Hablar en público ___ mucha vergüenza. (embarrasses me)": {
+  "llevo": "That's what you said. «Llevar» isn't used like this. Say «me da vergüenza».",
+  "estoy": "«Estoy» needs an adjective: «estoy avergonzado»."
+ },
+ "Mi papá ___ muy emocionado por el viaje.": {
+  "es": "That's what you said. With emotions (how someone feels right now) you use «estar».",
+  "hace": "«Hacer» is for weather («hace frío»)."
+ },
+ "En invierno ___ mucho frío.": {
+  "es": "That's what you said. Weather doesn't use «ser»: «hace frío».",
+  "está": "«Está frío» is for a thing («el café está frío»), not the weather."
+ },
+ "No me di cuenta de que ___ viento.": {
+  "había un": "That's what you said. Weather uses «hacer»: «hacía viento», not «había un viento».",
+  "era": "«Ser» isn't used for weather."
+ },
+ "___ hormigueo en el cuello.": {
+  "Me siento": "That's what you said. «Sentir algo» goes without «me». «Me siento» is how you are: «me siento cansado».",
+  "Me sienta": "«Me sienta» = it suits me. Here: «siento»."
+ },
+ "Ella me lo ___ al oído. (susurrar, pasado)": {
+  "susurrió": "That's what you said. «-ió» is for -er/-ir verbs. «Susurrar» is an -ar verb: «susurró».",
+  "susurré": "«Susurré» is I, not she."
+ },
+ "Hace mucho que ___ eso. (it's been a long time since I used it)": {
+  "he usado": "That's what you said. That's English word for word. In Spanish: «hace mucho que no uso eso».",
+  "usaba": "«Usaba» = I used to use. It doesn't say «hace tiempo que no»."
+ },
+ "225 libras ___ un peso imposible de levantar. (descripción)": {
+  "fue": "That's what you said. You're describing how the weight was: imperfect, «era».",
+  "sería": "«Sería» = would be. Here you're describing something in the past: «era»."
+ },
+ "¿Algo que (yo) ___ imposible? (creer, antes)": {
+  "creer": "That's what you said. The verb needs to be conjugated. What you used to think: «creía».",
+  "creí": "«Creí» is one moment. An idea you had before: «creía»."
+ },
+ "¿Qué ___? (What did you notice?)": {
+  "noto": "That's what you said. «Noto» = I notice, now. What did you notice = «¿Qué notaste?»",
+  "notabas": "«Notabas» is something that happened often. One time: «notaste»."
+ },
+ "Te recomiendo que ___ nuestro helado.": {
+  "tratas": "That's what you said. «Tratar» = try to do something, and it needs the subjunctive: «pruebes».",
+  "pruebas": "That's indicative. After «recomiendo que» comes the subjunctive: «pruebes»."
+ },
+ "El mandamiento fue no ___ del fruto.": {
+  "coman": "That's what you said. The subjunctive needs «que» + another person. There's no «que» here: «comer».",
+  "comen": "That's indicative. Here you need the infinitive: «comer»."
+ },
+ "Es como si ___ otro idioma para separarse unos de otros. (crear)": {
+  "quieran": "That's what you said. After «como si», never use the present: «crearan». Also, «querer» isn't «crear».",
+  "crean": "After «como si», never use the present: «crearan»."
+ },
+ "La sucesión puede ___ mucho tiempo. (take a long time)": {
+  "tomar": "That's what you said. «Tomar tiempo» is English. Say «tardar».",
+  "hacer": "«Hacer mucho tiempo» = a long time ago."
+ },
+ "El Estado decide quién va ___ tus bienes.": {
+  "hereda": "That's what you said. After «va» comes «a» + infinitive.",
+  "heredar": "The «a» is missing: «va A heredar»."
+ },
+ "A un amigo: «Bueno, ___.» (add it)": {
+  "agregue eso": "That's what you said. «Agregue» is usted. With a friend: «agrégalo».",
+  "agréguelo": "That's also usted. With a friend: «agrégalo»."
+ },
+ "A un cliente (usted): «Usted va a tener que ver los bienes de ___ padres.»": {
+  "tus": "You mixed this up before. «Tus» is for tú. With usted it's «sus».",
+  "vuestros": "That's for vosotros (Spain)."
+ },
+ "A un amigo: «Puedes evitar la sucesión poniendo ___ bienes en un fideicomiso.»": {
+  "sus": "That's what you said. With «puedes» (tú) it's «tus», not «sus».",
+  "vuestros": "That's for vosotros (Spain)."
+ },
+ "A un amigo: «La planificación patrimonial protege ___ familia.»": {
+  "su": "That's what you said. You're missing the personal «a», and «tu» (it's a friend).",
+  "tu": "The personal «a» is missing: «protege A tu familia»."
+ },
+ "___ salud de sus padres es importante.": {
+  "El": "That's what you said. «Salud» is feminine: «la salud».",
+  "Lo": "«Lo» doesn't go before a noun."
+ },
+ "Busca el país en ___ mapa.": {
+  "la": "That's what you said. «Mapa» is masculine even though it ends in -a.",
+  "lo": "«Lo» doesn't go before a noun."
+ },
+ "Hice ___ línea cronológica de Roma.": {
+  "un": "That's what you said. «Línea» is feminine: «una línea».",
+  "uno": "«Uno» stands alone, with no noun after it."
+ },
+ "César no fue ___ persona en cruzar un río.": {
+  "el primer": "That's what you said. «Persona» is always feminine, even for a man.",
+  "el primero": "Masculine. «Persona» is feminine: «la primera»."
+ },
+ "Mi hermana compró ___ para la boda.": {
+  "una vestida": "That's what you said. «Vestido» is masculine and ends in -o.",
+  "un vestida": "The word is «vestido», with -o."
+ },
+ "¿Me das ___, por favor?": {
+  "un agüita": "That's what you said. «Agüita» is feminine: «una agüita».",
+  "uno agüita": "«Uno» stands alone, with no noun after it."
+ },
+ "Los templarios eran ___ de caballeros.": {
+  "un orden": "That's what you said. «El orden» = sequence. A group of knights is «la orden».",
+  "unos orden": "«Unos» is plural; «orden» is singular."
+ },
+ "Roma controlaba ___ del norte de África.": {
+  "la territoria": "That's what you said. The word is «el territorio», masculine.",
+  "el territoria": "The word ends in -o: «territorio»."
+ },
+ "Todas las personas se mantienen ___ todo el día.": {
+  "activos": "«Personas» is feminine: «activas».",
+  "abiertos": "That's what you said. «Abierto» is for things, like stores. And «personas» is feminine."
+ },
+ "Te lo pongo con viñetas ___.": {
+  "simple": "That's what you said. «Viñetas» is plural: «simples».",
+  "simplas": "«Simple» doesn't change to -a. Plural: «simples»."
+ },
+ "Sila vivió al final de la República ___.": {
+  "de Romano": "That's what you said. «Romano» is an adjective, not a name: «la República romana».",
+  "romano": "«República» is feminine: «romana»."
+ },
+ "En esa ciudad las personas están ___ toda la noche. (awake)": {
+  "despiertos": "«Personas» is feminine: «despiertas», even if there are men.",
+  "abiertos": "That's what you said before («quedan abiertos»). «Abierto» is for things, and «personas» is feminine."
+ },
+ "Escríbelo en listas ___, por favor. (short)": {
+  "corta": "That's what you did before («viñetas simple»). «Listas» is plural: «cortas».",
+  "cortos": "Masculine. «Listas» is feminine: «cortas»."
+ },
+ "Mi papá es una persona muy ___. (generous)": {
+  "generoso": "That's how you thought about it before («el primer persona»). The word «persona» is in charge, and it's feminine.",
+  "generosas": "Plural. It's one person: «generosa»."
+ },
+ "Estudiamos la cultura ___. (Roman)": {
+  "romano": "«Cultura» is feminine: «romana».",
+  "de Romano": "That's what you said before («la República de Romano»). «Romano» is an adjective: «la cultura romana»."
+ },
+ "Te recomiendo nuestro helado ___. (homemade)": {
+  "casera": "That's what you did before («nuestra helado»). «Helado» is masculine: «casero».",
+  "caseros": "Plural. It's one ice cream: «casero»."
+ },
+ "Mi papá está muy ___. (excited)": {
+  "excitado": "That's what you said. «Excitado» is sexual. Excited = «emocionado».",
+  "excitante": "«Excitante» = exciting (for a thing), and it also sounds sexual."
+ },
+ "¿Puedes ___ la vida de Sila? (summarize)": {
+  "sumar": "That's what you said. «Sumar» = add numbers (2 + 2).",
+  "sumarizar": "That doesn't exist in Spanish. Say «resumir»."
+ },
+ "Quiero ___ por su vestido. (compliment her)": {
+  "complementarla": "That's what you said. «Complementar» = to complement, not compliment.",
+  "cumplirla": "«Cumplir» = to fulfill («cumplir una promesa»)."
+ },
+ "Mesero, ¿nos trae ___, por favor? (the check)": {
+  "el recibo": "That's what you said. «Recibo» = receipt.",
+  "el cuento": "That's what you said. «Cuento» = story."
+ },
+ "Estudio en ___, en BYU. (college)": {
+  "el colegio": "That's what you said. «Colegio» = a school for kids, not college.",
+  "el college": "That's English. Say «la universidad»."
+ },
+ "Me ___. (I got scammed)": {
+  "atraparon": "That's what you said. «Atrapar» = to trap, to catch («agarrar»). Scam = «estafa»: «me estafaron».",
+  "escamaron": "«Escamar» means taking the scales off a fish. Scam = «estafa»."
+ },
+ "¿Qué tal mi ___? (my school paper)": {
+  "papel": "That's what you said. «Papel» = a sheet of paper. A school paper = «trabajo».",
+  "papeleo": "«Papeleo» = paperwork, official forms («trámites»)."
+ },
+ "¿Pedimos ___? Ya me quiero ir. (the check)": {
+  "el cuento": "That's what you said. «Cuento» = story. The check = «la cuenta».",
+  "el recibo": "«Recibo» = receipt. The check = «la cuenta»."
+ },
+ "Quieren encargarse de estas cosas ___ sí mismos. (on their own)": {
+  "para": "That's what you said. «Para sí» = for their own benefit, not «on their own».",
+  "con": "People don't say «con sí mismos»."
+ },
+ "Fue hacer la investigación ___ mi ensayo.": {
+  "a": "That's what you said (with «le... a»). For a goal or destination, use «para».",
+  "por": "«Por» is for a cause or for going through something. The essay is the goal: «para»."
+ },
+ "Estaba hablando ___ otro chat.": {
+  "a": "That's what you said. You say «hablar con» someone.",
+  "en": "«Hablar en» is for the place or the language («en español»)."
+ },
+ "Me di cuenta ___ dormir poco afecta la memoria.": {
+  "que": "That's what you said. The «de» is missing: «darse cuenta DE que».",
+  "en que": "«Darse cuenta» goes with «de», not with «en»."
+ },
+ "Él no fue la primera persona ___ cruzar el Rubicón.": {
+  "de": "That's what you said. With «el primero» you use «en»: «el primero en cruzar».",
+  "a": "With «el primero» you use «en», not «a»."
+ },
+ "Lo hice ___ esa manera.": {
+  "en": "That's what you said. With «manera» you use «de».",
+  "con": "With «manera» you use «de»."
+ },
+ "Es la mejor manera ___ explicar.": {
+  "para": "That's what you said. With «manera» you use «de»: «la manera de explicar».",
+  "a": "With «manera» you use «de»."
+ },
+ "Mi mamá es fanática ___ mis sobrinos. (a fan of)": {
+  "para": "That's what you said. You say «fanática de».",
+  "por": "You say «fanática de»."
+ },
+ "Estaba grabando ___ mi celular. (with my phone)": {
+  "a": "With «a», you're recording to the phone. You're using the phone: «con».",
+  "por": "Not «por». You're using the phone as a tool: «con»."
+ },
+ "Mi profe me pide ___ explique la regla.": {
+  "a que": "That's what you said (with «a»). «Pedir» doesn't take a preposition.",
+  "de que": "That's what you said (with «de»). «Pedir» doesn't take a preposition."
+ },
+ "«Live full, happy lives» en español:": {
+  "vivir con vidas plenas y felices": "That's what you said. Without «con»: «vivir vidas plenas».",
+  "vivir en vidas plenas y felices": "No preposition: «vivir vidas plenas»."
+ },
+ "Aprendí ___ la historia romana.": {
+  "sobre, en": "That's what you said. Just one preposition: «sobre».",
+  "de en": "Just one preposition: «sobre»."
+ },
+ "Where are you from? ___": {
+  "¿Dónde eres de?": "That's what you said. In Spanish it never ends with a preposition. It goes first: «¿De dónde eres?»",
+  "¿Dónde de eres?": "The preposition goes at the start, before «dónde»."
+ },
+ "Who did you give it to? ___": {
+  "¿Quién se lo diste a?": "That's what you said. The «a» doesn't go at the end. It goes first: «¿A quién…?»",
+  "¿Quién a se lo diste?": "The «a» goes before «quién»."
+ },
+ "Who are you going with? ___": {
+  "¿Quién vas con?": "That's what you said. In Spanish it never ends with «con». It goes first: «¿Con quién vas?»",
+  "¿Quién con vas?": "«Con» goes before «quién»."
+ },
+ "What is it for? ___": {
+  "¿Qué es para?": "That's what you said. «Para» doesn't go at the end. It goes first: «¿Para qué es?»",
+  "¿Por qué es?": "«¿Por qué?» = why. What for = «¿Para qué?»."
+ },
+ "What are you talking about? ___": {
+  "¿Qué hablas de?": "That's what you said. «De» doesn't go at the end. It goes first: «¿De qué hablas?»",
+  "¿Qué de hablas?": "«De» goes before «qué»."
+ },
+ "The person I work with: ___": {
+  "La persona que trabajo con.": "That's what you said. It never ends with «con». It goes before: «con la que trabajo».",
+  "La persona que con trabajo.": "«Con» goes before «la que»: «con la que»."
+ },
+ "I don't have anyone to drink it with: No tengo ___ tomarlo.": {
+  "algo con que": "That's what you said. «Algo» is a thing. For a person: «con quién».",
+  "con algo": "«Con algo» = with something, not with a person."
+ },
+ "Otro ejemplo ___ hablamos en clase. (that we talked about)": {
+  "que": "That's what you said. You put the «de» at the end. It goes before: «del que hablamos».",
+  "de qué": "«Qué» with an accent is a question. You're not asking a question here: «del que»."
+ },
+ "El trabajo consiste ___ tres partes.": {
+  "de": "That's what you said. «Consist of» is copied from English. In Spanish: «consistir en».",
+  "con": "«Consistir» goes with «en», not with «con»."
+ },
+ "Le pedí ayuda ___ un hispanohablante de Colombia.": {
+  "(nada)": "That's what you said. The «a» is missing. Before a person: «a un hispanohablante».",
+  "de": "You ask something A someone («pedir algo a alguien»), not «de» someone."
+ },
+ "Cuando piensas qué decir, ¿qué dices?": {
+  "am... am...": "That's what you said. «Am» sounds English. Use «este...» or «pues...».",
+  "uhm, like...": "That's English. Use «este...» or «pues...»."
+ },
+ "«They go to church a lot» en español:": {
+  "Ellos van a la iglesia mucho.": "That's what you said. That's English word order. «Mucho» goes after the verb.",
+  "Ellos mucho van a la iglesia.": "«Mucho» doesn't go before the verb. It goes after."
+ },
+ "El costo ___ caso.": {
+  "de el": "That's what you said. «De» + «el» always join: «del».",
+  "de él": "«Él» with an accent = he/him. Here it's «el caso»: «del caso»."
+ },
+ "Esta es ___. (the best version)": {
+  "la versión mejor": "That's what you said. «Mejor» goes first: «la mejor versión».",
+  "la más mejor versión": "«Más mejor» doesn't exist. «Mejor» already means «más bueno»."
+ },
+ "Pero ___ aquí en México. (ahora, tú y yo)": {
+  "estabas": "That's what you said. It's now, and it's both of you: «estamos».",
+  "estábamos": "That's the past. You're talking about now: «estamos»."
+ },
+ "¿Qué calificación me ___? (would give)": {
+  "didi": "That's what you said. «Didi» doesn't exist. Would give = «darías». And grade = «calificación».",
+  "diste": "«Diste» = you gave. Would give = «darías»."
+ }
+}

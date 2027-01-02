@@ -1,0 +1,111 @@
+{
+ "___ hormigueo en el cuello.": {
+  "w": "For something you notice in your body, use «sentir» without «me»: «Siento hormigueo».",
+  "why": {}
+ },
+ "Hoy ___ muy cansado; dormí poco.": {
+  "w": "To say how you are, use «me siento» plus a describing word: «me siento cansado».",
+  "why": {
+   "siento": "Without «me», «sentir» goes with a thing: «siento frío». With a describing word, say «me siento cansado».",
+   "soy": "«Ser» is what you are like in general. «Hoy… cansado» is how you are now: «me siento» or «estoy»."
+  }
+ },
+ "___ que el juez no fue justo.": {
+  "w": "For an opinion, say «siento que» without «me».",
+  "why": {
+   "Me siento": "«Me siento» is for how you are: «me siento triste». For an opinion, use «siento que».",
+   "Soy": "«Soy que» does not exist. For an opinion, use «siento que» or «creo que»."
+  }
+ },
+ "Cierra la ventana, por favor. ___ mucho frío.": {
+  "w": "Cold is a thing you notice, so use «siento» without «me». You can also say «tengo frío».",
+  "why": {
+   "Me siento": "Cold is a thing you feel: «siento frío» or «tengo frío», without «me».",
+   "Soy": "«Soy frío» means I am a cold, unaffectionate person."
+  }
+ },
+ "Cuando corro mucho, ___ dolor en las rodillas.": {
+  "w": "Pain is a thing you feel, so use «siento» without «me».",
+  "why": {
+   "me siento": "Pain is a thing you notice: «siento dolor», without «me».",
+   "estoy": "You cannot say «estoy dolor». For something in your body, say «siento dolor»."
+  }
+ },
+ "Tomé la medicina y ya ___ mejor.": {
+  "w": "To say how you are, use «me siento» plus «mejor», «bien» or «mal».",
+  "why": {
+   "siento": "Without «me», «sentir» goes with a thing: «siento dolor». For how you are: «me siento mejor».",
+   "soy": "«Ser» is what you are always like. Feeling better right now takes «me siento» or «estoy»."
+  }
+ },
+ "Lo ___ mucho; no quería ofenderte.": {
+  "w": "«Lo siento» is the set phrase for I'm sorry.",
+  "why": {
+   "me siento": "«Lo me siento» does not exist. To apologize, say «lo siento».",
+   "soy": "«Lo soy» means I am (it). To apologize, say «lo siento»."
+  }
+ },
+ "Desde que se mudaron sus hijos, mi mamá ___ muy sola.": {
+  "w": "To say how someone is, use «se siente» plus a describing word.",
+  "why": {
+   "siente": "Without «se», «sentir» goes with a thing: «siente frío». «Sola» describes how she is: «se siente sola».",
+   "es": "«Ser» is what someone is always like. This is how she feels now: «se siente sola»."
+  }
+ },
+ "Cuando hablo en público, ___ mucha vergüenza.": {
+  "w": "«Vergüenza» is a thing (a noun), so say «siento vergüenza» or «me da vergüenza».",
+  "why": {
+   "me siento": "«Vergüenza» is a noun: «siento vergüenza». «Me siento» needs a describing word: «me siento avergonzado».",
+   "soy": "«Soy vergüenza» makes no sense. Say «siento vergüenza» or «me da vergüenza»."
+  }
+ },
+ "Después de lo que dije, ___ muy avergonzado.": {
+  "w": "«Avergonzado» describes how you are, so say «me siento avergonzado».",
+  "why": {
+   "siento": "«Avergonzado» is a describing word: «me siento avergonzado». Without «me», use a noun: «siento vergüenza».",
+   "doy": "«Doy avergonzado» does not exist. Say «me siento avergonzado» or «me da vergüenza»."
+  }
+ },
+ "Cuando estoy solo de noche, ___ miedo.": {
+  "w": "«Miedo» (fear) is a thing, so say «siento miedo» or «tengo miedo».",
+  "why": {
+   "me siento": "Fear is a noun: «siento miedo», without «me». With a describing word: «me siento asustado».",
+   "soy": "«Soy miedo» makes no sense. Say «siento miedo» or «tengo miedo»."
+  }
+ },
+ "¿Cómo ___ hoy?": {
+  "w": "To ask how someone is, say «¿cómo te sientes?».",
+  "why": {
+   "sientes": "Without «te», «sentir» goes with a thing: «¿sientes frío?». For how you are: «¿cómo te sientes?».",
+   "eres": "«¿Cómo eres?» asks what you are like in general. For today, ask «¿cómo te sientes?»."
+  }
+ },
+ "___ mucha paz cuando oro.": {
+  "w": "«Paz» (peace) is a thing, so say «siento paz».",
+  "why": {
+   "Me siento": "Peace is a noun: «siento paz». «Me siento» needs a describing word: «me siento tranquilo».",
+   "Estoy": "You cannot say «estoy paz». Say «estoy en paz» or «siento paz»."
+  }
+ },
+ "—¿Cómo estás? —Me siento ___, gracias.": {
+  "w": "For how you are, say «me siento bien», «mal» or «mejor».",
+  "why": {
+   "bueno": "After «me siento», use «bien». «Bueno» describes what someone is like: «es bueno».",
+   "buena": "After «me siento», use «bien». «Buena» describes what someone is like: «es buena»."
+  }
+ },
+ "Antes de la entrevista ___ muy nervioso.": {
+  "w": "For how you were at that moment, use «me sentía» (or «estaba»).",
+  "why": {
+   "era": "«Era nervioso» means you were a nervous person. Before the interview is one moment: «me sentía».",
+   "sentía": "Without «me», «sentir» goes with a thing: «sentía miedo». With a describing word: «me sentía nervioso»."
+  }
+ },
+ "Mi amiga ___ una persona muy tranquila; casi nunca se enoja.": {
+  "w": "What a person is always like takes «ser»: «es».",
+  "why": {
+   "está": "«Estar» is for how she is today. «Una persona tranquila» is what she is like: «es».",
+   "se siente": "«Se siente una persona» does not fit here. For what someone is always like, use «es»."
+  }
+ }
+}

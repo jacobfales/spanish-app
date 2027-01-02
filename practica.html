@@ -63,6 +63,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--fg);outline-offset:
 <main id="app"></main>
 <script src="preguntas.js"></script>
 <script src="porque.js"></script>
+<script src="en.js"></script>
 <script src="lecciones.js"></script>
 <script src="dias.js"></script>
 <script>
@@ -179,7 +180,7 @@ function run(set, list){
   }
   function step(card,label){const b=el('button','btn',label);b.type='button';b.onclick=()=>{i++;show()};card.append(b);box.replaceChildren(card);window.scrollTo(0,0);b.focus({preventScroll:true,focusVisible:false})}
   function showRule(){const c=el('div','q regla');c.append(el('h1',null,set.title),dibujaRegla(set.k));
-    const a=el('a','mas','Más detalles');a.href='gramatica.html#'+TEMAS.find(x=>x.k===set.k).anchor;step(c,'Practicar');c.append(a)}
+    const en=langLeccion()==='en',a=el('a','mas',en?'More details':'Más detalles');a.href='gramatica.html#'+TEMAS.find(x=>x.k===set.k).anchor;step(c,en?'Practice':'Practicar');c.append(a)}
   function showSay(){const c=el('div','q regla');c.append(el('span','count','Dilo en voz alta'),el('p','r',LECCIONES[set.k].d),el('p','inst','Una o dos frases. Sin escribir.'));step(c,'Ya lo dije')}
   function show(){
     if(i>=qs.length) return end();
@@ -198,10 +199,12 @@ function run(set, list){
         const ok=o===q.a; if(!ok)b.classList.add('wrong');
         saved(q,ok);
         if(ok)right++; i++; score();
-        const no=!ok&&((q.x&&q.x[o])||(window.PORQUE&&PORQUE[q.s]&&PORQUE[q.s][o])||'');
+        // Explicaciones en inglés por defecto (Jacob 1/2/27). Español si escogió «Español» en Reglas.
+        const en=langLeccion()==='en'&&window.EN&&EN[q.s], ex=(en&&en.why[o])||'';
+        const no=!ok&&(ex||(q.x&&q.x[o])||(window.PORQUE&&PORQUE[q.s]&&PORQUE[q.s][o])||'');
         st.put(q.a); opts.classList.add('listo');
-        const fb=feedback(ok,ok?'Correcto':'Todavía no',[no?['Tú: «'+o+'»',no]:null,[no?'La regla':'',q.w],
-          q.m&&!/^Así lo/.test(no||'')?['Antes le dijiste a Claude','«'+q.m+'»','antes']:null]);
+        const fb=feedback(ok,ok?(en?'Right':'Correcto'):(en?'Not quite':'Todavía no'),[no?[(en?'You: «':'Tú: «')+o+'»',no]:null,[no?(en?'The rule':'La regla'):'',(en&&en.w)||q.w],
+          q.m&&!/^(Así lo|That's what you|You mixed)/.test(no||'')?[en?'What you told Claude before':'Antes le dijiste a Claude','«'+q.m+'»','antes']:null]);
         const next=el('button','btn',i<qs.length?'Siguiente':'Ver resultado');next.type='button';next.onclick=show;
         card.append(fb,next);next.focus({preventScroll:true,focusVisible:false});next.scrollIntoView({block:'nearest'});
       };opts.append(b)});
@@ -224,7 +227,8 @@ function run(set, list){
       saved(q,ok);
       if(ok)right++; i++; score();
       st.put(q.a[0]); r.hidden=true;
-      const fb=feedback(ok,exact?'Correcto':near?'Casi: revisa las tildes':'Todavía no',[exact?null:['Respuesta',q.a[0]],[exact?'':'La regla',q.w]]);
+      const en=langLeccion()==='en';
+      const fb=feedback(ok,exact?(en?'Right':'Correcto'):near?(en?'Almost: check the accent marks':'Casi: revisa las tildes'):(en?'Not quite':'Todavía no'),[exact?null:[en?'Answer':'Respuesta',q.a[0]],[exact?'':(en?'The rule':'La regla'),q.w]]);
       const next=el('button','btn',i<qs.length?'Siguiente':'Ver resultado');next.type='button';next.onclick=show;
       card.append(fb,next);next.focus({preventScroll:true,focusVisible:false});next.scrollIntoView({block:'nearest'});
     };

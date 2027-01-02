@@ -1,0 +1,196 @@
+{
+ "Eso es lo que ___ pasó a Dinamarca.": {
+  "w": "Something happening to someone works like «gustar», so use «le».",
+  "why": {}
+ },
+ "Hablar en público ___ mucha vergüenza. (embarrasses me)": {
+  "w": "«Me da vergüenza» works like «gustar»: the thing gives me embarrassment.",
+  "why": {}
+ },
+ "Me ____ los tacos.": {
+  "w": "«Los tacos» is plural, so «gustan».",
+  "why": {
+   "gusta": "«Gusta» is singular, but what pleases, «los tacos», is plural."
+  }
+ },
+ "A mi esposa le ____ la cabeza.": {
+  "w": "The head is one thing, so «duele».",
+  "why": {
+   "duelen": "«Duelen» is plural, but what hurts, «la cabeza», is singular."
+  }
+ },
+ "Nos ____ las películas de acción.": {
+  "w": "«Las películas» is plural, so «encantan».",
+  "why": {
+   "encanta": "«Encanta» is singular, but what you love, «las películas», is plural."
+  }
+ },
+ "A mí me ___ los tacos al pastor.": {
+  "w": "«Los tacos» is plural, so the verb is plural: «gustan».",
+  "why": {
+   "gusta": "«Gusta» is singular, but the verb agrees with «los tacos» (plural).",
+   "gusto": "«Gusto» is the «I» form. The verb agrees with the tacos, not with you."
+  }
+ },
+ "A mi esposa le ___ correr en las mañanas.": {
+  "w": "With an infinitive (the «to» form, «correr»), the verb is singular: «gusta».",
+  "why": {
+   "gustan": "«Gustan» is plural, but what she likes is «correr», which counts as singular.",
+   "gustas": "«Gustas» is the «tú» form. The verb agrees with «correr», not a person."
+  }
+ },
+ "¿Cuál está bien? (I like soccer)": {
+  "w": "Soccer is the subject: «me gusta». «Yo gusto» would mean someone likes me.",
+  "why": {
+   "Yo gusto el fútbol.": "«Yo gusto» means someone likes me. Here the subject is soccer.",
+   "Me gusto el fútbol.": "«Gusto» agrees with «I». The thing that pleases is soccer, so «gusta»."
+  }
+ },
+ "Después de entrenar pierna, me ___ las rodillas.": {
+  "w": "«Las rodillas» is plural: «me duelen». «Doler» changes o → ue.",
+  "why": {
+   "duele": "«Duele» is singular, but what hurts, «las rodillas», is plural.",
+   "dolen": "«Dolen» doesn't exist: «doler» changes o → ue («duelen»)."
+  }
+ },
+ "A nosotros nos ___ mucho Provo.": {
+  "w": "Provo is one thing (singular): «nos encanta».",
+  "why": {
+   "encantan": "«Encantan» is plural, but Provo is just one thing.",
+   "encantamos": "«Encantamos» agrees with «we», but the thing we love is Provo."
+  }
+ },
+ "¿Qué tal tu nuevo compañero de trabajo? —Me ___ muy bien.": {
+  "w": "«Caer bien» means you like a person (not romantic). You can't say «me gusta muy bien».",
+  "why": {
+   "gusta": "«Gustar» with «muy bien» isn't used for people; use «caer bien».",
+   "quiere": "«Me quiere muy bien» sounds odd; to say you like someone, use «caer bien»."
+  }
+ },
+ "___ falta un documento para la audiencia.": {
+  "w": "«Faltar» works like «gustar»: «nos falta» = we are missing.",
+  "why": {
+   "Nosotros": "«Faltar» works like «gustar»: the person is «nos», not «nosotros».",
+   "Estamos": "«Estar» doesn't go with «falta» here. «Faltar» needs the pronoun «nos»."
+  }
+ },
+ "A mi esposa ___ interesa la historia de México.": {
+  "w": "Verbs like «gustar» use «le» («a ella le interesa»), not «la».",
+  "why": {
+   "la": "«La» is a direct pronoun. With «interesar» the person takes «le».",
+   "se": "«Se» doesn't belong here; with «interesar» your wife takes «le»."
+  }
+ },
+ "___ me encantan las enchiladas; a mi esposa, no.": {
+  "w": "For emphasis say «a mí me», never «yo me encanta».",
+  "why": {
+   "Yo": "You don't use «yo» with «encantar»; the emphasis is «a mí».",
+   "Mí": "The «a» is missing: emphasis is always «a mí»."
+  }
+ },
+ "A mi esposa y a mí nos ___ cocinar juntos.": {
+  "w": "What you love is «cocinar» (an infinitive, the «to» form), so the verb is singular.",
+  "why": {
+   "encantan": "«Encantan» is plural, but what you love is «cocinar», which counts as singular.",
+   "encantamos": "«Encantamos» agrees with «we», but the thing you love is «cocinar»."
+  }
+ },
+ "Me ___ dos clases para terminar la carrera en BYU.": {
+  "w": "«Dos clases» is plural: «me faltan».",
+  "why": {
+   "falta": "«Falta» is singular, but what is missing, «dos clases», is plural.",
+   "faltas": "«Faltas» is the «tú» form. The verb agrees with «dos clases»."
+  }
+ },
+ "¿Cuál está bien? (My head hurts)": {
+  "w": "Say «a mí» and «la cabeza»; «me» already tells whose head it is.",
+  "why": {
+   "Yo me duele la cabeza.": "«Yo» doesn't go with «doler»; say «a mí me».",
+   "A mí me duele mi cabeza.": "You may hear it, but «me» already says whose, so use «la cabeza»."
+  }
+ },
+ "Tus compañeros del despacho me ___ muy bien.": {
+  "w": "«Caer bien» agrees with the people: «ellos me caen bien».",
+  "why": {
+   "cae": "«Cae» is singular, but the people you like, «tus compañeros», are plural.",
+   "gustan": "You can't say «gustan muy bien»; for people you like, use «caer bien»."
+  }
+ },
+ "Me ___ que el cliente llegue tarde a la cita.": {
+  "w": "A «que...» phrase counts as a singular subject: «me molesta».",
+  "why": {
+   "molesto": "«Molesto» is the «I» form. What bothers you is the «que...» phrase.",
+   "molestan": "«Molestan» is plural, but a «que...» phrase counts as singular."
+  }
+ },
+ "A los jueces les ___ mucho la puntualidad.": {
+  "w": "What matters is «la puntualidad» (singular), not the judges.",
+  "why": {
+   "importan": "«Importan» is plural, but what matters, «la puntualidad», is singular.",
+   "importamos": "«Importamos» is the «we» form. The verb agrees with «la puntualidad»."
+  }
+ },
+ "Después del viaje a Cancún, solo me ___ cien pesos.": {
+  "w": "«Quedar» = to have left. «Cien pesos» is plural: «me quedaron».",
+  "why": {
+   "quedé": "«Quedé» means I stayed. What was left is «cien pesos» (plural).",
+   "quedó": "«Quedó» is singular, but «cien pesos» is plural."
+  }
+ },
+ "¿Cómo me ___ esta corbata para ir a la corte?": {
+  "w": "Here «quedar» means how clothing fits or looks on you.",
+  "why": {
+   "quedo": "«Quedo» is the «I» form. The thing that looks good or bad is the tie.",
+   "veo": "«Ver» doesn't work this way: you would say «¿cómo me veo con esta corbata?»"
+  }
+ },
+ "¿Te ___ algo, mi amor? Te ves cansada.": {
+  "w": "«Algo» is singular: «te duele».",
+  "why": {
+   "duelen": "«Duelen» is plural, but «algo» is singular.",
+   "dueles": "«Dueles» is the «tú» form. What hurts is «algo», not the person."
+  }
+ },
+ "Para decir «My wife likes me», ¿cuál está bien?": {
+  "w": "I am the one who pleases, so «gusto»; she receives it, so «le».",
+  "why": {
+   "Me gusta mi esposa.": "This says «I like my wife»: you do the liking, not her.",
+   "A mi esposa le gusta yo.": "With «gustar», «I» takes «gusto»; «le gusta yo» doesn't exist."
+  }
+ },
+ "A nosotros no nos ___ que la audiencia se haya pospuesto.": {
+  "w": "What surprised us is the «que...» phrase, which is singular: «sorprendió».",
+  "why": {
+   "sorprendimos": "«Sorprendimos» is the «we» form. The surprising thing is the «que...» phrase.",
+   "sorprendieron": "«Sorprendieron» is plural, but a «que...» phrase counts as singular."
+  }
+ },
+ "Me ___ que me hayas ayudado con la mudanza.": {
+  "w": "The subject is «que me hayas ayudado» (singular): «me encantó».",
+  "why": {
+   "encanté": "«Encanté» is the «I» form. What delighted you is «que me hayas ayudado».",
+   "encantaron": "«Encantaron» is plural, but a «que...» phrase counts as singular."
+  }
+ },
+ "¿Cuál está bien? (I am interested in immigration law)": {
+  "w": "«Las leyes» is plural: «me interesan». «Estoy interesante» copies English wrongly.",
+  "why": {
+   "Me interesa las leyes de inmigración.": "«Interesa» is singular, but «las leyes» is plural.",
+   "Estoy interesante en las leyes de inmigración.": "«Interesante» means «interesting», not «interested». Say «me interesan»."
+  }
+ },
+ "Nos ___ ganas de ir al templo este sábado, pero tenemos que trabajar.": {
+  "w": "«Sobrar» = to have extra. «Ganas» (desire) is plural: «nos sobran».",
+  "why": {
+   "sobra": "«Sobra» is singular, but what is left over, «ganas», is plural.",
+   "sobramos": "«Sobramos» is the «we» form. What we have extra is «ganas», not us."
+  }
+ },
+ "A él le ___ tú, pero no se atreve a decírtelo.": {
+  "w": "You are the one they like, so the verb matches «tú»: «gustas».",
+  "why": {
+   "gusta": "«Gusta» is for he/she/it. The one they like is «tú»: «gustas».",
+   "gustes": "«Gustes» is subjunctive (wishes or doubt); this is a fact."
+  }
+ }
+}

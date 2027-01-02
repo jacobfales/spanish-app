@@ -548,3 +548,46 @@ section>.mine{background:var(--card);border-radius:18px;padding:16px 20px!import
 .rg-o .rg-si::before{content:"✓  ASÍ SÍ · CORRECTO";color:var(--ok)}
 .rg-o .rg-no{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--bad) 70%,transparent);text-decoration-thickness:2px}
 .rg-o>p{margin:0}
+
+/* ===== Lección en 2 pasos (Jacob 1/2/27): 1 Lee la lección · 2 Practica. Inglés por defecto. ===== */
+.ls-lang{display:inline-flex;background:var(--card);border-radius:12px;padding:3px;margin:14px 0 0;gap:2px}
+.ls-lang button{border:0;background:none;color:var(--muted);font:600 15px/1 var(--sans);padding:9px 14px;border-radius:9px;min-height:38px;cursor:pointer}
+.ls-lang button.on{background:var(--line);color:var(--fg)}
+.ls-step{--k:var(--c1,var(--c));display:flex;align-items:center;gap:12px;margin:38px 0 16px}
+.ls-step .n{width:38px;height:38px;border-radius:50%;background:var(--k);color:#1a1a19;font:800 18px/38px var(--sans);text-align:center;flex:none}
+.ls-step h2{font:800 14px/1 var(--sans)!important;letter-spacing:.12em!important;margin:0!important;color:var(--k)!important}
+.ls-step h2 small{display:block;font:400 16px/1.3 var(--sans);letter-spacing:0;color:var(--muted);margin-top:6px}
+.ls-step::after{content:"";flex:1;height:2px;background:linear-gradient(90deg,var(--k),transparent);opacity:.6;min-width:20px}
+.ls-lesson .rg{gap:14px}
+.rg-card{background:var(--card);border-radius:18px;padding:18px 20px}
+.rg-card>h3{font:600 21px/1.3 var(--serif);margin:0 0 4px;color:var(--fg)}
+.rg .rg-why{color:var(--muted);font-size:16px;margin:0 0 12px}
+.rg-big{border:2px solid var(--k)}
+.rg-tag{display:inline-block;font:800 12px/1 var(--sans);letter-spacing:.1em;color:var(--k);margin-bottom:8px}
+.rg-fork{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px}
+.rg-fork div{background:var(--bg);border-radius:12px;padding:12px 14px}
+.rg-fork b{display:block;font-size:16px;margin-bottom:4px;color:var(--fg)}
+.rg-fork i{font-style:normal;display:block;font:20px/1.35 var(--serif);color:var(--fg)}
+.rg-fork small{color:var(--muted);font-size:15px}
+.rg-card>.rg-f li:first-child{padding-top:4px}
+.rg-card .rg-o{background:none;padding:14px 0 0;border-radius:0;border-top:1px solid var(--line);margin-top:4px}
+.rg.en .rg-o .rg-no::before{content:"✕  WRONG"}
+.rg.en .rg-o .rg-si::before{content:"✓  RIGHT"}
+.ls-lesson+.mine,.ls-lesson~.mine{margin-top:14px}
+.ls-lesson~.fold.det{margin-top:14px}
+.ls-q{background:var(--card);border-radius:18px;padding:16px 20px;margin-bottom:10px}
+.ls-q>p{margin:0 0 12px;font:20px/1.35 var(--serif);color:var(--fg)}
+.ls-q>p small{display:block;font:14px var(--sans);color:var(--muted);margin-bottom:4px}
+.ls-opts{display:flex;flex-wrap:wrap;gap:8px}
+.ls-opts button{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font:17px/1.3 var(--sans);color:var(--fg);min-height:44px;cursor:pointer;text-align:left}
+.ls-opts button:disabled{cursor:default;opacity:.75}
+.ls-opts button.right{background:var(--ok-bg);border-color:var(--ok);opacity:1}
+.ls-opts button.right::after{content:"  ✓";color:var(--ok);font-weight:800}
+.ls-opts button.wrong{background:var(--bad-bg);border-color:var(--bad);opacity:1}
+.ls-opts button.wrong::after{content:"  ✕";color:var(--bad);font-weight:800}
+.ls-exp:empty{display:none}
+.ls-exp{margin-top:12px;font-size:16px;line-height:1.45;color:var(--fg)}
+.ls-exp b.ls-ok{color:var(--ok)}
+.ls-exp b.ls-no{text-decoration:none;color:var(--bad)}
+.ls-exp .why{color:var(--fg)}
+.ls-quiz+.pl2{margin-top:14px}
