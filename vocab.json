@@ -146,6 +146,12 @@
 "ej": "Ya le marqué al patrón.     Márcame cuando llegues."
 },
 {
+"es": "Me la paso armando Legos.",
+"en": "I spend all my time building Legos.",
+"top": "Natural",
+"tema": "Jerga mexicana"
+},
+{
 "es": "Mejor le voy a preguntar eso.",
 "en": "I'd better ask him that. / I'll ask him that instead.",
 "top": "Natural",
@@ -254,6 +260,13 @@
 "top": "Natural",
 "tema": "Salud y cuerpo",
 "ej": "Hoy hice press de banca con 185 libras.     ¿Me ayuda en el press de banca?"
+},
+{
+"es": "un virus que se propaga rápidamente",
+"en": "a fast-spreading virus   A fast-spreading virus has closed three schools.     Wash your hands, because the virus spreads fast.",
+"top": "Natural",
+"tema": "Salud y cuerpo",
+"ej": "Un virus que se propaga rápidamente ha cerrado tres escuelas.     Lávese las manos, porque el virus se propaga rápidamente."
 },
 {
 "es": "calcetín",
@@ -3889,6 +3902,12 @@
 {
 "es": "Estudio la historia.",
 "en": "Estudio historia. / Quiero estudiar historia. Con una materia que estudias, no va artículo.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Yo hago muchos Legos.",
+"en": "Armo muchos Legos. Los Legos se arman, no se hacen.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
