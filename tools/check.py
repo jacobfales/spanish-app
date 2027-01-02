@@ -36,21 +36,23 @@ need(re.findall(r"name:'([^']+)'", _b) == ['Mañana · Hablar', 'Noche · Traduc
 need('ORACIÓN\\n${ORACION}' in app, 'app.js: Sesión 1 starts with the prayer')
 need('manos libres' in app and 'VOY MANEJANDO' in app and "k==='c'?HANDS:MANOS," in app and 'sessionPrompt(CARRO)' in app, 'app.js: all sessions are hands-free voice; Modo carro says VOY MANEJANDO (Jacob 12/30/26)')
 need('empiézala TÚ SOLO' in app and 'Ahora: [la siguiente parte]' in app and 'Al final de CADA parte' in app and 'va UNA sola vez' not in app, 'Claude tracks the part, gives 3 errors at EVERY switch, then starts the next part by itself (Jacob 12/30/26)')
-need('1) NOS CONOCEMOS' in app and 'const PEOPLE' in app and 'const OBRA=' in app and 'OBRA_DIA=DAY%2===0' in app and 'function noticiero()' in app and 'Legal, en la corte: 15 minutos, unos 20 turnos.' in app and 'Noticiero en vivo: 15 minutos, unos 20 turnos.' in app, 'app.js: Mañana = plática (meet someone + 2 temas) one day, en la obra the next; Noche = noticiero en vivo + legal, Claude counts the turns (Jacob 12/30/26)')
+need('1) NOS CONOCEMOS' in app and 'const PEOPLE' in app and 'const OBRA=' in app and 'const COMUNES' in app and 'obraHoy=()=>OBRA[DAY%OBRA.length]' in app and '`EN LA OBRA · 15 min' in app and '`PLÁTICA · 15 min' in app and 'Mis 3 errores de toda la mañana: al final.' in app and 'const TIME_MAÑANA' in app and 'const FIX_MAÑANA' in app and 'function noticiero()' in app and 'Legal, en la corte: 15 minutos, unos 20 turnos.' in app and 'Noticiero en vivo: 15 minutos, unos 20 turnos.' in app, 'app.js: Mañana = 15 min en la obra + 15 min plática natural (common topics), errors only at the end (Jacob 1/2/27); Noche = noticiero en vivo + legal, Claude counts the turns (Jacob 12/30/26)')
 # Jacob 12/30/26: "correct me after every sentence and then keep my biggest three errors" (Noche + carro). Mañana: no corrections unless he asks.
-need('MIENTRAS TRADUZCO — CORRÍGEME DESPUÉS DE CADA TURNO' in app and '  uno?FIX:FIX_TRAD,\n' in app and 'Solo esos 3 van a Anki' in app and 'REPITO LA ORACIÓN' in app and 'Hasta 3 intentos por turno' in app and 'No me digas si estuvo bien' not in app and 'Entre turnos no comentes nada' not in app, 'app.js: Noche/carro = short correction after EVERY turn + only the 3 biggest at the end; Mañana = no corrections unless asked (Jacob 12/30/26)')
+need('MIENTRAS TRADUZCO — CORRÍGEME DESPUÉS DE CADA TURNO' in app and '  uno?FIX_MAÑANA:FIX_TRAD,\n' in app and 'Solo esos 3 van a Anki' in app and 'REPITO LA ORACIÓN' in app and 'Hasta 3 intentos por turno' in app and 'No me digas si estuvo bien' not in app and 'Entre turnos no comentes nada' not in app, 'app.js: Noche/carro = short correction after EVERY turn + only the 3 biggest at the end; Mañana = no corrections unless asked (Jacob 12/30/26)')
+# Jacob 1/2/27: noticiero + legal corrections must say EXACTLY what was missing or changed, every error.
+need(all(x in app for x in ['• Faltó:', '• Cambió:', '• Sobró:', 'Pon TODOS los errores de esa frase']), 'app.js FIX_TRAD: translation corrections list every error (Mejor / Faltó / Cambió / Sobró) (Jacob 1/2/27)')
 # HARD RULE (Jacob 1/2/27): "Quiero que las respuestas estén en viñetas siempre... una regla fuerte que no se puede romper fácilmente."
 # The bullets rule must be the FIRST rule after the title and repeated right before EMPIEZA AHORA, in every prompt (sessions + juego de roles).
 _ex = txt('examen.js')
 need('REGLA DE ORO — TODAS TUS RESPUESTAS VAN EN VIÑETAS. SIEMPRE.' in app and ' return [titulo,\n  VINETAS,\n' in app
-     and "  uno?FIX:FIX_TRAD,\n  'OTRA VEZ, LA REGLA DE ORO" in app and 'function juegoDeRoles(n){return [\n VINETAS,\n' in _ex
+     and "  uno?FIX_MAÑANA:FIX_TRAD,\n  'OTRA VEZ, LA REGLA DE ORO" in app and 'function juegoDeRoles(n){return [\n VINETAS,\n' in _ex
      and "'OTRA VEZ, LA REGLA DE ORO" in _ex and 'No hagas listas' not in app and 'ni listas' not in app,
      'app.js/examen.js: HARD RULE, every prompt starts with VINETAS (all answers in bullets) and repeats it at the end (Jacob 1/2/27). Do not remove.')
 # Jacob 12/30/26: "when I click Noche it should just pull up the Claude session and a paste" + "I don't want to do any vocab words here. It's all on Anki."
 need("go2,'l');openChat()" in app and "go3,'l');openChat()" in app and "go,'h');openChat()" in app, 'app.js: Noche and Modo carro only copy + open Claude, no timer screen (Jacob 12/30/26)')
 need('LAS 10 PALABRAS' not in app and 'LAS PALABRAS DE HOY en los turnos' not in app and 'Mete otras 2 o 3 de LAS PALABRAS' not in app, 'app.js: no vocab words in the Noche or carro prompts, vocab is all in Anki (Jacob 12/30/26)')
 need(all(x in app for x in ['- CUÉNTAME:', '- OPINO:', '- ¿Y SI…?:']) and "'Entrevista de práctica'" in app, 'app.js: every tema climbs 3 steps (story, opinion, what if) and there is a practice interview')
-need(app.count("{t:'") == 5, 'app.js: the 5 easy topics stay (for a tired day)')
+need(app.count("{t:'") == 16, 'app.js: 16 common everyday topics for the morning plática (Jacob 1/2/27, research: Dunbar, Pew)')
 _s = subprocess.run(['node', '-e', 'global.window={};require("./temas.js");require("./palabras.js");const S=window.SUBIR,P=window.PALABRAS,w=P.flatMap(x=>x.w);if(S.length!==30||S.some(x=>!x.c||!x.o||!x.z||!x.y))console.log("temas.js: 30 topics, each with c, o, z, y");if(P.length!==14||P.some(x=>x.w.length!==20||x.w.some(y=>y.length!==4||y.some(z=>!z))))console.log("palabras.js: 14 temas x 20 words, each with Spanish, English, example, hint");if(new Set(w.map(x=>x[0])).size!==w.length)console.log("palabras.js: repeated word")'], cwd=R, capture_output=True, text=True)
 need(_s.returncode == 0 and not _s.stdout.strip(), 'temas/palabras: ' + (_s.stdout.strip() or _s.stderr.strip()[:300]))
 sys.path.insert(0, str(R / 'tools')); import build_palabras
@@ -64,7 +66,7 @@ need('artefacto HTML' not in app and 'Toca Empezar en el temporizador' not in ap
 # The goal and the dates, and the mindset section (Jacob 12/21/26: "temo que no voy a ser capaz")
 need('data-d="2027-06-01"' in idx and 'id="meta-l"' in idx and 'id="calma-t"' in idx and 'Actitud mental' in idx, 'index.html: the June 1 goal, the dates or Actitud mental are missing')
 # Claude keeps the time, no timer in the app (Jacob 12/6/26)
-need('TIEMPO —' in app and '  TIME,\n' in app, 'app.js: every prompt carries the TIME rules')
+need('TIEMPO —' in app and '  ob?TIME_MAÑANA:TIME,\n' in app, 'app.js: every prompt carries the TIME rules')
 need('id="clock"' not in idx and 'makeTimer' not in app, 'index.html/app.js: the timer came back (Claude keeps the time now)')
 # One grammar topic a day (Jacob 11/30)
 need('hoy.js' not in idx, 'index.html: daily reminder belongs only on the Reglas page')
@@ -158,7 +160,7 @@ need('id="mexicano"' in gram and 'gramatica.html#mexicano' in idx, 'Sonar más m
 # One Anki card per thing (Jacob 12/30/26: voice Claude made a word card AND a sentence card)
 need('UNA SOLA TARJETA POR COSA' in app, 'app.js: prompts must say one Anki card per thing, never a word card plus a sentence card')
 # Claude talks like a real person, not an assistant (Jacob 12/30/26)
-need('const HABLA' in app and '¡Excelente pregunta!' in app and '...(ent?[]:[HABLA])' in app, 'app.js: Mañana must carry HABLA (talk like a real Mexican, short turns, no assistant phrases)')
+need('const HABLA' in app and '¡Excelente pregunta!' in app and ':[HABLA,`EN LA OBRA' in app, 'app.js: Mañana must carry HABLA (talk like a real Mexican, short turns, no assistant phrases)')
 if fails:
     print('❌ HARD RULE broken (see CLAUDE.md):'); [print('  -', f) for f in fails]; sys.exit(1)
 print('✅ All hard rules OK')

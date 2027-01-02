@@ -60,6 +60,13 @@ const TIME = [...TIME_BASE,
  "- AL FINAL, después de los últimos 3 errores, avísame claro: «¡Se acabó el tiempo! Ya son los 30 minutos. Terminamos por hoy.» y despídete en una frase.",
  "- Si yo digo «siguiente» antes, cambia ya, igual."
 ].join('\n');
+// Mañana (Jacob 1/2/27: "Con las conversaciones normales no tienes que corregirme hasta el final."): sin errores entre la obra y la plática.
+const TIME_MAÑANA = [...TIME_BASE,
+ "- Cuando la obra llegue a sus 15 respuestas, termina esa idea y di «Tiempo. Ahora: la plática.». Empiézala TÚ SOLO, sin preguntarme si estoy listo. Aquí NO hagas MIS 3 ERRORES.",
+ "- Cuando la plática llegue a sus 15 respuestas, di «Tiempo.» y haz MIS 3 ERRORES de toda la mañana (de la obra y de la plática).",
+ "- AL FINAL, después de los 3 errores, avísame claro: «¡Se acabó el tiempo! Ya son los 30 minutos. Terminamos por hoy.» y despídete en una frase.",
+ "- Si yo digo «siguiente» antes, cambia ya, igual."
+].join('\n');
 // Las lecciones de gramatica.html en una línea. Claude explica los errores con estas (Jacob 12/6/26).
 const LESSONS = [
  "1. SE: si hay una cosa, el verbo copia a la cosa (se venden casas); si no hay cosa, singular (se vive bien). Sin querer: se me cayó. le + lo = se lo.",
@@ -121,13 +128,27 @@ const MIENTRAS_PLATICA = FIX.slice(FIX.indexOf("MIENTRAS HABLAMOS"), FIX.indexOf
 const FIX_TRAD = FIX.replace(MIENTRAS_PLATICA, [
  "MIENTRAS TRADUZCO — CORRÍGEME DESPUÉS DE CADA TURNO:",
  "- Aquí sí me corriges siempre, sin que te lo pida. Después de cada turno que yo interprete, corrígeme corto y sigue con el siguiente turno ya.",
- "- Si estuvo bien, di solo «Bien» y sigue.",
- "- Si algo estuvo mal, di solo «Mejor: [mi frase bien dicha]», en el idioma al que yo interpreté. Si dejé algo fuera o cambié un número, una fecha o un nombre, dilo en pocas palabras («Faltó: el martes»). Una línea, sin explicar gramática.",
+ "- Si estuvo bien, di solo «• Bien» y sigue.",
+ // Jacob 1/2/27: "tiene que decirme exactamente lo que falte en las oraciones... hay que decirme cuáles son". Solo noticiero y legal.
+ "- Si algo estuvo mal, dime EXACTAMENTE qué, en viñetas, en el idioma al que yo interpreté:",
+ "  • Mejor: [la frase completa, bien dicha]",
+ "  • Faltó: [cada cosa que dejé fuera] («Faltó: el martes», «Faltó: la a antes de sus hijos»)",
+ "  • Cambió: [lo que dije] → [lo bueno] («Cambió: los → las», «Cambió: 15 → 50»)",
+ "  • Sobró: [lo que agregué y no estaba]",
+ "- Pon TODOS los errores de esa frase, uno por viñeta, aunque sean chiquitos. Nunca digas solo «Mejor» sin decir qué faltó o qué cambió. Usa solo las viñetas que tocan. Sin explicar gramática.",
  // Jacob 12/30/26: "¿será que yo tendré que rehacer la oración... tres veces antes de continuar? Porque es muy difícil simplemente continuar."
  "- REPITO LA ORACIÓN: después de tu corrección, di «Otra vez» y repite el turno original, igual. Yo lo interpreto de nuevo. Si ya está bien, di «Bien» y sigue. Si no, corrígeme otra vez y repítelo. Hasta 3 intentos por turno: después del tercero, di la versión buena una vez y sigue con el siguiente turno.",
  "- Los turnos que repito no cuentan para los turnos de EL PLAN.",
  "- EN SECRETO, apunta todos esos errores. Haz una lista nueva en cada parte. Al final de la parte, de toda esa lista escoge solo los 3 MÁS GRANDES para MIS 3 ERRORES. Solo esos 3 van a Anki, ninguno más.",
  "",""].join('\n'));
+// Mañana: MIS 3 ERRORES una sola vez, al final de la obra y la plática (Jacob 1/2/27).
+const FIX_MAÑANA = [
+ ["Haz una lista nueva en cada paso. No me digas nada de esa lista hasta el final del paso.","Una sola lista para toda la mañana. No me digas nada de esa lista hasta el final."],
+ ["MIS 3 ERRORES — AL FINAL DE CADA PASO, antes de empezar el siguiente (menos la oración).","MIS 3 ERRORES — SOLO AL FINAL DE LA MAÑANA, después de la obra y la plática (nunca entre las dos)."],
+ ["Escoge mis 3 errores MÁS GRANDES de ese paso","Escoge mis 3 errores MÁS GRANDES de toda la mañana"],
+ ["(máximo 3 por paso)","(máximo 3)"],
+ ["Después sigue con el próximo paso. Si era el último, despídete y ya: no hay otra ronda.","Después despídete y ya: no hay otra ronda."]
+].reduce((t,[a,b])=>{if(!t.includes(a))throw new Error('FIX_MAÑANA: '+a);return t.replace(a,b);},FIX);
 const prompts = {
  'Plática':"Yo hablo casi todo el tiempo. Todo en español, nada de inglés.\n- Empieza con la primera de LAS PREGUNTAS. Una a la vez; no me leas la lista.\n- Reacciona corto y pregunta sobre lo que YO dije: «¿y luego?», «¿cómo te sentiste?», «¿por qué?». A veces cuenta algo tuyo parecido.\n- Si contesto corto, pídeme un ejemplo o un detalle.\n- Cuando se acabe una pregunta, pasa a la siguiente. Si se acaban todas, pídeme otro ejemplo del mismo tema.\n- Si me trabo o digo «no sé», dame UNA de LAS IDEAS.\n- No es debate: no me lleves la contraria.",
  'Traducción legal':"Práctica de intérprete de corte (interpretación consecutiva). Como en el examen real, la mayor parte es un abogado que le hace preguntas a un testigo, y el testigo contesta en español. Haz la escena con todos los papeles: el juez, los abogados y el policía hablan en inglés formal; el cliente, el acusado o el testigo habla en español de usted, pero como gente de verdad: con dudas, rodeos y palabras de la calle. Dime UN turno a la vez y di quién habla («JUEZ:», «ABOGADO:», «TESTIGO:»). Empieza con turnos cortos (10 palabras) y sube poco a poco hasta 40 palabras, siempre con nombres, fechas, horas, direcciones y cantidades, porque ahí es donde más fallan los intérpretes. Yo interpreto al otro idioma en primera persona («yo vi el carro», nunca «dice que vio el carro»), sin agregar ni quitar nada. Después de cada turno mío, solo mi corrección corta (MIENTRAS TRADUZCO) y el siguiente turno. Aquí sí usas inglés, solo en los turnos que hay que interpretar.",
@@ -137,26 +158,26 @@ const prompts = {
  'Español → Inglés':"Dime frases en español rápido y natural, como habla la gente en la calle. Yo las digo en inglés. Así entreno el oído. En este modo sí hablas rápido y con modismos."
 };
 const legalTopics = ["Lectura de cargos: el juez le explica al acusado de qué lo acusan.", "Audiencia de fianza: el juez decide si el acusado sale y con qué condiciones.", "Derechos del acusado: guardar silencio y tener un abogado.", "El acusado pide un abogado de oficio porque no puede pagar uno.", "Acuerdo de culpabilidad: el juez se asegura de que el acusado entiende lo que firma.", "Sentencia: el juez da la pena y las reglas de libertad condicional.", "Violación de libertad condicional: el oficial explica qué hizo mal el acusado.", "Testigo de un accidente de carro: el abogado le pregunta qué vio.", "Contrainterrogatorio: el abogado defensor ataca la historia del testigo.", "Un testigo nervioso que no entiende la pregunta.", "Víctima de un robo en una tienda cuenta lo que pasó.", "Un policía explica cómo hizo el arresto.", "Manejar bajo la influencia (DUI): la prueba de alcohol en la carretera.", "Corte de tránsito: multa por manejar sin licencia.", "Un médico explica las heridas de la víctima.", "Instrucciones del juez al jurado.", "Orden de protección por violencia doméstica.", "Custodia de los hijos en un divorcio.", "Manutención de los hijos: cuánto paga cada papá.", "Desalojo: el dueño y el inquilino discuten la renta.", "Reclamos menores: un mecánico no arregló el carro.", "Un trabajador dice que su patrón no le pagó las horas extra.", "Accidente en el trabajo: el trabajador se cayó de una escalera.", "Un cliente de 65 años quiere hacer su testamento.", "Explicar un fideicomiso en vida a una familia.", "Poder notarial: la hija va a manejar el dinero de su mamá enferma.", "Sucesión (probate): la familia reparte la herencia del abuelo.", "Directiva médica: qué pasa si el cliente no puede decidir en el hospital.", "Tutela: los papás nombran a quién cuida a sus hijos si les pasa algo.", "Firma de documentos con un notario.", "Un cliente firmó un contrato de carro sin leerlo y ahora no puede pagar.", "Demanda por negligencia: un perro mordió a un niño.", "Una caída en el piso mojado de un supermercado.", "Robo de identidad: alguien abrió tarjetas de crédito a nombre del cliente.", "Audiencia de inmigración: el juez pregunta por qué la persona pide asilo.", "Entrevista de visa U para una víctima de un crimen.", "Un menor de edad en corte juvenil con su mamá.", "Deposición: el abogado toma la declaración jurada de un testigo.", "Lectura de una orden de cateo (registro) de la policía.", "Un reporte de policía de un choque en la intersección.", "El juez explica qué es una apelación y el plazo para apelar.", "Mediación: dos vecinos pelean por una cerca.", "Bancarrota: el abogado explica qué deudas se pueden borrar.", "Un cliente pregunta si necesita una LLC para su negocio de jardinería.", "Un inquilino dice que el dueño no arregla la calefacción."];
-// Plática = 5 temas que sirven todos los días, uno por día en orden (Jacob 12/20/26: "simple, something I will use all the time").
-// Investigación: ~/Documents/Research/2026-12-20-daily-speaking-prompts.md. Sin debates (11/20), sin escenas, sin 4-3-2.
-// q = las preguntas que hace Claude. ideas = si me trabo, Claude me da una (la app escoge 3 al azar).
-const TALK = [
- {t:'Mi día',s:'Qué hice, qué fue lo mejor y cómo me sentí.',
-  q:['¿Qué hiciste hoy o ayer, de la mañana a la noche?','¿Qué fue lo mejor? ¿Y lo más difícil?','¿Cómo te sentiste y por qué?','¿Qué harías diferente?'],
-  ideas:['Algo chistoso que pasó hoy.','Una persona con quien hablaste.','Lo que comiste.','Algo pequeño que agradeces de hoy.','Tu última clase en BYU.','Cómo te fue en el gimnasio o en el trabajo.']},
- {t:'Una historia',s:'Algo que me pasó, de principio a fin.',
-  q:['Cuéntame algo que te pasó. ¿Dónde estabas y con quién?','¿Qué pasó primero? ¿Y luego?','¿Cómo te sentiste en ese momento?','¿Cómo terminó y qué aprendiste?'],
-  ideas:['Una vez que te dio un ataque de risa en el peor momento.','Una vez que te perdiste en una ciudad nueva.','La vez que levantaste un peso que creías imposible.','Una vez que se te descompuso el carro.','Una vez que alguien te sorprendió con su bondad.','Una vez que cocinaste algo que salió fatal.','Una vez que tuviste que hablar en público sin prepararte.','La vez que ganaste algo.','Una vez que un plan salió completamente al revés.','Una vez que te equivocaste de persona o de lugar.','Una vez que sentiste que Dios te ayudó en algo pequeño.','Una Navidad que fue diferente a las demás.','Una decisión difícil que tuviste que tomar.','Una vez que ayudaste a un desconocido.','Una vez que te dio miedo hablar español y lo hiciste de todos modos.','Algo chistoso que te pasó con tu esposa.','Una vez que te metiste en problemas de niño.','Algo de historia que aprendiste y te voló la cabeza.','Un LEGO o un proyecto que te costó mucho terminar.','La primera vez que fuiste a un lugar que te encantó.','Una vez que se te olvidó algo muy importante.','El jefe o compañero más raro que has tenido.','Una vez que te quedaste sin dinero en el peor momento.','Una película que te cambió la forma de pensar.','Tu primer día en BYU, hora por hora.']},
- {t:'Mi opinión',s:'Algo que pienso y por qué.',
-  q:['¿De qué cosa tienes una opinión fuerte?','¿Por qué piensas eso? Dame un ejemplo de tu vida.','¿Siempre pensaste así o cambiaste?','¿Qué le recomendarías a un amigo?'],
-  ideas:['El mejor consejo que te han dado.','Una costumbre que le recomiendas a todos.','Lo mejor y lo peor de vivir en Utah.','Algo que todos deberían probar una vez.','Qué hace bueno a un amigo.','Cómo usar menos el celular.','Un libro o una película que todos deben conocer.','Lo que hace bueno a un maestro.']},
- {t:'Algo que vi o aprendí',s:'Una película, un libro, una clase o una noticia.',
-  q:['¿Qué viste, leíste o aprendiste? ¿De qué trata?','Cuéntamelo desde el principio, como si yo no supiera nada.','¿Qué parte te gustó más y por qué?','¿Qué aprendiste o qué cambiarías?'],
-  ideas:['Tu película favorita de Star Wars, de principio a fin.','Lawrence de Arabia: quién era y qué hizo.','La vida de Napoleón, como si fuera una película.','La historia de Martin Luther King Jr.','El último libro o audiolibro que te encantó.','Una película que viste hace poco: los personajes y el final.','Una historia de tu familia que todos cuentan en las fiestas.','Una batalla famosa que te gusta, paso a paso.','Una serie que te enganchó: de qué trata y por qué te gustó.','Un héroe de la historia que admiras y su momento más difícil.','Un cuento o leyenda mexicana que conoces (la Llorona, por ejemplo).','El mejor capítulo de un libro que hayas leído.']
-   .concat(['El último libro o audiolibro que escuchaste.','Un discurso de la Conferencia General que te marcó.','Tu película favorita de Star Wars, sin saltarte nada importante.','Un caso famoso de la Corte Suprema.','Tu última clase en BYU.','La vida de Napoleón en 5 minutos.','Una noticia que leíste esta semana.','Un capítulo del Libro de Mormón.','Un pódcast o video que viste hace poco.'],['Cómo hacer bien una sentadilla.','Qué es un fondo indexado.','Qué es un fideicomiso.','Cómo se prepara uno para el LSAT.','Cómo usar una tarjeta de crédito sin endeudarte.','Cómo se hace tu comida favorita.','Qué hace un abogado en un día normal.','Cómo funciona tu programa de pesas (Texas Method).','Cómo funciona un juicio con jurado.','Cómo ahorrar para comprar una casa.','Cómo se elige al presidente de Estados Unidos.','Qué fue la Revolución francesa.'])},
- {t:'Mis planes',s:'Qué quiero hacer y qué haría si pudiera.',
-  q:['¿Qué quieres hacer esta semana?','¿Qué quieres lograr este año y para qué?','¿Qué necesitas para lograrlo?','Si pudieras cambiar algo de tu vida mañana, ¿qué harías?'],
-  ideas:['¿Qué habría pasado si Napoleón hubiera ganado en Waterloo?','Si pudieras cenar con cualquier persona de la historia, ¿a quién invitarías y qué le preguntarías?','¿Qué harías si mañana te ganaras cien mil dólares?','Si fueras el juez en el juicio de Anakin Skywalker, ¿qué sentencia le darías?','Si no hubieras estudiado en BYU, ¿cómo sería tu vida hoy?','¿Qué harías si mañana te despertaras como juez de la Corte Suprema?','Si pudieras vivir en cualquier ciudad de Latinoamérica, ¿cuál sería y cómo sería tu día?','¿Qué harías con un día entero sin celular?','Si pudieras aprender cualquier habilidad en una noche, ¿cuál sería?','¿Qué pasaría si todos en Utah hablaran español?','Si pudieras volver a cualquier día de tu vida, ¿cuál sería?','¿Qué harías si te ofrecieran trabajo de abogado en México?','Si pudieras diseñar tu propio set de LEGO, ¿cómo sería?','Si pudieras darle un consejo a tu yo de 15 años, ¿qué le dirías?','¿Qué harías si toda tu familia viniera a vivir contigo un mes?','Si fueras alcalde de Provo por una semana, ¿qué cambiarías primero?','Si pudieras platicar con un profeta del Libro de Mormón, ¿con quién y de qué hablarían?','¿Qué harías si te quedaras atorado en un elevador con alguien famoso?']}
+// Plática natural (Jacob 1/2/27: "uno de construcción, uno de algo natural... investigar cuáles son los temas más comunes de los que la gente habla").
+// Investigación: la gente habla sobre todo de su vida y de otras personas (Dunbar 1997: 2/3; Szala 2025: 85%). Pew 2024: lo que les pasa (69%), trabajo o escuela (46%), mascotas (33%).
+// Un tema por día, en orden. q = CUÉNTAME (2), OPINO, ¿Y SI…?. ideas = si me trabo (la app escoge 3 al azar).
+const COMUNES = [
+ {t:'Presentarme',s:'Quién soy, de dónde soy y qué hago.',q:['Preséntate: ¿quién eres, de dónde eres y a qué te dedicas?','Cuéntame cómo llegaste a donde estás hoy.','¿Qué es lo que más te gusta de tu vida ahorita y por qué?','Si tuvieras que presentarte en un minuto a un juez, ¿qué le dirías?'],ideas:['Tu misión en México.','Por qué estudias en BYU.','Tu meta de ser intérprete.','Tu familia en una frase.']},
+ {t:'Qué hay de nuevo',s:'Ponernos al día: qué me ha pasado esta semana.',q:['¿Qué hay de nuevo? ¿Qué te ha pasado esta semana?','Cuéntame lo mejor y lo peor de tu semana, con detalles.','¿Por qué crees que fue una buena o una mala semana?','Si pudieras repetir un día de esta semana, ¿cuál sería y qué cambiarías?'],ideas:['Algo que te pasó en clase.','Algo chistoso de tu esposa o tu familia.','Un problema que resolviste.','Algo que compraste.']},
+ {t:'La familia',s:'Cómo es mi familia y qué hacemos juntos.',q:['¿Cómo es tu familia? Descríbeme a cada uno.','Cuéntame un recuerdo de familia que siempre sale en las fiestas.','¿Qué es lo más importante en una familia, para ti?','Si pudieras cambiar una tradición de tu familia, ¿cuál sería?'],ideas:['Tu esposa.','Tus papás.','Tus hermanos.','Una Navidad en familia.']},
+ {t:'El trabajo y la escuela',s:'Qué hago todos los días y cómo me va.',q:['¿En qué trabajas o qué estudias? ¿Cómo es un día normal?','Cuéntame de un día muy difícil o muy bueno en el trabajo o en la escuela.','¿Qué es mejor: un trabajo que te encanta o uno que paga bien? ¿Por qué?','Si pudieras tener cualquier trabajo por un año, ¿cuál escogerías?'],ideas:['Tus clases en BYU.','La oficina de abogados.','Un maestro que te marcó.','El LSAT.']},
+ {t:'El fin de semana',s:'Qué hice y qué voy a hacer.',q:['¿Qué hiciste el fin de semana pasado?','Cuéntame el mejor fin de semana que recuerdes, de principio a fin.','¿Cómo es un buen fin de semana, para ti: descansar o salir?','Si tuvieras un fin de semana libre y dinero, ¿qué harías?'],ideas:['Una salida con tu esposa.','El gimnasio.','La iglesia el domingo.','Un viaje corto.']},
+ {t:'La comida',s:'Lo que me gusta comer, cocinar y dónde.',q:['¿Cuál es tu comida favorita? Descríbemela.','Cuéntame de una comida que nunca vas a olvidar: dónde, con quién y qué pasó.','¿Es mejor cocinar en casa o comer fuera? ¿Por qué?','Si solo pudieras comer un platillo el resto de tu vida, ¿cuál sería?'],ideas:['Los tacos de tu misión.','Algo que cocinaste y salió mal.','Tu restaurante favorito en Provo.','La comida de tu mamá.']},
+ {t:'Los pasatiempos',s:'Lo que hago en mi tiempo libre.',q:['¿Qué haces en tu tiempo libre?','Cuéntame cómo empezaste con tu pasatiempo favorito.','¿Por qué crees que la gente necesita pasatiempos?','Si tuvieras un mes libre, ¿qué pasatiempo nuevo aprenderías?'],ideas:['La guitarra.','Los libros y audiolibros.','La historia.','Anki y el español.']},
+ {t:'El gimnasio y el deporte',s:'Cómo me mantengo en forma.',q:['¿Qué ejercicio haces? ¿Cómo es tu rutina?','Cuéntame de una vez que lograste algo difícil en el gimnasio o en un deporte.','¿Qué es más importante: la disciplina o la motivación? ¿Por qué?','Si pudieras ser atleta profesional de cualquier deporte, ¿cuál sería?'],ideas:['La sentadilla.','Un partido de BYU.','Un récord personal.','Una lesión.']},
+ {t:'Los viajes',s:'Lugares que conozco y quiero conocer.',q:['¿Cuál es el mejor lugar que has visitado? Descríbemelo.','Cuéntame de un viaje donde algo salió mal.','¿Se aprende más viajando o leyendo? ¿Por qué?','Si pudieras vivir un año en otro país, ¿cuál escogerías y por qué?'],ideas:['México en tu misión.','Un viaje con tu familia de niño.','Una ciudad que quieres conocer.','Un vuelo terrible.']},
+ {t:'Películas, series y música',s:'Lo que veo y escucho.',q:['¿Qué película, serie o música te gusta ahorita? ¿De qué trata?','Cuéntame una película que te encanta, como si yo no la hubiera visto.','¿Las películas de hoy son mejores o peores que las de antes? ¿Por qué?','Si pudieras vivir dentro de una película, ¿cuál sería?'],ideas:['Star Wars.','Lawrence de Arabia.','Una canción en español.','Una serie que te enganchó.']},
+ {t:'Donde vivo',s:'Mi casa, mi barrio y mi ciudad.',q:['¿Cómo es el lugar donde vives? Descríbeme tu casa y tu barrio.','Cuéntame de un vecino o de algo que pasó en tu barrio.','¿Qué es mejor: la ciudad o un pueblo? ¿Por qué?','Si pudieras vivir en cualquier lugar del mundo, ¿dónde sería?'],ideas:['Provo.','La casa donde creciste.','Un vecino chistoso.','Las montañas de Utah.']},
+ {t:'El clima',s:'El tiempo, las estaciones y lo que hago con cada una.',q:['¿Cómo está el clima estos días donde vives?','Cuéntame de una vez que el clima te arruinó un plan.','¿Qué estación del año es la mejor y por qué?','Si nunca más hubiera invierno, ¿qué cambiaría en tu vida?'],ideas:['Una tormenta de nieve.','Manejar en el hielo.','El calor de México.','Esquiar.']},
+ {t:'Mis planes',s:'Lo que quiero hacer pronto y en unos años.',q:['¿Qué planes tienes para esta semana y este año?','Cuéntame cómo decidiste tu meta más grande.','¿Es mejor planear todo o dejar que las cosas pasen? ¿Por qué?','Si en 5 años ya fueras intérprete de la corte, ¿cómo sería tu día?'],ideas:['El examen de intérprete.','La escuela de leyes.','Un viaje.','Algo para tu familia.']},
+ {t:'Las mascotas',s:'Los animales en mi vida.',q:['¿Tienes o tuviste mascota? ¿Cómo es?','Cuéntame algo chistoso o triste que pasó con un animal.','¿Los perros son mejores que los gatos? ¿Por qué?','Si pudieras tener cualquier animal como mascota, ¿cuál sería?'],ideas:['El perro de tu familia.','Un animal en México.','Un gato de un vecino.','Un animal que te da miedo.']},
+ {t:'Las fiestas',s:'Cumpleaños, bodas y días festivos.',q:['¿Cuál es tu fiesta o día festivo favorito? ¿Cómo lo celebras?','Cuéntame la mejor fiesta a la que has ido.','¿Por qué son importantes las tradiciones en las fiestas?','Si pudieras inventar un día festivo nuevo, ¿qué celebraría?'],ideas:['Navidad.','Tu boda.','El 4 de julio.','Una fiesta en México.']},
+ {t:'La salud y el descanso',s:'Cómo duermo, cómo como y cómo me cuido.',q:['¿Cómo te cuidas? ¿Cuántas horas duermes?','Cuéntame de una vez que te enfermaste o que no dormiste nada.','¿Qué es lo más difícil de cuidar la salud cuando estudias y trabajas?','Si pudieras cambiar un hábito mañana, ¿cuál sería?'],ideas:['El celular en la noche.','La comida rápida.','El estrés de los exámenes.','Una visita al doctor.']}
 ];
 // Antes del tema: conozco a alguien nuevo y practico la plática ligera (Jacob 12/20/26). Una persona por día, en orden.
 const PEOPLE = [
@@ -172,57 +193,45 @@ const PEOPLE = [
  'Valeria, 26 años, enfermera, de Colombia. Estamos en la fiesta de un amigo. Me hablas de tú.',
  'Javier, 35 años, cocinero, de Argentina. Estamos en una clase de cocina. Me hablas de vos.'
 ];
-const SUBIR=window.SUBIR||[], EASY=x=>'Fácil: '+x.t;
-const lists = {legal:legalTopics, talk:[...SUBIR.map(x=>x.t),...TALK.map(EASY),'En la obra']};
+const SUBIR=window.SUBIR||[];
+const lists = {legal:legalTopics, talk:COMUNES.map(x=>x.t)};
 const rand3=a=>a.slice().sort(()=>Math.random()-.5).slice(0,3);
 function read(key, fallback) { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } }
 function save(key, value) { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* La sesión sigue aunque el almacenamiento esté bloqueado. */ } }
-// Dos sesiones de 30 minutos (Jacob 12/30/26): mañana = hablar (plática u obra), noche = noticiero en vivo + legal.
+// Dos sesiones de 30 minutos (Jacob 1/2/27): mañana = 15 en la obra + 15 de plática natural; noche = 15 de noticiero + 15 legal.
 const blocks = [
- {k:'h',name:'Mañana · Hablar',seconds:1800,tone:'talk',instruction:'Oración y 30 minutos de plática. Un día plática normal, el otro en la obra.',prompt:'Plática',list:'talk',menu:['Plática','Entrevista de práctica']},
+ {k:'h',name:'Mañana · Hablar',seconds:1800,tone:'talk',instruction:'Oración, 15 minutos en la obra y 15 de plática natural.',prompt:'Plática',list:'talk',menu:['Plática','Entrevista de práctica']},
  {k:'l',name:'Noche · Traducción',seconds:1800,tone:'formal',instruction:'Noticiero en vivo y traducción legal. Claude cambia de parte solo.',prompt:'Traducción legal',list:'legal',menu:['Traducción legal','Intérprete legal','Cliente','Inglés → Español','Español → Inglés']}
 ];
 // Cada día toca el siguiente, en orden: 30 temas y 45 escenas. Si escoges otro, se queda solo por hoy.
 const NOW=new Date(), TODAY=NOW.toDateString(), MES=NOW.getMonth()+1;
-const DAY=Math.floor(Date.UTC(NOW.getFullYear(),NOW.getMonth(),NOW.getDate())/864e5), OBRA_DIA=DAY%2===0;
+const DAY=Math.floor(Date.UTC(NOW.getFullYear(),NOW.getMonth(),NOW.getDate())/864e5);
 const choices = read('spanish-choices-day','')===TODAY ? read('spanish-choices-v6', []) : [];
 const person=PEOPLE[DAY%PEOPLE.length], foco=window.FOCO?FOCO(MES):{d:'',p:''};
 // Entrevista de práctica: domingo en abril, domingo y miércoles en mayo.
 const ENTREVISTA=NOW.getFullYear()===2027&&((MES===4&&NOW.getDay()===0)||(MES===5&&[0,3].includes(NOW.getDay())));
-blocks.forEach((b,i)=>{ const l=lists[b.list], c=choices[i]||{}, n=b.list==='talk'?SUBIR.length||l.length:l.length;
- b.topic=l.includes(c.topic)?c.topic:b.list==='talk'&&OBRA_DIA?'En la obra':l[DAY%n]; if(b.list==='talk'&&ENTREVISTA)b.prompt='Entrevista de práctica'; if(b.menu.includes(c.prompt)) b.prompt=c.prompt; });
+blocks.forEach((b,i)=>{ const l=lists[b.list], c=choices[i]||{};
+ b.topic=l.includes(c.topic)?c.topic:l[DAY%l.length]; if(b.list==='talk'&&ENTREVISTA)b.prompt='Entrevista de práctica'; if(b.menu.includes(c.prompt)) b.prompt=c.prompt; });
 // Las 10 palabras de hoy van en orden: 280 palabras = 28 días y vuelve a empezar (dias.js cuenta los días hechos).
 const PAL=(window.PALABRAS||[]).flatMap(x=>[0,10].map(i=>({t:x.t,w:x.w.slice(i,i+10)})));
 const palabrasHoy=()=>PAL.length?PAL[(window.DIAS?DIAS.cuenta('w'):0)%PAL.length]:null;
 const ORACION='Voy a orar en voz alta en español. Escucha en silencio hasta que diga «amén», aunque haga pausas largas. No comentes la oración. Aquí no hay errores: termina con mi «amén».';
-// Mañana = hablar 30 min. Un día plática normal, el otro día en la obra (Jacob 12/30/26: "every other should be construction").
-const conocer=()=>`1) NOS CONOCEMOS (unas 5 respuestas mías)
+// Mañana = 15 min en la obra + 15 min de plática natural, TODOS los días (Jacob 1/2/27: "15 minutos de un tema y 15 de otro por la mañana").
+const conocer=()=>`1) NOS CONOCEMOS (unas 3 respuestas mías)
 Haz el papel de esta persona: ${person}
 - No nos conocemos. Salúdame tú primero con algo del lugar donde estamos y espera.
 - Plática ligera, como con cualquier desconocido: nombres, de dónde somos, trabajo o estudios, familia, gustos.
 - Una frase corta tuya y UNA pregunta sobre lo que yo dije. Cada dos o tres turnos, cuenta algo tuyo SIN pregunta, para que yo te pregunte a ti.`;
-// Dos temas, distintos cada día (Jacob 12/22/26: "change through topics so I don't get bored").
-// Tema 1 = el del día (o el que escoja); tema 2 = otro, 11 lugares después, así la pareja cambia cada día.
-const segundo=b=>{const i=SUBIR.findIndex(t=>t.t===b.topic);return i<0?null:SUBIR[(i+11)%SUBIR.length];};
-const PREGUNTAS="CÓMO PREGUNTAS:\n- Una pregunta a la vez. Máximo 2 frases tuyas antes de la pregunta. Reacciona corto a lo que YO dije y saca la siguiente pregunta de mis palabras.\n- Si contesto con menos de tres frases, di «cuéntame más» o «¿por qué?» y espera.\n- Si no sé una palabra, no me la des: dime «dilo con otras palabras». Si te pido la palabra, dámela.\n- Si me trabo con una idea, haz la misma pregunta más fácil.";
 function tema(b){
- const facil=TALK.find(t=>EASY(t)===b.topic);
- if(facil) return `2) EL TEMA (unas 20 respuestas mías, largas). Sigues siendo la misma persona. Entra al tema como en una plática de verdad («Oye, y hablando de eso…»).
+ const x=COMUNES.find(t=>t.t===b.topic)||COMUNES[0];
+ return `2) EL TEMA: ${x.t} (unas 12 respuestas mías, largas). ${x.s} Sigues siendo la misma persona, con su trato (tú, usted o vos). Entra al tema como en una plática de verdad («Oye, y hablando de eso…»).
 ${prompts['Plática']}
-EL TEMA: ${facil.t}. ${facil.s}
-LAS PREGUNTAS:
-${facil.q.map(q=>'- '+q).join('\n')}
-LAS IDEAS (solo si me trabo): ${rand3(facil.ideas).join(' / ')}`;
- const x=SUBIR.find(t=>t.t===b.topic)||SUBIR[0], y=segundo(b)||SUBIR[1];
- const paso=(t,n,a)=>`${n+1}) TEMA ${n}: ${t.t} (unas 10 respuestas mías, largas). ${a} Sube en 3 momentos, sin decir sus nombres:
-- CUÉNTAME: «${t.c}». Pídeme detalles: quién, dónde, cómo era, qué pasó antes y después.
-- OPINO: «${t.o}». Luego, una por una: por qué y un ejemplo. Si solo te cuento una historia, llévame a lo general: «¿Y para la sociedad, en general?». Después el otro lado, con calma, como algo que piensa otra gente: «${t.z}». Pregúntame qué les contestaría.
-- ¿Y SI…?: «${t.y}». Luego: qué pasaría después.`;
- return `Sigues siendo la misma persona, con su trato (tú, usted o vos).
-MI META: pasar de Avanzado bajo a Superior en la entrevista oral de ACTFL. Quiero contestar en párrafos, no en frases sueltas.
-${paso(x,1,'Entra al tema como en una plática de verdad («Oye, y hablando de eso…»).')}
-${paso(y,2,'Cambia de tema como lo haría una persona («Oye, cambiando de tema…»).')}
-${PREGUNTAS}${foco.p?'\nEL FOCO: '+foco.p:''}`;
+LAS PREGUNTAS (sube en este orden, sin decir los nombres):
+- CUÉNTAME: ${x.q[0]} / ${x.q[1]}
+- OPINO: ${x.q[2]}
+- ¿Y SI…?: ${x.q[3]}
+LAS IDEAS (solo si me trabo): ${rand3(x.ideas).join(' / ')}
+- Si no sé una palabra, no me la des: dime «dilo con otras palabras». Si te pido la palabra, dámela.${foco.p?'\nEL FOCO: '+foco.p:''}`;
 }
 const OBRA=[
  {n:'Tu primer día',p:'Eres Don Chuy, el mayordomo de la obra, de Michoacán, 50 años. Es mi primer día en tu cuadrilla. Enséñame la obra, preséntame a la gente y explícame las reglas: casco, chaleco, botas, el arnés en el andamio, a qué hora es la comida y cuándo pagan.'},
@@ -234,14 +243,12 @@ const OBRA=[
  {n:'La hora de la comida',p:'Eres Lalo, de Jalisco. Estamos con la cuadrilla a la hora de la comida, en la sombra. Plática de amigos: la familia, el fútbol, de dónde somos, el fin de semana, lo pesado de la chamba.'},
  {n:'Llega el inspector',p:'Eres un inspector de la ciudad, que habla en inglés, y también Don Chuy, el mayordomo, que habla en español. El inspector revisa el trabajo y encuentra problemas. Yo interpreto entre los dos, en primera persona.'}
 ];
-const obras=()=>{const i=Math.floor(DAY/2)%OBRA.length;return [OBRA[i],OBRA[(i+3)%OBRA.length]];};
-const esObra=b=>b.topic==='En la obra';
+const obraHoy=()=>OBRA[DAY%OBRA.length];
 function obra(){
- const [o1,o2]=obras();
- return `Hoy trabajo en construcción, en una obra en Utah, con una cuadrilla mexicana. Habla como se habla en la obra: relajado, de tú, con las palabras de ahí (la chamba, el patrón, la mezcla, la varilla, el andamio, la carretilla, el block, la tablaroca) y algo de jerga mexicana. Tú haces todos los papeles.
-1) ${o1.n.toUpperCase()} (unas 12 respuestas mías). ${o1.p}
-2) ${o2.n.toUpperCase()} (unas 12 respuestas mías). Di «Más tarde, ese mismo día…» y pasa a esta escena. ${o2.p}
-- Al empezar cada escena, di en una frase quién eres y dónde estamos.
+ const o=obraHoy();
+ return `Trabajo en construcción, en una obra en Utah, con una cuadrilla mexicana. Habla como se habla en la obra: relajado, de tú, con las palabras de ahí (la chamba, el patrón, la mezcla, la varilla, el andamio, la carretilla, el block, la tablaroca) y algo de jerga mexicana. Tú haces todos los papeles.
+LA ESCENA: ${o.n.toUpperCase()} (unas 15 respuestas mías). ${o.p}
+- Al empezar, di en una frase quién eres y dónde estamos.
 - Una o dos frases tuyas y luego una pregunta, o algo que yo tenga que resolver. Yo hablo casi todo.
 - Si contesto corto, pídeme detalles: cómo, cuánto, a qué hora, por qué.
 - Si no sé una palabra, no me la des: dime «dilo con otras palabras». Si te pido la palabra, dámela.`;
@@ -254,7 +261,7 @@ const ENTREV=()=>`Eres quien hace la entrevista oral de ACTFL (OPI), por teléfo
 - Una pregunta a la vez. No me ayudes ni me des palabras, a menos que te lo pida, y no digas si voy bien.
 - Termina con unas 2 respuestas fáciles y despídete.
 - Después, antes de los errores, dime en 2 frases: qué sostuve bien (historia, opinión, el otro lado o ¿y si…?) y qué no pude sostener. No me des un nivel oficial: eso solo lo da ACTFL.`;
-const b0Topic=()=>esObra(blocks[0])?SUBIR[DAY%SUBIR.length].t:blocks[0].topic.replace('Fácil: ','');
+const b0Topic=()=>SUBIR.length?SUBIR[DAY%SUBIR.length].t:blocks[0].topic;
 // Solo para examen.html (la práctica en pantalla). Noche y carro ya no llevan palabras.
 function palabrasTexto(){const p=palabrasHoy();return p?`LAS PALABRAS DE HOY (${p.t}):\n${p.w.map(w=>`- ${w[1]} = ${w[0]}`).join('\n')}`:''}
 // Modo carro (Jacob 12/30/26: "and modo carro I want that"): legal por voz, manejando. La corte y una escena que cambia cada día.
@@ -296,22 +303,22 @@ ${corte?`LA ESCENA: ${b.topic}`:''}${/^(Traducción|Intérprete) legal$/.test(b.
 const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. En voz no leas símbolos ni títulos (tampoco «•»); di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. En voz no leas símbolos ni títulos (tampoco «•»); di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 // El plan de la sesión: minutos y turnos de cada parte. Claude lleva el tiempo con los turnos.
-const parte1=b=>b.prompt==='Entrevista de práctica'?'Entrevista de práctica':esObra(b)?'En la obra':'Plática';
+const min1=t=>t.charAt(0).toLowerCase()+t.slice(1);
 function planDe(b){
  if(b.k==='c')return ['Escena 1, en la corte: 15 minutos, unos 20 turnos.','Mis 3 errores de la escena 1.',`Escena 2, ${escena2().n.toLowerCase()}: 15 minutos, unos 20 turnos.`,'Mis 3 errores de la escena 2.'];
- return b.k==='h'?['Oración, hasta que diga «amén».',`${parte1(b)}: 25 minutos, unas ${b.prompt==='Entrevista de práctica'?30:25} respuestas mías.`,'Mis 3 errores: los últimos 5 minutos.']
-  :['Noticiero en vivo: 15 minutos, unos 20 turnos.','Mis 3 errores del noticiero.','Legal, en la corte: 15 minutos, unos 20 turnos.','Mis 3 errores de lo legal.'];
+ if(b.k==='h')return b.prompt==='Entrevista de práctica'?['Oración, hasta que diga «amén».','Entrevista de práctica: 25 minutos, unas 30 respuestas mías.','Mis 3 errores: los últimos 5 minutos.']
+  :['Oración, hasta que diga «amén».',`En la obra (${min1(obraHoy().n)}): 15 minutos, unas 15 respuestas mías.`,`Plática (${min1(b.topic)}): 15 minutos, unas 15 respuestas mías.`,'Mis 3 errores de toda la mañana: al final.'];
+ return ['Noticiero en vivo: 15 minutos, unos 20 turnos.','Mis 3 errores del noticiero.','Legal, en la corte: 15 minutos, unos 20 turnos.','Mis 3 errores de lo legal.'];
 }
 // Un solo pegado por sesión (Jacob 12/30/26: "I command-V into the chat and it keeps track of exactly where we're at").
 function sessionPrompt(b){
- const k=b.k, uno=k==='h', ent=uno&&b.prompt==='Entrevista de práctica', ob=uno&&!ent&&esObra(b);
+ const k=b.k, uno=k==='h', ent=uno&&b.prompt==='Entrevista de práctica', ob=uno&&!ent;
  const plan=planDe(b), min=t=>t.charAt(0).toLowerCase()+t.slice(1), corto=t=>t.replace(/\.$/,'').split(':')[0];
- const y=uno&&!ent&&!ob?segundo(b):null, temaHoy=b.topic.replace('Fácil: ','').replace(/\.$/,''), [o1,o2]=obras();
+ const temaHoy=b.topic.replace(/\.$/,''), o=obraHoy();
  // Nombre del chat (Jacob 12/25/26): la primera línea le da nombre al chat en Claude.
- const titulo=uno?(ent?'Conversación: Entrevista de práctica':ob?`En la obra: ${o1.n} · ${o2.n}`:'Conversación: '+temaHoy+(y?' · '+y.t:'')):k==='c'?`Carro: ${corto(temaHoy)} · ${escena2().n}`:`Traducción: Noticiero · ${corto(temaHoy)}`;
- const nombre=uno?(ent?'Hoy hacemos una entrevista de práctica':ob?`Hoy trabajamos en la obra: ${min(o1.n)}, y luego ${min(o2.n)}`:y?`Hoy los temas son: ${min(temaHoy)}, y luego ${min(y.t)}`:`Hoy el tema es: ${min(temaHoy)}`):k==='c'?`Hoy: la corte (${min(corto(temaHoy))}) y luego ${min(escena2().n)}`:`Hoy: un noticiero en vivo, y luego la corte: ${min(corto(temaHoy))}`;
- const p1=ent?`${TONE.quietFormal}\n${ENTREV()}`:ob?obra():`${TONE.talk}\n${conocer()}\n${tema(b)}`;
- const cuerpo=k==='c'?[TONE.formal,carro(b)]:uno?[`ORACIÓN\n${ORACION}`,...(ent?[]:[HABLA]),`${parte1(b).toUpperCase()} · 30 min\n${p1}`]
+ const titulo=uno?(ent?'Conversación: Entrevista de práctica':`Mañana: ${o.n} · ${temaHoy}`):k==='c'?`Carro: ${corto(temaHoy)} · ${escena2().n}`:`Traducción: Noticiero · ${corto(temaHoy)}`;
+ const nombre=uno?(ent?'Hoy hacemos una entrevista de práctica':`Hoy: primero en la obra, ${min(o.n)}, y luego plática: ${min(temaHoy)}`):k==='c'?`Hoy: la corte (${min(corto(temaHoy))}) y luego ${min(escena2().n)}`:`Hoy: un noticiero en vivo, y luego la corte: ${min(corto(temaHoy))}`;
+ const cuerpo=k==='c'?[TONE.formal,carro(b)]:uno?[`ORACIÓN\n${ORACION}`,...(ent?[`ENTREVISTA DE PRÁCTICA · 30 min\n${TONE.quietFormal}\n${ENTREV()}`]:[HABLA,`EN LA OBRA · 15 min\n${obra()}`,`PLÁTICA · 15 min\n${TONE.talk}\n${conocer()}\n${tema(b)}`])]
   :[TONE.formal,`NOTICIERO EN VIVO · unos 20 turnos\n${noticiero()}`,`LEGAL, EN LA CORTE · unos 20 turnos\n${legal(b)}`];
  return [titulo,
   VINETAS,
@@ -320,12 +327,12 @@ function sessionPrompt(b){
    :'Hoy hago mi práctica de español de la noche: 30 minutos de interpretación, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.',
   k==='c'?HANDS:MANOS,
   `EL PLAN, en este orden:\n${plan.map((x,i)=>`${i+1}. ${x}`).join('\n')}`,
-  `CÓMO VAMOS: sigue EL PLAN en orden y lleva tú la cuenta de en qué parte vamos.${uno?' Después de mi «amén», empieza tú la primera parte.':''} Al final de CADA parte${uno?' (menos la oración)':''} van MIS 3 ERRORES de esa parte, y luego la siguiente. Si digo «ya terminamos», haz MIS 3 ERRORES y termina.${uno?'':' En la traducción también cuenta como error grave: algo que dejé fuera, un número o un nombre mal, algo que agregué o traducir palabra por palabra.'}`,
+  `CÓMO VAMOS: sigue EL PLAN en orden y lleva tú la cuenta de en qué parte vamos.${uno?' Después de mi «amén», empieza tú la primera parte.':''}${ob?' En la mañana NO hay errores entre las partes: MIS 3 ERRORES van solo AL FINAL, de toda la mañana.':` Al final de CADA parte${uno?' (menos la oración)':''} van MIS 3 ERRORES de esa parte, y luego la siguiente.`} Si digo «ya terminamos», haz MIS 3 ERRORES y termina.${uno?'':' En la traducción también cuenta como error grave: algo que dejé fuera, un número o un nombre mal, algo que agregué o traducir palabra por palabra.'}`,
   ...cuerpo,
   WAIT,
   PAUSA,
-  TIME,
-  uno?FIX:FIX_TRAD,
+  ob?TIME_MAÑANA:TIME,
+  uno?FIX_MAÑANA:FIX_TRAD,
   'OTRA VEZ, LA REGLA DE ORO: todas tus respuestas van en viñetas («• »). Siempre, sin excepción, hasta el final.',
   uno?`EMPIEZA AHORA: di solo «• Listo. ${nombre}. Empieza tu oración cuando quieras.» y espera.`
    :k==='c'?`EMPIEZA AHORA: di «• Listo. ${nombre}.» y empieza la escena 1 con el primer turno.`
@@ -384,15 +391,15 @@ if($('blocks'))blocks.forEach((b,i)=>{
  const more=el('details','more');more.append(el('summary',null,talk?'Otro tema':'Otra escena'));
  const label=el('label',null,'Cómo practicar');label.htmlFor=`prompt-${i}`;
  const select=el('select');select.id=label.htmlFor;
- b.menu.forEach(name=>{const o=el('option',null,name==='Plática'?'Plática en 3 pasos':name);o.value=name;select.append(o);});select.value=b.prompt;
+ b.menu.forEach(name=>{const o=el('option',null,name==='Plática'?'Obra + plática':name);o.value=name;select.append(o);});select.value=b.prompt;
  select.onchange=()=>{b.prompt=select.value;update();storeChoices();};
- more.append(label,select,el('p','lbl',talk?`${SUBIR.length} temas para subir de nivel`:`${list.length} escenas`));
- list.forEach((t,n)=>{if(talk&&n===SUBIR.length)more.append(el('p','lbl','Temas fáciles, para un día cansado'));if(t==='En la obra')more.append(el('p','lbl','Construcción'));const x=el('button','tema-pick',t.replace('Fácil: ',''));x.dataset.t=t;x.onclick=()=>pick(t,more);more.append(x);});
+ more.append(label,select,el('p','lbl',talk?`${list.length} temas de plática (la escena de la obra cambia sola cada día)`:`${list.length} escenas`));
+ list.forEach(t=>{const x=el('button','tema-pick',t);x.dataset.t=t;x.onclick=()=>pick(t,more);more.append(x);});
  const details=el('details','prompt-view');details.append(el('summary',null,'Ver texto'));
  const area=el('textarea');area.readOnly=true;area.setAttribute('aria-label',`Texto de ${b.name}`);details.append(area);
  card.append(more,details);$('blocks').append(fold);mark();
  const texto=()=>sessionPrompt(b);
- function update(){const e=!['Plática','Traducción legal'].includes(b.prompt), ob=talk&&!e&&esObra(b);const y=talk&&!e&&!ob?segundo(b):null;line.textContent=topic.textContent=e?b.prompt:ob?'En la obra · '+obras()[0].n:talk?b.topic.replace('Fácil: ','')+(y?' · '+y.t:''):'Noticiero · '+b.topic.split(':')[0];who.hidden=e||ob;area.value=texto();status.textContent='';}update();
+ function update(){const e=!['Plática','Traducción legal'].includes(b.prompt);line.textContent=topic.textContent=e?b.prompt:talk?'Obra: '+obraHoy().n+' · Plática: '+b.topic:'Noticiero · '+b.topic.split(':')[0];who.hidden=e;area.value=texto();status.textContent='';}update();
  fold.addEventListener('toggle',()=>{area.value=texto();});
  go.onclick=()=>{area.value=texto();copyText(area.value,area,status,go,b.k);openChat();};
 });
