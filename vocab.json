@@ -1450,6 +1450,13 @@
 "tema": "Crimen y cárcel"
 },
 {
+"es": "presuntamente",
+"en": "allegedly   The man allegedly stole the car.     The company allegedly defrauded its employees.",
+"top": "Legal",
+"tema": "Crimen y cárcel",
+"ej": "El hombre presuntamente robó el carro.     La empresa presuntamente defraudó a sus empleados."
+},
+{
 "es": "fideicomiso en vida",
 "en": "living trust   We put the house in a living trust.     A living trust avoids probate.",
 "top": "Legal",
