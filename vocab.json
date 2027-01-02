@@ -610,6 +610,13 @@
 "tema": "Sentimientos"
 },
 {
+"es": "ser cansado",
+"en": "to be tiring   It's a little tiring to have to do that every time.     Driving at night is very tiring.",
+"top": "Natural",
+"tema": "Sentimientos",
+"ej": "Es un poco cansado tener que hacer eso cada vez.     Manejar de noche es muy cansado."
+},
+{
 "es": "cualquiera / cualquier persona",
 "en": "anyone   Anyone can learn Spanish.     Ask anyone.",
 "top": "Natural",
@@ -1354,6 +1361,19 @@
 "top": "Legal",
 "tema": "La corte y el juicio",
 "ej": "La traducción judicial de la sentencia estará lista el lunes.     Usted necesita una traducción judicial de su acta de nacimiento para la corte."
+},
+{
+"es": "para que conste en actas",
+"en": "for the record   Please state your full name for the record.     Let the record reflect that the witness did not answer.",
+"top": "Legal",
+"tema": "La corte y el juicio",
+"ej": "Por favor, diga su nombre completo para que conste en actas.     Que conste en actas que el testigo no contestó."
+},
+{
+"es": "Buenos días. Por favor, diga su nombre completo para que conste en actas.",
+"en": "Good morning. Please state your full name for the record.",
+"top": "Legal",
+"tema": "La corte y el juicio"
 },
 {
 "es": "calabozo",
@@ -3810,6 +3830,12 @@
 "tema": "Mis correcciones"
 },
 {
+"es": "La ciudad dice que los padres deben mantener sus hijos enfermos en casa por lo menos 48 horas.",
+"en": "...deben mantener a sus hijos enfermos en casa... \"A\" personal antes de personas.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
 "es": "el salud de sus padres",
 "en": "LA salud de sus padres. (salud is feminine)",
 "top": "Correcciones",
@@ -3968,6 +3994,12 @@
 {
 "es": "Oficiales de salud dicen que más de 200 estudiantes se han enfermado esta semana.",
 "en": "Las autoridades de salud dicen que más de 200 estudiantes se enfermaron esta semana. Officials = autoridades; \"oficiales\" suena a policía o militares.",
+"top": "Correcciones",
+"tema": "Mis correcciones"
+},
+{
+"es": "Un virus que se proponga rápidamente ha cerrado tres oraciones.",
+"en": "Un virus que se propaga rápidamente ha cerrado tres escuelas. Propagarse = to spread; proponer = to propose. Schools = escuelas.",
 "top": "Correcciones",
 "tema": "Mis correcciones"
 },
