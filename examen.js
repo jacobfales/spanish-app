@@ -79,6 +79,7 @@ function escena(){
 
 const CASOS=['Un accidente de trabajo en una construcción','Una audiencia de custodia de dos niños','El robo de un carro frente a una casa','Una pelea entre vecinos que terminó en golpes','Un cliente que se cayó en un supermercado mojado','Una deuda por la reparación de una camioneta','Una parada de tránsito que terminó en arresto','Un testamento que un hermano dice que es falso','Un desalojo por falta de pago','Una orden de protección contra un exnovio','Un choque en un cruce con semáforo','Un robo a mano armada en una gasolinera'];
 function juegoDeRoles(n){return [
+ VINETAS,
  'Vamos a practicar interpretación consecutiva para el examen oral de intérprete de la corte. Es por voz.',
  `EL CASO: ${CASOS[(n+DAY)%CASOS.length]}. Inventa los nombres y los datos.`,
  'LOS PAPELES: Tú haces dos papeles. La ABOGADA habla SOLO en inglés. La TESTIGO habla SOLO en español de México, natural, con modismos. Yo soy el INTÉRPRETE: lo que dice la abogada lo digo en español, y lo que dice la testigo lo digo en inglés.',
@@ -93,6 +94,7 @@ function juegoDeRoles(n){return [
  'AL TERMINAR: primero dime en una frase cuántos segmentos salieron completos. Luego haz «MIS 3 ERRORES». Aquí un error grave también es: algo que dejé fuera, un número o nombre mal, algo que agregué, traducir palabra por palabra, o cambiar el tono del testigo. Para esos, en «Lección» di cuál de esos fue.',
  PAUSA,
  FIX,
+ 'OTRA VEZ, LA REGLA DE ORO: todas tus respuestas van en viñetas («• »). Siempre, sin excepción, hasta el final.',
  'EMPIEZA AHORA: di el caso en una frase y luego el primer segmento de la abogada.'].join('\n\n')}
 
 // ---------- Piezas ----------

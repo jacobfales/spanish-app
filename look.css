@@ -538,3 +538,13 @@ section>.mine{background:var(--card);border-radius:18px;padding:16px 20px!import
 .rg-hero h1{font-size:clamp(26px,3.2vw,34px)!important}
 @media(max-width:560px){.lec-card{min-height:360px;background:#2f6b6b}.lec-art{top:auto;bottom:0;height:150px}}
 @media(max-width:560px){.rg-hero{min-height:260px;background:#27345f}.rh-art{top:auto;bottom:0;height:140px}}
+/* Ojo: mal vs bien, muy claro (Jacob 1/2/27: "tienes que ser muy claro sobre cuál es la oración correcta y cuál es la incorrecta") */
+.rg-o{gap:8px;border-left:0}
+.rg-o .rg-no,.rg-o .rg-si{display:block;border-radius:12px;padding:10px 14px 11px;font-size:18px;line-height:1.35;border-left:5px solid}
+.rg-o .rg-no{background:var(--bad-bg);border-color:var(--bad);color:var(--fg);font-weight:400}
+.rg-o .rg-si{background:var(--ok-bg);border-color:var(--ok);color:var(--fg);font-weight:700}
+.rg-o .rg-no::before,.rg-o .rg-si::before{display:inline-block;width:100%;font-size:12px;font-weight:800;letter-spacing:.06em;line-height:1.2;margin-bottom:3px}
+.rg-o .rg-no::before{content:"✕  ASÍ NO · INCORRECTO";color:var(--bad)}
+.rg-o .rg-si::before{content:"✓  ASÍ SÍ · CORRECTO";color:var(--ok)}
+.rg-o .rg-no{text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--bad) 70%,transparent);text-decoration-thickness:2px}
+.rg-o>p{margin:0}

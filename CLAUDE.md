@@ -162,3 +162,11 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - 17. Voseo (#voseo, key `voseo`, Jacob 12/2/26): full section. qbank/voseo.json + porque_voseo.json + libro_voseo.json. No 'mine' box yet: he has no real vos mistakes (never invent).
 - 5. Siento / me siento (#sentir, key `sentir`, Jacob 12/25/26: "siento, en contra de me siento"): sentir + una cosa or «que» vs sentirse + cómo estás; ser/estar only as a side note. Sits right after Ser/estar, so everything after moved down one. qbank/sentir.json + porque_sentir.json + libro_sentir.json. His «Me siento hormigueo» mistake moved from verbos to sentir in mios.json.
 - Grammar groups (Jacob 12/2/26 "organize the grammar parts better"): 18 topics in 6 groups, numbered in this order (= daily order): Pronombres (SE, Lo/le, Gustar) · Verbos (Ser/estar, Siento/me siento, Pasado, Subjuntivo, Verbos que se confunden) · Tú, usted y vos (Tú/usted/vos, Voseo) · Palabras (Género, Concordancia, Acentos, Falsos amigos) · Palabras que unen (Por/para, Preposiciones, Conectores) · Repaso (Errores comunes). Group = 5th field in build_bank.js TEMAS; nav.js, gramatica.html (sections, toc, tiles) and practica menu follow it. A new topic goes inside its group, then renumber everywhere.
+
+## Viñetas siempre (HARD RULE, 1/2/27)
+- Jacob: "Quiero que las respuestas estén en viñetas siempre... una regla fuerte que no se puede romper fácilmente."
+- `VINETAS` in app.js is the FIRST rule after the title in every session prompt, and a reminder sits right before EMPIEZA AHORA. Same in examen.js `juegoDeRoles`.
+- tools/check.py blocks any push that removes it. Never add "no hagas listas" to a prompt.
+
+## Ojo boxes: wrong vs right (1/2/27)
+- look.css end: `.rg-no` = red row, label "✕ ASÍ NO · INCORRECTO", struck through. `.rg-si` = green row, label "✓ ASÍ SÍ · CORRECTO", bold. CSS only, works on every Ojo box (lecciones.js + gramatica.html #mexicano).

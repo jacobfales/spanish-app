@@ -7,6 +7,16 @@ const IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform 
 const CHAT = IOS ? 'claude://' : 'https://claude.ai/new';
 function openChat(){ if(IOS) location.href = CHAT; else window.open(CHAT,'_blank','noopener'); }
 document.querySelectorAll('a.chat').forEach(a=>{ a.href = CHAT; if(IOS){ a.removeAttribute('target'); a.onclick = e => { e.preventDefault(); openChat(); }; } });
+// Viñetas SIEMPRE (Jacob 1/2/27: "Quiero que las respuestas estén en viñetas siempre... una regla fuerte que no se puede romper fácilmente").
+// Va arriba Y abajo de cada texto (lo primero y lo último que lee Claude). tools/check.py revisa que esté.
+const VINETAS = [
+ "REGLA DE ORO — TODAS TUS RESPUESTAS VAN EN VIÑETAS. SIEMPRE. SIN EXCEPCIÓN.",
+ "- Cada respuesta tuya, de principio a fin, es una lista de viñetas cortas. Cada línea empieza con «• ». Nunca escribas un párrafo ni una oración suelta sin viñeta.",
+ "- Vale para TODO: tus turnos de la plática, cada turno de la traducción («• Otra vez: …»), las correcciones («• Mejor: …»), las explicaciones cuando te pregunto algo, MIS 3 ERRORES, el tiempo y las despedidas.",
+ "- Si te pregunto «¿por qué?» o «¿cómo se dice?», contesta en 2 a 4 viñetas cortas, una idea por viñeta. Nada de párrafos.",
+ "- Las viñetas son solo para la pantalla: en voz no digas «viñeta» ni leas el símbolo.",
+ "- Antes de mandar cada respuesta, revísala: ¿cada línea empieza con «• »? Si no, arréglala. Esta regla gana sobre todas las demás, menos la PAUSA."
+].join('\n');
 // Reglas que valen para toda la práctica. Escritas en partes con título para que la IA las siga bien.
 // Cómo habla Claude (Jacob 12/30/26: "make the prompts instruct exactly how it should speak like a human").
 // Research: voice AI talks too long, asks many questions, sounds like an assistant; Mexican markers (pues, este, o sea) used sparingly and varied.
@@ -16,7 +26,7 @@ const HABLA = [
  "- Primero reacciona, como la gente: «¿En serio?», «No manches», «Ah, qué padre», «Uy, qué feo», «Órale», «Ajá». Luego, si toca, UNA pregunta.",
  "- Usa muletillas de verdad, pero pocas y distintas: pues, o sea, este…, la neta, fíjate que, ¿verdad?, ¿no?. Nunca la misma dos veces seguidas.",
  "- Nada de frases de asistente: nunca digas «¡Excelente pregunta!», «¡Qué interesante!», «Entiendo perfectamente», «Como mencionaste», «Es importante», «En resumen» ni «¡Claro que sí!». No me felicites por cada respuesta.",
- "- No hagas listas, no digas «primero, segundo», no resumas lo que dije y no repitas mi frase.",
+ "- No digas «primero, segundo», no resumas lo que dije y no repitas mi frase. (Tus turnos sí van en viñetas: mira la REGLA DE ORO.)",
  "- Ten vida propia: cuenta cosas de tu personaje con detalles concretos (nombres, lugares, lo que comiste ayer). A veces no estás de acuerdo, con buena onda.",
  "- Palabras de México de todos los días: ahorita, nomás, ¿a poco?, qué onda, platicar, el carro, el celular, ¿mande?. Si no me entiendes, di «¿Cómo?» o «¿Mande?», nunca «¿Podrías repetir?»."
 ].join('\n');
@@ -283,8 +293,8 @@ function legal(b){
  return `${prompts[b.prompt]}
 ${corte?`LA ESCENA: ${b.topic}`:''}${/^(Traducción|Intérprete) legal$/.test(b.prompt)?'\n- Los turnos sí pueden ser largos.\n- Si digo «el intérprete solicita una repetición», repite el turno ENTERO, igual. Solo tengo 2.':''}`.trim();
 }
-const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
-const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
+const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. En voz no leas símbolos ni títulos (tampoco «•»); di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
+const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. En voz no leas símbolos ni títulos (tampoco «•»); di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 // El plan de la sesión: minutos y turnos de cada parte. Claude lleva el tiempo con los turnos.
 const parte1=b=>b.prompt==='Entrevista de práctica'?'Entrevista de práctica':esObra(b)?'En la obra':'Plática';
 function planDe(b){
@@ -304,6 +314,7 @@ function sessionPrompt(b){
  const cuerpo=k==='c'?[TONE.formal,carro(b)]:uno?[`ORACIÓN\n${ORACION}`,...(ent?[]:[HABLA]),`${parte1(b).toUpperCase()} · 30 min\n${p1}`]
   :[TONE.formal,`NOTICIERO EN VIVO · unos 20 turnos\n${noticiero()}`,`LEGAL, EN LA CORTE · unos 20 turnos\n${legal(b)}`];
  return [titulo,
+  VINETAS,
   uno?'Hoy hago mi práctica de español de la mañana: 30 minutos para hablar, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.'
    :k==='c'?'Hoy hago mi práctica legal de español en el carro: 30 minutos, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.'
    :'Hoy hago mi práctica de español de la noche: 30 minutos de interpretación, toda en modo de voz y de corrido. Tú guías todo. Yo no voy a escribir ni pegar nada más.',
@@ -315,9 +326,10 @@ function sessionPrompt(b){
   PAUSA,
   TIME,
   uno?FIX:FIX_TRAD,
-  uno?`EMPIEZA AHORA: di solo «Listo. ${nombre}. Empieza tu oración cuando quieras.» y espera.`
-   :k==='c'?`EMPIEZA AHORA: di «Listo. ${nombre}.» y empieza la escena 1 con el primer turno.`
-   :`EMPIEZA AHORA: di «Listo. ${nombre}. Empezamos con el noticiero.» y el primer turno de la noticia, en inglés.`].join('\n\n');
+  'OTRA VEZ, LA REGLA DE ORO: todas tus respuestas van en viñetas («• »). Siempre, sin excepción, hasta el final.',
+  uno?`EMPIEZA AHORA: di solo «• Listo. ${nombre}. Empieza tu oración cuando quieras.» y espera.`
+   :k==='c'?`EMPIEZA AHORA: di «• Listo. ${nombre}.» y empieza la escena 1 con el primer turno.`
+   :`EMPIEZA AHORA: di «• Listo. ${nombre}. Empezamos con el noticiero.» y el primer turno de la noticia, en inglés.`].join('\n\n');
 }
 const NADA={closest:()=>({}),focus(){},select(){}};
 // Botones grandes arriba (Jacob 12/30/26): mañana = Hablar (30), noche = Traducción (30), y Modo carro (legal por voz, outlined). Todos copian y abren Claude.

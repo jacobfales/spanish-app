@@ -39,6 +39,13 @@ need('empiézala TÚ SOLO' in app and 'Ahora: [la siguiente parte]' in app and '
 need('1) NOS CONOCEMOS' in app and 'const PEOPLE' in app and 'const OBRA=' in app and 'OBRA_DIA=DAY%2===0' in app and 'function noticiero()' in app and 'Legal, en la corte: 15 minutos, unos 20 turnos.' in app and 'Noticiero en vivo: 15 minutos, unos 20 turnos.' in app, 'app.js: Mañana = plática (meet someone + 2 temas) one day, en la obra the next; Noche = noticiero en vivo + legal, Claude counts the turns (Jacob 12/30/26)')
 # Jacob 12/30/26: "correct me after every sentence and then keep my biggest three errors" (Noche + carro). Mañana: no corrections unless he asks.
 need('MIENTRAS TRADUZCO — CORRÍGEME DESPUÉS DE CADA TURNO' in app and '  uno?FIX:FIX_TRAD,\n' in app and 'Solo esos 3 van a Anki' in app and 'REPITO LA ORACIÓN' in app and 'Hasta 3 intentos por turno' in app and 'No me digas si estuvo bien' not in app and 'Entre turnos no comentes nada' not in app, 'app.js: Noche/carro = short correction after EVERY turn + only the 3 biggest at the end; Mañana = no corrections unless asked (Jacob 12/30/26)')
+# HARD RULE (Jacob 1/2/27): "Quiero que las respuestas estén en viñetas siempre... una regla fuerte que no se puede romper fácilmente."
+# The bullets rule must be the FIRST rule after the title and repeated right before EMPIEZA AHORA, in every prompt (sessions + juego de roles).
+_ex = txt('examen.js')
+need('REGLA DE ORO — TODAS TUS RESPUESTAS VAN EN VIÑETAS. SIEMPRE.' in app and ' return [titulo,\n  VINETAS,\n' in app
+     and "  uno?FIX:FIX_TRAD,\n  'OTRA VEZ, LA REGLA DE ORO" in app and 'function juegoDeRoles(n){return [\n VINETAS,\n' in _ex
+     and "'OTRA VEZ, LA REGLA DE ORO" in _ex and 'No hagas listas' not in app and 'ni listas' not in app,
+     'app.js/examen.js: HARD RULE, every prompt starts with VINETAS (all answers in bullets) and repeats it at the end (Jacob 1/2/27). Do not remove.')
 # Jacob 12/30/26: "when I click Noche it should just pull up the Claude session and a paste" + "I don't want to do any vocab words here. It's all on Anki."
 need("go2,'l');openChat()" in app and "go3,'l');openChat()" in app and "go,'h');openChat()" in app, 'app.js: Noche and Modo carro only copy + open Claude, no timer screen (Jacob 12/30/26)')
 need('LAS 10 PALABRAS' not in app and 'LAS PALABRAS DE HOY en los turnos' not in app and 'Mete otras 2 o 3 de LAS PALABRAS' not in app, 'app.js: no vocab words in the Noche or carro prompts, vocab is all in Anki (Jacob 12/30/26)')
