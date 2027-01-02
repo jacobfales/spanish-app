@@ -113,5 +113,45 @@
  "Mi suegro ___ muy orgulloso de mi esposa.": {
   "es": "Ser orgulloso = arrogante. «De mi esposa» = proud of: estar.",
   "tiene": "Tener no va con «orgulloso». («Tiene orgullo» sí.)"
+ },
+ "Cuando ___ niño, vivía en una granja.": {
+  "fui": "Fui = pasó y terminó. «Cuando… niño» es el fondo, una etapa: era.",
+  "estaba": "Niño es lo que eras, no cómo estabas: ser, era."
+ },
+ "La boda de mi hermana ___ en junio.": {
+  "era": "Era es el fondo o una costumbre. Una boda que ya pasó: fue.",
+  "estuvo": "Dónde o cuándo pasa un evento usa ser, no estar: fue."
+ },
+ "___ las diez de la noche cuando llegamos.": {
+  "Fueron": "La hora es el fondo de la escena, nunca fue: eran.",
+  "Estaban": "La hora usa ser, no estar: eran."
+ },
+ "La entrevista ___ muy difícil, pero ya terminó.": {
+  "era": "Era describe cómo era algo mientras pasaba. «Ya terminó» = fue.",
+  "estaba": "Difícil es cómo es algo (ser), no un estado: fue."
+ },
+ "Mi abuelo ___ muy alto y siempre usaba sombrero.": {
+  "fue": "Fue = algo que pasó y terminó. Describir a una persona: era.",
+  "estaba": "Alto es cómo es alguien: ser, era."
+ },
+ "Es importante ___ todos los días.": {
+  "que practico": "Con «que» va subjuntivo (practique). Y para todos basta: practicar.",
+  "practico": "Después de «es importante» sin «que», el verbo no cambia: practicar."
+ },
+ "Es importante que tú ___ todos los días.": {
+  "practicas": "«Es importante que…» pide subjuntivo: practiques.",
+  "practicar": "Con «que tú», el verbo cambia: practiques."
+ },
+ "Es cierto que el juez ___ muy estricto.": {
+  "sea": "«Es cierto» no es duda ni opinión: verbo normal, es.",
+  "ser": "Después de «que» + persona, el verbo se conjuga: es."
+ },
+ "Era necesario que mi papá ___ al doctor.": {
+  "vaya": "Vaya es del presente (es necesario que vaya). En pasado: fuera.",
+  "iba": "Después de «era necesario que» va subjuntivo: fuera."
+ },
+ "—¿Por qué no viniste? —___ no tenía carro.": {
+  "Es porque que": "No existe. Di «es que…» o «porque…».",
+  "Fue que": "La frase para dar excusas es siempre «es que», aunque hables del pasado."
  }
 }

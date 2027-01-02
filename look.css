@@ -498,3 +498,5 @@ a.copy.go{display:flex;align-items:center;justify-content:center;text-decoration
 #mas .fold>.in{padding:0 0 22px 46px}
 @media(max-width:520px){#plan .stack,#mas .grupo{padding:0 14px}#plan .step>.in,#mas .fold>.in{padding-left:0}}
 #mas .grupo>.fold:first-child{border-top:0}
+/* Partes extra de un tema en Reglas (L.mas, Jacob 1/2/27): mismo formato de 3 filas, con un título chico. */
+.rg-h{margin:26px 0 8px;font:600 17px/1.3 var(--sans);color:var(--fg)}

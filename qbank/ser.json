@@ -239,5 +239,105 @@
 ],
 "a": "está",
 "w": "Estar orgulloso de = proud of. Ser orgulloso = arrogante."
+},
+{
+"s": "Cuando ___ niño, vivía en una granja.",
+"o": [
+"era",
+"fui",
+"estaba"
+],
+"a": "era",
+"w": "Una etapa de la vida, sin fin claro = era."
+},
+{
+"s": "La boda de mi hermana ___ en junio.",
+"o": [
+"fue",
+"era",
+"estuvo"
+],
+"a": "fue",
+"w": "Un evento que pasó una vez = fue."
+},
+{
+"s": "___ las diez de la noche cuando llegamos.",
+"o": [
+"Eran",
+"Fueron",
+"Estaban"
+],
+"a": "Eran",
+"w": "La hora en el pasado siempre va con era o eran."
+},
+{
+"s": "La entrevista ___ muy difícil, pero ya terminó.",
+"o": [
+"fue",
+"era",
+"estaba"
+],
+"a": "fue",
+"w": "La ves completa, de principio a fin = fue."
+},
+{
+"s": "Mi abuelo ___ muy alto y siempre usaba sombrero.",
+"o": [
+"era",
+"fue",
+"estaba"
+],
+"a": "era",
+"w": "Cómo era una persona = era."
+},
+{
+"s": "Es importante ___ todos los días.",
+"o": [
+"practicar",
+"que practico",
+"practico"
+],
+"a": "practicar",
+"w": "Sin persona, para todos: es + palabra + verbo en -ar, -er, -ir."
+},
+{
+"s": "Es importante que tú ___ todos los días.",
+"o": [
+"practiques",
+"practicas",
+"practicar"
+],
+"a": "practiques",
+"w": "Es importante + que + una persona = subjuntivo."
+},
+{
+"s": "Es cierto que el juez ___ muy estricto.",
+"o": [
+"es",
+"sea",
+"ser"
+],
+"a": "es",
+"w": "Es cierto o es verdad que = un hecho: el verbo va normal."
+},
+{
+"s": "Era necesario que mi papá ___ al doctor.",
+"o": [
+"fuera",
+"vaya",
+"iba"
+],
+"a": "fuera",
+"w": "Era o fue necesario que = pasado, así que subjuntivo en pasado: fuera."
+},
+{
+"s": "—¿Por qué no viniste? —___ no tenía carro.",
+"o": [
+"Es que",
+"Es porque que",
+"Fue que"
+],
+"a": "Es que",
+"w": "Es que… = \"it's just that…\", para dar una razón o excusa."
 }
 ]

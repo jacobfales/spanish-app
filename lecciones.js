@@ -7,7 +7,10 @@ window.LECCIONES={
  se:{f:[['Con cosa','el verbo copia la cosa','Se *venden* casas.','Houses are sold.'],['Sin cosa','el verbo va en singular','Se *vive* bien aquí.','People live well here.'],['Sin querer','se + me, te, le','*Se me* cayó el vaso.','I dropped the glass.']],no:'Le lo di.',si:'Se lo di.',d:'Cuenta algo que se te olvidó o se te cayó.'},
  pro:{f:[['Lo, la','la cosa, o a quien veo','*Lo* vi ayer.','I saw him yesterday.'],['Le','la persona que recibe algo','*Le* di el libro.','I gave her the book.'],['Se lo','le + lo, juntos','*Se lo* di.','I gave it to her.']],no:'La dije la verdad.',si:'Le dije la verdad.',d:'Di qué le diste o qué le dijiste a alguien esta semana.'},
  gus:{f:[['Gusta','una cosa','Me *gusta* el café.','I like coffee.'],['Gustan','varias cosas','Me *gustan* los tacos.','I like tacos.'],['A + persona','para decir quién','*A mi mamá* le gusta.','My mom likes it.']],no:'Yo gusto los tacos.',si:'Me gustan los tacos.',d:'Di dos cosas que te gustan y una que te hace falta.'},
- ser:{f:[['Ser','qué es','*Soy* estudiante.','I am a student.'],['Estar','cómo está','*Estoy* cansado.','I am tired.'],['Estar','dónde está','El libro *está* en la mesa.','The book is on the table.']],no:'La reunión está en la oficina.',si:'La reunión es en la oficina.',ojo:'Un evento usa ser',d:'Di qué eres, cómo estás y dónde estás ahora.'},
+ ser:{f:[['Ser','qué es','*Soy* estudiante.','I am a student.'],['Estar','cómo está','*Estoy* cansado.','I am tired.'],['Estar','dónde está','El libro *está* en la mesa.','The book is on the table.']],no:'La reunión está en la oficina.',si:'La reunión es en la oficina.',ojo:'Un evento usa ser',d:'Di qué eres, cómo estás y dónde estás ahora.',
+  // Ser en pasado y ser impersonal (Jacob 1/2/27: "no tengo ni idea de cómo usarlos"). Se ven arriba en Reglas, mismo formato de 3 filas.
+  mas:[{t:'Ser en pasado: era o fue',f:[['Era','cómo era, sin fin claro','Cuando *era* niño, vivía en Utah.','When I was a kid, I lived in Utah.'],['Eran','la hora, siempre','*Eran* las tres de la tarde.','It was three in the afternoon.'],['Fue','pasó y ya terminó','La fiesta *fue* increíble.','The party was amazing.']]},
+   {t:'Es + palabra, sin decir quién',f:[['Es + -ar/-er/-ir','para todos','*Es importante practicar.*','It is important to practice.'],['Es… que','una persona: subjuntivo','Es importante *que practiques*.','It is important that you practice.'],['Es que…','una razón o excusa','*Es que* no tuve tiempo.','It is just that I had no time.']]}]},
  sentir:{f:[['Me siento','+ cómo estás','*Me siento* cansado.','I feel tired.'],['Siento','+ una cosa','*Siento* frío. *Siento* miedo.','I feel cold. I feel afraid.'],['Siento que','+ una idea, sin «me»','*Siento que* no es suficiente.','I feel it is not enough.']],no:'Me siento que no es justo.',si:'Siento que no es justo.',ojo:'Con «que», sin «me»',d:'Di cómo te sientes hoy, algo que sientes en el cuerpo y algo que sientes que no es justo.'},
  pas:{f:[['Pretérito','pasó y terminó','Ayer *jugué*.','Yesterday I played.'],['Imperfecto','la costumbre o el fondo','De niño *jugaba*.','As a kid I used to play.'],['Los dos','el fondo y lo que pasó','*Dormía* cuando *sonó* el teléfono.','I was sleeping when the phone rang.']],no:'Fueron las tres.',si:'Eran las tres.',ojo:'La hora va en imperfecto',d:'Cuenta algo de ayer: primero cómo estaba todo, luego qué pasó.'},
  sub:{f:[['Deseo','quiero que','Quiero que *vengas*.','I want you to come.'],['Emoción','me alegra que','Me alegra que *estés* aquí.','I am glad you are here.'],['Duda','no creo que','No creo que *sea* verdad.','I do not think it is true.']],no:'Te llamo cuando llego.',si:'Te llamo cuando llegue.',ojo:'«Cuando» con futuro',d:'Di algo que quieres que haga otra persona.'},
@@ -33,5 +36,10 @@ window.dibujaRegla=function(k){
   const ej=el('p','rg-e');es.split('*').forEach((x,i)=>{if(x)ej.append(i%2?el('b',null,x):document.createTextNode(x))});
   li.append(p,ej,el('small',null,en));ul.append(li)});
  const o=el('div','rg-o');o.append(el('p','rg-t',L.ojo?'Ojo: '+L.ojo.charAt(0).toLowerCase()+L.ojo.slice(1):'Ojo'),el('p','rg-no',L.no),el('p','rg-si',L.si));
- box.append(ul,o);return box;
+ box.append(ul,o);
+ // Partes extra de un tema (L.mas), con el mismo formato de 3 filas. Ej.: Ser en pasado (Jacob 1/2/27).
+ (L.mas||[]).forEach(m=>{const u=el('ul','rg-f');m.f.forEach(([key,que,es,en])=>{const li=el('li'),p=el('p','rg-k');p.append(el('b',null,key),el('span',null,que));
+  const ej=el('p','rg-e');es.split('*').forEach((x,i)=>{if(x)ej.append(i%2?el('b',null,x):document.createTextNode(x))});li.append(p,ej,el('small',null,en));u.append(li)});
+  box.append(el('h3','rg-h',m.t),u)});
+ return box;
 };
