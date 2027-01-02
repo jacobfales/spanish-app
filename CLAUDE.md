@@ -55,12 +55,13 @@ Before you push, run `python3 tools/check.py`. GitHub runs the same check on eve
 - The FIRST line of every session prompt is the chat's name: `Conversación: tema 1 · tema 2` (Hablar) or `Legal: escena 1 · escena 2` (car). Claude names the chat from it. The EMPIEZA line makes Claude say today's topics out loud first.
 - `PAUSA` in app.js goes in every prompt: «pausa» stops the clock, «resume»/«seguimos» picks up where it left off («resume» means continue, not summarize).
 
-## Time (Jacob 12/30/26, final: "I don't know what you created but I don't want it anymore" → picked "Claude counts turns")
-- NO timer anywhere: not in this app, not in the Claude chat (no artifact, no sidebar). Every button only copies the prompt and opens Claude.
-- `TIME` in app.js: Claude counts his answers/turns in silence. `planDe` gives each part its count (Mañana plática/obra ~25 answers, entrevista ~30; Noche noticiero ~20 + legal ~20 turns; carro ~20 + ~20). At the count: «Tiempo.» → 3 errors → «Ahora: …» → next part on its own. «siguiente» switches early.
-- Claude NEVER talks about time, the clock, the timer or minutes (12/30: it kept saying "I don't have a timer, look at your timer"). Asked how long is left: «Sigamos».
+## Time (Jacob 1/1/27: "deben cuadrar tiempo y cuando lleguemos al final, debes notificarme")
+- NO timer screen anywhere: not in this app, not in the Claude chat (no artifact, no sidebar). Every button only copies the prompt and opens Claude.
+- `TIME` in app.js = «TÚ LLEVAS EL TIEMPO»: Claude keeps the 30 minutes by counting his turns. `planDe` gives each part minutes + turns (Mañana: oración → 25 min ~25 answers (entrevista ~30) → 3 errors, last 5 min; Noche: noticiero 15 min ~20 turns + legal 15 min ~20 turns; carro 15 + 15). At the count: «Tiempo.» → 3 errors → «Ahora: …» → next part on its own. «siguiente» switches early.
+- Asked how long is left: «Faltan como X minutos.» (estimated from turns left). At the very end, after the last 3 errors: «¡Se acabó el tiempo! Ya son los 30 minutos. Terminamos por hoy.»
+- Still never: "I don't have a clock", "look at your timer" (12/30 complaint). It is an ESTIMATE from turns, not a real clock; tell Jacob that if he asks.
 - check.py blocks TIMER_HTML / showTimer / the chat artifact from coming back. The old in-app timer (30 s silence pause, Hablaste) is in git at 7fa78dc if he ever asks.
-- History: 12/6 Claude counted answers (drifted), 12/25 Hammerspoon box (removed, don't bring back), 12/25 artifact in the chat (removed 12/30, he hated the sidebar). 12/30 in-app timer (v138-v144), removed in v145: he wanted only copy + open Claude.
+- History: 12/6 Claude counted answers (drifted), 12/25 Hammerspoon box (removed, don't bring back), 12/25 artifact in the chat (removed 12/30, he hated the sidebar). 12/30 in-app timer (v138-v144), removed in v145. 12/30-1/1 Claude counted turns but never spoke about time. 1/1/27 (v162): Claude speaks time: minutes per part, «Faltan como…», end notice.
 
 ## App menu (Jacob 12/1): "like an Apple app"
 - `nav.js` on every page: the SAME 3 places on both. Wide screen = left sidebar, phone = bottom tab bar, in this order: **Hoy, Práctica, Reglas** (Jacob 12/22/26: Práctica = today's lesson, rules then practice; Reglas goes last). Never list topics in the sidebar (Jacob 12/20/26: "too much in the sidebar").

@@ -34,18 +34,20 @@ const PAUSA = [
  "- Si me oyes hablar en pausa, contesta solo «En pausa» y nada más.",
  "- Si digo «resume» (o «seguimos», «continúa»), sigue justo donde íbamos, OJO: aquí «resume» NO es «hacer un resumen»: es seguir. Di «Seguimos» y repite en pocas palabras lo último que me preguntaste."
 ].join('\n');
-// The prompt is a plain paste: no artifact, no sidebar in the chat. Claude switches when he says «tiempo» or «siguiente». Va en TODOS los textos.
+// The prompt is a plain paste: no artifact, no sidebar in the chat. Va en TODOS los textos.
+// Claude lleva el tiempo (Jacob 1/1/27: "deben cuadrar tiempo y cuando lleguemos al final, debes notificarme"). Lo calcula con mis turnos; no hay reloj en ningún lado.
 const TIME_BASE = [
- "TIEMPO — NUNCA HABLES DEL TIEMPO.",
- "- Nunca menciones el reloj, el temporizador, los minutos ni la hora. No digas que no tienes reloj ni que no puedes medir el tiempo. No me digas que mire mi reloj o mi app.",
+ "TIEMPO — TÚ LLEVAS EL TIEMPO.",
+ "- La sesión dura 30 minutos. Tú llevas el tiempo, en silencio, contando mis turnos o respuestas. EL PLAN dice cuántos minutos y cuántos turnos va cada parte: úsalo para que todo cuadre en 30 minutos.",
+ "- No digas que no tienes reloj ni que no puedes medir el tiempo. No me digas que mire mi reloj o mi app.",
  "- NO crees artefactos, temporizadores, listas ni nada en la pantalla. Este chat es solo la plática por voz.",
- "- Si te pregunto cuánto falta, di solo «Sigamos» y sigue.",
+ "- Si te pregunto cuánto falta, calcula con los turnos que faltan, di solo «Faltan como [X] minutos.» y sigue.",
  "- Si digo «ya terminamos», haz «MIS 3 ERRORES» y termina."
 ];
-const CAMBIO="Luego di «Ahora: [la siguiente parte].» y empiézala TÚ SOLO, sin preguntarme si estoy listo. Si era la última, despídete.";
-// Sin reloj en ningún lado (Jacob 12/30/26: "I don't want it anymore", picked "Claude counts turns"). Claude cuenta mis respuestas y cambia de parte solo.
+const CAMBIO="Luego di «Ahora: [la siguiente parte].» y empiézala TÚ SOLO, sin preguntarme si estoy listo.";
 const TIME = [...TIME_BASE,
- "- Tú llevas la cuenta de los turnos, en silencio. Cuando una parte llegue a sus turnos o respuestas (los dice EL PLAN), termina esa idea, di «Tiempo.» y haz MIS 3 ERRORES de esa parte. "+CAMBIO,
+ "- Cuando una parte llegue a sus turnos o respuestas, termina esa idea, di «Tiempo.» y haz MIS 3 ERRORES de esa parte. "+CAMBIO,
+ "- AL FINAL, después de los últimos 3 errores, avísame claro: «¡Se acabó el tiempo! Ya son los 30 minutos. Terminamos por hoy.» y despídete en una frase.",
  "- Si yo digo «siguiente» antes, cambia ya, igual."
 ].join('\n');
 // Las lecciones de gramatica.html en una línea. Claude explica los errores con estas (Jacob 12/6/26).
@@ -283,12 +285,12 @@ ${corte?`LA ESCENA: ${b.topic}`:''}${/^(Traducción|Intérprete) legal$/.test(b.
 }
 const HANDS="VOY MANEJANDO. No puedo leer, escribir ni tocar el teléfono. Todo es por voz: nunca me pidas mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
 const MANOS="Todo es por voz, manos libres: no me pidas leer, escribir ni mirar la pantalla. No leas símbolos, títulos ni listas; di las cosas como en una llamada. En los errores di «Error uno» y mi frase.";
-// El plan de la sesión, con cuántas respuestas o turnos va cada parte. Claude lleva la cuenta.
+// El plan de la sesión: minutos y turnos de cada parte. Claude lleva el tiempo con los turnos.
 const parte1=b=>b.prompt==='Entrevista de práctica'?'Entrevista de práctica':esObra(b)?'En la obra':'Plática';
 function planDe(b){
- if(b.k==='c')return ['Escena 1, en la corte: unos 20 turnos.','Mis 3 errores de la escena 1.',`Escena 2, ${escena2().n.toLowerCase()}: unos 20 turnos.`,'Mis 3 errores de la escena 2.'];
- return b.k==='h'?['Oración, hasta que diga «amén».',`${parte1(b)}: unas ${b.prompt==='Entrevista de práctica'?30:25} respuestas mías.`,'Mis 3 errores.']
-  :['Noticiero en vivo: unos 20 turnos.','Mis 3 errores del noticiero.','Legal, en la corte: unos 20 turnos.','Mis 3 errores de lo legal.'];
+ if(b.k==='c')return ['Escena 1, en la corte: 15 minutos, unos 20 turnos.','Mis 3 errores de la escena 1.',`Escena 2, ${escena2().n.toLowerCase()}: 15 minutos, unos 20 turnos.`,'Mis 3 errores de la escena 2.'];
+ return b.k==='h'?['Oración, hasta que diga «amén».',`${parte1(b)}: 25 minutos, unas ${b.prompt==='Entrevista de práctica'?30:25} respuestas mías.`,'Mis 3 errores: los últimos 5 minutos.']
+  :['Noticiero en vivo: 15 minutos, unos 20 turnos.','Mis 3 errores del noticiero.','Legal, en la corte: 15 minutos, unos 20 turnos.','Mis 3 errores de lo legal.'];
 }
 // Un solo pegado por sesión (Jacob 12/30/26: "I command-V into the chat and it keeps track of exactly where we're at").
 function sessionPrompt(b){
